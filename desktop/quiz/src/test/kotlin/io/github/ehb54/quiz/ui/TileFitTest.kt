@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.SemanticsActions
@@ -171,8 +172,10 @@ class TileFitTest {
     }
 
     private fun DesktopComposeUiTest.show(fontScale: Float, screen: @Composable (QuizViewModel) -> Unit) {
-        val vm = QuizViewModel(Application("Quiz", folder.root))
+        val application = Application("Quiz", folder.root)
         setContent {
+            // On the UI thread, as in the app.
+            val vm = remember { QuizViewModel(application) }
             CompositionLocalProvider(LocalDensity provides Density(PX, fontScale)) {
                 AppTheme {
                     CompositionLocalProvider(LocalSoundPlayer provides rememberSoundPlayer {}) {

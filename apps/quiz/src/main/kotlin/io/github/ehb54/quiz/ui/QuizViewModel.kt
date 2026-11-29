@@ -195,10 +195,6 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     private val _messages = Channel<String>(Channel.BUFFERED)
     val messages: Flow<String> = _messages.receiveAsFlow()
 
-    init {
-        viewModelScope.launch { load() }
-    }
-
     private suspend fun load() {
         val (loaded, session, match) = withContext(diskDispatcher) {
             val loaded = store.loadQuizzes()
@@ -964,6 +960,12 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
 
     private fun plural(@PluralsRes id: Int, count: Int) =
         getApplication<Application>().resources.getQuantityString(id, count, count)
+
+    // Last in the class: it starts at once and, when the disk answers fast enough, gets
+    // past its waits before the constructor is done, so everything must be set up by then.
+    init {
+        viewModelScope.launch { load() }
+    }
 }
 
 /** This list with [seen] last, keeping the last [LOOK_BACK]. */
