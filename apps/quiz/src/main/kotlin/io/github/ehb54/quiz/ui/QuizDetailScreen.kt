@@ -49,6 +49,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
+import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.engine.speedCards
 import io.github.ehb54.quiz.engine.speedContinues
 import io.github.ehb54.quiz.engine.speedStartLevel
@@ -61,7 +62,7 @@ import io.github.ehb54.quiz.model.isSound
 import java.io.File
 import io.github.ehb54.core.ui.R as CoreR
 
-private enum class DetailDialog { None, Rename, Reset, Delete }
+private enum class DetailDialog { None, Rename, Move, Reset, Delete }
 
 private val thresholds = (0..10).toList()
 private val timerSteps = listOf(0, 5, 10, 15, 20, 30, 45, 60, 90, 120)
@@ -74,7 +75,7 @@ private val choiceCounts = (2..8).toList()
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun QuizDetailScreen(quiz: Quiz, vm: QuizViewModel, snackbar: SnackbarHostState) {
+fun QuizDetailScreen(quiz: Quiz, groups: List<List<String>>, vm: QuizViewModel, snackbar: SnackbarHostState) {
     /** Card being edited: null for none, 0 for a new card. */
     var editing by rememberSaveable { mutableStateOf<Long?>(null) }
     var dialog by rememberSaveable { mutableStateOf(DetailDialog.None) }
@@ -100,6 +101,7 @@ fun QuizDetailScreen(quiz: Quiz, vm: QuizViewModel, snackbar: SnackbarHostState)
                     OverflowMenu(
                         listOf(
                             R.string.rename to { dialog = DetailDialog.Rename },
+                            R.string.move_to_group to { dialog = DetailDialog.Move },
                             R.string.export to {
                                 if (quiz.mediaFiles().isEmpty()) {
                                     exportText.launch("${quiz.name}.qzx")
@@ -161,6 +163,10 @@ fun QuizDetailScreen(quiz: Quiz, vm: QuizViewModel, snackbar: SnackbarHostState)
         DetailDialog.None -> Unit
         DetailDialog.Rename -> NameDialog(R.string.rename, quiz.name, onDismiss = { dialog = DetailDialog.None }) {
             vm.renameQuiz(quiz.id, it)
+            dialog = DetailDialog.None
+        }
+        DetailDialog.Move -> GroupDialog(quiz.path, groups, onDismiss = { dialog = DetailDialog.None }) {
+            vm.moveQuiz(quiz.id, it)
             dialog = DetailDialog.None
         }
         DetailDialog.Reset -> ConfirmDialog(

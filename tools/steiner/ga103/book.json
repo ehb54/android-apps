@@ -1,0 +1,18 @@
+{
+  "file": "GA 103 Gospel of St. John.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA103/English/AP1962/",
+  "tabs": [
+    {"id": "01", "name": "GA 103 01 Doctrine of the Logos", "page": "19080518p01.html"},
+    {"id": "02", "name": "GA 103 02 Esoteric Christianity", "page": "19080519p01.html"},
+    {"id": "03", "name": "GA 103 03 Mission of the Earth", "page": "19080520p01.html"},
+    {"id": "04", "name": "GA 103 04 Raising of Lazarus", "page": "19080522p01.html"},
+    {"id": "05", "name": "GA 103 05 Seven degrees", "page": "19080523p01.html"},
+    {"id": "06", "name": "GA 103 06 The I AM", "page": "19080525p01.html"},
+    {"id": "07", "name": "GA 103 07 Golgotha", "page": "19080526p01.html"},
+    {"id": "08", "name": "GA 103 08 Human evolution", "page": "19080527p01.html"},
+    {"id": "09", "name": "GA 103 09 Prophetic documents", "page": "19080529p01.html"},
+    {"id": "10", "name": "GA 103 10 Christ Impulse", "page": "19080530a01.html"},
+    {"id": "11", "name": "GA 103 11 Christian initiation", "page": "19080530p01.html"},
+    {"id": "12", "name": "GA 103 12 Virgin Sophia", "page": "19080531p01.html"}
+  ]
+}

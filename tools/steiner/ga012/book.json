@@ -1,0 +1,10 @@
+{
+  "file": "GA 012 Stages of Higher Knowledge.xlsx",
+  "base": "https://rsarchive.org/Books/GA012/English/AP1967/",
+  "tabs": [
+    {"id": "01", "name": "GA 012 01 Stages", "page": "GA012_c01.html"},
+    {"id": "02", "name": "GA 012 02 Imagination", "page": "GA012_c02.html"},
+    {"id": "03", "name": "GA 012 03 Inspiration", "page": "GA012_c03.html"},
+    {"id": "04", "name": "GA 012 04 Intuition", "page": "GA012_c04.html"}
+  ]
+}

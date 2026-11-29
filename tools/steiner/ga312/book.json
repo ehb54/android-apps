@@ -1,0 +1,26 @@
+{
+  "file": "GA 312 Spiritual Science and Medicine.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA312/English/RSP1948/",
+  "tabs": [
+    {"id": "01", "name": "GA 312 01 What Is Sickness?", "page": "19200321p01.html"},
+    {"id": "02", "name": "GA 312 02 Heart and Polarity", "page": "19200322p01.html"},
+    {"id": "03", "name": "GA 312 03 Formative Forces", "page": "19200323p01.html"},
+    {"id": "04", "name": "GA 312 04 Light and Microbes", "page": "19200324p01.html"},
+    {"id": "05", "name": "GA 312 05 Salt and Phosphorus", "page": "19200325p01.html"},
+    {"id": "06", "name": "GA 312 06 Planets and Metals", "page": "19200326a01.html"},
+    {"id": "07", "name": "GA 312 07 Illness and Age", "page": "19200327p01.html"},
+    {"id": "08", "name": "GA 312 08 Taste and Smell", "page": "19200328p01.html"},
+    {"id": "09", "name": "GA 312 09 Organs and Weather", "page": "19200329p01.html"},
+    {"id": "10", "name": "GA 312 10 Plant Remedies", "page": "19200330p01.html"},
+    {"id": "11", "name": "GA 312 11 Carbon and Light", "page": "19200331p01.html"},
+    {"id": "12", "name": "GA 312 12 Albumen and Iron", "page": "19200401p01.html"},
+    {"id": "13", "name": "GA 312 13 Tumors and Insanity", "page": "19200402p01.html"},
+    {"id": "14", "name": "GA 312 14 Eye, Ear and Ego", "page": "19200403p01.html"},
+    {"id": "15", "name": "GA 312 15 Diabetes and Spleen", "page": "19200404p01.html"},
+    {"id": "16", "name": "GA 312 16 Massage and Color", "page": "19200405p01.html"},
+    {"id": "17", "name": "GA 312 17 Teeth and Diet", "page": "19200406p01.html"},
+    {"id": "18", "name": "GA 312 18 Epidemics", "page": "19200407a01.html"},
+    {"id": "19", "name": "GA 312 19 Heredity, Antimony", "page": "19200408p01.html"},
+    {"id": "20", "name": "GA 312 20 Taste and the Metals", "page": "19200409p01.html"}
+  ]
+}

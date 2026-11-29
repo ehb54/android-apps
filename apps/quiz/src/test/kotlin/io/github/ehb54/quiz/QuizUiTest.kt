@@ -3,8 +3,10 @@ package io.github.ehb54.quiz
 import android.content.Context
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ComposeTimeoutException
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollToIndexAction
+import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.ComposeTestRule
@@ -104,7 +106,26 @@ abstract class QuizUiTest {
         compose.waitForText("Up to date with the download site.", substring = true)
     }
 
-    /** In the sample library: adds the sample quiz [name] and waits until it is added. */
+    /** In the quiz list or the sample library: opens the group [name]. */
+    protected fun openGroup(name: String) {
+        compose.waitForText(name)
+        scrollListTo(name)
+        compose.onNode(hasText(name) and hasClickAction()).performSemanticsAction(SemanticsActions.OnClick)
+        compose.waitForText("Search in $name")
+    }
+
+    protected fun pressBack(times: Int = 1) = repeat(times) {
+        compose.onNodeWithContentDescription("Back").performClick()
+        compose.waitForIdle()
+    }
+
+    /** Types [text] in the search field of the quiz list or the sample library. */
+    protected fun search(text: String) {
+        compose.onNode(hasSetTextAction()).performTextInput(text)
+        compose.waitForIdle()
+    }
+
+    /** In the sample library, in its group: adds the sample quiz [name] and waits until it is added. */
     protected fun addSample(name: String) {
         pressInList("Add $name")
         waitForMessage("Added $name.")

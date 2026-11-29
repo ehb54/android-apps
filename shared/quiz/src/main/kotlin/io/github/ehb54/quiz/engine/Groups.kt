@@ -1,0 +1,110 @@
+package io.github.ehb54.quiz.engine
+
+import io.github.ehb54.quiz.model.Card
+import io.github.ehb54.quiz.model.MediaKind
+import io.github.ehb54.quiz.model.Quiz
+import io.github.ehb54.quiz.model.Stats
+import io.github.ehb54.quiz.model.mediaKind
+
+/*
+ * Groups: quizzes and samples sit in groups within groups, like files in
+ * folders. A group is a path, outermost first (["German", "History"]); the
+ * empty path is the top. A group exists as long as something is in it.
+ */
+
+/** The word lists of tools/wordlists: their files' names start with the list's name. */
+private val wordLists = listOf("Children's books", "Core", "Fairy tales", "Goethe", "History")
+
+/**
+ * The group a sample [file] belongs to. The catalog carries it too, so a file
+ * this version does not know can still bring its own; this is for the samples
+ * added before there were groups, and for building the catalog.
+ */
+fun sampleGroup(file: String): List<String> {
+    val name = file.substringBeforeLast('.')
+    val list = wordLists.firstOrNull { name.startsWith("$it ") }
+    return when {
+        list != null -> listOf("German", list)
+        name == "German starter" -> listOf("German", "Starter")
+        name == "French words" -> listOf("French")
+        name == "Amino acids" || name == "Chemical symbols" -> listOf("Chemistry")
+        // A volume of Rudolf Steiner's complete edition: "GA 013 Occult Science".
+        Regex("GA \\d{3}[a-z]? .+").matches(name) -> listOf("GA", name)
+        else -> emptyList()
+    }
+}
+
+/** The group this sample file is in. */
+val SampleFile.path: List<String> get() = group ?: sampleGroup(file)
+
+/** The group this quiz is in: where it was put, else its sample's, else the top. */
+val Quiz.path: List<String> get() = group ?: source?.let { sampleGroup(it.substringBefore('#')) }.orEmpty()
+
+fun List<String>.isIn(path: List<String>) = size >= path.size && subList(0, path.size) == path
+
+/** "German / History"; [parseGroup] reads it back. */
+fun formatGroup(path: List<String>) = path.joinToString(" / ")
+
+/** A typed group: names between slashes, blank ones left out, so a blank text is the top. */
+fun parseGroup(text: String): List<String> =
+    text.split('/').map { it.trim().replace(Regex("\\s+"), " ") }.filter { it.isNotEmpty() }
+
+/** A group as its parent lists it: everything below it, and how many groups are directly in it. */
+class Folder<T>(val path: List<String>, val items: List<T>, val groups: Int) {
+    val name get() = path.last()
+}
+
+/** What is in one group: the groups directly in it, by name, and the items of its own, in their order. */
+class Level<T>(val folders: List<Folder<T>>, val items: List<T>)
+
+fun <T> level(all: List<T>, path: List<String>, groupOf: (T) -> List<String>): Level<T> {
+    val (own, deeper) = all.filter { groupOf(it).isIn(path) }.partition { groupOf(it).size == path.size }
+    val folders = deeper.groupBy { groupOf(it).take(path.size + 1) }.map { (folder, items) ->
+        Folder(folder, items, items.mapNotNull { groupOf(it).getOrNull(folder.size) }.distinct().size)
+    }
+    return Level(folders.sortedBy { it.name.lowercase() }, own)
+}
+
+/** [path], or the nearest group around it that still has something in it. */
+fun <T> existing(all: List<T>, path: List<String>, groupOf: (T) -> List<String>): List<String> =
+    generateSequence(path) { it.dropLast(1) }.first { p -> p.isEmpty() || all.any { groupOf(it).isIn(p) } }
+
+/** Every group on [paths], and the groups around them, by name. */
+fun allGroups(paths: Collection<List<String>>): List<List<String>> =
+    paths.flatMap { path -> (1..path.size).map(path::take) }.distinct().sortedBy { formatGroup(it).lowercase() }
+
+/** What narrows the flat view of quizzes or samples. The last two are for samples. */
+enum class Filter { Pictures, Sounds, Due, Started, NotAdded, Update }
+
+/** Whether every word of [query] is in [name] or its group's path, whatever the case, accents or order. */
+fun matchesQuery(query: String, name: String, path: List<String>): Boolean {
+    val text = searchForm((path + name).joinToString(" "))
+    return searchForm(query).split(' ').all { it in text }
+}
+
+/** Letters and digits only, one space between words, as [normalizeAnswer] compares them ("Children's" -> "childrens"). */
+private fun searchForm(text: String) =
+    normalizeAnswer(text).replace("'", "").replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim()
+
+/** Whether this quiz passes [filter]. The filters for samples let every quiz pass. */
+fun Quiz.passes(filter: Filter): Boolean = when (filter) {
+    Filter.Pictures -> cards.any { card -> card.files().any { mediaKind(it) == MediaKind.Picture } }
+    Filter.Sounds -> cards.any { card -> card.files().any { mediaKind(it) == MediaKind.Sound } }
+    Filter.Due -> due().isNotEmpty()
+    Filter.Started -> cards.any { card -> card.allStats().any { it.asked > 0 } }
+    Filter.NotAdded, Filter.Update -> true
+}
+
+/** Whether this sample, added as [added] or not at all, passes [filter]. The filters for quizzes let every sample pass. */
+fun SampleEntry.passes(filter: Filter, added: Quiz?): Boolean = when (filter) {
+    Filter.Pictures -> pictures > 0
+    Filter.Sounds -> sounds > 0
+    Filter.NotAdded -> sampleStatus(this, added) == SampleStatus.NotAdded
+    Filter.Update -> sampleStatus(this, added) == SampleStatus.UpdateAvailable
+    Filter.Due, Filter.Started -> true
+}
+
+private fun Card.files(): List<String> = listOfNotNull(mediaA, mediaB, soundA, soundB)
+
+private fun Card.allStats(): List<Stats> =
+    listOf(statsAToB, statsBToA, statsMatch, statsPickAToB, statsPickBToA, statsSpeedAToB, statsSpeedBToA)

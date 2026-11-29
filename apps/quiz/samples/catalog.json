@@ -5,6 +5,9 @@
             "bytes": 236,
             "sha256": "ed0487ea76658d543e94c24b26f3a19b8f48cfc1a465fddf32bbd5ecc9424cb8",
             "builtIn": true,
+            "group": [
+                "Chemistry"
+            ],
             "quizzes": [
                 {
                     "name": "Amino acids",
@@ -19,6 +22,9 @@
             "bytes": 143,
             "sha256": "9163365c6a81c583897a66b85b5506078e6202fafc74678e3a58a40917d544b0",
             "builtIn": true,
+            "group": [
+                "Chemistry"
+            ],
             "quizzes": [
                 {
                     "name": "Chemical symbols",
@@ -32,6 +38,10 @@
             "file": "Children's books nouns.xlsx",
             "bytes": 60468,
             "sha256": "74ccf6e95da1eaf63b387e27864ff79beb6f321ab0797a0400a7ef95c4754699",
+            "group": [
+                "German",
+                "Children's books"
+            ],
             "quizzes": [
                 {
                     "name": "Children's books nouns",
@@ -60,6 +70,10 @@
             "file": "Children's books pictures ERNIE.zip",
             "bytes": 3905108,
             "sha256": "a463eed1c64ba5c1b279f3c4b361b3bc71be00233b2ed33eab1a294611144cd1",
+            "group": [
+                "German",
+                "Children's books"
+            ],
             "quizzes": [
                 {
                     "name": "Children's books pictures ERNIE",
@@ -75,6 +89,10 @@
             "file": "Children's books pictures.zip",
             "bytes": 2266583,
             "sha256": "2058c3cab2f37a2ca9c92097d6c720b79315b5baaecd3babd9caa9952f63b903",
+            "group": [
+                "German",
+                "Children's books"
+            ],
             "quizzes": [
                 {
                     "name": "Children's books pictures",
@@ -90,6 +108,10 @@
             "file": "Children's books verb pictures ERNIE.zip",
             "bytes": 795339,
             "sha256": "9410a8036a11db1ee3c9eb3526ed44f03646996638ae16b3e6bf334efa75f2be",
+            "group": [
+                "German",
+                "Children's books"
+            ],
             "quizzes": [
                 {
                     "name": "Children's books verb pictures ERNIE",
@@ -105,6 +127,10 @@
             "file": "Children's books verbs.xlsx",
             "bytes": 19090,
             "sha256": "747caace3cd0e6fc507c28990a66d0c69ffba035e492e72306a8b860d3d2a79a",
+            "group": [
+                "German",
+                "Children's books"
+            ],
             "quizzes": [
                 {
                     "name": "Children's books verbs",
@@ -126,6 +152,10 @@
             "file": "Core dictation.zip",
             "bytes": 2975392,
             "sha256": "a228202546a4a2f0599dd81a386a492d6f079fb5510d1d8d35c0f608df8aef8a",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core dictation",
@@ -140,6 +170,10 @@
             "file": "Core listening ERNIE.zip",
             "bytes": 6326123,
             "sha256": "420ed243c7c0501d57dbb15508e6955aabf32bda942146d44e7c21dd8c490773",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core listening ERNIE",
@@ -155,6 +189,10 @@
             "file": "Core nouns.xlsx",
             "bytes": 151663,
             "sha256": "81b8681ec76394f683217108e6c4aa78ce52a6ec66018c7a8b85023245acca20",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core nouns",
@@ -183,6 +221,10 @@
             "file": "Core pictures ERNIE.zip",
             "bytes": 6326151,
             "sha256": "c5946da2d2d95e7afccefac7f88674e4beb471a7d972dcb8293133567e9ca1dd",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core pictures ERNIE",
@@ -198,6 +240,10 @@
             "file": "Core pictures.zip",
             "bytes": 8988973,
             "sha256": "79e988a4a19489f2675dc49dc1ff01f12fe0f7b18f32c80aebbf4d31673d6516",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core pictures",
@@ -213,6 +259,10 @@
             "file": "Core verb dictation.zip",
             "bytes": 507512,
             "sha256": "3ad98c9d1ac653d9f55887aa9860702856be8d443af7a5ee830e87b7bd7bec6a",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core verb dictation",
@@ -227,6 +277,10 @@
             "file": "Core verb listening ERNIE.zip",
             "bytes": 1192458,
             "sha256": "386d51f41988eb770c6b630cd56eb9618ce66f0fe734aa306e84636f92014502",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core verb listening ERNIE",
@@ -242,6 +296,10 @@
             "file": "Core verb pictures ERNIE.zip",
             "bytes": 1192403,
             "sha256": "0ef65df92e88f1f6a9fc552330ae7eebc27137cc599d87e03720cdbfc8fe7122",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core verb pictures ERNIE",
@@ -257,6 +315,10 @@
             "file": "Core verbs.xlsx",
             "bytes": 46574,
             "sha256": "3cb5b9dd18435b4f1f5c095a081fa74596b30b474309d1c97acfbaf1c51cf773",
+            "group": [
+                "German",
+                "Core"
+            ],
             "quizzes": [
                 {
                     "name": "Core verbs",
@@ -278,6 +340,10 @@
             "file": "Fairy tales nouns.xlsx",
             "bytes": 59322,
             "sha256": "9a70ab9f5c1dd044c1a8f2335e2be11de738b8c765344197659ff75a7ec70ea3",
+            "group": [
+                "German",
+                "Fairy tales"
+            ],
             "quizzes": [
                 {
                     "name": "Fairy tales nouns",
@@ -306,6 +372,10 @@
             "file": "Fairy tales pictures ERNIE.zip",
             "bytes": 3909457,
             "sha256": "ded681f1c944fc5377d81c21f57e1c4720504e714cedaeb1100f27c79dc1ba31",
+            "group": [
+                "German",
+                "Fairy tales"
+            ],
             "quizzes": [
                 {
                     "name": "Fairy tales pictures ERNIE",
@@ -321,6 +391,10 @@
             "file": "Fairy tales pictures.zip",
             "bytes": 2042801,
             "sha256": "d5bd383b20f6ef76a94f43283935dcfa7eda4aa4521e909da41181d329543dd6",
+            "group": [
+                "German",
+                "Fairy tales"
+            ],
             "quizzes": [
                 {
                     "name": "Fairy tales pictures",
@@ -336,6 +410,10 @@
             "file": "Fairy tales verb pictures ERNIE.zip",
             "bytes": 685349,
             "sha256": "8b0c1607464bcff932663021a7014442511ce7b9c828d0bcf2faf52d126e7180",
+            "group": [
+                "German",
+                "Fairy tales"
+            ],
             "quizzes": [
                 {
                     "name": "Fairy tales verb pictures ERNIE",
@@ -351,6 +429,10 @@
             "file": "Fairy tales verbs.xlsx",
             "bytes": 18730,
             "sha256": "af23bab24bb5f0400934c530364fdd4cce40594d6045f4857a3ada3bc7f45c53",
+            "group": [
+                "German",
+                "Fairy tales"
+            ],
             "quizzes": [
                 {
                     "name": "Fairy tales verbs",
@@ -373,6 +455,9 @@
             "bytes": 114,
             "sha256": "b6f87942948788adfd1a82d72d188ae1b14e5f1c78ed5d491228e35c5a7fb14b",
             "builtIn": true,
+            "group": [
+                "French"
+            ],
             "quizzes": [
                 {
                     "name": "French words",
@@ -383,9 +468,1201 @@
             ]
         },
         {
+            "file": "GA 004 Philosophy of Freedom.xlsx",
+            "bytes": 51450,
+            "sha256": "ccfccfaec3d79bf4014e7126155824ae591469f639ddc8f204eb1957c0163174",
+            "group": [
+                "GA",
+                "GA 004 Philosophy of Freedom"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 004 00 Prefaces",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 00 Prefaces",
+                    "version": "36266f1c3cc8ea7a74700f6588bf02cf38f9f4290060401334d7029ec6125aa6",
+                    "cards": 32,
+                    "tab": "GA 004 00 Prefaces"
+                },
+                {
+                    "name": "GA 004 01 Conscious action",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 01 Conscious action",
+                    "version": "0b473d82a57866acb3afee3e68bc7a795a198d18a76af1be3f415542262c0a12",
+                    "cards": 35,
+                    "tab": "GA 004 01 Conscious action"
+                },
+                {
+                    "name": "GA 004 02 Desire to know",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 02 Desire to know",
+                    "version": "4c4983df4ad614cfc1c951a5818359ba99a6741ed42c4921743fb992533f2a32",
+                    "cards": 37,
+                    "tab": "GA 004 02 Desire to know"
+                },
+                {
+                    "name": "GA 004 03 Thinking",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 03 Thinking",
+                    "version": "2b1b628dae795a201b0187f1bcbab5ea69001631026515a860e3f27e880661ac",
+                    "cards": 59,
+                    "tab": "GA 004 03 Thinking"
+                },
+                {
+                    "name": "GA 004 04 World as percept",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 04 World as percept",
+                    "version": "a0a68b05177cbea347656f83ae2c49381e9b8db60876202effd03e55abde993b",
+                    "cards": 61,
+                    "tab": "GA 004 04 World as percept"
+                },
+                {
+                    "name": "GA 004 05 Act of knowing",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 05 Act of knowing",
+                    "version": "88f091140ff461005d9a508f396f0155ba398cadb4e6bdc6f47312567f599be8",
+                    "cards": 68,
+                    "tab": "GA 004 05 Act of knowing"
+                },
+                {
+                    "name": "GA 004 06 Individuality",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 06 Individuality",
+                    "version": "c1bcddab3c479e7d2d9fccfd695c95770fe98fdd6819f76e3b60a6b06003c4e0",
+                    "cards": 37,
+                    "tab": "GA 004 06 Individuality"
+                },
+                {
+                    "name": "GA 004 07 Limits to knowing",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 07 Limits to knowing",
+                    "version": "1b88adda9e8a4f7b1d9b6a6f54d7fe8d7fa8684e92386468913525c21be002dc",
+                    "cards": 65,
+                    "tab": "GA 004 07 Limits to knowing"
+                },
+                {
+                    "name": "GA 004 08 Factors of life",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 08 Factors of life",
+                    "version": "1488d69650daee2cb828319f89e32e257fd059589481e852960c13960b56f73e",
+                    "cards": 27,
+                    "tab": "GA 004 08 Factors of life"
+                },
+                {
+                    "name": "GA 004 09a Idea of freedom 1",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 09a Idea of freedom 1",
+                    "version": "303b01668eba39d178aa5b13fc85618944539b68f736f4e92f3f545c65454a4c",
+                    "cards": 44,
+                    "tab": "GA 004 09a Idea of freedom 1"
+                },
+                {
+                    "name": "GA 004 09b Idea of freedom 2",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 09b Idea of freedom 2",
+                    "version": "4288d622eb488035f1c88606e924a5f542a8d3ab4969b26f39bcf5782eca3663",
+                    "cards": 46,
+                    "tab": "GA 004 09b Idea of freedom 2"
+                },
+                {
+                    "name": "GA 004 10 Freedom & monism",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 10 Freedom & monism",
+                    "version": "c268d4f199d8aff4905fe44f46537522ebb6a27d0973227b9d57cda98cb70201",
+                    "cards": 37,
+                    "tab": "GA 004 10 Freedom & monism"
+                },
+                {
+                    "name": "GA 004 11 Purpose",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 11 Purpose",
+                    "version": "3b48bba543725a9583c7223591796050e594ee42bf78a5fc1a3d354633ad0a27",
+                    "cards": 23,
+                    "tab": "GA 004 11 Purpose"
+                },
+                {
+                    "name": "GA 004 12 Moral imagination",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 12 Moral imagination",
+                    "version": "b780233d18542c578f465d7bcb2adb1dd5629fd3c1f6274b77df11b4caf33e84",
+                    "cards": 46,
+                    "tab": "GA 004 12 Moral imagination"
+                },
+                {
+                    "name": "GA 004 13a Value of life 1",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 13a Value of life 1",
+                    "version": "46d1fad6b60d9ccaf8173611be786c1d950c5d1ad5865556e396611e37f1a10e",
+                    "cards": 48,
+                    "tab": "GA 004 13a Value of life 1"
+                },
+                {
+                    "name": "GA 004 13b Value of life 2",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 13b Value of life 2",
+                    "version": "97fca3a547e8364be0a5d4adf5be36f8c0dda1f11b3eda67d999efc0162ed7c0",
+                    "cards": 50,
+                    "tab": "GA 004 13b Value of life 2"
+                },
+                {
+                    "name": "GA 004 14 Species",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 14 Species",
+                    "version": "5000d3d2918d8ec7b22ea4b3f03b42767e715424df30d93a733812a761c7cccc",
+                    "cards": 24,
+                    "tab": "GA 004 14 Species"
+                },
+                {
+                    "name": "GA 004 15 Monism",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 15 Monism",
+                    "version": "381c88b6750ee066c1b218bc79d0e34aff618aad52d8ea24d3c5bc167904b4c0",
+                    "cards": 42,
+                    "tab": "GA 004 15 Monism"
+                },
+                {
+                    "name": "GA 004 16 Appendix 1918",
+                    "source": "GA 004 Philosophy of Freedom.xlsx#GA 004 16 Appendix 1918",
+                    "version": "d1d55c9b720ba788a8b90cdcba0189f59da8f5380466b449be99102eefacbdf9",
+                    "cards": 33,
+                    "tab": "GA 004 16 Appendix 1918"
+                }
+            ]
+        },
+        {
+            "file": "GA 008 Christianity as Mystical Fact.xlsx",
+            "bytes": 36104,
+            "sha256": "75f111fa4b203f0d3c8bfa78cdb9a86b8e73d897927e11b7ed253b7b6795b7d6",
+            "group": [
+                "GA",
+                "GA 008 Christianity as Mystical Fact"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 008 01 Points of view",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 01 Points of view",
+                    "version": "19d5382a577c83efdfcae94994b4c9389c55fe7c4d8d712cabccee4600c319a9",
+                    "cards": 30,
+                    "tab": "GA 008 01 Points of view"
+                },
+                {
+                    "name": "GA 008 02 Mysteries",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 02 Mysteries",
+                    "version": "b68d0f2122a21cc6796ca66784a2c24c4655b6bb3e29e6e6fe1d32486f76d0a0",
+                    "cards": 59,
+                    "tab": "GA 008 02 Mysteries"
+                },
+                {
+                    "name": "GA 008 03 Greek sages",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 03 Greek sages",
+                    "version": "6b3b3bf488c858e77a0313ccc3ae4763c434a209c4e44ae72bf347a53db74935",
+                    "cards": 60,
+                    "tab": "GA 008 03 Greek sages"
+                },
+                {
+                    "name": "GA 008 04 Plato",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 04 Plato",
+                    "version": "0d9c38436db25cf428b06dfd320a1eff5e3971e9da0a119030c0d75859c948f8",
+                    "cards": 66,
+                    "tab": "GA 008 04 Plato"
+                },
+                {
+                    "name": "GA 008 05 Wisdom and myth",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 05 Wisdom and myth",
+                    "version": "56cd8ad8e2cdcf200455b9a22e406c620c440336ea8e84001b82541c1e4eb22f",
+                    "cards": 69,
+                    "tab": "GA 008 05 Wisdom and myth"
+                },
+                {
+                    "name": "GA 008 06 Egypt",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 06 Egypt",
+                    "version": "197521e91152bbc28d575988b5434f857ac409ea8967e7dfd83e03e22734cdfe",
+                    "cards": 44,
+                    "tab": "GA 008 06 Egypt"
+                },
+                {
+                    "name": "GA 008 07 The Gospels",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 07 The Gospels",
+                    "version": "73b86bbdeccbf28f766f8c181c1c1dbdd8ec38e15ae79c705a62aa990d643616",
+                    "cards": 34,
+                    "tab": "GA 008 07 The Gospels"
+                },
+                {
+                    "name": "GA 008 08 Lazarus",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 08 Lazarus",
+                    "version": "093040b78e093ca440cad834b368ca42204c342786e869c29360a39ac688ccf9",
+                    "cards": 39,
+                    "tab": "GA 008 08 Lazarus"
+                },
+                {
+                    "name": "GA 008 09 Apocalypse",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 09 Apocalypse",
+                    "version": "8375bf37803ebbf1656d04cedcb27254e8811354289a31cf405050c4b31d8257",
+                    "cards": 54,
+                    "tab": "GA 008 09 Apocalypse"
+                },
+                {
+                    "name": "GA 008 10 Jesus",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 10 Jesus",
+                    "version": "f6911fcae0abfef62304427f0958c44b19dec98a4c19cf565bd2f83ab4b4ce82",
+                    "cards": 19,
+                    "tab": "GA 008 10 Jesus"
+                },
+                {
+                    "name": "GA 008 11 Christianity",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 11 Christianity",
+                    "version": "f8beae7ee4822ed0ea23d1a335eae4ed1f05414dc3634aa4a112f413b1ebfb2e",
+                    "cards": 36,
+                    "tab": "GA 008 11 Christianity"
+                },
+                {
+                    "name": "GA 008 12 Pagan wisdom",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 12 Pagan wisdom",
+                    "version": "c6e222dfa5ba7dc73cb14441cb8eab37cdd91c22d02c71c6cd64ca960ac14f1d",
+                    "cards": 34,
+                    "tab": "GA 008 12 Pagan wisdom"
+                },
+                {
+                    "name": "GA 008 13 Augustine",
+                    "source": "GA 008 Christianity as Mystical Fact.xlsx#GA 008 13 Augustine",
+                    "version": "6c15e4201508e2a8db8e339c665c42306eaa76ee3fd15719e727fc015f6187de",
+                    "cards": 35,
+                    "tab": "GA 008 13 Augustine"
+                }
+            ]
+        },
+        {
+            "file": "GA 009 Theosophy.xlsx",
+            "bytes": 37178,
+            "sha256": "291a48ad76102e04376c6988f29755e1e01d24090c1f9252047768fabe5e1791",
+            "group": [
+                "GA",
+                "GA 009 Theosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 009 00 Introduction",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 00 Introduction",
+                    "version": "c75734a1ddc03c2dcdf23cc0d1eb3224f8d07e45757be92715a313f219f4e482",
+                    "cards": 32,
+                    "tab": "GA 009 00 Introduction"
+                },
+                {
+                    "name": "GA 009 01a Body, soul, spirit",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 01a Body, soul, spirit",
+                    "version": "b5f7cce19c0e74aea868c3566aa11303c9aedf0b36dbd5c0c0d7e38100b446ef",
+                    "cards": 32,
+                    "tab": "GA 009 01a Body, soul, spirit"
+                },
+                {
+                    "name": "GA 009 01b Life-body & soul",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 01b Life-body & soul",
+                    "version": "a92a7f757a9dbf91338cf244b659840232fc0a45530a943cf3608387b0f2ee67",
+                    "cards": 42,
+                    "tab": "GA 009 01b Life-body & soul"
+                },
+                {
+                    "name": "GA 009 01c I and spirit self",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 01c I and spirit self",
+                    "version": "a56c04854ff370811abccadbf746d88556027a66d30fa847865097459bdb9bbc",
+                    "cards": 44,
+                    "tab": "GA 009 01c I and spirit self"
+                },
+                {
+                    "name": "GA 009 02a Re-embodiment 1",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 02a Re-embodiment 1",
+                    "version": "bb54c017ce5143f63e30dbfb347e0be1bebfe948266888e5b558583198a43c1c",
+                    "cards": 39,
+                    "tab": "GA 009 02a Re-embodiment 1"
+                },
+                {
+                    "name": "GA 009 02b Re-embodiment 2",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 02b Re-embodiment 2",
+                    "version": "a8842c79e689ded72ed29b11ce41bd4b529a09f66ff29cb44dfc74707a58251d",
+                    "cards": 44,
+                    "tab": "GA 009 02b Re-embodiment 2"
+                },
+                {
+                    "name": "GA 009 03a Soul world",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 03a Soul world",
+                    "version": "513e4854177956fc8440399060de83282012e9c980eeb28f69a2d42d6ce3d209",
+                    "cards": 46,
+                    "tab": "GA 009 03a Soul world"
+                },
+                {
+                    "name": "GA 009 03b Soul after death",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 03b Soul after death",
+                    "version": "c13c4d0ed0d6ba48f2674a39422798bea9aa0d93e3e4b136d92b2c99a896a44d",
+                    "cards": 47,
+                    "tab": "GA 009 03b Soul after death"
+                },
+                {
+                    "name": "GA 009 03c Spiritland",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 03c Spiritland",
+                    "version": "97f30dc56e23e541aca3eed7e9526aa6e47bafb709e9aa1640cbaa3c207adb01",
+                    "cards": 32,
+                    "tab": "GA 009 03c Spiritland"
+                },
+                {
+                    "name": "GA 009 03d Spirit after death",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 03d Spirit after death",
+                    "version": "395222a7d38d60b2c38c8def9b248d47f57ddcd828cb68f351683781a7c0f2bb",
+                    "cards": 44,
+                    "tab": "GA 009 03d Spirit after death"
+                },
+                {
+                    "name": "GA 009 03e Physical world",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 03e Physical world",
+                    "version": "3d78f8262d9c7f688fa4a0f1311f18eb5199082055f36f9bf3e5fb1f1c2cbe40",
+                    "cards": 40,
+                    "tab": "GA 009 03e Physical world"
+                },
+                {
+                    "name": "GA 009 03f Thoughts & aura",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 03f Thoughts & aura",
+                    "version": "c2adbd640745825f573a71b577cd1a403598a255c2249e745a4b75cb40342618",
+                    "cards": 50,
+                    "tab": "GA 009 03f Thoughts & aura"
+                },
+                {
+                    "name": "GA 009 04 Path of knowledge",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 04 Path of knowledge",
+                    "version": "08328eab9ef398e0464082ee41f675beb6f5aa083adb31f42f0b25babd35a4c8",
+                    "cards": 64,
+                    "tab": "GA 009 04 Path of knowledge"
+                },
+                {
+                    "name": "GA 009 05 Addenda",
+                    "source": "GA 009 Theosophy.xlsx#GA 009 05 Addenda",
+                    "version": "5c85291676412f5de463689b94406177bd51c19ea169698132c7748f9e90b043",
+                    "cards": 41,
+                    "tab": "GA 009 05 Addenda"
+                }
+            ]
+        },
+        {
+            "file": "GA 010 Knowledge of Higher Worlds.xlsx",
+            "bytes": 41345,
+            "sha256": "1157e354f94bd2fec4ef0a12b9fa1bd0fbbb4a04f15a6d192c4e6b570503f972",
+            "group": [
+                "GA",
+                "GA 010 Knowledge of Higher Worlds"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 010 00 Prefaces",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 00 Prefaces",
+                    "version": "a8a42b9dfad3ff7a5ea69de4ebf47e18690bfe5db262d6cbe0b986763aee5d79",
+                    "cards": 18,
+                    "tab": "GA 010 00 Prefaces"
+                },
+                {
+                    "name": "GA 010 01a Conditions",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 01a Conditions",
+                    "version": "35957a8957dd1585254e957c6d984a8c5859017cb97aec3c33faf7439451afeb",
+                    "cards": 35,
+                    "tab": "GA 010 01a Conditions"
+                },
+                {
+                    "name": "GA 010 01b Inner tranquility",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 01b Inner tranquility",
+                    "version": "50c1c350aff76465bdf405f3502b711b27bd736b6c71ac8d3259062484f44f3f",
+                    "cards": 32,
+                    "tab": "GA 010 01b Inner tranquility"
+                },
+                {
+                    "name": "GA 010 02a Preparation",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 02a Preparation",
+                    "version": "58648cbf10ab1aefb9d7b83433b67d8b337eb7b2bf3b66aeeafc30b70acf6c9f",
+                    "cards": 28,
+                    "tab": "GA 010 02a Preparation"
+                },
+                {
+                    "name": "GA 010 02b Enlightenment",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 02b Enlightenment",
+                    "version": "862422540b2eb71504963f9dad9a0345618863fda3345ba31057359f036051e9",
+                    "cards": 19,
+                    "tab": "GA 010 02b Enlightenment"
+                },
+                {
+                    "name": "GA 010 02c Control of soul",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 02c Control of soul",
+                    "version": "384e27c1678e8ea62303a50234bd105c0f7c446caeba26179569ad1d4fc1d8fa",
+                    "cards": 41,
+                    "tab": "GA 010 02c Control of soul"
+                },
+                {
+                    "name": "GA 010 03 Initiation",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 03 Initiation",
+                    "version": "03413eea1f0ff8e5ab600af88fa29e328d25589f678870f9ca21386d3be67850",
+                    "cards": 43,
+                    "tab": "GA 010 03 Initiation"
+                },
+                {
+                    "name": "GA 010 04 Practical aspects",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 04 Practical aspects",
+                    "version": "bc6710d5004c5d877d8a18679a76624f4903c68c8219276dd7c232f947459749",
+                    "cards": 39,
+                    "tab": "GA 010 04 Practical aspects"
+                },
+                {
+                    "name": "GA 010 05 Conditions",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 05 Conditions",
+                    "version": "4ca8a077bfe83028e51654a0e4cde04c7fd5681d72a591d02f634dbd8fca43e4",
+                    "cards": 38,
+                    "tab": "GA 010 05 Conditions"
+                },
+                {
+                    "name": "GA 010 06a Lotus flowers 1",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 06a Lotus flowers 1",
+                    "version": "3c19712fbf7af66d71a5113c9cebb5e74871cb7c3eb360c92a05a4fe10ca78dd",
+                    "cards": 46,
+                    "tab": "GA 010 06a Lotus flowers 1"
+                },
+                {
+                    "name": "GA 010 06b Lotus flowers 2",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 06b Lotus flowers 2",
+                    "version": "97015cc2cde3157cf56edbdf75a8f47cdb894f32a207e954879dc2c056548df7",
+                    "cards": 39,
+                    "tab": "GA 010 06b Lotus flowers 2"
+                },
+                {
+                    "name": "GA 010 06c Etheric body",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 06c Etheric body",
+                    "version": "471361bca07be01644cc9c9a87eae8704549df9cf13567e571fca4239a2a0df8",
+                    "cards": 36,
+                    "tab": "GA 010 06c Etheric body"
+                },
+                {
+                    "name": "GA 010 07 Dream life",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 07 Dream life",
+                    "version": "7b1af58c007143971d5a6311cf1516a97428c4af5657d5c21db91721447298a1",
+                    "cards": 33,
+                    "tab": "GA 010 07 Dream life"
+                },
+                {
+                    "name": "GA 010 08 Continuity",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 08 Continuity",
+                    "version": "7640ed3bf0af595ab124587ee6448147a9836343df08e89e71c2fdc3fc1981aa",
+                    "cards": 29,
+                    "tab": "GA 010 08 Continuity"
+                },
+                {
+                    "name": "GA 010 09 Splitting",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 09 Splitting",
+                    "version": "afd5c9fee999c1dfa61219f12f03a0361efe5b663b5d992e0b3ddb505ac0f4db",
+                    "cards": 32,
+                    "tab": "GA 010 09 Splitting"
+                },
+                {
+                    "name": "GA 010 10 Guardian",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 10 Guardian",
+                    "version": "c773e7538a647923462ce387187fccb32232847cec11104cdeac4ed51033e99b",
+                    "cards": 35,
+                    "tab": "GA 010 10 Guardian"
+                },
+                {
+                    "name": "GA 010 11 Greater Guardian",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 11 Greater Guardian",
+                    "version": "ba41ddeca08f2f394fce196830b189b5e989a8ac7ec2118e76d934c42baa55fe",
+                    "cards": 40,
+                    "tab": "GA 010 11 Greater Guardian"
+                },
+                {
+                    "name": "GA 010 12 Appendix",
+                    "source": "GA 010 Knowledge of Higher Worlds.xlsx#GA 010 12 Appendix",
+                    "version": "849777476028674558092931344fb056b4b516b524f5eb729526d546fe198edd",
+                    "cards": 28,
+                    "tab": "GA 010 12 Appendix"
+                }
+            ]
+        },
+        {
+            "file": "GA 011 Cosmic Memory.xlsx",
+            "bytes": 47359,
+            "sha256": "385f6b9696f202cd07547c9fcb4445ced9d57c897f2b8340821244b633399151",
+            "group": [
+                "GA",
+                "GA 011 Cosmic Memory"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 011 01 Civilization",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 01 Civilization",
+                    "version": "dc25036a0441ef767c76654f81b8333eb6f999aaf6aa5386cd3af13777e70816",
+                    "cards": 32,
+                    "tab": "GA 011 01 Civilization"
+                },
+                {
+                    "name": "GA 011 02 Akasha Chronicle",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 02 Akasha Chronicle",
+                    "version": "a11d8b56ccb4635b2205f9e44eb1f5c26d3d90312227155d9942acc6d82a2502",
+                    "cards": 18,
+                    "tab": "GA 011 02 Akasha Chronicle"
+                },
+                {
+                    "name": "GA 011 03 Atlanteans",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 03 Atlanteans",
+                    "version": "429dfa6371dbde022c7f3f5eb130f233995fd06b0903ed6c5dd4d443fb2c2f61",
+                    "cards": 60,
+                    "tab": "GA 011 03 Atlanteans"
+                },
+                {
+                    "name": "GA 011 04 Fifth root race",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 04 Fifth root race",
+                    "version": "3219b0c8b382fd63e763bbb4e18d439241a3df6194b8d1f04dfa10a87fd7315c",
+                    "cards": 43,
+                    "tab": "GA 011 04 Fifth root race"
+                },
+                {
+                    "name": "GA 011 05 Lemurians",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 05 Lemurians",
+                    "version": "662396775f50340ea32edf02b5cbc743149374123462f15b6b211a090c410488",
+                    "cards": 54,
+                    "tab": "GA 011 05 Lemurians"
+                },
+                {
+                    "name": "GA 011 06 Two sexes",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 06 Two sexes",
+                    "version": "6568ee99dd937032df4975db82adac23d537b175747490b38ebb9758344f220c",
+                    "cards": 46,
+                    "tab": "GA 011 06 Two sexes"
+                },
+                {
+                    "name": "GA 011 07 Before the sexes",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 07 Before the sexes",
+                    "version": "ca355ba0e4fb7285c6cc642fda3f9e112ea333f247ad46e712768c23937532e8",
+                    "cards": 44,
+                    "tab": "GA 011 07 Before the sexes"
+                },
+                {
+                    "name": "GA 011 08 Hyperboreans",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 08 Hyperboreans",
+                    "version": "b3fb324d469952ab59ed01116d11c5303d1be3767b9719fbfe4ea5ffc4421e4d",
+                    "cards": 41,
+                    "tab": "GA 011 08 Hyperboreans"
+                },
+                {
+                    "name": "GA 011 09 Sun leaves",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 09 Sun leaves",
+                    "version": "0d750206d508f91a6a7c90d6324a3660d0cbb5c6baef673ed89568bb55474e42",
+                    "cards": 32,
+                    "tab": "GA 011 09 Sun leaves"
+                },
+                {
+                    "name": "GA 011 10 Moon leaves",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 10 Moon leaves",
+                    "version": "a7cd40f267988299207ca55b17cd4371a2d26c27c5efc409085e7a9db5c2207e",
+                    "cards": 35,
+                    "tab": "GA 011 10 Moon leaves"
+                },
+                {
+                    "name": "GA 011 11 Points of view",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 11 Points of view",
+                    "version": "9ebf218df492fc5b81be749201c9d2eadaf6970d93cd86559c489d0f243c915c",
+                    "cards": 29,
+                    "tab": "GA 011 11 Points of view"
+                },
+                {
+                    "name": "GA 011 12 Origin of Earth",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 12 Origin of Earth",
+                    "version": "223c76acdba9ff0a5829caecce67c583d9ced6114ff8bdfcb2ae619bc58ea7d0",
+                    "cards": 27,
+                    "tab": "GA 011 12 Origin of Earth"
+                },
+                {
+                    "name": "GA 011 13 Earth and future",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 13 Earth and future",
+                    "version": "9e4ef8989cbd6b90fa900f2551961fc780c77c6d682e66d61220c8a259e15c8e",
+                    "cards": 31,
+                    "tab": "GA 011 13 Earth and future"
+                },
+                {
+                    "name": "GA 011 14 Saturn",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 14 Saturn",
+                    "version": "6f11db548fe1ffe31a59ba7cd8bf706382bcc036a5122cb563aa0d50340059c0",
+                    "cards": 36,
+                    "tab": "GA 011 14 Saturn"
+                },
+                {
+                    "name": "GA 011 15 Sun",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 15 Sun",
+                    "version": "ae20067aaab5d2e0fbd653a8dc99988d3ae2bccd2c4fc2356f559770eb1b6465",
+                    "cards": 37,
+                    "tab": "GA 011 15 Sun"
+                },
+                {
+                    "name": "GA 011 16 Moon",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 16 Moon",
+                    "version": "189e01728e8976c398db901c4579906f98990f8fb9745fb03759019508084573",
+                    "cards": 41,
+                    "tab": "GA 011 16 Moon"
+                },
+                {
+                    "name": "GA 011 17 Life of Earth",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 17 Life of Earth",
+                    "version": "a1324ebef138e52852451e02aa020423d2ef10ab4b46167da23f1ff3442ac17c",
+                    "cards": 53,
+                    "tab": "GA 011 17 Life of Earth"
+                },
+                {
+                    "name": "GA 011 18 Fourfold man",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 18 Fourfold man",
+                    "version": "3e80e246a13082b5550624fa2d67f90e1161ea7a4a9d6704be64afee8971a856",
+                    "cards": 53,
+                    "tab": "GA 011 18 Fourfold man"
+                },
+                {
+                    "name": "GA 011 19 Answers",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 19 Answers",
+                    "version": "b9b73a8c58395c1e86d503e56d01e4032c897e513d354231c929d34446848306",
+                    "cards": 17,
+                    "tab": "GA 011 19 Answers"
+                },
+                {
+                    "name": "GA 011 20 Prejudices",
+                    "source": "GA 011 Cosmic Memory.xlsx#GA 011 20 Prejudices",
+                    "version": "03b8d7239ec0686fd08bd0ba859ba0e9b21a39419a6c9431bee1d347db77134b",
+                    "cards": 37,
+                    "tab": "GA 011 20 Prejudices"
+                }
+            ]
+        },
+        {
+            "file": "GA 012 Stages of Higher Knowledge.xlsx",
+            "bytes": 12635,
+            "sha256": "18020d0aa9c38a2abd0f4069d9597a03051eab4827a5732df975ce118a80e843",
+            "group": [
+                "GA",
+                "GA 012 Stages of Higher Knowledge"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 012 01 Stages",
+                    "source": "GA 012 Stages of Higher Knowledge.xlsx#GA 012 01 Stages",
+                    "version": "eb5dac64081945ff239cefa9918424d16e9a2c74caba65b92ef770f1652d8b3c",
+                    "cards": 60,
+                    "tab": "GA 012 01 Stages"
+                },
+                {
+                    "name": "GA 012 02 Imagination",
+                    "source": "GA 012 Stages of Higher Knowledge.xlsx#GA 012 02 Imagination",
+                    "version": "80c78c0bb6d192b80ec4f8c3a0cc73caf8dbddb7eaa03958c32d96d6eb8f03fa",
+                    "cards": 44,
+                    "tab": "GA 012 02 Imagination"
+                },
+                {
+                    "name": "GA 012 03 Inspiration",
+                    "source": "GA 012 Stages of Higher Knowledge.xlsx#GA 012 03 Inspiration",
+                    "version": "c783f83ddbaa4a7c7b14cce2adb46f860c07e23a37e26603d756f2e4da56c6b2",
+                    "cards": 46,
+                    "tab": "GA 012 03 Inspiration"
+                },
+                {
+                    "name": "GA 012 04 Intuition",
+                    "source": "GA 012 Stages of Higher Knowledge.xlsx#GA 012 04 Intuition",
+                    "version": "5202f78d51ff4a37c0361761e08c9af709db96d91682d0009d672e04e6f62384",
+                    "cards": 43,
+                    "tab": "GA 012 04 Intuition"
+                }
+            ]
+        },
+        {
+            "file": "GA 013 Occult Science.xlsx",
+            "bytes": 79110,
+            "sha256": "f2728b240953f9c19cf6e242fd83fc5b7a3e199163f60f0786718b8ba60983b5",
+            "group": [
+                "GA",
+                "GA 013 Occult Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 013 00a Prefaces 1920-25",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 00a Prefaces 1920-25",
+                    "version": "8131c4f4f7b6c501c14378b6e3783af711425e03e88e86df56258961d5d9bbe2",
+                    "cards": 30,
+                    "tab": "GA 013 00a Prefaces 1920-25"
+                },
+                {
+                    "name": "GA 013 00b Prefaces 1909-13",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 00b Prefaces 1909-13",
+                    "version": "eb87fd18da45307f64cea3d36107b4c83a7be51b9c66e53cfb50684b6a25895b",
+                    "cards": 34,
+                    "tab": "GA 013 00b Prefaces 1909-13"
+                },
+                {
+                    "name": "GA 013 01 Occult science",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 01 Occult science",
+                    "version": "52fe0ded496f46d19ec6c2b640d5fd45e131f877d0b401514219cb1fff75c0e8",
+                    "cards": 49,
+                    "tab": "GA 013 01 Occult science"
+                },
+                {
+                    "name": "GA 013 02a Nature of man 1",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 02a Nature of man 1",
+                    "version": "fc67ec7e4dad67cdc5ef50bf10ff40e8ba2c63e48ccb897650ec10d38bf7fba4",
+                    "cards": 37,
+                    "tab": "GA 013 02a Nature of man 1"
+                },
+                {
+                    "name": "GA 013 02b Nature of man 2",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 02b Nature of man 2",
+                    "version": "2cab3f9577f76c15fcc5bc5e80a54c5b64dd6b15ee16b0555a31fa76e8ec2b46",
+                    "cards": 50,
+                    "tab": "GA 013 02b Nature of man 2"
+                },
+                {
+                    "name": "GA 013 03a Sleep",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 03a Sleep",
+                    "version": "4c8df3ec89c1b9ca959b942789c136d7fe2aead6f290e095b0464a332fcadaa0",
+                    "cards": 42,
+                    "tab": "GA 013 03a Sleep"
+                },
+                {
+                    "name": "GA 013 03b After death",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 03b After death",
+                    "version": "7b840f183e4ea4694d73172905c5295762257f268eeea585388bca8359fc831d",
+                    "cards": 45,
+                    "tab": "GA 013 03b After death"
+                },
+                {
+                    "name": "GA 013 03c Toward rebirth",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 03c Toward rebirth",
+                    "version": "fe1d2b2952fd6692cb8009923bb9f38e2a5d94d2d985feee01a4c504c22af8e4",
+                    "cards": 44,
+                    "tab": "GA 013 03c Toward rebirth"
+                },
+                {
+                    "name": "GA 013 03d Proofs & thought",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 03d Proofs & thought",
+                    "version": "c995dbbb0eb8ffaafc9fc67bb7e453e6b53b3ce104a14525c749515d761b530b",
+                    "cards": 41,
+                    "tab": "GA 013 03d Proofs & thought"
+                },
+                {
+                    "name": "GA 013 04a Cosmic evolution",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04a Cosmic evolution",
+                    "version": "258e577169984a38fc33b539bba043c22abcc16ea449f0113771aa580cbce299",
+                    "cards": 49,
+                    "tab": "GA 013 04a Cosmic evolution"
+                },
+                {
+                    "name": "GA 013 04b Saturn",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04b Saturn",
+                    "version": "80c758718ae63f2de71a99a5a900e9e1e759495564ca2c880c6bbb84fd78df87",
+                    "cards": 54,
+                    "tab": "GA 013 04b Saturn"
+                },
+                {
+                    "name": "GA 013 04c Sun",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04c Sun",
+                    "version": "84644510a493943d221927364be09112ed3e0f91628d378f9f79983c9473fec7",
+                    "cards": 36,
+                    "tab": "GA 013 04c Sun"
+                },
+                {
+                    "name": "GA 013 04d Moon 1",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04d Moon 1",
+                    "version": "d132d01c7b8f84e55871b39403116fe054433d6982523ef573158d959b299e2a",
+                    "cards": 47,
+                    "tab": "GA 013 04d Moon 1"
+                },
+                {
+                    "name": "GA 013 04e Moon 2",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04e Moon 2",
+                    "version": "5187c52c95e913211541f6409aa752f065b9b40ffc062c092639433de998b7db",
+                    "cards": 47,
+                    "tab": "GA 013 04e Moon 2"
+                },
+                {
+                    "name": "GA 013 04f Earth begins",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04f Earth begins",
+                    "version": "b2964c36b9c3cefbdfb44c2f5575bfaa263bea5a6801b3bacd1f4735ce2aabc2",
+                    "cards": 43,
+                    "tab": "GA 013 04f Earth begins"
+                },
+                {
+                    "name": "GA 013 04g Moon leaves",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04g Moon leaves",
+                    "version": "63f2f414a4a3b2a49037d49cea3ce12591e4a00d4e47caf514d1c83143d525f5",
+                    "cards": 36,
+                    "tab": "GA 013 04g Moon leaves"
+                },
+                {
+                    "name": "GA 013 04h Lucifer",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04h Lucifer",
+                    "version": "74cd16792e674b1e90841b022e3bda36db5436eb12e46373ca41a3bf6400ecc4",
+                    "cards": 46,
+                    "tab": "GA 013 04h Lucifer"
+                },
+                {
+                    "name": "GA 013 04i Atlantis",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04i Atlantis",
+                    "version": "5337a5645133779c2cb0a596c41f824f3718b0a4074a4eb8ce74beb281acb4eb",
+                    "cards": 48,
+                    "tab": "GA 013 04i Atlantis"
+                },
+                {
+                    "name": "GA 013 04j Post-Atlantis",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04j Post-Atlantis",
+                    "version": "52a9d9f0405ee10f85097070dbf0430fe9f5fb45987ab6b1258aa3ecaaa100e5",
+                    "cards": 58,
+                    "tab": "GA 013 04j Post-Atlantis"
+                },
+                {
+                    "name": "GA 013 04k Christ",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 04k Christ",
+                    "version": "acd9b3c5a41c63648e9fe30b956775763083b26a9d4414f633ac5f0b82a0327d",
+                    "cards": 30,
+                    "tab": "GA 013 04k Christ"
+                },
+                {
+                    "name": "GA 013 05a Training",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 05a Training",
+                    "version": "8d2f09aaefaa6bd0602c76a4041ee84731f99dffe93356f731980ea76cc2e6b5",
+                    "cards": 46,
+                    "tab": "GA 013 05a Training"
+                },
+                {
+                    "name": "GA 013 05b Symbols",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 05b Symbols",
+                    "version": "67032809dac4a58df599a5f2f79ba394c98e1d18f63a8b9954f34d3d09be254c",
+                    "cards": 38,
+                    "tab": "GA 013 05b Symbols"
+                },
+                {
+                    "name": "GA 013 05c Soul exercises",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 05c Soul exercises",
+                    "version": "b61809641c6b93a3a1fe4ddd4ff208ce0322bbd615c377d6448086c966e18cfe",
+                    "cards": 43,
+                    "tab": "GA 013 05c Soul exercises"
+                },
+                {
+                    "name": "GA 013 05d Imagination",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 05d Imagination",
+                    "version": "b832c28970149ca1dfb3158ea7562b3b61ea53b61fd22d092693cc90342ad297",
+                    "cards": 45,
+                    "tab": "GA 013 05d Imagination"
+                },
+                {
+                    "name": "GA 013 05e Inspiration",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 05e Inspiration",
+                    "version": "ed27ead756e6f389f6cb1b1b684c1b8b7e34fcdb2cda90083d2430503fb85bc6",
+                    "cards": 41,
+                    "tab": "GA 013 05e Inspiration"
+                },
+                {
+                    "name": "GA 013 05f Guardian",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 05f Guardian",
+                    "version": "3ce41ac8c1507ec7eb708396ba2cdcfde341310b7d9f7b81f41f87381337b251",
+                    "cards": 41,
+                    "tab": "GA 013 05f Guardian"
+                },
+                {
+                    "name": "GA 013 05g Greater Guardian",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 05g Greater Guardian",
+                    "version": "7789e1438d0c098afdc2b83f3c8e72719226edc2961679797c7fc5b5032b57d7",
+                    "cards": 34,
+                    "tab": "GA 013 05g Greater Guardian"
+                },
+                {
+                    "name": "GA 013 06 Present & future",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 06 Present & future",
+                    "version": "797b99716c751b493fd14188e768fcc79e73614b7f116a8cee94c5366b8f8b68",
+                    "cards": 60,
+                    "tab": "GA 013 06 Present & future"
+                },
+                {
+                    "name": "GA 013 07 Details",
+                    "source": "GA 013 Occult Science.xlsx#GA 013 07 Details",
+                    "version": "5486617d225f531371630b5336eb00666cb9a3f91f2455eb0b1e27e5bfa49231",
+                    "cards": 50,
+                    "tab": "GA 013 07 Details"
+                }
+            ]
+        },
+        {
+            "file": "GA 103 Gospel of St. John.xlsx",
+            "bytes": 41094,
+            "sha256": "95dc31c6d163b30685c202c62325cde73a264270cd6271e9ad94b6ff59ee8e24",
+            "group": [
+                "GA",
+                "GA 103 Gospel of St. John"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 103 01 Doctrine of the Logos",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 01 Doctrine of the Logos",
+                    "version": "8a973f420e843f79a82754d86f5893fd5a7920d470ce21c0756f0ce529477120",
+                    "cards": 51,
+                    "tab": "GA 103 01 Doctrine of the Logos"
+                },
+                {
+                    "name": "GA 103 02 Esoteric Christianity",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 02 Esoteric Christianity",
+                    "version": "7710d8b0ae2063aba5e843adf6673fbccb51da7d5dac1765f3955d6bcdb07f6f",
+                    "cards": 53,
+                    "tab": "GA 103 02 Esoteric Christianity"
+                },
+                {
+                    "name": "GA 103 03 Mission of the Earth",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 03 Mission of the Earth",
+                    "version": "e361f5683be86b6a375dc7c25ea899713d6ce287c374cb25b19bcd16a17ddf9e",
+                    "cards": 53,
+                    "tab": "GA 103 03 Mission of the Earth"
+                },
+                {
+                    "name": "GA 103 04 Raising of Lazarus",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 04 Raising of Lazarus",
+                    "version": "46c59d062316103910064fad634ff0b35f88b00663c50514c84770ebe04f0d2f",
+                    "cards": 58,
+                    "tab": "GA 103 04 Raising of Lazarus"
+                },
+                {
+                    "name": "GA 103 05 Seven degrees",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 05 Seven degrees",
+                    "version": "3e269ac29b4435a5ecdb958a4f3a3e1d08c781787dd77736257dcebcb9697ad9",
+                    "cards": 60,
+                    "tab": "GA 103 05 Seven degrees"
+                },
+                {
+                    "name": "GA 103 06 The I AM",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 06 The I AM",
+                    "version": "279dad668e84cf3dea21b9cea136e42fd9e3bb8294472797337888fee09cbe7b",
+                    "cards": 53,
+                    "tab": "GA 103 06 The I AM"
+                },
+                {
+                    "name": "GA 103 07 Golgotha",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 07 Golgotha",
+                    "version": "5462f9b17e7c0977349a6dc540986c9f560115a489bac7cb5314ae379a37d126",
+                    "cards": 53,
+                    "tab": "GA 103 07 Golgotha"
+                },
+                {
+                    "name": "GA 103 08 Human evolution",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 08 Human evolution",
+                    "version": "d2749854d25b65105c5e000092e00b78d2123c07e49c704f4fc80b2134ecd684",
+                    "cards": 57,
+                    "tab": "GA 103 08 Human evolution"
+                },
+                {
+                    "name": "GA 103 09 Prophetic documents",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 09 Prophetic documents",
+                    "version": "360aeff89c747fff2dcd54c107977b4c16df0b994b007845545162dc0882f6a0",
+                    "cards": 58,
+                    "tab": "GA 103 09 Prophetic documents"
+                },
+                {
+                    "name": "GA 103 10 Christ Impulse",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 10 Christ Impulse",
+                    "version": "b1abf8c510ee57daef0b9c0806fc6211aaa97bcf1b356808281557e5dc9377a2",
+                    "cards": 58,
+                    "tab": "GA 103 10 Christ Impulse"
+                },
+                {
+                    "name": "GA 103 11 Christian initiation",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 11 Christian initiation",
+                    "version": "9154c8db64e843f13afd107e17bb347a633f065ae58acf60ea6f71da474515db",
+                    "cards": 55,
+                    "tab": "GA 103 11 Christian initiation"
+                },
+                {
+                    "name": "GA 103 12 Virgin Sophia",
+                    "source": "GA 103 Gospel of St. John.xlsx#GA 103 12 Virgin Sophia",
+                    "version": "0edd17c2a18450a90b68729e96020aa7f460c15985f8e3b2e1baef283b1768b7",
+                    "cards": 68,
+                    "tab": "GA 103 12 Virgin Sophia"
+                }
+            ]
+        },
+        {
+            "file": "GA 112 John and the Other Gospels.xlsx",
+            "bytes": 48837,
+            "sha256": "29b6dbb2b60e65e64637b00f3877b055ea32be15a3843f9792e7876500687c10",
+            "group": [
+                "GA",
+                "GA 112 John and the Other Gospels"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 112 01 Johannine Christians",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 01 Johannine Christians",
+                    "version": "93e6f5c905f75b9e9270c1953542a7da254a84774cd0d3d08a5361a7a6f916a5",
+                    "cards": 51,
+                    "tab": "GA 112 01 Johannine Christians"
+                },
+                {
+                    "name": "GA 112 02 Spiritual history",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 02 Spiritual history",
+                    "version": "1ab47e1d32408db33f1b103b2ad5f55e8c9323975cb3dac5e0481bb008ea7b88",
+                    "cards": 54,
+                    "tab": "GA 112 02 Spiritual history"
+                },
+                {
+                    "name": "GA 112 03 Earth's changes",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 03 Earth's changes",
+                    "version": "32688ba558d02a08ad156662cae84b6a26ebc96603fb87309a7fd12d7f966a9d",
+                    "cards": 55,
+                    "tab": "GA 112 03 Earth's changes"
+                },
+                {
+                    "name": "GA 112 04 Hierarchies",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 04 Hierarchies",
+                    "version": "910d196c785e5fbc7f8afe70ef6f4c55c470a244f9372fa560f1ea7c7d73d42b",
+                    "cards": 56,
+                    "tab": "GA 112 04 Hierarchies"
+                },
+                {
+                    "name": "GA 112 05 Human evolution",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 05 Human evolution",
+                    "version": "e84fa5022b6dbf06e3fbe4ddb70872dfeabebd839579dea6be49a67316291220",
+                    "cards": 56,
+                    "tab": "GA 112 05 Human evolution"
+                },
+                {
+                    "name": "GA 112 06 Atlantean oracles",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 06 Atlantean oracles",
+                    "version": "062d790f7f4da142b9a1599ef088b7192dae7106dcecab887497b9831284c4a3",
+                    "cards": 57,
+                    "tab": "GA 112 06 Atlantean oracles"
+                },
+                {
+                    "name": "GA 112 07 Two baptisms",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 07 Two baptisms",
+                    "version": "0d08714e19c32203de9a855480cdae8d76ce7739bfd6123fff5b7250179905b5",
+                    "cards": 56,
+                    "tab": "GA 112 07 Two baptisms"
+                },
+                {
+                    "name": "GA 112 08 Initiation mysteries",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 08 Initiation mysteries",
+                    "version": "997584c0fcf112ccfb9ffc0cee4212b267b09e9a136ce8db46d8fb76acb4d0d6",
+                    "cards": 57,
+                    "tab": "GA 112 08 Initiation mysteries"
+                },
+                {
+                    "name": "GA 112 09 John's composition",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 09 John's composition",
+                    "version": "768702b63e7d02bacda0035b80803bee89e8bff1bde9dee8167e255a2bb86ee8",
+                    "cards": 57,
+                    "tab": "GA 112 09 John's composition"
+                },
+                {
+                    "name": "GA 112 10 The Baptism",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 10 The Baptism",
+                    "version": "4a99bb50e5582aba06e43ac5142c5dee939de709655edc7070c5ee62d06b22cd",
+                    "cards": 60,
+                    "tab": "GA 112 10 The Baptism"
+                },
+                {
+                    "name": "GA 112 11 Inner harmony",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 11 Inner harmony",
+                    "version": "e3541c2f04d91d7f488882c1b1773c2dab43d75f281e6391eda90f6c57addf8a",
+                    "cards": 54,
+                    "tab": "GA 112 11 Inner harmony"
+                },
+                {
+                    "name": "GA 112 12 Primeval wisdom",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 12 Primeval wisdom",
+                    "version": "5ba875575a167680586c0935dbd7895416e3c59c76fa9b3d03185f10a3f254b3",
+                    "cards": 58,
+                    "tab": "GA 112 12 Primeval wisdom"
+                },
+                {
+                    "name": "GA 112 13 Golgotha",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 13 Golgotha",
+                    "version": "1407de719a2184f931fab8d093d1e65cab2d12994781e82abf61e6ecc4968581",
+                    "cards": 56,
+                    "tab": "GA 112 13 Golgotha"
+                },
+                {
+                    "name": "GA 112 14 Earth Christ's body",
+                    "source": "GA 112 John and the Other Gospels.xlsx#GA 112 14 Earth Christ's body",
+                    "version": "007b3b676005db257bdd6d2bf6691c074a40be3c59119ae16b5e81c208bd6d24",
+                    "cards": 70,
+                    "tab": "GA 112 14 Earth Christ's body"
+                }
+            ]
+        },
+        {
+            "file": "GA 121 Mission of the Folk Souls.xlsx",
+            "bytes": 36595,
+            "sha256": "1aaf654398f2cc52e344d95c96137c7b054a16679c9324845b179e85a2f9c21e",
+            "group": [
+                "GA",
+                "GA 121 Mission of the Folk Souls"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 121 01 Folk spirits",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 01 Folk spirits",
+                    "version": "a5864b71aebda4e7db9b79f983daa6d83631c10609524a17e80841d67b4eba1c",
+                    "cards": 54,
+                    "tab": "GA 121 01 Folk spirits"
+                },
+                {
+                    "name": "GA 121 02 Archangels",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 02 Archangels",
+                    "version": "36a41a01f45c848820b7494fb5f95b0f38768bd3deae46a5a24fafd32577a8b4",
+                    "cards": 51,
+                    "tab": "GA 121 02 Archangels"
+                },
+                {
+                    "name": "GA 121 03 Formation of races",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 03 Formation of races",
+                    "version": "597baf6550e7aa237a3fd17294c10762849053cc14d7278874dcf13c612e821f",
+                    "cards": 53,
+                    "tab": "GA 121 03 Formation of races"
+                },
+                {
+                    "name": "GA 121 04 Evolution of races",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 04 Evolution of races",
+                    "version": "eb0e2f8f9e0203a335c0d8b768e7b23ccdefdf66b413b19da30a00e026d8ebbc",
+                    "cards": 57,
+                    "tab": "GA 121 04 Evolution of races"
+                },
+                {
+                    "name": "GA 121 05 Hierarchies",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 05 Hierarchies",
+                    "version": "e3af5089d26e418080319500e6f8e451cf8e9efb25fac859a3d40fb14f498235",
+                    "cards": 57,
+                    "tab": "GA 121 05 Hierarchies"
+                },
+                {
+                    "name": "GA 121 06 Five root races",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 06 Five root races",
+                    "version": "ec8250c420374d16d8e345e15438c78fc62cace1ec9c7c08af26d7c35f1a0fc5",
+                    "cards": 57,
+                    "tab": "GA 121 06 Five root races"
+                },
+                {
+                    "name": "GA 121 07 Time spirits",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 07 Time spirits",
+                    "version": "6c525d334da0bbbb38ffa6f2a38c9437c09bad2070a1fbba5511a976f2a16a48",
+                    "cards": 55,
+                    "tab": "GA 121 07 Time spirits"
+                },
+                {
+                    "name": "GA 121 08 Five civilizations",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 08 Five civilizations",
+                    "version": "574796a56c79eb380b75b86fcba5cc162ba5cdd8365021b735095143ee6d8885",
+                    "cards": 54,
+                    "tab": "GA 121 08 Five civilizations"
+                },
+                {
+                    "name": "GA 121 09 Loki and Baldur",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 09 Loki and Baldur",
+                    "version": "0fd4de3d6d270772fbb05eba19c4171e0754c92eaa4b589d01f29972e0ee5922",
+                    "cards": 57,
+                    "tab": "GA 121 09 Loki and Baldur"
+                },
+                {
+                    "name": "GA 121 10 Missions of peoples",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 10 Missions of peoples",
+                    "version": "83a36f08d56ad8351e4f58dcb793c8363978f80326b9136c05723b9065ab7842",
+                    "cards": 58,
+                    "tab": "GA 121 10 Missions of peoples"
+                },
+                {
+                    "name": "GA 121 11 Vidar",
+                    "source": "GA 121 Mission of the Folk Souls.xlsx#GA 121 11 Vidar",
+                    "version": "59c28249c820e236d0df3504c13f3a75989ab8ad4438edc885982e073afcb11c",
+                    "cards": 61,
+                    "tab": "GA 121 11 Vidar"
+                }
+            ]
+        },
+        {
             "file": "GA 136 Spiritual Beings.xlsx",
-            "bytes": 18321,
-            "sha256": "721419ef48eaa553551bc8fee26c6e0683a23f1382d39f9dc5a40dbf88cda8b5",
+            "bytes": 18547,
+            "sha256": "257d229e9746e358aca14278e799f252e1349c1a1ff7defb89c9929021d5b464",
+            "group": [
+                "GA",
+                "GA 136 Spiritual Beings"
+            ],
             "quizzes": [
                 {
                     "name": "GA 136 Lecture 01",
@@ -446,16 +1723,529 @@
                 {
                     "name": "GA 136 Lecture 09",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 09",
-                    "version": "adde24c7b7564505ab88ec07d3903a79cc9cb82770d5798026a234f230bf10f7",
-                    "cards": 29,
+                    "version": "edaa4c0b7a04c09667c65a401b67d228a054573f892f60d5835b54be04968f7f",
+                    "cards": 33,
                     "tab": "GA 136 Lecture 09"
                 },
                 {
                     "name": "GA 136 Lecture 10",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 10",
-                    "version": "061d07438285c0010814fbcd1c7f0e6e5e14bf38a4f73f009232585dbb352a8a",
-                    "cards": 29,
+                    "version": "f103d6cefa85ea234d6006ddca49ca715a92089934f201bede9cabaaacc55c69",
+                    "cards": 30,
                     "tab": "GA 136 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 148 The Fifth Gospel.xlsx",
+            "bytes": 60218,
+            "sha256": "b7bbcaab1ed2a6b369cbf2a9640c217ed1527528138c5efb6bf37f62cdcb9156",
+            "group": [
+                "GA",
+                "GA 148 The Fifth Gospel"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 148 01 Oslo 1",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 01 Oslo 1",
+                    "version": "0afb87787484f853fa66e417d46edb91e3048fda8fced3079ce32d5a717bea36",
+                    "cards": 46,
+                    "tab": "GA 148 01 Oslo 1"
+                },
+                {
+                    "name": "GA 148 02 Oslo 2",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 02 Oslo 2",
+                    "version": "cc250b8a40322542769af55fef41253c7a8fe5d4354908247a38803463468ff1",
+                    "cards": 48,
+                    "tab": "GA 148 02 Oslo 2"
+                },
+                {
+                    "name": "GA 148 03 Oslo 3",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 03 Oslo 3",
+                    "version": "c14b8dcdab6485e29662ba377931026af947fba8bc9b676924402e4a024aa142",
+                    "cards": 51,
+                    "tab": "GA 148 03 Oslo 3"
+                },
+                {
+                    "name": "GA 148 04 Oslo 4",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 04 Oslo 4",
+                    "version": "e78591390cb8fbc9570654074dc3a42bf5f6eb611d5238cbdb876e3bd0682f1f",
+                    "cards": 55,
+                    "tab": "GA 148 04 Oslo 4"
+                },
+                {
+                    "name": "GA 148 05 Oslo 5",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 05 Oslo 5",
+                    "version": "e92e0b2f9f229f93e3ea582cd89ce70015e9a4b7c2086dc012f197d7f287d544",
+                    "cards": 71,
+                    "tab": "GA 148 05 Oslo 5"
+                },
+                {
+                    "name": "GA 148 06 Berlin 1",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 06 Berlin 1",
+                    "version": "086717b98a16a6ccf968c3e46ae77f58ad712b64c6be12bc7ec9f7d747ce9aeb",
+                    "cards": 54,
+                    "tab": "GA 148 06 Berlin 1"
+                },
+                {
+                    "name": "GA 148 07 Berlin 2",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 07 Berlin 2",
+                    "version": "69fb73f3255d0b4aa24e2fffc33728ca72ae1b23110fefbc1c191851c8f8c010",
+                    "cards": 53,
+                    "tab": "GA 148 07 Berlin 2"
+                },
+                {
+                    "name": "GA 148 08 Hamburg",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 08 Hamburg",
+                    "version": "2b5569f19cbd6ddd5adb2abcb676a0ccdcc44a0f21aedaf79451c0783254d295",
+                    "cards": 55,
+                    "tab": "GA 148 08 Hamburg"
+                },
+                {
+                    "name": "GA 148 09 Berlin 3",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 09 Berlin 3",
+                    "version": "948660edf68161729dbc12c0911e132297a390f720f334fc0cfbcf3b14de418c",
+                    "cards": 65,
+                    "tab": "GA 148 09 Berlin 3"
+                },
+                {
+                    "name": "GA 148 10 Stuttgart 1",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 10 Stuttgart 1",
+                    "version": "457c3f75efaf5744765594b598512e385b7d3620bff26528832eab016cf8e92f",
+                    "cards": 53,
+                    "tab": "GA 148 10 Stuttgart 1"
+                },
+                {
+                    "name": "GA 148 11 Stuttgart 2",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 11 Stuttgart 2",
+                    "version": "de3392b45fd92d73352fbee46264ad2747dd7cb4c3c0723352d39fe6164ef570",
+                    "cards": 38,
+                    "tab": "GA 148 11 Stuttgart 2"
+                },
+                {
+                    "name": "GA 148 12 Munich 1",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 12 Munich 1",
+                    "version": "f7f3eac5385f0a13df39b8556583dbe58d6b6c3111f0d0282deec5ac3cdccbce",
+                    "cards": 58,
+                    "tab": "GA 148 12 Munich 1"
+                },
+                {
+                    "name": "GA 148 13 Munich 2",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 13 Munich 2",
+                    "version": "1a4357a9662b188e413600fd4c4d9e13ffb6b5ddee521fe19057cd3543112824",
+                    "cards": 55,
+                    "tab": "GA 148 13 Munich 2"
+                },
+                {
+                    "name": "GA 148 14 Cologne 1",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 14 Cologne 1",
+                    "version": "d6a9b575d4ac2c0987d511aa866ef9c93c97c6b74532ba50dc8db448bc986fa3",
+                    "cards": 59,
+                    "tab": "GA 148 14 Cologne 1"
+                },
+                {
+                    "name": "GA 148 15 Cologne 2",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 15 Cologne 2",
+                    "version": "b817a170feaea8910263f48db26c299d9abfc116d49e1fa31c28dd7924e1128b",
+                    "cards": 58,
+                    "tab": "GA 148 15 Cologne 2"
+                },
+                {
+                    "name": "GA 148 16 Berlin 4",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 16 Berlin 4",
+                    "version": "eac71e0c52885ef13082f9843bf9b3b5fa48d21c78b8ce97812fa2246518d2b1",
+                    "cards": 58,
+                    "tab": "GA 148 16 Berlin 4"
+                },
+                {
+                    "name": "GA 148 17 Berlin 5",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 17 Berlin 5",
+                    "version": "4e62dc3d0dca30ef8705f9dd6908c454b4e5dfc7973fd67761da25e6e321a554",
+                    "cards": 57,
+                    "tab": "GA 148 17 Berlin 5"
+                },
+                {
+                    "name": "GA 148 18 Berlin 6",
+                    "source": "GA 148 The Fifth Gospel.xlsx#GA 148 18 Berlin 6",
+                    "version": "9a41cda8a3ee17746156c4f343428811440771dcfa8c0a720e7b95767e0f6a9b",
+                    "cards": 58,
+                    "tab": "GA 148 18 Berlin 6"
+                }
+            ]
+        },
+        {
+            "file": "GA 157 Destinies of Nations.xlsx",
+            "bytes": 48897,
+            "sha256": "45e299e200872ad6fa8c16b52c3806754d00f4ca2201dbecf3cc30972046d600",
+            "group": [
+                "GA",
+                "GA 157 Destinies of Nations"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 157 01 Destinies",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 01 Destinies",
+                    "version": "ad0cbd0d1568f3ee508baea6e836589f7093492ed333a22e7675a6b785f847df",
+                    "cards": 37,
+                    "tab": "GA 157 01 Destinies"
+                },
+                {
+                    "name": "GA 157 02 Nationalities",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 02 Nationalities",
+                    "version": "bddf3cfde32937bdbb861e0e5e761db5058a0189c0bcdb37342f35a17dd3ff71",
+                    "cards": 70,
+                    "tab": "GA 157 02 Nationalities"
+                },
+                {
+                    "name": "GA 157 03 European folk souls",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 03 European folk souls",
+                    "version": "942ac3d836ab62002330167907a4c9c9adedca092eb0d2c8e3214485ce450c94",
+                    "cards": 56,
+                    "tab": "GA 157 03 European folk souls"
+                },
+                {
+                    "name": "GA 157 04 Christ and Michael 1",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 04 Christ and Michael 1",
+                    "version": "28375e3992845f162e44bb320f59aeef5d11a65cb75b968b70afe39d82f0bfe0",
+                    "cards": 57,
+                    "tab": "GA 157 04 Christ and Michael 1"
+                },
+                {
+                    "name": "GA 157 05 Christ and Michael 2",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 05 Christ and Michael 2",
+                    "version": "e38a4c84f1c868b798a25b3ffac9c99e6aa8d77a073f2e14d17bdde34c82bd5a",
+                    "cards": 57,
+                    "tab": "GA 157 05 Christ and Michael 2"
+                },
+                {
+                    "name": "GA 157 06 Spiritual perception",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 06 Spiritual perception",
+                    "version": "181047217b65d857ab6e493daf03e9fe59df57c7dc116b09b8c8cdcd9c1d8a54",
+                    "cards": 58,
+                    "tab": "GA 157 06 Spiritual perception"
+                },
+                {
+                    "name": "GA 157 07 Personal aspects",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 07 Personal aspects",
+                    "version": "7304d1bf0b9d06106af509ef39b1a2b0d748a8cb87ae2427b7b4da4995a149c2",
+                    "cards": 57,
+                    "tab": "GA 157 07 Personal aspects"
+                },
+                {
+                    "name": "GA 157 08 Three decisions",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 08 Three decisions",
+                    "version": "70c40668d4457c3a4e9849448370cbb3b1cbba825716d3e7ecbb001d6ccbe8a5",
+                    "cards": 62,
+                    "tab": "GA 157 08 Three decisions"
+                },
+                {
+                    "name": "GA 157 09 Sleep and waking",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 09 Sleep and waking",
+                    "version": "c0232f4b3c80902f355d1d1422631311d8c43f6ccd6ff5c9e4b1822dd6d106b5",
+                    "cards": 58,
+                    "tab": "GA 157 09 Sleep and waking"
+                },
+                {
+                    "name": "GA 157 10 National character",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 10 National character",
+                    "version": "06441afb7b746818a1a9f9182bf47db357786f3553a8bcb9080d5e477c58e90b",
+                    "cards": 57,
+                    "tab": "GA 157 10 National character"
+                },
+                {
+                    "name": "GA 157 11 Etheric man",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 11 Etheric man",
+                    "version": "bcea7e1bfa46414dc054ce6fd1e25f70444325566ead87342e1a3072e40522c8",
+                    "cards": 53,
+                    "tab": "GA 157 11 Etheric man"
+                },
+                {
+                    "name": "GA 157 12 The Group",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 12 The Group",
+                    "version": "12ae78b258eff5c290324cf1c8a71624f083c8b3386a5149cf1bdfb7fdbb8556",
+                    "cards": 58,
+                    "tab": "GA 157 12 The Group"
+                },
+                {
+                    "name": "GA 157 13 Dreams",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 13 Dreams",
+                    "version": "1531518291ac8a9b4c1fe47fefa3c43731a06df9c88cc7d5a69ce7a8ca27725e",
+                    "cards": 67,
+                    "tab": "GA 157 13 Dreams"
+                },
+                {
+                    "name": "GA 157 14 Perception",
+                    "source": "GA 157 Destinies of Nations.xlsx#GA 157 14 Perception",
+                    "version": "87e47774c261cd6383e64ec99569eb3ad208389e7f3ab473aaf400d826e54fb1",
+                    "cards": 57,
+                    "tab": "GA 157 14 Perception"
+                }
+            ]
+        },
+        {
+            "file": "GA 312 Spiritual Science and Medicine.xlsx",
+            "bytes": 60055,
+            "sha256": "e1e2875ac743b4535a4ebf5b4158a34554345fff3b5c0d5cf36b15a7f79f9511",
+            "group": [
+                "GA",
+                "GA 312 Spiritual Science and Medicine"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 312 01 What Is Sickness?",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 01 What Is Sickness?",
+                    "version": "15b6e0f0c0f8374de2cf65f0eeb42f5a59011c2bbf2fb021875ce982b242e618",
+                    "cards": 45,
+                    "tab": "GA 312 01 What Is Sickness?"
+                },
+                {
+                    "name": "GA 312 02 Heart and Polarity",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 02 Heart and Polarity",
+                    "version": "e780eb1113e705d60f68483ed056e1e7abbb47569adb29676a60f116d2d794e0",
+                    "cards": 47,
+                    "tab": "GA 312 02 Heart and Polarity"
+                },
+                {
+                    "name": "GA 312 03 Formative Forces",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 03 Formative Forces",
+                    "version": "45b6538d9ef8d6fbd1755182b0f274f658325bf0a9f5c7aea5f732a0daa45a2a",
+                    "cards": 45,
+                    "tab": "GA 312 03 Formative Forces"
+                },
+                {
+                    "name": "GA 312 04 Light and Microbes",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 04 Light and Microbes",
+                    "version": "8de36bbf919b71e5578124068a314e306096867dd45de0ea68e7be3e32055288",
+                    "cards": 47,
+                    "tab": "GA 312 04 Light and Microbes"
+                },
+                {
+                    "name": "GA 312 05 Salt and Phosphorus",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 05 Salt and Phosphorus",
+                    "version": "4ee0aa282b9047b7dbe5d523b81617dc86a5f977976d8667bbd99d95cf10d35f",
+                    "cards": 49,
+                    "tab": "GA 312 05 Salt and Phosphorus"
+                },
+                {
+                    "name": "GA 312 06 Planets and Metals",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 06 Planets and Metals",
+                    "version": "51016fd490d9755c1aa751294ddbe27ebe1cc7e20c373f6a51ea34b40f1bdae6",
+                    "cards": 51,
+                    "tab": "GA 312 06 Planets and Metals"
+                },
+                {
+                    "name": "GA 312 07 Illness and Age",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 07 Illness and Age",
+                    "version": "7a3edc86278a754d8e4c00b6dc4880166150c7d4f10ad6fbd24ce6b07f7961ab",
+                    "cards": 45,
+                    "tab": "GA 312 07 Illness and Age"
+                },
+                {
+                    "name": "GA 312 08 Taste and Smell",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 08 Taste and Smell",
+                    "version": "7d0e09caeab723d2430b597f94d6ee36bbea9953ce48c09524846633e57570b7",
+                    "cards": 40,
+                    "tab": "GA 312 08 Taste and Smell"
+                },
+                {
+                    "name": "GA 312 09 Organs and Weather",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 09 Organs and Weather",
+                    "version": "46715635457c7df53170c899c2fb3e79a56c46a6b48b1e6c7d4fe1c8b9aa2bca",
+                    "cards": 49,
+                    "tab": "GA 312 09 Organs and Weather"
+                },
+                {
+                    "name": "GA 312 10 Plant Remedies",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 10 Plant Remedies",
+                    "version": "37e3c4a8d13b6ea258b83cef1f91ea4421863c60431404a7e9749c0700e3ca86",
+                    "cards": 54,
+                    "tab": "GA 312 10 Plant Remedies"
+                },
+                {
+                    "name": "GA 312 11 Carbon and Light",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 11 Carbon and Light",
+                    "version": "2240e4a7c98e13ca8e938f3b52db212f53bf75b4a1041cbec965f0ee58fcfcad",
+                    "cards": 50,
+                    "tab": "GA 312 11 Carbon and Light"
+                },
+                {
+                    "name": "GA 312 12 Albumen and Iron",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 12 Albumen and Iron",
+                    "version": "391b3a5435a5d10d16aeed6694afb6a3be6f6d8e6c41bb1b86de362c47ab2a02",
+                    "cards": 49,
+                    "tab": "GA 312 12 Albumen and Iron"
+                },
+                {
+                    "name": "GA 312 13 Tumors and Insanity",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 13 Tumors and Insanity",
+                    "version": "091a2492194f34327fc9a69f0be9ef4c734248f208b1517acb3a4b881fb3148b",
+                    "cards": 49,
+                    "tab": "GA 312 13 Tumors and Insanity"
+                },
+                {
+                    "name": "GA 312 14 Eye, Ear and Ego",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 14 Eye, Ear and Ego",
+                    "version": "8d5336ec255e8240ae1955a161beb9f2c1e51a4aa4e21fd062692394cd3d447b",
+                    "cards": 47,
+                    "tab": "GA 312 14 Eye, Ear and Ego"
+                },
+                {
+                    "name": "GA 312 15 Diabetes and Spleen",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 15 Diabetes and Spleen",
+                    "version": "4e98d6e1bff009c381b83c2e19f5e0cdd36da8b922330cbfeed8499b47e0aafb",
+                    "cards": 49,
+                    "tab": "GA 312 15 Diabetes and Spleen"
+                },
+                {
+                    "name": "GA 312 16 Massage and Color",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 16 Massage and Color",
+                    "version": "c5c660394cae06e1ef8d6d2345441d00aeac22112e9744b222ae92d65e03edfd",
+                    "cards": 51,
+                    "tab": "GA 312 16 Massage and Color"
+                },
+                {
+                    "name": "GA 312 17 Teeth and Diet",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 17 Teeth and Diet",
+                    "version": "6945b25087d2719c761fdd76274b15dc5c3a26d6758faa30e94ebd612f881f22",
+                    "cards": 50,
+                    "tab": "GA 312 17 Teeth and Diet"
+                },
+                {
+                    "name": "GA 312 18 Epidemics",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 18 Epidemics",
+                    "version": "5db193244fb49a92c5bbaea1cca20f97c78f4dccdb677b95c6e606935a4f5938",
+                    "cards": 49,
+                    "tab": "GA 312 18 Epidemics"
+                },
+                {
+                    "name": "GA 312 19 Heredity, Antimony",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 19 Heredity, Antimony",
+                    "version": "406b62648ac9c56efccf6778dc92c224f49d810b75b9fdf4aa82b5448f03f27e",
+                    "cards": 51,
+                    "tab": "GA 312 19 Heredity, Antimony"
+                },
+                {
+                    "name": "GA 312 20 Taste and the Metals",
+                    "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 20 Taste and the Metals",
+                    "version": "7d600449af39cec6533bf71b5ed0b51db04ff21dbb0071725c5da2615b696146",
+                    "cards": 52,
+                    "tab": "GA 312 20 Taste and the Metals"
+                }
+            ]
+        },
+        {
+            "file": "GA 316 Course for Young Doctors.xlsx",
+            "bytes": 44169,
+            "sha256": "5634966655d2124e9d89bbc9c2976c0279fa5aed38a01c548407b16f960f9dac",
+            "group": [
+                "GA",
+                "GA 316 Course for Young Doctors"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 316 01 Christmas 1",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 01 Christmas 1",
+                    "version": "1fb39ef4e4526da53ad8dc25c2d3aa4e95730b57768e917af924fe6c5f4dc43c",
+                    "cards": 45,
+                    "tab": "GA 316 01 Christmas 1"
+                },
+                {
+                    "name": "GA 316 02 Christmas 2",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 02 Christmas 2",
+                    "version": "370a0ba72c4454ae1094083fb094454f490de70410a2e6bd8fe0e85d76d92c2f",
+                    "cards": 48,
+                    "tab": "GA 316 02 Christmas 2"
+                },
+                {
+                    "name": "GA 316 03 Christmas 3",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 03 Christmas 3",
+                    "version": "a0a28a1f29c6629b6f4c9a9b12bed08a686d6b9a21603df522eeb606dea99df1",
+                    "cards": 52,
+                    "tab": "GA 316 03 Christmas 3"
+                },
+                {
+                    "name": "GA 316 04 Christmas 4",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 04 Christmas 4",
+                    "version": "d22303c53bdd938e0fdf750df18a58bebb2f9f506d5a5a6a8a75e535d588b38c",
+                    "cards": 48,
+                    "tab": "GA 316 04 Christmas 4"
+                },
+                {
+                    "name": "GA 316 05 Christmas 5",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 05 Christmas 5",
+                    "version": "26cd9e047ad0502c62499d38c816c4cfb7921876dc580b5552e9264d0943470f",
+                    "cards": 46,
+                    "tab": "GA 316 05 Christmas 5"
+                },
+                {
+                    "name": "GA 316 06 Christmas 6",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 06 Christmas 6",
+                    "version": "1e1347771cdc4a40d5357b5c6b79ea5d784decfa1917296c1e6b999893b2fccf",
+                    "cards": 48,
+                    "tab": "GA 316 06 Christmas 6"
+                },
+                {
+                    "name": "GA 316 07 Christmas 7",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 07 Christmas 7",
+                    "version": "7a1cce03becbeca3f82b8b288cc29757eab691ce5f601b62967c2bd8af78a878",
+                    "cards": 55,
+                    "tab": "GA 316 07 Christmas 7"
+                },
+                {
+                    "name": "GA 316 08 Christmas 8",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 08 Christmas 8",
+                    "version": "fc3edc72a2736bd51fabff4140098b85db15466a2d737b87dc635f4a5259a822",
+                    "cards": 54,
+                    "tab": "GA 316 08 Christmas 8"
+                },
+                {
+                    "name": "GA 316 09 Newsletter",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 09 Newsletter",
+                    "version": "66a24ba839ff6e1ba0fcb179155cbc89d136cd1242677ebce4e8a5ece44d3737",
+                    "cards": 27,
+                    "tab": "GA 316 09 Newsletter"
+                },
+                {
+                    "name": "GA 316 10 Easter 1",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 10 Easter 1",
+                    "version": "40d8603f5639a42d1a365981bc48531ecac9ee3814c59ec7e96eb6ae639604b4",
+                    "cards": 53,
+                    "tab": "GA 316 10 Easter 1"
+                },
+                {
+                    "name": "GA 316 11 Easter 2",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 11 Easter 2",
+                    "version": "86c05c7ba09591afa1029937b98f113de6a964d6a50b525cf4203de3e50e662e",
+                    "cards": 52,
+                    "tab": "GA 316 11 Easter 2"
+                },
+                {
+                    "name": "GA 316 12 Easter 3",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 12 Easter 3",
+                    "version": "9a552e0b3f2b9526f32702aefc147112a12e6113fb174277752f37d8cd0e53be",
+                    "cards": 55,
+                    "tab": "GA 316 12 Easter 3"
+                },
+                {
+                    "name": "GA 316 13 Easter 4",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 13 Easter 4",
+                    "version": "39d2f8b50db8fc70307517960ed0b0f3ad8adab7b1ba1d338dc5a4f50d712f93",
+                    "cards": 57,
+                    "tab": "GA 316 13 Easter 4"
+                },
+                {
+                    "name": "GA 316 14 Easter supplement",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 14 Easter supplement",
+                    "version": "a8cfad28e64ff253bc0f6ca2185148c903cc70e2f518fed651fc76575221fdb8",
+                    "cards": 32,
+                    "tab": "GA 316 14 Easter supplement"
+                },
+                {
+                    "name": "GA 316 15 Easter 5",
+                    "source": "GA 316 Course for Young Doctors.xlsx#GA 316 15 Easter 5",
+                    "version": "62fd6eecc8b60dd2a0a2800a567657410aea47ce169789712dd5b047465e32fe",
+                    "cards": 56,
+                    "tab": "GA 316 15 Easter 5"
                 }
             ]
         },
@@ -464,6 +2254,10 @@
             "bytes": 2113,
             "sha256": "35f820a7091c25b679d3dbcaffb90a5cc6d26dc3ba55b8091d462753bdb1fcc7",
             "builtIn": true,
+            "group": [
+                "German",
+                "Starter"
+            ],
             "quizzes": [
                 {
                     "name": "Numbers",
@@ -485,6 +2279,10 @@
             "file": "Goethe nouns.xlsx",
             "bytes": 56608,
             "sha256": "03f389148a49a32258ded8960cb4d01a796555cc29312436f015f2447cb50f77",
+            "group": [
+                "German",
+                "Goethe"
+            ],
             "quizzes": [
                 {
                     "name": "Goethe nouns",
@@ -513,6 +2311,10 @@
             "file": "Goethe pictures ERNIE.zip",
             "bytes": 2133072,
             "sha256": "5c89e2e9df54aa21f2ee51cd3d268e97dadbc2d979d1dbf0b44ecc7e948e4fbe",
+            "group": [
+                "German",
+                "Goethe"
+            ],
             "quizzes": [
                 {
                     "name": "Goethe pictures ERNIE",
@@ -528,6 +2330,10 @@
             "file": "Goethe pictures.zip",
             "bytes": 808313,
             "sha256": "8ba927ccbcbdd026450311fe600aea29f540447236249a7bad27dcb68d2dd11f",
+            "group": [
+                "German",
+                "Goethe"
+            ],
             "quizzes": [
                 {
                     "name": "Goethe pictures",
@@ -543,6 +2349,10 @@
             "file": "Goethe verb pictures ERNIE.zip",
             "bytes": 321570,
             "sha256": "a77c8f103ca8f5dda8827250d2c63d20ec9e005a8ee6722b808d3be504e52a50",
+            "group": [
+                "German",
+                "Goethe"
+            ],
             "quizzes": [
                 {
                     "name": "Goethe verb pictures ERNIE",
@@ -558,6 +2368,10 @@
             "file": "Goethe verbs.xlsx",
             "bytes": 19189,
             "sha256": "12160303364f6593268569b9aef3405c6822f3cab80615252b1b8ae491143355",
+            "group": [
+                "German",
+                "Goethe"
+            ],
             "quizzes": [
                 {
                     "name": "Goethe verbs",
@@ -579,6 +2393,10 @@
             "file": "History nouns.xlsx",
             "bytes": 57222,
             "sha256": "20936d6429ef9d7f61e153132f6325e97a63e28bbeb1f7c2f1d11e2d3e47b347",
+            "group": [
+                "German",
+                "History"
+            ],
             "quizzes": [
                 {
                     "name": "History nouns",
@@ -607,6 +2425,10 @@
             "file": "History pictures ERNIE.zip",
             "bytes": 679573,
             "sha256": "b0c5160c6d8c46016a6b4380aae945de1a64fad4d72781007a7d70636ae50a25",
+            "group": [
+                "German",
+                "History"
+            ],
             "quizzes": [
                 {
                     "name": "History pictures ERNIE",
@@ -622,6 +2444,10 @@
             "file": "History pictures.zip",
             "bytes": 427428,
             "sha256": "fca0dcb382390856e730a4930e26ad028f5b18b094df52e968c783a90a738c3e",
+            "group": [
+                "German",
+                "History"
+            ],
             "quizzes": [
                 {
                     "name": "History pictures",
@@ -637,6 +2463,10 @@
             "file": "History verb pictures ERNIE.zip",
             "bytes": 167360,
             "sha256": "8051e3ac78955bd051916c515710a46036d3662dce05463419cb47e839797d7c",
+            "group": [
+                "German",
+                "History"
+            ],
             "quizzes": [
                 {
                     "name": "History verb pictures ERNIE",
@@ -652,6 +2482,10 @@
             "file": "History verbs.xlsx",
             "bytes": 18647,
             "sha256": "5ad0bdcebc2292fd71a70d7128e1570ea1d9da4dc07f683badbdb57450423024",
+            "group": [
+                "German",
+                "History"
+            ],
             "quizzes": [
                 {
                     "name": "History verbs",
@@ -674,6 +2508,7 @@
             "bytes": 13493,
             "sha256": "29f60634a8fd7dae4ba28f566b263b572bdc15b1374731423a50499442b478c4",
             "builtIn": true,
+            "group": [],
             "quizzes": [
                 {
                     "name": "Morse code",
@@ -689,6 +2524,7 @@
             "bytes": 7793,
             "sha256": "cf51461a0b92a613b48a169a45d9f27ee93ef1a5cdeabc78b7d1a3a5c08c72ec",
             "builtIn": true,
+            "group": [],
             "quizzes": [
                 {
                     "name": "Shapes",

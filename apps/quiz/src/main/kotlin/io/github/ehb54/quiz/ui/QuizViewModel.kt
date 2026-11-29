@@ -23,6 +23,7 @@ import io.github.ehb54.quiz.data.sendReport
 import io.github.ehb54.quiz.data.storeImage
 import io.github.ehb54.quiz.data.storeSound
 import io.github.ehb54.quiz.engine.AnswerTimes
+import io.github.ehb54.quiz.engine.Filter
 import io.github.ehb54.quiz.engine.MatchSession
 import io.github.ehb54.quiz.engine.MatchStep
 import io.github.ehb54.quiz.engine.Outcome
@@ -32,11 +33,12 @@ import io.github.ehb54.quiz.engine.QzxSide
 import io.github.ehb54.quiz.engine.SampleCatalog
 import io.github.ehb54.quiz.engine.SampleEntry
 import io.github.ehb54.quiz.engine.SampleFile
-import io.github.ehb54.quiz.engine.SampleStatus
 import io.github.ehb54.quiz.engine.Session
 import io.github.ehb54.quiz.engine.Step
 import io.github.ehb54.quiz.engine.buildCatalog
 import io.github.ehb54.quiz.engine.cardsFromSheet
+import io.github.ehb54.quiz.engine.existing
+import io.github.ehb54.quiz.engine.formatGroup
 import io.github.ehb54.quiz.engine.formatQzx
 import io.github.ehb54.quiz.engine.formatSide
 import io.github.ehb54.quiz.engine.goOn
@@ -45,6 +47,7 @@ import io.github.ehb54.quiz.engine.isZip
 import io.github.ehb54.quiz.engine.pairTiles
 import io.github.ehb54.quiz.engine.parseQzx
 import io.github.ehb54.quiz.engine.parseSide
+import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.engine.peek as peekCard
 import io.github.ehb54.quiz.engine.peekTile as peekAtTile
 import io.github.ehb54.quiz.engine.pickAnswer
@@ -53,7 +56,7 @@ import io.github.ehb54.quiz.engine.readLimited
 import io.github.ehb54.quiz.engine.readXlsx
 import io.github.ehb54.quiz.engine.revealAnswer
 import io.github.ehb54.quiz.engine.sampleEntries
-import io.github.ehb54.quiz.engine.sampleStatus
+import io.github.ehb54.quiz.engine.sampleGroup
 import io.github.ehb54.quiz.engine.sha256
 import io.github.ehb54.quiz.engine.startMatch
 import io.github.ehb54.quiz.engine.startPickSession
@@ -129,6 +132,29 @@ data class LibraryState(
     val busy: Set<String> = emptySet(),
 )
 
+/**
+ * Where the quiz list or the sample library is: the group open ([path]), and
+ * what narrows its flat view, which lists everything in the group that
+ * matches, whatever groups it is in. [cleared] counts the search field's fresh starts.
+ */
+data class Browse(
+    val path: List<String> = emptyList(),
+    val query: String = "",
+    val filters: Set<Filter> = emptySet(),
+    val cleared: Int = 0,
+) {
+    val flat get() = query.isNotBlank() || filters.isNotEmpty()
+
+    fun open(path: List<String>) = Browse(path, cleared = cleared + 1)
+
+    fun clear() = open(path)
+
+    fun toggle(filter: Filter) = copy(filters = if (filter in filters) filters - filter else filters + filter)
+
+    /** One step back: out of the flat view, else to the group around this one. */
+    fun back() = if (flat) clear() else open(path.dropLast(1))
+}
+
 /** What the Done screen shows after a session. */
 data class Summary(
     val quizId: String,
@@ -160,6 +186,10 @@ data class UiState(
     val paired: Pair<Long, Long>? = null,
     val summary: Summary? = null,
     val library: LibraryState = LibraryState(),
+    /** Where the quiz list is; kept while a quiz is open. */
+    val browse: Browse = Browse(),
+    /** Where the sample library is. */
+    val sampleBrowse: Browse = Browse(),
     /**
      * The cards this session has moved past, oldest first, at most [LOOK_BACK]:
      * answered in Type and Pick, gone by in Speed, paired in Match. Looking back
@@ -230,15 +260,29 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
 
     fun showList() = _state.update { it.copy(screen = Screen.QuizList) }
 
+    fun browse(change: (Browse) -> Browse) = _state.update { it.copy(browse = change(it.browse)) }
+
+    fun browseSamples(change: (Browse) -> Browse) = _state.update { it.copy(sampleBrowse = change(it.sampleBrowse)) }
+
+    /** The group new and imported quizzes go in: the one open in the list. */
+    private fun openGroup(): List<String>? =
+        existing(_state.value.quizzes, _state.value.browse.path) { it.path }.takeIf { it.isNotEmpty() }
+
     // Quizzes and cards
 
     fun createQuiz(name: String) {
-        val quiz = Quiz(UUID.randomUUID().toString(), uniqueName(name.trim()))
+        val quiz = Quiz(UUID.randomUUID().toString(), uniqueName(name.trim()), group = openGroup())
         addQuiz(quiz)
         openQuiz(quiz.id)
     }
 
     fun renameQuiz(id: String, name: String) = changeQuiz(id) { it.copy(name = name.trim()) }
+
+    /** Puts a quiz in the group [path]; empty for the top. */
+    fun moveQuiz(id: String, path: List<String>) {
+        changeQuiz(id) { it.copy(group = path) }
+        message(if (path.isEmpty()) text(R.string.moved_to_top) else text(R.string.moved_to, formatGroup(path)))
+    }
 
     fun resetStats(id: String) = changeQuiz(id) { it.resetStats() }
 
@@ -618,20 +662,9 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun addSample(source: String) = runSamples(listOf(source), update = false)
+    fun addSamples(sources: Collection<String>) = runSamples(sources, update = false)
 
-    fun updateSample(source: String) = runSamples(listOf(source), update = true)
-
-    fun addAllSamples() {
-        val entries = _state.value.library.catalog?.files.orEmpty().flatMap { it.quizzes }
-        runSamples(entries.filter { _state.value.quizFrom(it.source) == null }.map { it.source }, update = false)
-    }
-
-    fun updateAllSamples() {
-        val entries = _state.value.library.catalog?.files.orEmpty().flatMap { it.quizzes }
-        val outdated = entries.filter { sampleStatus(it, _state.value.quizFrom(it.source)) == SampleStatus.UpdateAvailable }
-        runSamples(outdated.map { it.source }, update = true)
-    }
+    fun updateSamples(sources: Collection<String>) = runSamples(sources, update = true)
 
     /** Removes the quiz added from a sample; it can be added again (without its progress). */
     fun removeSample(source: String) {
@@ -652,11 +685,20 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         _state.update { it.copy(library = it.library.copy(busy = it.library.busy + wanted.map { (_, e) -> e.source })) }
         viewModelScope.launch {
             var done = 0
+            var failed = 0
+            // A file that can't be fetched is tried once, not once for each of its quizzes.
+            val unreachable = mutableSetOf<String>()
             for ((file, entry) in wanted) {
-                val quiz = withContext(Dispatchers.IO) { runCatching { buildSample(file, entry) }.getOrNull() }
+                val built = if (file.file in unreachable) {
+                    null
+                } else {
+                    withContext(Dispatchers.IO) { runCatching { buildSample(file, entry) } }
+                }
+                if (built?.exceptionOrNull() is IOException) unreachable += file.file
+                val quiz = built?.getOrNull()
                 val existing = _state.value.quizFrom(entry.source)
                 when {
-                    quiz == null -> message(text(R.string.sample_failed, entry.name))
+                    quiz == null -> failed++
                     existing == null -> {
                         addQuiz(quiz.copy(name = uniqueName(quiz.name)))
                         done++
@@ -667,6 +709,11 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
                     }
                 }
                 _state.update { it.copy(library = it.library.copy(busy = it.library.busy - entry.source)) }
+            }
+            when {
+                failed == 0 -> Unit
+                wanted.size == 1 -> message(text(R.string.sample_failed, wanted[0].second.name))
+                else -> message(plural(R.plurals.samples_failed, failed))
             }
             when {
                 done == 0 -> Unit
@@ -692,7 +739,9 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         } else {
             readQuizzes(file.file, bytes).single()
         }
-        return quiz.copy(source = actual.source, sourceVersion = actual.version)
+        // Only a group this version would not give the file by itself is kept with the quiz.
+        val group = file.group?.takeIf { it != sampleGroup(file.file) }
+        return quiz.copy(source = actual.source, sourceVersion = actual.version, group = group)
     }
 
     /** A catalog of just the samples built into the app, for when the site was never reached. */
@@ -716,7 +765,8 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
                 message(text(R.string.import_failed))
                 return@launch
             }
-            val named = quizzes.map { it.copy(name = uniqueName(it.name)).also(::addQuiz) }
+            val group = openGroup()
+            val named = quizzes.map { it.copy(name = uniqueName(it.name), group = group).also(::addQuiz) }
             if (named.size == 1) {
                 openQuiz(named[0].id)
                 message(plural(R.plurals.imported, named[0].cards.size))

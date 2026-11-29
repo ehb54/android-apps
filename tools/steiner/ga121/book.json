@@ -1,0 +1,17 @@
+{
+  "file": "GA 121 Mission of the Folk Souls.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA121/English/RSP1970/",
+  "tabs": [
+    {"id": "01", "name": "GA 121 01 Folk spirits", "page": "19100607p02.html"},
+    {"id": "02", "name": "GA 121 02 Archangels", "page": "19100608p02.html", "from": 1, "to": 23},
+    {"id": "03", "name": "GA 121 03 Formation of races", "page": "19100609p02.html"},
+    {"id": "04", "name": "GA 121 04 Evolution of races", "page": "19100610p02.html"},
+    {"id": "05", "name": "GA 121 05 Hierarchies", "page": "19100611p02.html", "from": 1, "to": 31},
+    {"id": "06", "name": "GA 121 06 Five root races", "page": "19100612a02.html"},
+    {"id": "07", "name": "GA 121 07 Time spirits", "page": "19100612p02.html"},
+    {"id": "08", "name": "GA 121 08 Five civilizations", "page": "19100614p02.html"},
+    {"id": "09", "name": "GA 121 09 Loki and Baldur", "page": "19100615p02.html"},
+    {"id": "10", "name": "GA 121 10 Missions of peoples", "page": "19100616p02.html"},
+    {"id": "11", "name": "GA 121 11 Vidar", "page": "19100617p02.html"}
+  ]
+}

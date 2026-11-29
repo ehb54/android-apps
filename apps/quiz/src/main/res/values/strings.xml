@@ -35,6 +35,42 @@
     <string name="levels_line">Level %1$s</string>
     <string name="level_cards">%1$d: %2$d</string>
 
+    <!-- Groups, and the flat view that searching or filtering gives -->
+    <!-- A group and one in it: "German › History". -->
+    <string name="group_in">%1$s › %2$s</string>
+    <string name="group_arrow">›</string>
+    <plurals name="group_count">
+        <item quantity="one">%d group</item>
+        <item quantity="other">%d groups</item>
+    </plurals>
+    <plurals name="quiz_count">
+        <item quantity="one">%d quiz</item>
+        <item quantity="other">%d quizzes</item>
+    </plurals>
+    <!-- In a sample library group, after how many quizzes it has. -->
+    <plurals name="added_count">
+        <item quantity="one">%d added</item>
+        <item quantity="other">%d added</item>
+    </plurals>
+    <string name="search">Search</string>
+    <string name="search_in">Search in %1$s</string>
+    <string name="clear_search">Clear search</string>
+    <string name="filters">Filters</string>
+    <string name="filter_pictures">Pictures</string>
+    <string name="filter_sounds">Sounds</string>
+    <string name="filter_due">Due now</string>
+    <string name="filter_started">Started</string>
+    <string name="filter_not_added">Not added</string>
+    <string name="filter_update">Update available</string>
+    <string name="nothing_found">Nothing matches.</string>
+    <string name="move_to_group">Move to group…</string>
+    <string name="move">Move</string>
+    <string name="group_name">Group</string>
+    <string name="group_hint">A slash puts a group in a group: German / History. Empty is the top.</string>
+    <string name="no_group">No group</string>
+    <string name="moved_to">Moved to %1$s.</string>
+    <string name="moved_to_top">Moved out of its group.</string>
+
     <!-- Sample library -->
     <string name="samples_title">Sample quizzes</string>
     <string name="check_updates">Check for updates</string>
@@ -63,6 +99,9 @@
     <string name="add_named">Add %1$s</string>
     <string name="update_named">Update %1$s</string>
     <string name="remove_named">Remove %1$s</string>
+    <!-- Spoken for Add all and Update all of a sample file or a group; its name follows. -->
+    <string name="add_all_of">Add all of %1$s</string>
+    <string name="update_all_of">Update all of %1$s</string>
     <string name="remove_sample_confirm">Remove %1$s? Its cards and progress go; the sample can be added again.</string>
     <string name="sample_added_message">Added %1$s.</string>
     <string name="sample_updated_message">Updated %1$s. Progress on unchanged cards is kept.</string>
@@ -75,6 +114,10 @@
     <plurals name="samples_updated">
         <item quantity="one">Updated %d sample quiz.</item>
         <item quantity="other">Updated %d sample quizzes.</item>
+    </plurals>
+    <plurals name="samples_failed">
+        <item quantity="one">%d sample quiz could not be added. Check the connection and try again.</item>
+        <item quantity="other">%d sample quizzes could not be added. Check the connection and try again.</item>
     </plurals>
     <string name="samples_all_here">All sample quizzes are already here.</string>
     <string name="samples_up_to_date">All added samples are up to date.</string>

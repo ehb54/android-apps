@@ -1,0 +1,20 @@
+{
+  "file": "GA 009 Theosophy.xlsx",
+  "base": "https://rsarchive.org/Books/GA009/English/AP1971/",
+  "tabs": [
+    {"id": "00", "name": "GA 009 00 Introduction", "page": "GA009_pref123.html GA009_intro.html"},
+    {"id": "01a", "name": "GA 009 01a Body, soul, spirit", "page": "GA009_c01.html", "from": 1, "to": 14},
+    {"id": "01b", "name": "GA 009 01b Life-body & soul", "page": "GA009_c01.html", "from": 15, "to": 28},
+    {"id": "01c", "name": "GA 009 01c I and spirit self", "page": "GA009_c01.html", "from": 29, "to": 43},
+    {"id": "02a", "name": "GA 009 02a Re-embodiment 1", "page": "GA009_c02.html", "from": 1, "to": 11},
+    {"id": "02b", "name": "GA 009 02b Re-embodiment 2", "page": "GA009_c02.html", "from": 12, "to": 23},
+    {"id": "03a", "name": "GA 009 03a Soul world", "page": "GA009_c03.html", "from": 1, "to": 16},
+    {"id": "03b", "name": "GA 009 03b Soul after death", "page": "GA009_c03.html", "from": 17, "to": 34},
+    {"id": "03c", "name": "GA 009 03c Spiritland", "page": "GA009_c03.html", "from": 35, "to": 43},
+    {"id": "03d", "name": "GA 009 03d Spirit after death", "page": "GA009_c03.html", "from": 44, "to": 53},
+    {"id": "03e", "name": "GA 009 03e Physical world", "page": "GA009_c03.html", "from": 54, "to": 62},
+    {"id": "03f", "name": "GA 009 03f Thoughts & aura", "page": "GA009_c03.html", "from": 63, "to": 84},
+    {"id": "04", "name": "GA 009 04 Path of knowledge", "page": "GA009_c04.html"},
+    {"id": "05", "name": "GA 009 05 Addenda", "page": "GA009_addenda.html"}
+  ]
+}

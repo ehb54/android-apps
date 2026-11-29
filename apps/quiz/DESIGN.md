@@ -79,8 +79,14 @@ is dropped, as the original import did.
 - **A sample library, picked one by one.** The menu's Sample quizzes screen
   lists every sample on the download site (`samples/catalog.json` next to the
   files, under the Quiz page), whether it is added here, and buttons to add,
-  update or remove each one. A few small samples are built into the app and
-  still work offline; the rest (the long word lists) are downloaded when added,
+  update or remove each one. A file with several quizzes (a workbook's tabs) also
+  has Add all beside its name, for its quizzes not added yet, and Update all, for
+  the added ones that changed; each shows only while there are any. A group (see
+  Groups) has them too, and the menu's Add all and Update all do the same for
+  everything in the group open. A file that can't be
+  downloaded is tried once, and one message says how many quizzes were not added.
+  A few small samples are built into the app and still work offline; the rest
+  (the long word lists) are downloaded when added,
   checked against the catalog's fingerprint, and kept in the app's cache.
   Offline, the screen shows the catalog as last fetched. Each added sample quiz
   remembers its source (the file, or `file#tab` for a workbook tab) and a
@@ -109,6 +115,39 @@ is dropped, as the original import did.
 - **One user.** The original kept statistics per user name; the phone has one.
 - **Editing.** Cards are added, edited (statistics kept) and deleted on the
   phone; quizzes are created, renamed, reset and deleted.
+
+## Groups
+
+Added 2026-11-29 (eb: "better navigation for selection in the quiz program so
+GA is a group and each ga # is a sub group. similarly for other topic groups and
+sub-groups", and "'flattened' search, e.g. view of everything with pictures"),
+when the samples had grown to some 250 quizzes. Decisions made with eb:
+
+- **Folders.** The quiz list and the sample library show groups that open like
+  folders (chosen over a tree that unfolds in place): a group's row says how many
+  groups and quizzes it holds, a tap opens it, Back goes to the group around it,
+  and the title shows where one is. Quizzes in no group are at the top. A quiz
+  opened from a group comes back to it.
+- **A group is a path** on the quiz (`Quiz.group`, `["German", "History"]`), with
+  no list of groups anywhere: one exists as long as something is in it, and when
+  the open one empties, the list shows the nearest one that is left.
+- **Samples bring their group.** The catalog names each file's (`SampleFile.group`),
+  from `sampleGroup` in `engine/Groups.kt`: German and the word list, GA and the
+  volume, Chemistry, French; a new kind of sample gets a line there. A quiz that
+  was never moved is in its sample's group by the same rule, so samples added
+  before there were groups have theirs too. A group in the catalog that the app's
+  rule does not know is kept with the quiz when it is added, so new groups need
+  no new app.
+- **Any quiz can be moved:** *Move to group…* in its menu, to a group from the list
+  or any name typed ("German / Own"; empty is the top). An update of the sample
+  leaves it there. A new or imported quiz goes in the group open in the list.
+- **The flat view.** Above the list are a search field and filters. Either lists
+  every quiz that matches, from all groups inside the one open (at the top:
+  everything), each with the group it is in. A search finds every word typed, in
+  any order, in the quiz's name or its groups. The filters, which add up: Pictures,
+  Sounds, Due now (in the mode the quiz is set to) and Started; in the sample
+  library Pictures, Sounds, Not added and Update available. Filters in use stay in
+  sight; the cross in the field, or Back, leaves the flat view.
 
 ## Match mode
 
@@ -552,6 +591,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `shared/quiz`: `engine/QuizFiles.kt` | `.qzx` and `.zip` reading and writing |
 | `shared/quiz`: `engine/Spreadsheet.kt` | `.xlsx` reading |
 | `shared/quiz`: `engine/Samples.kt` | The sample catalog: its format, and building it from the sample files |
+| `shared/quiz`: `engine/Groups.kt` | Groups: a sample's group, what a group holds, search and filters |
 | `shared/quiz`: `data/QuizStore.kt` | JSON files in app storage, written atomically |
 | `shared/quiz`: `model/Media.kt` | Whether a side's file is a picture or a sound |
 | `shared/quiz`: `data/Sounds.kt` | Recognizing and storing sounds |
@@ -561,6 +601,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `apps/quiz`: `ui/AfterAnswer.kt` | The whole card after a right answer, when it holds more than the question showed |
 | `apps/quiz`: `ui/Paused.kt`, `ui/Away.kt` | Pausing a timed session; noticing the app has left the screen (`desktop/quiz` has its own `ui/Away.kt`: the window losing focus) |
 | `apps/quiz`: `ui/QuizViewModel.kt` | Screen state; every change is saved on one disk thread, in order |
+| `apps/quiz`: `ui/Browse.kt` | Groups on screen: search and filters, group rows, the Move to group dialog |
 | `apps/quiz`: `ui/FitTiles.kt` | The text size and row heights that show Match tiles and Pick choices whole |
 | `apps/quiz`: `ui/*Screen.kt`, `ui/CardEditor.kt` | Compose screens (`ui/SpeedScreen.kt`: Speed mode's results between levels) |
 | `desktop/quiz`: `Main.kt` | The desktop window; Escape is Back |

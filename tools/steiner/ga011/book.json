@@ -1,0 +1,26 @@
+{
+  "file": "GA 011 Cosmic Memory.xlsx",
+  "base": "https://rsarchive.org/Books/GA011/English/RSPI1959/",
+  "tabs": [
+    {"id": "01", "name": "GA 011 01 Civilization", "page": "GA011_c01.html"},
+    {"id": "02", "name": "GA 011 02 Akasha Chronicle", "page": "GA011_c02.html"},
+    {"id": "03", "name": "GA 011 03 Atlanteans", "page": "GA011_c03.html"},
+    {"id": "04", "name": "GA 011 04 Fifth root race", "page": "GA011_c04.html"},
+    {"id": "05", "name": "GA 011 05 Lemurians", "page": "GA011_c05.html"},
+    {"id": "06", "name": "GA 011 06 Two sexes", "page": "GA011_c06.html"},
+    {"id": "07", "name": "GA 011 07 Before the sexes", "page": "GA011_c07.html"},
+    {"id": "08", "name": "GA 011 08 Hyperboreans", "page": "GA011_c08.html"},
+    {"id": "09", "name": "GA 011 09 Sun leaves", "page": "GA011_c09.html"},
+    {"id": "10", "name": "GA 011 10 Moon leaves", "page": "GA011_c10.html"},
+    {"id": "11", "name": "GA 011 11 Points of view", "page": "GA011_c11.html"},
+    {"id": "12", "name": "GA 011 12 Origin of Earth", "page": "GA011_c12.html"},
+    {"id": "13", "name": "GA 011 13 Earth and future", "page": "GA011_c13.html"},
+    {"id": "14", "name": "GA 011 14 Saturn", "page": "GA011_c14.html"},
+    {"id": "15", "name": "GA 011 15 Sun", "page": "GA011_c15.html"},
+    {"id": "16", "name": "GA 011 16 Moon", "page": "GA011_c16.html"},
+    {"id": "17", "name": "GA 011 17 Life of Earth", "page": "GA011_c17.html"},
+    {"id": "18", "name": "GA 011 18 Fourfold man", "page": "GA011_c18.html"},
+    {"id": "19", "name": "GA 011 19 Answers", "page": "GA011_c19.html"},
+    {"id": "20", "name": "GA 011 20 Prejudices", "page": "GA011_c20.html"}
+  ]
+}

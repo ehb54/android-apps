@@ -16,13 +16,17 @@ import java.security.MessageDigest
 @Serializable
 data class SampleCatalog(val files: List<SampleFile>)
 
-/** One sample file: its size and fingerprint, whether the app has it built in, and its quizzes. */
+/**
+ * One sample file: its size and fingerprint, whether the app has it built in,
+ * the [group] its quizzes are in (null in catalogs from before there were groups), and its quizzes.
+ */
 @Serializable
 data class SampleFile(
     val file: String,
     val bytes: Long,
     val sha256: String,
     val builtIn: Boolean = false,
+    val group: List<String>? = null,
     val quizzes: List<SampleEntry>,
 )
 
@@ -79,7 +83,7 @@ fun sampleEntries(file: String, bytes: ByteArray): List<SampleEntry> {
 fun buildCatalog(files: Map<String, ByteArray>, builtIn: Set<String>): SampleCatalog =
     SampleCatalog(
         files.toSortedMap().map { (file, bytes) ->
-            SampleFile(file, bytes.size.toLong(), sha256(bytes), file in builtIn, sampleEntries(file, bytes))
+            SampleFile(file, bytes.size.toLong(), sha256(bytes), file in builtIn, sampleGroup(file), sampleEntries(file, bytes))
         },
     )
 

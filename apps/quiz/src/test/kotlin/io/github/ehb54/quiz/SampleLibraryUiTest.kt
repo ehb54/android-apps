@@ -31,6 +31,8 @@ class SampleLibraryUiTest : QuizUiTest() {
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             compose.waitForText("No quizzes yet", substring = true)
             openSamples()
+            openGroup("German")
+            openGroup("History")
             // History nouns.xlsx (online only): the tabs nouns, articles and plurals.
             scrollListTo("History plurals")
             compose.onNode(hasText("History plurals") and hasText("$plurals cards")).assertExists()
@@ -42,6 +44,8 @@ class SampleLibraryUiTest : QuizUiTest() {
             addSample("History pictures")
             val counts = "${pictures.cards} cards · ${pictures.pictures} pictures · ${pictures.sounds} sounds"
             compose.onNode(hasText("History pictures") and hasText("$counts · added")).assertExists()
+            pressBack()
+            openGroup("Starter")
             // German starter.xlsx (built in): the tabs Numbers and Colors.
             addSample("Colors")
             addSample("Numbers")
@@ -54,7 +58,9 @@ class SampleLibraryUiTest : QuizUiTest() {
             waitForMessage("Removed Numbers.")
             compose.onNodeWithContentDescription("Add Numbers").assertExists()
 
-            compose.onNodeWithContentDescription("Back").performClick()
+            pressBack(3)
+            openGroup("German")
+            openGroup("History")
             compose.waitForText("History nouns")
             // All due, in every mode and direction: "200 cards · Type →200 ←200 · Pick →200 ←200 · Match 200".
             // Side A of the picture quiz is a picture, which can't be typed, so Type has only A -> B.
@@ -63,15 +69,17 @@ class SampleLibraryUiTest : QuizUiTest() {
             compose.onNode(hasText("History nouns") and hasText(allDue(nouns))).assertExists()
             compose.onNode(hasText("History pictures") and hasText(allDue(pictures.cards, typeBack = false)))
                 .assertExists()
-            compose.onNodeWithText("Numbers").assertDoesNotExist()
-
             // All due, but a session without a range asks the first 20.
             compose.onNodeWithText("History nouns").performClick()
             compose.waitForText("Start (20 cards due)")
             compose.onNodeWithText("$nouns due in all").assertExists()
             scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
 
-            compose.waitForText("Colors")
+            // Back in the group it was opened from.
+            compose.waitForText("Search in History")
+            pressBack()
+            openGroup("Starter")
+            compose.onNodeWithText("Numbers").assertDoesNotExist()
             compose.onNodeWithText("Colors").performClick()
             compose.waitForText("Start (8 cards due)")
             compose.onNodeWithText("grün").assertExists()

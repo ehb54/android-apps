@@ -1,0 +1,19 @@
+{
+  "file": "GA 008 Christianity as Mystical Fact.xlsx",
+  "base": "https://rsarchive.org/Books/GA008/English/RPC1961/",
+  "tabs": [
+    {"id": "01", "name": "GA 008 01 Points of view", "page": "GA008_preface.html GA008_c01.html"},
+    {"id": "02", "name": "GA 008 02 Mysteries", "page": "GA008_c02.html"},
+    {"id": "03", "name": "GA 008 03 Greek sages", "page": "GA008_c03.html"},
+    {"id": "04", "name": "GA 008 04 Plato", "page": "GA008_c04.html"},
+    {"id": "05", "name": "GA 008 05 Wisdom and myth", "page": "GA008_c05.html"},
+    {"id": "06", "name": "GA 008 06 Egypt", "page": "GA008_c06.html"},
+    {"id": "07", "name": "GA 008 07 The Gospels", "page": "GA008_c07.html"},
+    {"id": "08", "name": "GA 008 08 Lazarus", "page": "GA008_c08.html"},
+    {"id": "09", "name": "GA 008 09 Apocalypse", "page": "GA008_c09.html"},
+    {"id": "10", "name": "GA 008 10 Jesus", "page": "GA008_c10.html"},
+    {"id": "11", "name": "GA 008 11 Christianity", "page": "GA008_c11.html"},
+    {"id": "12", "name": "GA 008 12 Pagan wisdom", "page": "GA008_c12.html"},
+    {"id": "13", "name": "GA 008 13 Augustine", "page": "GA008_c13.html"}
+  ]
+}

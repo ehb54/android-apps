@@ -1,0 +1,20 @@
+{
+  "file": "GA 112 John and the Other Gospels.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA112/English/AP1948/",
+  "tabs": [
+    {"id": "01", "name": "GA 112 01 Johannine Christians", "page": "19090624p02.html"},
+    {"id": "02", "name": "GA 112 02 Spiritual history", "page": "19090625p02.html"},
+    {"id": "03", "name": "GA 112 03 Earth's changes", "page": "19090626p02.html"},
+    {"id": "04", "name": "GA 112 04 Hierarchies", "page": "19090627p02.html"},
+    {"id": "05", "name": "GA 112 05 Human evolution", "page": "19090628p02.html"},
+    {"id": "06", "name": "GA 112 06 Atlantean oracles", "page": "19090629p02.html"},
+    {"id": "07", "name": "GA 112 07 Two baptisms", "page": "19090630p02.html"},
+    {"id": "08", "name": "GA 112 08 Initiation mysteries", "page": "19090701p02.html"},
+    {"id": "09", "name": "GA 112 09 John's composition", "page": "19090702p02.html"},
+    {"id": "10", "name": "GA 112 10 The Baptism", "page": "19090703p02.html"},
+    {"id": "11", "name": "GA 112 11 Inner harmony", "page": "19090704p02.html"},
+    {"id": "12", "name": "GA 112 12 Primeval wisdom", "page": "19090705p02.html"},
+    {"id": "13", "name": "GA 112 13 Golgotha", "page": "19090706p02.html"},
+    {"id": "14", "name": "GA 112 14 Earth Christ's body", "page": "19090707p02.html"}
+  ]
+}

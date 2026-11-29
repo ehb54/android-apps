@@ -1,0 +1,130 @@
+package io.github.ehb54.quiz.engine
+
+import io.github.ehb54.quiz.model.Quiz
+import io.github.ehb54.quiz.model.QuizMode
+import io.github.ehb54.quiz.model.QuizSettings
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class GroupsTest {
+    private fun quiz(name: String, vararg group: String) = Quiz(name, name, group = group.toList())
+
+    @Test
+    fun samplesHaveTheirGroups() {
+        assertEquals(listOf("German", "History"), sampleGroup("History nouns.xlsx"))
+        assertEquals(listOf("German", "Children's books"), sampleGroup("Children's books verb pictures ERNIE.zip"))
+        assertEquals(listOf("German", "Starter"), sampleGroup("German starter.xlsx"))
+        assertEquals(listOf("GA", "GA 013 Occult Science"), sampleGroup("GA 013 Occult Science.xlsx"))
+        assertEquals(listOf("Chemistry"), sampleGroup("Amino acids.qzx"))
+        assertEquals(emptyList<String>(), sampleGroup("Shapes.zip"))
+        assertEquals("a name that only starts alike", emptyList<String>(), sampleGroup("Corelli.zip"))
+    }
+
+    @Test
+    fun aQuizIsInItsSamplesGroupUntilItIsMoved() {
+        val sample = Quiz("q", "History nouns", source = "History nouns.xlsx#History nouns")
+        assertEquals(listOf("German", "History"), sample.path)
+        assertEquals(listOf("Mine"), sample.copy(group = listOf("Mine")).path)
+        assertEquals("moved to the top", emptyList<String>(), sample.copy(group = emptyList()).path)
+        assertEquals("its own quiz", emptyList<String>(), Quiz("q", "My words").path)
+        assertEquals("an update keeps it there", listOf("Mine"), sample.copy(group = listOf("Mine")).replacedBy(sample).path)
+    }
+
+    @Test
+    fun aLevelListsItsGroupsAndItsOwnQuizzes() {
+        val quizzes = listOf(
+            quiz("nouns", "German", "History"),
+            quiz("verbs", "German", "History"),
+            quiz("words", "German", "goethe"),
+            quiz("numbers", "German"),
+            quiz("mine"),
+            quiz("chapter", "GA", "GA 013"),
+        )
+        val top = level(quizzes, emptyList()) { it.path }
+        assertEquals(listOf("GA", "German"), top.folders.map { it.name })
+        assertEquals(listOf(1, 4), top.folders.map { it.items.size })
+        assertEquals(listOf(1, 2), top.folders.map { it.groups })
+        assertEquals(listOf("mine"), top.items.map { it.name })
+
+        val german = level(quizzes, listOf("German")) { it.path }
+        assertEquals("by name, whatever the case", listOf("goethe", "History"), german.folders.map { it.name })
+        assertEquals(listOf("German", "History"), german.folders[1].path)
+        assertEquals(listOf("numbers"), german.items.map { it.name })
+
+        assertEquals(listOf("nouns", "verbs"), level(quizzes, listOf("German", "History")) { it.path }.items.map { it.name })
+    }
+
+    @Test
+    fun anEmptiedGroupGivesWayToTheOneAroundIt() {
+        val quizzes = listOf(quiz("numbers", "German"))
+        assertEquals(listOf("German"), existing(quizzes, listOf("German", "History")) { it.path })
+        assertEquals(emptyList<String>(), existing(quizzes, listOf("GA", "GA 013")) { it.path })
+        assertEquals(emptyList<String>(), existing(emptyList<Quiz>(), listOf("GA")) { it.path })
+    }
+
+    @Test
+    fun groupsAreTypedWithSlashes() {
+        assertEquals(listOf("German", "My words"), parseGroup(" German /  My  words / "))
+        assertEquals(emptyList<String>(), parseGroup("  "))
+        assertEquals(listOf("A", "B"), parseGroup(formatGroup(listOf("A", "B"))))
+    }
+
+    @Test
+    fun everyGroupIsListedOnce() {
+        val paths = listOf(listOf("German", "History"), emptyList(), listOf("German", "Core"), listOf("GA"))
+        val expected = listOf(listOf("GA"), listOf("German"), listOf("German", "Core"), listOf("German", "History"))
+        assertEquals(expected, allGroups(paths))
+    }
+
+    @Test
+    fun aSearchFindsEveryWordInTheNameOrTheGroup() {
+        val path = listOf("German", "Children's books")
+        assertTrue(matchesQuery("nouns", "Children's books nouns", path))
+        assertTrue("any order, any case", matchesQuery("NOUNS childrens", "Children's books nouns", path))
+        assertTrue("the group counts", matchesQuery("german nouns", "Children's books nouns", path))
+        assertTrue("part of a word", matchesQuery("pict", "Core pictures", path))
+        assertTrue("a blank search finds all", matchesQuery("  ", "Core pictures", path))
+        assertTrue("umlauts as typed without them", matchesQuery("fuesse", "Füße", emptyList()))
+        assertFalse(matchesQuery("german verbs", "Children's books nouns", path))
+    }
+
+    @Test
+    fun filtersLookAtTheCards() {
+        val text = quiz("text").addCard("a", "b")
+        val picture = quiz("picture").addCard("", "b", mediaA = "a.webp")
+        val sound = quiz("sound").addCard("a", "b", soundB = "b.mp3")
+        assertEquals(listOf(false, true, false), listOf(text, picture, sound).map { it.passes(Filter.Pictures) })
+        assertEquals(listOf(false, false, true), listOf(text, picture, sound).map { it.passes(Filter.Sounds) })
+
+        assertTrue("new cards are due", text.passes(Filter.Due))
+        assertFalse(text.passes(Filter.Started))
+        val card = text.cards.single()
+        val picked = text.replaceCard(card.copy(statsPickAToB = card.statsPickAToB.answeredFirstTry()))
+        assertTrue("answered in any mode", picked.passes(Filter.Started))
+        assertTrue("still due in the mode it is set to", picked.passes(Filter.Due))
+        assertFalse(picked.copy(settings = QuizSettings(mode = QuizMode.Pick)).passes(Filter.Due))
+    }
+
+    @Test
+    fun filtersLookAtTheCatalog() {
+        val entry = SampleEntry("Core pictures", "Core pictures.zip", "v2", 5, pictures = 5)
+        val added = Quiz("q", "Core pictures", source = "Core pictures.zip", sourceVersion = "v2")
+        val old = added.copy(sourceVersion = "v1")
+        assertTrue(entry.passes(Filter.Pictures, null))
+        assertFalse(entry.passes(Filter.Sounds, null))
+        assertEquals(listOf(true, false, false), listOf(null, added, old).map { entry.passes(Filter.NotAdded, it) })
+        assertEquals(listOf(false, false, true), listOf(null, added, old).map { entry.passes(Filter.Update, it) })
+    }
+
+    @Test
+    fun theCatalogCarriesTheGroup() {
+        val catalog = buildCatalog(mapOf("Core words.qzx" to "a\nb\n".toByteArray()), emptySet())
+        assertEquals(listOf("German", "Core"), parseCatalog(catalog.toJson()).files.single().path)
+        // A catalog from before there were groups, and one that puts a file elsewhere.
+        val file = catalog.files.single()
+        assertEquals(listOf("German", "Core"), file.copy(group = null).path)
+        assertEquals(listOf("Other"), file.copy(group = listOf("Other")).path)
+    }
+}

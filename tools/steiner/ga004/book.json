@@ -1,0 +1,25 @@
+{
+  "file": "GA 004 Philosophy of Freedom.xlsx",
+  "base": "https://rsarchive.org/Books/GA004/English/RSP1964/",
+  "tabs": [
+    {"id": "00", "name": "GA 004 00 Prefaces", "page": "GA004_preface1.html GA004_preface2.html"},
+    {"id": "01", "name": "GA 004 01 Conscious action", "page": "GA004_c01.html"},
+    {"id": "02", "name": "GA 004 02 Desire to know", "page": "GA004_c02.html"},
+    {"id": "03", "name": "GA 004 03 Thinking", "page": "GA004_c03.html"},
+    {"id": "04", "name": "GA 004 04 World as percept", "page": "GA004_c04.html"},
+    {"id": "05", "name": "GA 004 05 Act of knowing", "page": "GA004_c05.html"},
+    {"id": "06", "name": "GA 004 06 Individuality", "page": "GA004_c06.html"},
+    {"id": "07", "name": "GA 004 07 Limits to knowing", "page": "GA004_c07.html"},
+    {"id": "08", "name": "GA 004 08 Factors of life", "page": "GA004_c08.html"},
+    {"id": "09a", "name": "GA 004 09a Idea of freedom 1", "page": "GA004_c09.html", "from": 1, "to": 26},
+    {"id": "09b", "name": "GA 004 09b Idea of freedom 2", "page": "GA004_c09.html", "from": 27, "to": 48},
+    {"id": "10", "name": "GA 004 10 Freedom & monism", "page": "GA004_c10.html"},
+    {"id": "11", "name": "GA 004 11 Purpose", "page": "GA004_c11.html"},
+    {"id": "12", "name": "GA 004 12 Moral imagination", "page": "GA004_c12.html"},
+    {"id": "13a", "name": "GA 004 13a Value of life 1", "page": "GA004_c13.html", "from": 1, "to": 27},
+    {"id": "13b", "name": "GA 004 13b Value of life 2", "page": "GA004_c13.html", "from": 28, "to": 52},
+    {"id": "14", "name": "GA 004 14 Species", "page": "GA004_c14.html"},
+    {"id": "15", "name": "GA 004 15 Monism", "page": "GA004_conmon.html"},
+    {"id": "16", "name": "GA 004 16 Appendix 1918", "page": "GA004_appendix.html"}
+  ]
+}

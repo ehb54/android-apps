@@ -1,0 +1,317 @@
+"""Quizzes on Rudolf Steiner's books and lectures, with the standard library only.
+Each book is a folder here (ga004): book.json names its workbook, its page on
+the Rudolf Steiner Archive and its tabs; NN.tsv holds a tab's questions: one line
+each of question, answer, and the paragraph(s) of the page the answer comes from.
+
+  quiz.py tabs    <book>             the tabs, with pages, paragraphs, words and cards
+  quiz.py outline <book> <tab>       the paragraphs a tab covers: number, words, first words
+  quiz.py read    <book> <tab> [from[-to]]   their text (about 4500 words a time), from the archive
+  quiz.py check   <book> [tab]       format, overlaps, copied wording, and answers against their paragraphs
+  quiz.py review  <book> <tab> [from]    each paragraph with its cards, and which paragraphs have none
+  quiz.py build   [book ...]         the workbooks, in apps/quiz/samples (then regenerate the catalog)
+
+Pages are read into memory and never saved: the translations are not ours to copy."""
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import zipfile
+from html.parser import HTMLParser
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+HERE = Path(__file__).parent
+SAMPLES = HERE.parent.parent / "apps/quiz/samples"
+CHUNK = 4500        # words `read` prints at a time
+COPIED = 7          # words in a row shared with the text that `check` points out
+LONGEST_TAB = 31    # characters in a tab's name, Excel's limit
+
+
+def book(name):
+    data = json.loads((HERE / name / "book.json").read_text())
+    data["dir"] = HERE / name
+    for tab in data["tabs"]:
+        assert len(tab["name"]) <= LONGEST_TAB, f"tab name too long: {tab['name']}"
+    return data
+
+
+def find(data, tab):
+    return next(t for t in data["tabs"] if t["id"] == tab)
+
+
+def cards(data, tab):
+    path = data["dir"] / f"{tab['id']}.tsv"
+    if not path.exists():
+        return []
+    return [line.split("\t") for line in path.read_text().splitlines() if line and not line.startswith("#")]
+
+
+class Page(HTMLParser):
+    """A page's paragraphs (those over 60 characters, numbered from 1) and the headings before them."""
+
+    def __init__(self):
+        super().__init__()
+        self.inside = False
+        self.skip = 0
+        self.heading = False
+        self.text = None
+        self.paragraphs = []
+        self.headings = {}
+
+    def flush(self):
+        if self.text is not None:
+            text = re.sub(r"\s+", " ", self.text).strip()
+            if self.heading:
+                if text:
+                    self.headings.setdefault(len(self.paragraphs) + 1, []).append(text)
+            elif len(text) > 60:
+                self.paragraphs.append(text)
+            elif text and self.paragraphs:      # a short list item or line of verse
+                self.paragraphs[-1] += " / " + text
+        self.text = None
+        self.heading = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "main":
+            self.inside = True
+        elif tag in ("script", "style"):
+            self.skip += 1
+        elif tag in ("p", "li") or re.fullmatch("h[1-6]", tag):
+            self.flush()
+            self.text = ""
+            self.heading = tag[0] == "h"
+        elif tag == "br" and self.text is not None:
+            self.text += " "
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style"):
+            self.skip -= 1
+        elif tag in ("p", "li", "main") or re.fullmatch("h[1-6]", tag):
+            self.flush()
+        if tag == "main":
+            self.inside = False
+
+    def handle_data(self, data):
+        if self.inside and not self.skip and self.text is not None:
+            self.text += data
+
+
+pages = {}
+
+
+def page(data, tab):
+    """A tab's page; a tab may name several, whose paragraphs are then numbered through."""
+    whole = Page()
+    for name in tab["page"].split():
+        url = urllib.parse.urljoin(data["base"], name)
+        if url not in pages:
+            time.sleep(0.3)
+            request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            html = urllib.request.urlopen(request, timeout=60).read().decode("utf-8", "replace")
+            pages[url] = Page()
+            pages[url].feed(html)
+        before = len(whole.paragraphs)
+        whole.paragraphs += pages[url].paragraphs
+        for n, headings in pages[url].headings.items():
+            whole.headings.setdefault(before + n, []).extend(headings)
+    return whole
+
+
+def covered(data, tab):
+    """The paragraph numbers a tab covers: its "from" and "to", or the whole page."""
+    last = len(page(data, tab).paragraphs)
+    return range(tab.get("from", 1), min(tab.get("to", last), last) + 1)
+
+
+def outline(data, tab):
+    found = page(data, tab)
+    for n in covered(data, tab):
+        for heading in found.headings.get(n, []):
+            print("##", heading)
+        text = found.paragraphs[n - 1]
+        print(f"[{n}] {len(text.split())} words: {' '.join(text.split()[:12])}")
+
+
+def read(data, tab, span):
+    found = page(data, tab)
+    numbers = covered(data, tab)
+    first, _, last = (span or str(numbers.start)).partition("-")
+    words = 0
+    for n in numbers:
+        if n < int(first) or (last and n > int(last)):
+            continue
+        text = found.paragraphs[n - 1]
+        if not last and words and words + len(text.split()) > CHUNK:
+            print(f"-- more: read again from {n} (the tab ends at {numbers[-1]})")
+            return
+        words += len(text.split())
+        for heading in found.headings.get(n, []):
+            print("##", heading)
+        print(f"[{n}] {text}\n")
+    print("-- end of the tab")
+
+
+def plain(text):
+    return re.sub(r"\W+", " ", text.lower()).strip()
+
+
+def paragraphs(card):
+    return [int(p) for p in card[2].split(", ")]
+
+
+def words_of(text):
+    return re.findall(r"[^\W_]+", text.lower())
+
+
+def runs(text, length):
+    """Every run of so many words in a text."""
+    words = words_of(text)
+    return {tuple(words[i:i + length]) for i in range(len(words) - length + 1)}
+
+
+SMALL = set("that this with from what when they them their have been were only into than which more like "
+            "through other those these would being what itself".split())
+
+
+def check(data, tab):
+    """Prints what is wrong (ERROR) or worth a look (look:), and returns the number of errors."""
+    rows = cards(data, tab)
+    errors = 0
+
+    def error(text):
+        nonlocal errors
+        errors += 1
+        print(f"  ERROR {text}")
+
+    print(f"{tab['name']}: {len(rows)} cards")
+    allowed = covered(data, tab)
+    text = page(data, tab).paragraphs
+    good = []
+    for row in rows:
+        if len(row) != 3 or not all(cell == cell.strip() and cell for cell in row):
+            error(f"not question, answer, paragraphs: {row}")
+        elif not re.fullmatch(r"\d+(, \d+)*", row[2]) or not all(p in allowed for p in paragraphs(row)):
+            error(f"paragraphs outside {allowed.start}-{allowed.stop - 1}: {row}")
+        else:
+            good.append(row)
+    for side, label in ((0, "question"), (1, "answer")):
+        seen = {}
+        for row in good:
+            if plain(row[side]) in seen:
+                error(f"same {label} twice: {row[side]}")
+            seen[plain(row[side])] = row
+    copied = set().union(*(runs(text[n - 1], COPIED) for n in allowed))
+    for row in good:
+        for cell in row[:2]:
+            if runs(cell, COPIED) & copied:
+                print(f"  look: {COPIED} words in a row from the text: {cell}")
+        if len(row[0]) > 160 or len(row[1]) > 90:
+            print(f"  look: long: {row[0]} -> {row[1]}")
+        stems = {w[:5] for p in paragraphs(row) for w in re.findall(r"[^\W\d_]{4,}", text[p - 1].lower())}
+        words = [w for w in re.findall(r"[^\W\d_]{4,}", row[1].lower()) if w not in SMALL]
+        missing = [w for w in words if w[:5] not in stems]
+        if words and len(missing) * 2 >= len(words):
+            print(f"  look: not in paragraph {row[2]}: {missing}: {row[0]} -> {row[1]}")
+        # An answer a question spells out needs no knowledge.
+        content = [w for w in words if len(w) > 4]
+        if content and all(w in plain(row[0]).split() for w in content):
+            print(f"  look: the question says it: {row[0]} -> {row[1]}")
+        for other in good:
+            if other is not row and f" {plain(row[1])} " in f" {plain(other[1])} ":
+                print(f"  look: overlap: {row[1]!r} is inside {other[1]!r}")
+    return errors
+
+
+def review(data, tab, start):
+    """Each paragraph once, with the cards that cite it first; "no card" where none cites it at all."""
+    text = page(data, tab).paragraphs
+    rows = cards(data, tab)
+    cited = {p for row in rows for p in paragraphs(row)}
+    words = 0
+    for n in covered(data, tab):
+        if n < int(start or 0):
+            continue
+        mine = [row for row in rows if paragraphs(row)[0] == n]
+        size = len(text[n - 1].split()) + sum(len(" ".join(row).split()) for row in mine)
+        if words and words + size > CHUNK - 600:
+            print(f"-- more: review again from {n}")
+            return
+        words += size
+        print(f"[{n}] {text[n - 1]}")
+        if n not in cited:
+            print("   (no card)")
+        for question, answer, places in mine:
+            print(f"   Q {question}\n   A {answer}" + (f"   ({places})" if places != str(n) else ""))
+        print()
+    print("-- end of the tab")
+
+
+def sheet(rows):
+    cell = lambda ref, text: f'<c r="{ref}" t="inlineStr"><is><t>{escape(text)}</t></is></c>'
+    body = "".join(f'<row r="{n}">{cell(f"A{n}", r[0])}{cell(f"B{n}", r[1])}</row>' for n, r in enumerate(rows, 1))
+    return ('<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+            '<cols><col min="1" max="1" width="90" customWidth="1"/><col min="2" max="2" width="60" customWidth="1"/></cols>'
+            f"<sheetData>{body}</sheetData></worksheet>")
+
+
+def build(data):
+    tabs = [(tab["name"], cards(data, tab)) for tab in data["tabs"]]
+    assert all(rows for _, rows in tabs), "a tab has no cards"
+    numbers = range(1, len(tabs) + 1)
+    rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    files = {
+        "[Content_Types].xml": '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
+        '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
+        '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'
+        + "".join(f'<Override PartName="/xl/worksheets/sheet{n}.xml" '
+                  'ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' for n in numbers)
+        + "</Types>",
+        "_rels/.rels": '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+        f'<Relationship Id="rId1" Type="{rel}/officeDocument" Target="xl/workbook.xml"/></Relationships>',
+        "xl/workbook.xml": f'<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="{rel}"><sheets>'
+        + "".join(f'<sheet name="{escape(name)}" sheetId="{n}" r:id="rId{n}"/>' for n, (name, _) in zip(numbers, tabs))
+        + "</sheets></workbook>",
+        "xl/_rels/workbook.xml.rels": '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+        + "".join(f'<Relationship Id="rId{n}" Type="{rel}/worksheet" Target="worksheets/sheet{n}.xml"/>' for n in numbers)
+        + "</Relationships>",
+        **{f"xl/worksheets/sheet{n}.xml": sheet(rows) for n, (_, rows) in zip(numbers, tabs)},
+    }
+    path = SAMPLES / data["file"]
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as out:
+        for name, xml in files.items():
+            # A fixed date, so the same questions give the same file.
+            out.writestr(zipfile.ZipInfo(name, (2026, 11, 28, 0, 0, 0)),
+                         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' + xml, zipfile.ZIP_DEFLATED)
+    print(path.name, sum(len(rows) for _, rows in tabs), "cards in", len(tabs), "tabs")
+
+
+def main(command, *args):
+    if command == "build":
+        for name in args or sorted(p.parent.name for p in HERE.glob("*/book.json")):
+            build(book(name))
+        return
+    data = book(args[0])
+    tabs = [find(data, args[1])] if len(args) > 1 else data["tabs"]
+    if command == "tabs":
+        for tab in tabs:
+            numbers = covered(data, tab)
+            words = sum(len(page(data, tab).paragraphs[n - 1].split()) for n in numbers)
+            print(f"{tab['id']:4} {tab['name']:31} {tab['page']:22} ¶{numbers[0]}-{numbers[-1]} "
+                  f"{words} words, {len(cards(data, tab))} cards")
+    elif command == "check":
+        if sum(check(data, tab) for tab in tabs):
+            sys.exit(1)
+    elif command == "read":
+        read(data, tabs[0], args[2] if len(args) > 2 else None)
+    elif command == "review":
+        review(data, tabs[0], args[2] if len(args) > 2 else None)
+    else:
+        {"outline": outline}[command](data, tabs[0])
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    main(*sys.argv[1:])

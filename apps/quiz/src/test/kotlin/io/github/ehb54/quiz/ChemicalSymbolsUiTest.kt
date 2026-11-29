@@ -1,7 +1,6 @@
 package io.github.ehb54.quiz
 
 import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 
@@ -21,8 +20,10 @@ abstract class ChemicalSymbolsUiTest : QuizUiTest() {
     protected fun startChemicalSymbols(chip: String, setting: String) {
         compose.waitForText("No quizzes yet", substring = true)
         openSamples()
+        openGroup("Chemistry")
         addSample("Chemical symbols")
-        compose.onNodeWithContentDescription("Back").performClick()
+        pressBack(2)
+        openGroup("Chemistry")
         compose.onNodeWithText("Chemical symbols").performClick()
         compose.waitForText("Start (14 cards due)")
         tapChip(chip)

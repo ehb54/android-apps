@@ -2,8 +2,10 @@ package io.github.ehb54.quiz
 
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollToIndexAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -36,6 +38,13 @@ class DesktopQuizUiTest {
         compose.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
     }
 
+    /** Opens a group, in the sample library or the quiz list. */
+    private fun openGroup(name: String) {
+        waitForText(name)
+        compose.onNode(hasText(name) and hasClickAction()).performSemanticsAction(SemanticsActions.OnClick)
+        waitForText("Search in $name")
+    }
+
     @OptIn(ExperimentalTestApi::class)
     @Test
     fun addsABuiltInSampleAndStartsIt() {
@@ -53,11 +62,14 @@ class DesktopQuizUiTest {
         compose.onNodeWithContentDescription("More options").performClick()
         compose.onNodeWithText("Sample quizzes…").performClick()
         waitForText("Up to date with the download site.")
+        openGroup("Chemistry")
         compose.onNode(hasScrollToIndexAction()).performScrollToNode(hasContentDescription("Add Chemical symbols"))
         compose.onNodeWithContentDescription("Add Chemical symbols").performSemanticsAction(SemanticsActions.OnClick)
         waitForText("Added Chemical symbols.")
 
         compose.onNodeWithContentDescription("Back").performClick()
+        compose.onNodeWithContentDescription("Back").performClick()
+        openGroup("Chemistry")
         waitForText("14 cards · Type →14 ←14 · Pick →14 ←14 · Match 14")
         compose.onNodeWithText("Chemical symbols").performClick()
         waitForText("Start (14 cards due)")

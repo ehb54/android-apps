@@ -1,0 +1,24 @@
+{
+  "file": "GA 148 The Fifth Gospel.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA148/English/RSPC1950/",
+  "tabs": [
+    {"id": "01", "name": "GA 148 01 Oslo 1", "page": "19131001p02.html"},
+    {"id": "02", "name": "GA 148 02 Oslo 2", "page": "19131002p02.html"},
+    {"id": "03", "name": "GA 148 03 Oslo 3", "page": "19131003p02.html"},
+    {"id": "04", "name": "GA 148 04 Oslo 4", "page": "19131005p02.html"},
+    {"id": "05", "name": "GA 148 05 Oslo 5", "page": "19131006p02.html"},
+    {"id": "06", "name": "GA 148 06 Berlin 1", "page": "../SOL/19131021p01.html"},
+    {"id": "07", "name": "GA 148 07 Berlin 2", "page": "../SOL/19131104p01.html"},
+    {"id": "08", "name": "GA 148 08 Hamburg", "page": "../SOL/19131116p01.html"},
+    {"id": "09", "name": "GA 148 09 Berlin 3", "page": "../SOL/19131118p01.html"},
+    {"id": "10", "name": "GA 148 10 Stuttgart 1", "page": "../SOL/19131122p01.html"},
+    {"id": "11", "name": "GA 148 11 Stuttgart 2", "page": "../SOL/19131123p01.html"},
+    {"id": "12", "name": "GA 148 12 Munich 1", "page": "../SOL/19131208p01.html"},
+    {"id": "13", "name": "GA 148 13 Munich 2", "page": "../SOL/19131210p01.html"},
+    {"id": "14", "name": "GA 148 14 Cologne 1", "page": "../SCR2013/19131217p01.html"},
+    {"id": "15", "name": "GA 148 15 Cologne 2", "page": "../SCR2013/19131218p01.html"},
+    {"id": "16", "name": "GA 148 16 Berlin 4", "page": "../SOL/19140106p01.html"},
+    {"id": "17", "name": "GA 148 17 Berlin 5", "page": "../SOL/19140113p01.html"},
+    {"id": "18", "name": "GA 148 18 Berlin 6", "page": "../SOL/19140210p01.html"}
+  ]
+}

@@ -9,6 +9,8 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import io.github.ehb54.core.ui.BuildInfo
+import io.github.ehb54.quiz.engine.allGroups
+import io.github.ehb54.quiz.engine.path
 
 /** Shows the screen the view model is on; a running session always comes back to it. */
 @Composable
@@ -46,17 +48,19 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
         Screen.Loading -> Unit
         Screen.QuizList -> QuizListScreen(
             quizzes = state.quizzes,
+            browse = state.browse,
             snackbar = snackbar,
             info = info,
             onOpen = vm::openQuiz,
             onCreate = vm::createQuiz,
             onImport = vm::importQuiz,
             onSamples = vm::openSamples,
+            onBrowse = vm::browse,
         )
         is Screen.QuizDetail -> {
             val quiz = state.quiz(screen.quizId)
             if (quiz != null) {
-                QuizDetailScreen(quiz, vm, snackbar)
+                QuizDetailScreen(quiz, allGroups(state.quizzes.map { it.path }), vm, snackbar)
             } else {
                 LaunchedEffect(screen) { vm.showList() }
             }

@@ -1,0 +1,21 @@
+{
+  "file": "GA 316 Course for Young Doctors.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA316/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 316 01 Christmas 1", "page": "19240102.html"},
+    {"id": "02", "name": "GA 316 02 Christmas 2", "page": "19240103.html"},
+    {"id": "03", "name": "GA 316 03 Christmas 3", "page": "19240104.html"},
+    {"id": "04", "name": "GA 316 04 Christmas 4", "page": "19240105.html"},
+    {"id": "05", "name": "GA 316 05 Christmas 5", "page": "19240106.html"},
+    {"id": "06", "name": "GA 316 06 Christmas 6", "page": "19240107.html"},
+    {"id": "07", "name": "GA 316 07 Christmas 7", "page": "19240108.html"},
+    {"id": "08", "name": "GA 316 08 Christmas 8", "page": "19240109.html"},
+    {"id": "09", "name": "GA 316 09 Newsletter", "page": "19240311.html"},
+    {"id": "10", "name": "GA 316 10 Easter 1", "page": "19240421.html"},
+    {"id": "11", "name": "GA 316 11 Easter 2", "page": "19240422.html"},
+    {"id": "12", "name": "GA 316 12 Easter 3", "page": "19240423.html"},
+    {"id": "13", "name": "GA 316 13 Easter 4", "page": "19240424.html"},
+    {"id": "14", "name": "GA 316 14 Easter supplement", "page": "19240424a.html Meditation.html"},
+    {"id": "15", "name": "GA 316 15 Easter 5", "page": "19240425.html"}
+  ]
+}

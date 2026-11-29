@@ -1,9 +1,11 @@
 package io.github.ehb54.quiz.ui
 
 import android.net.Uri
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -25,6 +27,7 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -35,32 +38,49 @@ import androidx.compose.ui.unit.dp
 import io.github.ehb54.core.ui.BuildInfo
 import io.github.ehb54.core.ui.BuildInfoCard
 import io.github.ehb54.quiz.R
+import io.github.ehb54.quiz.engine.Filter
+import io.github.ehb54.quiz.engine.existing
+import io.github.ehb54.quiz.engine.isIn
+import io.github.ehb54.quiz.engine.level
+import io.github.ehb54.quiz.engine.matchesQuery
+import io.github.ehb54.quiz.engine.passes
+import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.model.Direction
 import io.github.ehb54.quiz.model.Quiz
 import io.github.ehb54.quiz.model.QuizMode
 import io.github.ehb54.core.ui.R as CoreR
 
+private val quizFilters = listOf(Filter.Pictures, Filter.Sounds, Filter.Due, Filter.Started)
+
+/** The quizzes, in their groups; searching or filtering lists them flat instead. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun QuizListScreen(
     quizzes: List<Quiz>,
+    browse: Browse,
     snackbar: SnackbarHostState,
     info: BuildInfo,
     onOpen: (String) -> Unit,
     onCreate: (String) -> Unit,
     onImport: (Uri) -> Unit,
     onSamples: () -> Unit,
+    onBrowse: ((Browse) -> Browse) -> Unit,
 ) {
+    val path = remember(quizzes, browse.path) { existing(quizzes, browse.path) { it.path } }
+    fun back() = onBrowse { it.copy(path = path).back() }
     var creating by rememberSaveable { mutableStateOf(false) }
     var about by rememberSaveable { mutableStateOf(false) }
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) onImport(uri)
     }
 
+    BackHandler(enabled = browse.flat || path.isNotEmpty(), onBack = ::back)
+
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(stringResource(R.string.app_name)) },
+                title = { GroupTitle(path, stringResource(R.string.app_name)) },
+                navigationIcon = { if (browse.flat || path.isNotEmpty()) BackIcon(::back) },
                 actions = {
                     OverflowMenu(
                         listOf(
@@ -88,17 +108,41 @@ fun QuizListScreen(
                 style = MaterialTheme.typography.bodyLarge,
             )
         } else {
-            LazyColumn(contentPadding = insets) {
-                items(quizzes, key = { it.id }) { quiz ->
-                    ListItem(
-                        headlineContent = { Text(quiz.name) },
-                        supportingContent = { Text(cardsAndDue(quiz)) },
-                        modifier = Modifier.clickable { onOpen(quiz.id) },
-                    )
-                    HorizontalDivider()
+            Column(Modifier.padding(insets)) {
+                SearchBar(path, browse, quizFilters, onBrowse)
+                // The group's groups and quizzes; or, flat, every quiz below it that matches.
+                val here = remember(quizzes, path) { level(quizzes, path) { it.path } }
+                val found = remember(quizzes, path, browse) {
+                    quizzes.filter { quiz ->
+                        quiz.path.isIn(path) && matchesQuery(browse.query, quiz.name, quiz.path) &&
+                            browse.filters.all { quiz.passes(it) }
+                    }
                 }
-                // Room to scroll the last quiz out from under the + button.
-                item { Spacer(Modifier.height(88.dp)) }
+                LazyColumn {
+                    if (browse.flat) {
+                        item { FoundLine(found.size) }
+                    } else {
+                        items(here.folders, key = { "group:${it.path}" }) { folder ->
+                            FolderRow(folder.name, folderSummary(folder.groups, folder.items.size), { onBrowse { it.open(folder.path) } })
+                            HorizontalDivider()
+                        }
+                    }
+                    items(if (browse.flat) found else here.items, key = { it.id }) { quiz ->
+                        ListItem(
+                            overlineContent = if (browse.flat && quiz.path.isNotEmpty()) {
+                                { Text(pathText(quiz.path)) }
+                            } else {
+                                null
+                            },
+                            headlineContent = { Text(quiz.name) },
+                            supportingContent = { Text(cardsAndDue(quiz)) },
+                            modifier = Modifier.clickable { onOpen(quiz.id) },
+                        )
+                        HorizontalDivider()
+                    }
+                    // Room to scroll the last quiz out from under the + button.
+                    item { Spacer(Modifier.height(88.dp)) }
+                }
             }
         }
     }

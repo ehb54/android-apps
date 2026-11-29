@@ -238,6 +238,11 @@ data class Quiz(
     val settings: QuizSettings = QuizSettings(),
     val source: String? = null,
     val sourceVersion: String? = null,
+    /**
+     * The group the quiz is in, outermost first; empty for the top. Null until it
+     * is put somewhere: a sample is then in its sample's group (see engine/Groups.kt).
+     */
+    val group: List<String>? = null,
     /** Speed mode: where runs have got to, per direction; null before a run's first right pick. */
     val speedAToB: SpeedPlace? = null,
     val speedBToA: SpeedPlace? = null,
