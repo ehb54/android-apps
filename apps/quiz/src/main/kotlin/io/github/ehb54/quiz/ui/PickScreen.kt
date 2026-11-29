@@ -5,6 +5,7 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -12,6 +13,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.verticalScroll
@@ -38,9 +40,12 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.engine.Session
 import io.github.ehb54.quiz.engine.Stopwatch
@@ -50,6 +55,16 @@ import java.io.File
 
 /** More choices than this, all pictures or sounds, are tiled two to a row. */
 private const val TILE_ABOVE = 4
+
+private val TEXT_CHOICE = 64.dp
+private val PICTURE_CHOICE = 120.dp
+private val CHOICE_SPACING = 12.dp
+
+/** How far long text shrinks to fit a choice, before the choice grows. */
+private val SMALLEST_TEXT = 14.sp
+
+/** A hint leaves room beside it for the line above the choices. */
+private val HINT_WIDTH = 220.dp
 
 /**
  * Pick mode: one card's prompt (text, picture or sound) and a few choices from
@@ -61,7 +76,8 @@ private const val TILE_ABOVE = 4
  * mode). The flag in the top bar reports an issue with the card or its
  * choices, and Look back shows the cards gone by ([seen]); the clock stops
  * meanwhile. Back does not leave, except in speed
- * mode, which goes on until stopped: there Back asks whether to stop.
+ * mode, which goes on until stopped: there Back asks whether to stop. No
+ * choice cuts its text off: see [fitTiles].
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -165,33 +181,52 @@ fun PickScreen(
                         color = if (feedback != null) colors.error else colors.onSurfaceVariant,
                         style = MaterialTheme.typography.bodyMedium,
                     )
-                    if (speed == null) Peek(card.hint, session.peeked, vm::peek, Modifier.padding(start = 8.dp))
+                    if (speed == null) {
+                        Peek(card.hint, session.peeked, vm::peek, Modifier.padding(start = 8.dp).widthIn(max = HINT_WIDTH))
+                    }
                 }
                 val choices = session.choices.mapNotNull(quiz::card)
                 // Many pictures or sounds sit two to a row; text keeps the whole width.
                 val columns = if (choices.size > TILE_ABOVE && choices.all { it.answerMedia(direction) != null }) 2 else 1
-                choices.chunked(columns).forEachIndexed { row, cells ->
-                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        cells.forEachIndexed { column, choice ->
-                            val media = choice.answerMedia(direction)
-                            Choice(
-                                text = choice.answer(direction),
-                                media = media,
-                                mediaDir = mediaDir,
-                                number = row * columns + column + 1,
-                                ruledOut = choice.id in session.ruledOut,
-                                marked = choice.id == heard,
-                                modifier = Modifier.weight(1f).testTag(choiceTag(choice.id)),
-                            ) {
-                                if (media != null && isSound(media) && choice.id != heard) {
-                                    heard = choice.id
-                                    player.play(File(mediaDir, media))
-                                } else {
-                                    vm.pick(choice.id, clock.millis)
+                BoxWithConstraints {
+                    // The prompt above takes what it takes, so long text shrinks a little, then its choice grows.
+                    val rows = choices.chunked(columns)
+                    val fit = fitTiles(
+                        rows = rows.map { cells -> cells.map { TileWords(it.answer(direction), it.answerMedia(direction) != null) } },
+                        width = (maxWidth - CHOICE_SPACING * (columns - 1)) / columns,
+                        minHeight = TEXT_CHOICE,
+                        spacing = CHOICE_SPACING,
+                        room = 0.dp,
+                        style = MaterialTheme.typography.titleMedium,
+                        smallest = SMALLEST_TEXT,
+                    )
+                    Column(verticalArrangement = Arrangement.spacedBy(CHOICE_SPACING)) {
+                        rows.forEachIndexed { row, cells ->
+                            Row(horizontalArrangement = Arrangement.spacedBy(CHOICE_SPACING)) {
+                                cells.forEachIndexed { column, choice ->
+                                    val media = choice.answerMedia(direction)
+                                    Choice(
+                                        text = choice.answer(direction),
+                                        media = media,
+                                        mediaDir = mediaDir,
+                                        number = row * columns + column + 1,
+                                        ruledOut = choice.id in session.ruledOut,
+                                        marked = choice.id == heard,
+                                        height = maxOf(if (media != null && !isSound(media)) PICTURE_CHOICE else TEXT_CHOICE, fit.heights[row]),
+                                        style = fit.style,
+                                        modifier = Modifier.weight(1f).testTag(choiceTag(choice.id)),
+                                    ) {
+                                        if (media != null && isSound(media) && choice.id != heard) {
+                                            heard = choice.id
+                                            player.play(File(mediaDir, media))
+                                        } else {
+                                            vm.pick(choice.id, clock.millis)
+                                        }
+                                    }
                                 }
+                                repeat(columns - cells.size) { Spacer(Modifier.weight(1f)) }
                             }
                         }
-                        repeat(columns - cells.size) { Spacer(Modifier.weight(1f)) }
                     }
                 }
             }
@@ -207,15 +242,16 @@ private fun Choice(
     number: Int,
     ruledOut: Boolean,
     marked: Boolean,
+    height: Dp,
+    style: TextStyle,
     modifier: Modifier = Modifier,
     onTap: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
-    val picture = media != null && !isSound(media)
     Surface(
         modifier = modifier
             .fillMaxWidth()
-            .height(if (picture) 120.dp else 64.dp)
+            .height(height)
             .alpha(if (ruledOut) 0.6f else 1f)
             .selectable(selected = marked, enabled = !ruledOut, role = Role.Button, onClick = onTap),
         shape = MaterialTheme.shapes.medium,
@@ -233,20 +269,14 @@ private fun Choice(
             },
         ),
     ) {
-        Box(Modifier.padding(8.dp), contentAlignment = Alignment.Center) {
+        Box(Modifier.padding(TILE_PADDING), contentAlignment = Alignment.Center) {
             if (media != null && isSound(media)) {
                 // The whole choice plays (first tap) and picks (second): no button of its own.
                 SoundTileContent(File(mediaDir, media), number, button = false)
             } else if (media != null) {
                 CardImage(File(mediaDir, media), Modifier.fillMaxSize(), maxSide = 512)
             } else {
-                Text(
-                    text,
-                    style = MaterialTheme.typography.titleMedium,
-                    textAlign = TextAlign.Center,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
+                Text(text, style = style, textAlign = TextAlign.Center)
             }
         }
     }

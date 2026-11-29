@@ -4,6 +4,7 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -14,6 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
@@ -35,10 +37,13 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
+import androidx.compose.ui.unit.sp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.engine.MatchSession
 import io.github.ehb54.quiz.model.Card
@@ -49,6 +54,17 @@ import java.io.File
 
 private val TEXT_TILE = 80.dp
 private val PICTURE_TILE = 112.dp
+private val SCREEN_PADDING = 16.dp
+private val COLUMN_SPACING = 12.dp
+private val TILE_SPACING = 8.dp
+
+/** The line at the top, with Peek beside it, and the space under it. */
+private val TOP_LINE = 40.dp
+private val TOP_SPACING = 12.dp
+
+/** How far long text shrinks to fit the screen, and to fit the moment a pair just made is shown. */
+private val SMALLEST_TEXT = 11.sp
+private val SMALLEST_SHOWN = 8.sp
 
 /** How long a pair just made shows what its card shows once paired, before its tiles go. */
 private const val PAIR_SHOWN_MS = 500L
@@ -66,6 +82,7 @@ private const val PAIR_SHOWN_MS = 500L
  * at the top shows the picked tile's hint on it, and its card counts as
  * missed. The flag in the top bar reports an issue with the tiles on screen,
  * a picked one first; Look back shows the cards paired so far ([seen]). Back does not leave.
+ * No tile cuts its text off: see [fitTiles].
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -158,60 +175,98 @@ fun MatchScreen(
         },
         snackbarHost = { SnackbarHost(snackbar) },
     ) { insets ->
-        Column(
+        BoxWithConstraints(
             Modifier
                 .fillMaxSize()
-                .padding(insets)
-                .padding(16.dp)
-                .verticalScroll(rememberScrollState()),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+                .padding(insets),
         ) {
-            Row(Modifier.heightIn(min = 40.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    stringResource(if (mismatch != null) R.string.not_a_pair else R.string.match_hint),
-                    modifier = Modifier.weight(1f),
-                    color = if (mismatch != null) MaterialTheme.colorScheme.error else Color.Unspecified,
-                    style = MaterialTheme.typography.bodyMedium,
-                )
-                if (quiz.cards.any { it.hint.isNotBlank() }) {
-                    // The picked tile, if its card has a hint not yet on show.
-                    val left = pickedLeft?.takeIf { it !in session.peekedLeft }
-                    val right = pickedRight?.takeIf { it !in session.peekedRight }
-                    val target = (left?.let { it to true } ?: right?.let { it to false })
-                        ?.takeIf { (id, _) -> quiz.card(id)?.hint?.isNotBlank() == true }
-                    PeekButton(enabled = target != null) { target?.let { (id, sideA) -> vm.peekTile(id, sideA) } }
+            val fit = fitTiles(
+                rows = List(maxOf(session.left.size, session.right.size)) { row ->
+                    listOfNotNull(
+                        session.left.getOrNull(row)?.let { quiz.words(it, sideA = true, session.peekedLeft) },
+                        session.right.getOrNull(row)?.let { quiz.words(it, sideA = false, session.peekedRight) },
+                    )
+                },
+                width = (maxWidth - SCREEN_PADDING * 2 - COLUMN_SPACING) / 2,
+                minHeight = maxOf(quiz.tileHeight(session.left, sideA = true), quiz.tileHeight(session.right, sideA = false)),
+                spacing = TILE_SPACING,
+                room = maxHeight - SCREEN_PADDING * 2 - TOP_LINE - TOP_SPACING,
+                style = MaterialTheme.typography.bodyMedium,
+                smallest = SMALLEST_TEXT,
+            )
+            Column(
+                Modifier
+                    .fillMaxSize()
+                    .padding(SCREEN_PADDING)
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(TOP_SPACING),
+            ) {
+                Row(Modifier.heightIn(min = TOP_LINE), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        stringResource(if (mismatch != null) R.string.not_a_pair else R.string.match_hint),
+                        modifier = Modifier.weight(1f),
+                        color = if (mismatch != null) MaterialTheme.colorScheme.error else Color.Unspecified,
+                        style = MaterialTheme.typography.bodyMedium,
+                    )
+                    if (quiz.cards.any { it.hint.isNotBlank() }) {
+                        // The picked tile, if its card has a hint not yet on show.
+                        val left = pickedLeft?.takeIf { it !in session.peekedLeft }
+                        val right = pickedRight?.takeIf { it !in session.peekedRight }
+                        val target = (left?.let { it to true } ?: right?.let { it to false })
+                            ?.takeIf { (id, _) -> quiz.card(id)?.hint?.isNotBlank() == true }
+                        PeekButton(enabled = target != null) { target?.let { (id, sideA) -> vm.peekTile(id, sideA) } }
+                    }
                 }
-            }
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                TileColumn(
-                    tiles = session.left,
-                    matched = session.matchedLeft,
-                    peeked = session.peekedLeft,
-                    picked = pickedLeft,
-                    wrong = mismatch?.first,
-                    shown = paired?.first,
-                    quiz = quiz,
-                    sideA = true,
-                    mediaDir = mediaDir,
-                    onTap = { id -> tap(id, sideA = true) },
-                    modifier = Modifier.weight(1f),
-                )
-                TileColumn(
-                    tiles = session.right,
-                    matched = session.matchedRight,
-                    peeked = session.peekedRight,
-                    picked = pickedRight,
-                    wrong = mismatch?.second,
-                    shown = paired?.second,
-                    quiz = quiz,
-                    sideA = false,
-                    mediaDir = mediaDir,
-                    onTap = { id -> tap(id, sideA = false) },
-                    modifier = Modifier.weight(1f),
-                )
+                Row(horizontalArrangement = Arrangement.spacedBy(COLUMN_SPACING)) {
+                    TileColumn(
+                        tiles = session.left,
+                        matched = session.matchedLeft,
+                        peeked = session.peekedLeft,
+                        picked = pickedLeft,
+                        wrong = mismatch?.first,
+                        shown = paired?.first,
+                        quiz = quiz,
+                        sideA = true,
+                        fit = fit,
+                        mediaDir = mediaDir,
+                        onTap = { id -> tap(id, sideA = true) },
+                        modifier = Modifier.weight(1f),
+                    )
+                    TileColumn(
+                        tiles = session.right,
+                        matched = session.matchedRight,
+                        peeked = session.peekedRight,
+                        picked = pickedRight,
+                        wrong = mismatch?.second,
+                        shown = paired?.second,
+                        quiz = quiz,
+                        sideA = false,
+                        fit = fit,
+                        mediaDir = mediaDir,
+                        onTap = { id -> tap(id, sideA = false) },
+                        modifier = Modifier.weight(1f),
+                    )
+                }
             }
         }
     }
+}
+
+private fun Card.media(sideA: Boolean) = if (sideA) mediaA else mediaB
+
+/** What card [id]'s tile shows as text, its hint too if it is [peeked] at. */
+private fun Quiz.words(id: Long, sideA: Boolean, peeked: Set<Long>): TileWords? = card(id)?.let { card ->
+    TileWords(
+        text = if (sideA) card.a else card.b,
+        media = card.media(sideA) != null,
+        hint = if (id in peeked) card.hint else "",
+    )
+}
+
+/** How tall a column's [tiles] are at least: more when it has pictures. */
+private fun Quiz.tileHeight(tiles: List<Long>, sideA: Boolean): Dp {
+    val pictures = tiles.any { id -> card(id)?.media(sideA)?.let { !isSound(it) } == true }
+    return if (pictures) PICTURE_TILE else TEXT_TILE
 }
 
 @Composable
@@ -224,16 +279,16 @@ private fun TileColumn(
     shown: Long?,
     quiz: Quiz,
     sideA: Boolean,
+    fit: TileFit,
     mediaDir: File,
     onTap: (Long) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    fun Card.media() = if (sideA) mediaA else mediaB
-    val pictures = tiles.any { id -> quiz.card(id)?.media()?.let { !isSound(it) } == true }
-    val height = if (pictures) PICTURE_TILE else TEXT_TILE
-    Column(modifier, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    val minHeight = quiz.tileHeight(tiles, sideA)
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(TILE_SPACING)) {
         tiles.forEachIndexed { index, id ->
             val card = quiz.card(id)
+            val height = maxOf(minHeight, fit.heights[index])
             if (card == null || id in matched) {
                 Spacer(
                     Modifier
@@ -250,6 +305,7 @@ private fun TileColumn(
                     wrong = id == wrong,
                     shown = id == shown,
                     peeked = id in peeked,
+                    fit = fit,
                     height = height,
                     modifier = Modifier.testTag(tileTag(id, sideA)),
                 ) { onTap(id) }
@@ -272,13 +328,14 @@ private fun Tile(
     wrong: Boolean,
     shown: Boolean,
     peeked: Boolean,
+    fit: TileFit,
     height: Dp,
     modifier: Modifier = Modifier,
     onClick: () -> Unit,
 ) {
     val colors = MaterialTheme.colorScheme
     val text = if (sideA) card.a else card.b
-    val media = if (sideA) card.mediaA else card.mediaB
+    val media = card.media(sideA)
     val marked = selected || shown
     Surface(
         modifier = modifier
@@ -300,7 +357,7 @@ private fun Tile(
             },
         ),
     ) {
-        Column(Modifier.padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Column(Modifier.padding(TILE_PADDING), horizontalAlignment = Alignment.CenterHorizontally) {
             Box(
                 Modifier
                     .fillMaxWidth()
@@ -308,29 +365,34 @@ private fun Tile(
                 contentAlignment = Alignment.Center,
             ) {
                 when {
-                    shown -> ShownSide(card, sideA, mediaDir, number)
+                    shown -> ShownSide(card, sideA, mediaDir, number, fit.style)
                     media != null && isSound(media) -> SoundTileContent(File(mediaDir, media), number, button = false)
                     media != null -> CardImage(File(mediaDir, media), Modifier.fillMaxSize(), maxSide = 512)
-                    else -> TileText(text)
+                    else -> Text(text, style = fit.style, textAlign = TextAlign.Center)
                 }
             }
-            if (peeked && card.hint.isNotBlank()) PeekedHint(card.hint, small = true)
+            if (peeked && card.hint.isNotBlank()) PeekedHint(card.hint, tileStyle = fit.hintStyle)
         }
     }
 }
 
-/** A side of a pair just made, whole: its picture, then its sound's sign and its text. */
+/**
+ * A side of a pair just made, whole: its picture, then its sound's sign and
+ * its text. The tile keeps its height for that moment, so text that does not
+ * fit beside the rest shrinks.
+ */
 @Composable
-private fun ShownSide(card: Card, sideA: Boolean, mediaDir: File, number: Int) {
+private fun ShownSide(card: Card, sideA: Boolean, mediaDir: File, number: Int, style: TextStyle) {
     val text = if (sideA) card.a else card.b
-    val media = if (sideA) card.mediaA else card.mediaB
+    val media = card.media(sideA)
+    val picture = media != null && !isSound(media)
     val sound = card.sound(sideA)
     Column(
         Modifier.fillMaxSize(),
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        if (media != null && !isSound(media)) {
+        if (media != null && picture) {
             CardImage(
                 File(mediaDir, media),
                 Modifier
@@ -342,21 +404,17 @@ private fun ShownSide(card: Card, sideA: Boolean, mediaDir: File, number: Int) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             if (sound != null) SoundIcon(File(mediaDir, sound))
             when {
-                text.isNotBlank() -> TileText(text)
+                text.isNotBlank() -> Text(
+                    text,
+                    autoSize = TextAutoSize.StepBased(minFontSize = SMALLEST_SHOWN, maxFontSize = style.fontSize, stepSize = 1.sp),
+                    style = style.copy(lineHeight = (style.lineHeight.value / style.fontSize.value).em),
+                    textAlign = TextAlign.Center,
+                    // Under a picture, no more than three lines of it.
+                    maxLines = if (picture) 3 else Int.MAX_VALUE,
+                )
                 media != null && isSound(media) ->
                     Text(stringResource(R.string.sound_number, number), style = MaterialTheme.typography.titleMedium)
             }
         }
     }
-}
-
-@Composable
-private fun TileText(text: String) {
-    Text(
-        text,
-        style = MaterialTheme.typography.bodyMedium,
-        textAlign = TextAlign.Center,
-        maxLines = 3,
-        overflow = TextOverflow.Ellipsis,
-    )
 }

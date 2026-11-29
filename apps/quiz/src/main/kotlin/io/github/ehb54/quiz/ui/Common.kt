@@ -34,8 +34,8 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
@@ -241,7 +241,7 @@ fun Prompt(card: Card, direction: Direction, mediaDir: File, pictureHeight: Dp, 
     if (media == null && prompt.isNotBlank()) Text(prompt, style = MaterialTheme.typography.headlineMedium)
 }
 
-/** Peek and the hint it shows take the same height, so nothing moves when it is tapped. */
+/** Peek and the hint it shows take the same height, so nothing moves when it is tapped (unless the hint is long). */
 private val PEEK_HEIGHT = 40.dp
 
 /**
@@ -262,17 +262,15 @@ fun PeekButton(enabled: Boolean, onPeek: () -> Unit) {
     TextButton(onClick = onPeek, enabled = enabled) { Text(stringResource(R.string.peek)) }
 }
 
-/** A hint on show, after Peek; [small] on a Match tile. */
+/** A hint on show, after Peek, in full; on a Match tile, in [tileStyle]. */
 @Composable
-fun PeekedHint(hint: String, modifier: Modifier = Modifier, small: Boolean = false) {
+fun PeekedHint(hint: String, modifier: Modifier = Modifier, tileStyle: TextStyle? = null) {
     Text(
         hint,
         modifier = modifier,
         color = MaterialTheme.colorScheme.tertiary,
-        style = if (small) MaterialTheme.typography.labelLarge else MaterialTheme.typography.titleMedium,
-        textAlign = if (small) TextAlign.Center else TextAlign.Start,
-        maxLines = if (small) 1 else 2,
-        overflow = TextOverflow.Ellipsis,
+        style = tileStyle ?: MaterialTheme.typography.titleMedium,
+        textAlign = if (tileStyle != null) TextAlign.Center else TextAlign.Start,
     )
 }
 

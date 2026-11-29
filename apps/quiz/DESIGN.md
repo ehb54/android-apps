@@ -151,6 +151,15 @@ Decisions made with eb:
   on the other side is picked makes a pair: listen first, then pick its match.
   A third tap on a picked sound tile lets it go (and stops it), as a second
   tap does any other picked tile (eb, 2026-11-14: "some way to unselect").
+- **No tile cuts its text off** (eb, 2026-11-29, with whole questions on the
+  tiles: "the text should wrap and/or shrink in the boxes"; they were cropped
+  after three lines, which upright was often). A row of tiles grows to its
+  longest text while the block fits the screen; past that the block's text
+  shrinks, one size for all its tiles, from 14 to 11 sp; what still does not
+  fit makes its row taller and the screen scrolls (`ui/FitTiles.kt`). Text also
+  shrinks before a word too wide for its tile would be broken. Short text looks
+  as it always did. The text a pair just made shows beside its sound or under
+  its picture shrinks instead, so the tiles stay put.
 - **No leaving**, as in typed sessions: Back only says how many cards are left,
   and the session (block, pairs made, misses) is saved after every pair and
   resumes on the next launch. The debug-only long press on the round counter
@@ -187,6 +196,8 @@ both, and `ui/PickScreen.kt`). Decisions made with eb:
   are all pictures or sounds sit two to a row, at the same picture size, so
   eight take four rows. Text choices keep the whole width, since long answers
   would wrap at half of it.
+- **Long choices** are shown whole, as Match tiles are: their text shrinks from
+  16 to 14 sp if that fits it in the usual height, and otherwise the choice grows.
 
 ## Speed mode
 
@@ -347,7 +358,8 @@ itself, and nothing breaking the flow of a quiz.
   the reviewed word lists (`tools/wordlists`, `nouns.tsv`/`verbs.tsv`).
 - **Type and Pick:** a card with a hint has **Peek**, under the prompt in
   Type and beside the line above the choices in Pick. A tap shows the hint in
-  the button's place, the same height, so nothing moves; what is typed stays,
+  the button's place, the same height, so nothing moves (a long hint wraps and
+  takes the height it needs); what is typed stays,
   the field keeps the keyboard, and the clock runs on. Nothing else happens:
   no dialog, no extra screen. Speed mode has no Peek.
 - **Match:** in a quiz with hints, Peek sits beside the line at the top and
@@ -549,6 +561,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `apps/quiz`: `ui/AfterAnswer.kt` | The whole card after a right answer, when it holds more than the question showed |
 | `apps/quiz`: `ui/Paused.kt`, `ui/Away.kt` | Pausing a timed session; noticing the app has left the screen (`desktop/quiz` has its own `ui/Away.kt`: the window losing focus) |
 | `apps/quiz`: `ui/QuizViewModel.kt` | Screen state; every change is saved on one disk thread, in order |
+| `apps/quiz`: `ui/FitTiles.kt` | The text size and row heights that show Match tiles and Pick choices whole |
 | `apps/quiz`: `ui/*Screen.kt`, `ui/CardEditor.kt` | Compose screens (`ui/SpeedScreen.kt`: Speed mode's results between levels) |
 | `desktop/quiz`: `Main.kt` | The desktop window; Escape is Back |
 | `apps/quiz/src/main/assets/samples/` | Samples built into the app (small; they work offline) |
@@ -557,3 +570,5 @@ them unchanged (see CLAUDE.md, Desktop apps).
 Tests follow the code: the rules' tests in `shared/quiz/src/test/`, the Android
 UI tests (Robolectric) and `SampleCatalogTest` in `apps/quiz/src/test/`, and a
 desktop UI test plus the picture and sound tests in `desktop/quiz/src/test/`.
+Anything about how text is laid out is tested there too (`TileFitTest`, at the
+S8+'s screen size): Robolectric's legacy graphics do not lay text out for real.
