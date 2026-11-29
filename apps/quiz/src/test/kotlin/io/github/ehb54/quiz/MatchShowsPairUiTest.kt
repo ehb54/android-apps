@@ -45,14 +45,14 @@ class MatchShowsPairUiTest : QuizUiTest() {
                 compose.onNodeWithText(german).assertExists()
                 compose.onNodeWithText(hint).assertExists()
                 if (index < listeningWords.lastIndex) {
-                    compose.waitUntil(10_000) { compose.onAllNodesWithTag(sound).fetchSemanticsNodes().isEmpty() }
+                    compose.waitUntil(WAIT_MILLIS) { compose.onAllNodesWithTag(sound).fetchSemanticsNodes().isEmpty() }
                     compose.onNodeWithText(german).assertDoesNotExist()
                     compose.onNodeWithText(english).assertDoesNotExist()
                 }
             }
 
             // "das Auge" was the last pair, so it comes back in a block of all three.
-            compose.waitUntil(10_000) { compose.onAllNodesWithText(listeningWords.last().first).fetchSemanticsNodes().isEmpty() }
+            compose.waitUntil(WAIT_MILLIS) { compose.onAllNodesWithText(listeningWords.last().first).fetchSemanticsNodes().isEmpty() }
             compose.onNodeWithText("Round 1 · 1 left").assertExists()
             listeningWords.forEach { (_, english) -> compose.onNodeWithText(english).assertExists() }
             // Paired first this time, it counts; the other two are fillers.
@@ -60,7 +60,7 @@ class MatchShowsPairUiTest : QuizUiTest() {
                 val english = listeningWords[index].second
                 compose.onNodeWithTag(tileTag(index + 1L, sideA = true)).performClick()
                 compose.onNodeWithText(english).performClick()
-                compose.waitUntil(10_000) { compose.onAllNodesWithText(english).fetchSemanticsNodes().isEmpty() }
+                compose.waitUntil(WAIT_MILLIS) { compose.onAllNodesWithText(english).fetchSemanticsNodes().isEmpty() }
             }
             compose.waitForText("Done")
             compose.onNodeWithText("Right first time: 3 of 3").assertExists()

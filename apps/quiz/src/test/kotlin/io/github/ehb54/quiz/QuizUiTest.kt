@@ -129,7 +129,7 @@ abstract class QuizUiTest {
     /** Waits for the message [text], then until it goes away: it covers the bottom of the screen. */
     protected fun waitForMessage(text: String) {
         compose.waitForText(text)
-        compose.waitUntil(10_000) { compose.onAllNodesWithText(text).fetchSemanticsNodes().isEmpty() }
+        compose.waitUntil(WAIT_MILLIS) { compose.onAllNodesWithText(text).fetchSemanticsNodes().isEmpty() }
     }
 
     /** In a session: reports [problem] with the flag in the top bar, with no note (see ReportForm.notes). */
@@ -159,9 +159,15 @@ abstract class QuizUiTest {
     }
 }
 
+/**
+ * When a wait gives up. Waits take as long as the machine does: on a busy one,
+ * 4 seconds of the app's clock (a message's) can take well over 10 real ones.
+ */
+const val WAIT_MILLIS = 30_000L
+
 fun ComposeTestRule.waitForText(text: String, substring: Boolean = false) {
     try {
-        waitUntil(10_000) { onAllNodesWithText(text, substring = substring).fetchSemanticsNodes().isNotEmpty() }
+        waitUntil(WAIT_MILLIS) { onAllNodesWithText(text, substring = substring).fetchSemanticsNodes().isNotEmpty() }
     } catch (e: ComposeTimeoutException) {
         val screen = onAllNodes(isRoot(), useUnmergedTree = true).printToString(maxDepth = Int.MAX_VALUE)
         throw AssertionError("\"$text\" never appeared. On screen:\n$screen", e)
@@ -170,12 +176,16 @@ fun ComposeTestRule.waitForText(text: String, substring: Boolean = false) {
 
 /**
  * The next report that [form] (a test's stand-in for the Google Form) gets,
- * as [what]. Waits while the app runs: the test runs on the app's main thread,
- * so blocking it would stop the app.
+ * as [what]. The test runs on the app's main thread, so the app does its own
+ * work there (loading the waiting reports, say) only while the test lets it:
+ * looking at [form] alone would not.
  */
 fun ComposeTestRule.nextReport(form: BlockingQueue<Map<String, String>>, what: String): Map<String, String> {
     try {
-        waitUntil(20_000) { form.isNotEmpty() }
+        waitUntil(WAIT_MILLIS) {
+            waitForIdle()
+            form.isNotEmpty()
+        }
     } catch (e: ComposeTimeoutException) {
         throw AssertionError("$what never came", e)
     }

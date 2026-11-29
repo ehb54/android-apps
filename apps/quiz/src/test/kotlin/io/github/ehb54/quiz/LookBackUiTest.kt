@@ -55,7 +55,7 @@ class LookBackUiTest : QuizUiTest() {
             inLookBack("Later").performClick()
             compose.waitForText("1 card back")
             inLookBack("Back to the quiz").performClick()
-            compose.waitUntil(10_000) { compose.onAllNodes(isDialog()).fetchSemanticsNodes().isEmpty() }
+            compose.waitUntil(WAIT_MILLIS) { compose.onAllNodes(isDialog()).fetchSemanticsNodes().isEmpty() }
 
             // Card 3 as it was; the peek while looking back cost nothing.
             compose.onNodeWithText("Round 1 · 1 left").assertExists()
