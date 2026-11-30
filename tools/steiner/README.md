@@ -35,12 +35,11 @@ with one tab, and so one quiz, per lecture, chapter or part of a long chapter.
   quizzes in the group GA, GA 013 Occult Science (`sampleGroup` in `shared/quiz`).
 - **`quiz.py`:** `tabs`, `outline`, `read`, `check`, `review`, `build`; run it without
   arguments for what they do.
-- **Checked twice:** every volume but GA 136 was read against the text by someone other
-  than its writer, with `quiz.py review`, which prints each paragraph with its cards and
-  the paragraphs that have none. Do the same for a new one: in GA 4 to 13 alone that
-  reading found some twenty wrong cards and about 190 whose answer also fitted another
-  question. Misprints in an edition are not taught (GA 11: "Osterwald" is Wilhelm
-  Ostwald).
+- **Checked twice:** every volume was read against the text by someone other than its
+  writer, with `quiz.py review`, which prints each paragraph with its cards and the
+  paragraphs that have none. Do the same for a new one: in GA 4 to 13 alone that reading
+  found some twenty wrong cards and about 190 whose answer also fitted another question.
+  Misprints in an edition are not taught (GA 11: "Osterwald" is Wilhelm Ostwald).
 - **After a change:** `quiz.py check`, `quiz.py build`, then regenerate the catalog (the
   command is in `SampleCatalogTest`'s comment). A card whose question or answer changes
   starts again without its progress.
