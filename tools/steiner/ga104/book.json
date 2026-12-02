@@ -1,0 +1,19 @@
+{
+  "file": "GA 104 Apocalypse of St. John.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA104/English/APC1958/",
+  "tabs": [
+    {"id": "00", "name": "GA 104 00 Introductory lecture", "page": "19080617p01.html"},
+    {"id": "01", "name": "GA 104 01 Initiation", "page": "19080618p01.html"},
+    {"id": "02", "name": "GA 104 02 Four group-souls", "page": "19080619p01.html"},
+    {"id": "03", "name": "GA 104 03 Seven churches", "page": "19080620p01.html"},
+    {"id": "04", "name": "GA 104 04 Seven seals", "page": "19080621p01.html"},
+    {"id": "05", "name": "GA 104 05 Saturn, Sun and Moon", "page": "19080622p01.html"},
+    {"id": "06", "name": "GA 104 06 Atlantis to Golgotha", "page": "19080623p01.html"},
+    {"id": "07", "name": "GA 104 07 The abyss", "page": "19080624p01.html"},
+    {"id": "08", "name": "GA 104 08 Two-edged sword", "page": "19080625p01.html"},
+    {"id": "09", "name": "GA 104 09 Seven-headed beast", "page": "19080626p01.html"},
+    {"id": "10", "name": "GA 104 10 Number seven", "page": "19080627p01.html"},
+    {"id": "11", "name": "GA 104 11 Number 666", "page": "19080629p01.html"},
+    {"id": "12", "name": "GA 104 12 First, second death", "page": "19080630p01.html"}
+  ]
+}

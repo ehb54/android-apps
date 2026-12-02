@@ -14,11 +14,13 @@ with one tab, and so one quiz, per lecture, chapter or part of a long chapter.
 | `ga012` | *The Stages of Higher Knowledge* |
 | `ga013` | *Occult Science: An Outline* |
 | `ga103` | *The Gospel of St. John*, twelve lectures, Hamburg 1908 |
+| `ga104` | *The Apocalypse of St. John*, an introductory lecture and twelve, Nuremberg 1908 |
 | `ga112` | *The Gospel of St. John and Its Relation to the Other Gospels*, fourteen lectures, Kassel 1909 |
 | `ga121` | *The Mission of the Individual Folk Souls*, eleven lectures, Oslo 1910 |
 | `ga136` | *The Spiritual Beings in the Heavenly Bodies and in the Kingdoms of Nature*, ten lectures |
 | `ga148` | *The Fifth Gospel*, eighteen lectures, 1913 and 1914, from three editions |
 | `ga157` | *The Destinies of Individuals and of Nations*, fourteen lectures, 1914 and 1915 |
+| `ga234` | *Anthroposophy, an Introduction*, nine lectures, Dornach 1924 |
 | `ga312` | *Spiritual Science and Medicine*, twenty lectures, 1920 |
 | `ga316` | *Course for Young Doctors*, lectures of 1924 |
 

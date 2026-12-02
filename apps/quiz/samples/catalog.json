@@ -18,6 +18,838 @@
             ]
         },
         {
+            "file": "Bible 40 Matthew.xlsx",
+            "bytes": 50220,
+            "sha256": "d07fb1652e0e61015ce5543c8d31abb3160b2a773cbb4b59a6d6f838d9e9b619",
+            "group": [
+                "Bible",
+                "40 Matthew"
+            ],
+            "quizzes": [
+                {
+                    "name": "Matthew 01 Birth of Jesus",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 01 Birth of Jesus",
+                    "version": "1efeb27e5aeb352defe7d7bf0fa99e9e0cbb8c005cc2f63007ac3bc24662711a",
+                    "cards": 18,
+                    "tab": "Matthew 01 Birth of Jesus"
+                },
+                {
+                    "name": "Matthew 02 Wise men",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 02 Wise men",
+                    "version": "f21c769579c1253babef04dce29c7e6093a8875c7c27ad43ed303fd8262afcfd",
+                    "cards": 21,
+                    "tab": "Matthew 02 Wise men"
+                },
+                {
+                    "name": "Matthew 03 John the Baptist",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 03 John the Baptist",
+                    "version": "f3e68beee59116ac745149911175d2580ff2e1164f36130705978e546c3c8393",
+                    "cards": 18,
+                    "tab": "Matthew 03 John the Baptist"
+                },
+                {
+                    "name": "Matthew 04 Temptation",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 04 Temptation",
+                    "version": "77bd52d524c0a8be8ea3352f7b755a21f5a457947cecc3a7989d15ea442fad23",
+                    "cards": 20,
+                    "tab": "Matthew 04 Temptation"
+                },
+                {
+                    "name": "Matthew 05 Sermon on the Mount",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 05 Sermon on the Mount",
+                    "version": "103c78fbb07e4adb7dc1ebb63af344427792cc7706eb0eaa58edb8be4857c048",
+                    "cards": 32,
+                    "tab": "Matthew 05 Sermon on the Mount"
+                },
+                {
+                    "name": "Matthew 06 Prayer and treasure",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 06 Prayer and treasure",
+                    "version": "2e9b268ae0d5d9c6e13e555dc314a9cf62da0657d40c990571c4aed817687a97",
+                    "cards": 25,
+                    "tab": "Matthew 06 Prayer and treasure"
+                },
+                {
+                    "name": "Matthew 07 Narrow gate",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 07 Narrow gate",
+                    "version": "9a7bd4ee428823ff94793f8e0bc4234a170a082865ebe2a21c782fa59cba33f8",
+                    "cards": 21,
+                    "tab": "Matthew 07 Narrow gate"
+                },
+                {
+                    "name": "Matthew 08 Healings",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 08 Healings",
+                    "version": "e45985c5d75a6ba593d9c1ba6c0ceaf42ee124a7e2b35c344e2a86975b7aff03",
+                    "cards": 24,
+                    "tab": "Matthew 08 Healings"
+                },
+                {
+                    "name": "Matthew 09 Matthew called",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 09 Matthew called",
+                    "version": "d6724afc65e45e6bcfac9aaa97510fc86f74f314179f07bb5ac42e06eb318ac0",
+                    "cards": 25,
+                    "tab": "Matthew 09 Matthew called"
+                },
+                {
+                    "name": "Matthew 10 Twelve sent out",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 10 Twelve sent out",
+                    "version": "40551b1f64983d8092d9c5f06e1d081898d4e5d33c6f028d92b3d8a95c79f834",
+                    "cards": 28,
+                    "tab": "Matthew 10 Twelve sent out"
+                },
+                {
+                    "name": "Matthew 11 John's question",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 11 John's question",
+                    "version": "5e754ab62abb12dc6f8394cc10beffeb89c572c2bf5a1b19d82d88db86ec5b16",
+                    "cards": 22,
+                    "tab": "Matthew 11 John's question"
+                },
+                {
+                    "name": "Matthew 12 Lord of the sabbath",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 12 Lord of the sabbath",
+                    "version": "fdc981e7010ae981c0e9d0a4d352e86a399cb152f08d2ff3c4659bcda4c7ddb8",
+                    "cards": 29,
+                    "tab": "Matthew 12 Lord of the sabbath"
+                },
+                {
+                    "name": "Matthew 13 Parables",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 13 Parables",
+                    "version": "d129c39d0f64de8f041f6dfc7986940dbd61885ddbe0d71a4f6c1980303a06f4",
+                    "cards": 34,
+                    "tab": "Matthew 13 Parables"
+                },
+                {
+                    "name": "Matthew 14 Five thousand fed",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 14 Five thousand fed",
+                    "version": "f980fcb9ab2807c7651fe111174c1bd8b0ca13a1a4fee20b6c59e65fd6599f4d",
+                    "cards": 24,
+                    "tab": "Matthew 14 Five thousand fed"
+                },
+                {
+                    "name": "Matthew 15 Canaanite woman",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 15 Canaanite woman",
+                    "version": "8a57a70ebdf7c70190c37370d40814aa368d413e65c8fe6e9cb83429b569e681",
+                    "cards": 26,
+                    "tab": "Matthew 15 Canaanite woman"
+                },
+                {
+                    "name": "Matthew 16 Peter's confession",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 16 Peter's confession",
+                    "version": "f4024797ab18bde8072591c54dedb668b12c658892200a9e794303428acae0f9",
+                    "cards": 22,
+                    "tab": "Matthew 16 Peter's confession"
+                },
+                {
+                    "name": "Matthew 17 Transfiguration",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 17 Transfiguration",
+                    "version": "c619af5eb89a7d9a7c9ad94e8ea23a04942c6c92747f92f084144130ef8011a8",
+                    "cards": 20,
+                    "tab": "Matthew 17 Transfiguration"
+                },
+                {
+                    "name": "Matthew 18 Forgiveness",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 18 Forgiveness",
+                    "version": "6341ee896a68ff85335b9939a082814bde86dcecaa9954b5204ef497614dd684",
+                    "cards": 23,
+                    "tab": "Matthew 18 Forgiveness"
+                },
+                {
+                    "name": "Matthew 19 Rich young man",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 19 Rich young man",
+                    "version": "f6f4396d69094599a6a431cd1ee58aa64ae25af970568ae4116c479e2da906c4",
+                    "cards": 21,
+                    "tab": "Matthew 19 Rich young man"
+                },
+                {
+                    "name": "Matthew 20 Labourers",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 20 Labourers",
+                    "version": "768229ab1e869edfc23a3e735799b712ba78dab908dee9ebeeb8508525b6c697",
+                    "cards": 22,
+                    "tab": "Matthew 20 Labourers"
+                },
+                {
+                    "name": "Matthew 21 Entry to Jerusalem",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 21 Entry to Jerusalem",
+                    "version": "5ec4497cc356ea75e1149a7d4a327abae8e1143b30039a21eb75bd410bdad6a6",
+                    "cards": 27,
+                    "tab": "Matthew 21 Entry to Jerusalem"
+                },
+                {
+                    "name": "Matthew 22 Wedding feast",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 22 Wedding feast",
+                    "version": "676e631bc5393310eb61c6967e92e22e9a6e9ba3afa0bee2730929f4b09d8b49",
+                    "cards": 26,
+                    "tab": "Matthew 22 Wedding feast"
+                },
+                {
+                    "name": "Matthew 23 Scribes, Pharisees",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 23 Scribes, Pharisees",
+                    "version": "d6f525a947850da9eaf4de8f5f67ec8d574ce0e57da6e4a70d0696ff6fd0c22f",
+                    "cards": 25,
+                    "tab": "Matthew 23 Scribes, Pharisees"
+                },
+                {
+                    "name": "Matthew 24 Signs of the end",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 24 Signs of the end",
+                    "version": "7f690c515c5bbd9b732ad0c03d1cc130fc3ddab75f5bbc88e9b6e0205e1d98b9",
+                    "cards": 27,
+                    "tab": "Matthew 24 Signs of the end"
+                },
+                {
+                    "name": "Matthew 25 Virgins and talents",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 25 Virgins and talents",
+                    "version": "dc9028056c53389180b1cc3bb22743d70f12e29e914daa9537fa351a99b5c073",
+                    "cards": 23,
+                    "tab": "Matthew 25 Virgins and talents"
+                },
+                {
+                    "name": "Matthew 26 Last Supper",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 26 Last Supper",
+                    "version": "0e573d0a1624e84933e77650cb1888328979056866bafc382bad2adaa7c6dbe9",
+                    "cards": 43,
+                    "tab": "Matthew 26 Last Supper"
+                },
+                {
+                    "name": "Matthew 27 Crucifixion",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 27 Crucifixion",
+                    "version": "b4aed3f6668cbc868f5a535b2fe164ed57801b42da331cd425447c470de6eef5",
+                    "cards": 39,
+                    "tab": "Matthew 27 Crucifixion"
+                },
+                {
+                    "name": "Matthew 28 Resurrection",
+                    "source": "Bible 40 Matthew.xlsx#Matthew 28 Resurrection",
+                    "version": "2c4f6b5677bf570100d749b0eb13ed9c43efb42c73091be018b1822b4778557b",
+                    "cards": 18,
+                    "tab": "Matthew 28 Resurrection"
+                }
+            ]
+        },
+        {
+            "file": "Bible 41 Mark.xlsx",
+            "bytes": 31056,
+            "sha256": "a1fc77299f19bb7a494d598622167884673efd55dc2dca5ef95d2de6f51b2e90",
+            "group": [
+                "Bible",
+                "41 Mark"
+            ],
+            "quizzes": [
+                {
+                    "name": "Mark 01 Baptism of Jesus",
+                    "source": "Bible 41 Mark.xlsx#Mark 01 Baptism of Jesus",
+                    "version": "f3590b118d28ed8d1ffd4ab59650a454498363f42963683b2b70ad1a9069c0b2",
+                    "cards": 29,
+                    "tab": "Mark 01 Baptism of Jesus"
+                },
+                {
+                    "name": "Mark 02 Paralytic and sabbath",
+                    "source": "Bible 41 Mark.xlsx#Mark 02 Paralytic and sabbath",
+                    "version": "e1936e691cf51139d719d1c6694238dfd500238dea47d81bd5f269e8a72a24ff",
+                    "cards": 22,
+                    "tab": "Mark 02 Paralytic and sabbath"
+                },
+                {
+                    "name": "Mark 03 The twelve chosen",
+                    "source": "Bible 41 Mark.xlsx#Mark 03 The twelve chosen",
+                    "version": "7a86afb23dc26a573923a6bd33dccb5035f4df21264d98c14280c51445f456c3",
+                    "cards": 23,
+                    "tab": "Mark 03 The twelve chosen"
+                },
+                {
+                    "name": "Mark 04 Sower and storm",
+                    "source": "Bible 41 Mark.xlsx#Mark 04 Sower and storm",
+                    "version": "8e7a88e9b21427a08a57a678a2191a0ce91f739dc918fc7748eab10944a6d10c",
+                    "cards": 24,
+                    "tab": "Mark 04 Sower and storm"
+                },
+                {
+                    "name": "Mark 05 Legion and Jairus",
+                    "source": "Bible 41 Mark.xlsx#Mark 05 Legion and Jairus",
+                    "version": "784146fefc8918258e1e23bc9324545d156c78ab7dd2c297d0888a2b51204f6a",
+                    "cards": 23,
+                    "tab": "Mark 05 Legion and Jairus"
+                },
+                {
+                    "name": "Mark 06 Death of John",
+                    "source": "Bible 41 Mark.xlsx#Mark 06 Death of John",
+                    "version": "225b4ab03f68749ebc88c4434f209209bdaf277a9a4eef8214e45d69f102974c",
+                    "cards": 33,
+                    "tab": "Mark 06 Death of John"
+                },
+                {
+                    "name": "Mark 07 Tradition of the elders",
+                    "source": "Bible 41 Mark.xlsx#Mark 07 Tradition of the elders",
+                    "version": "ef44bfaff3fe6dcb15385129b561f0a6a1b3c57b032ee61eced802449d71364f",
+                    "cards": 19,
+                    "tab": "Mark 07 Tradition of the elders"
+                },
+                {
+                    "name": "Mark 08 Peter's confession",
+                    "source": "Bible 41 Mark.xlsx#Mark 08 Peter's confession",
+                    "version": "31671858dd5cfe651423f932037383fdaac5bddbb26cfc3c716bd9bc47baa46b",
+                    "cards": 20,
+                    "tab": "Mark 08 Peter's confession"
+                },
+                {
+                    "name": "Mark 09 Transfiguration",
+                    "source": "Bible 41 Mark.xlsx#Mark 09 Transfiguration",
+                    "version": "e41718e2ec1c26f3607b721a89f0c75c055ffe384d7c3325a532e42f14222506",
+                    "cards": 28,
+                    "tab": "Mark 09 Transfiguration"
+                },
+                {
+                    "name": "Mark 10 Great possessions",
+                    "source": "Bible 41 Mark.xlsx#Mark 10 Great possessions",
+                    "version": "72fd379c01f61fab3545a1d131b1e36a4d85a6d21818a09883630d7827dec970",
+                    "cards": 32,
+                    "tab": "Mark 10 Great possessions"
+                },
+                {
+                    "name": "Mark 11 Entry to Jerusalem",
+                    "source": "Bible 41 Mark.xlsx#Mark 11 Entry to Jerusalem",
+                    "version": "b12e05a357940c68a697fc9a1eea00ef89b6ef9e5b63f67aafdf1de5c2916993",
+                    "cards": 21,
+                    "tab": "Mark 11 Entry to Jerusalem"
+                },
+                {
+                    "name": "Mark 12 Vineyard and tribute",
+                    "source": "Bible 41 Mark.xlsx#Mark 12 Vineyard and tribute",
+                    "version": "93df99cc6415a2f639e7723dd6f9610d6ddfb7ac6848f7d759d1d8d13be88d0d",
+                    "cards": 28,
+                    "tab": "Mark 12 Vineyard and tribute"
+                },
+                {
+                    "name": "Mark 13 Signs of the end",
+                    "source": "Bible 41 Mark.xlsx#Mark 13 Signs of the end",
+                    "version": "11b9f543fe5c4013410a098ec20799ec29e53223dd21e96fca4f9e778ff676e9",
+                    "cards": 24,
+                    "tab": "Mark 13 Signs of the end"
+                },
+                {
+                    "name": "Mark 14 Last Supper",
+                    "source": "Bible 41 Mark.xlsx#Mark 14 Last Supper",
+                    "version": "c98fba764683e8a97d63ee91fd4a64055d4441c534698e7715c7324f928bc13e",
+                    "cards": 44,
+                    "tab": "Mark 14 Last Supper"
+                },
+                {
+                    "name": "Mark 15 Crucifixion",
+                    "source": "Bible 41 Mark.xlsx#Mark 15 Crucifixion",
+                    "version": "3e6509775bf1d85663120aba34f5189ae4486f73d507bf9e97ae3138cefed010",
+                    "cards": 32,
+                    "tab": "Mark 15 Crucifixion"
+                },
+                {
+                    "name": "Mark 16 Resurrection",
+                    "source": "Bible 41 Mark.xlsx#Mark 16 Resurrection",
+                    "version": "6e88c4e487223acfef866026e1836c93d920b78d2b686a56b4381ff659d34321",
+                    "cards": 16,
+                    "tab": "Mark 16 Resurrection"
+                }
+            ]
+        },
+        {
+            "file": "Bible 42 Luke.xlsx",
+            "bytes": 49725,
+            "sha256": "c979169b57264294d5b89a0d2f11725d49ba11a0938f031b322f040d804e17f7",
+            "group": [
+                "Bible",
+                "42 Luke"
+            ],
+            "quizzes": [
+                {
+                    "name": "Luke 01 Births foretold",
+                    "source": "Bible 42 Luke.xlsx#Luke 01 Births foretold",
+                    "version": "922da194d1fb3da769dc80a16ae773ea345099203dace46f276fe715eef2d8cf",
+                    "cards": 47,
+                    "tab": "Luke 01 Births foretold"
+                },
+                {
+                    "name": "Luke 02 Birth of Jesus",
+                    "source": "Bible 42 Luke.xlsx#Luke 02 Birth of Jesus",
+                    "version": "95087ac6c4f64ecc91770a60e193f59556287f8beb795a016aa7db2209ed38d8",
+                    "cards": 37,
+                    "tab": "Luke 02 Birth of Jesus"
+                },
+                {
+                    "name": "Luke 03 John the Baptist",
+                    "source": "Bible 42 Luke.xlsx#Luke 03 John the Baptist",
+                    "version": "c6f581f142edda0b368b5f7a04233afd50d686b65702c9d9b941e432383d087a",
+                    "cards": 28,
+                    "tab": "Luke 03 John the Baptist"
+                },
+                {
+                    "name": "Luke 04 Temptation, Nazareth",
+                    "source": "Bible 42 Luke.xlsx#Luke 04 Temptation, Nazareth",
+                    "version": "85306eab39514d321a19277a3454d140237973c632b006b905e05de261b5a503",
+                    "cards": 30,
+                    "tab": "Luke 04 Temptation, Nazareth"
+                },
+                {
+                    "name": "Luke 05 Draught of fishes",
+                    "source": "Bible 42 Luke.xlsx#Luke 05 Draught of fishes",
+                    "version": "60a5d9e0d42996a093705f87826bbd0713d706af99c4c1ed43a4d5a056c86e07",
+                    "cards": 27,
+                    "tab": "Luke 05 Draught of fishes"
+                },
+                {
+                    "name": "Luke 06 Sermon on the plain",
+                    "source": "Bible 42 Luke.xlsx#Luke 06 Sermon on the plain",
+                    "version": "8ffbe95573d4fc84fd15a1d5e331fc2b9a2164bd50488e7ee0ab0755135c55c7",
+                    "cards": 33,
+                    "tab": "Luke 06 Sermon on the plain"
+                },
+                {
+                    "name": "Luke 07 Centurion and widow",
+                    "source": "Bible 42 Luke.xlsx#Luke 07 Centurion and widow",
+                    "version": "e8fdd2eb915c1c01eff21cf9097d109341f1eaac2850456b0934de3d11b8ef0c",
+                    "cards": 32,
+                    "tab": "Luke 07 Centurion and widow"
+                },
+                {
+                    "name": "Luke 08 Sower, Jairus",
+                    "source": "Bible 42 Luke.xlsx#Luke 08 Sower, Jairus",
+                    "version": "0ed61577b76f3ce6bef96590768d97be9d486478ad9b2752cf78516b8fec652a",
+                    "cards": 34,
+                    "tab": "Luke 08 Sower, Jairus"
+                },
+                {
+                    "name": "Luke 09 Transfiguration",
+                    "source": "Bible 42 Luke.xlsx#Luke 09 Transfiguration",
+                    "version": "3100db3c8d7b8314ccddbcc12412b116f2fbddaa22e9d1d0b2448960a903e2b7",
+                    "cards": 36,
+                    "tab": "Luke 09 Transfiguration"
+                },
+                {
+                    "name": "Luke 10 Good Samaritan",
+                    "source": "Bible 42 Luke.xlsx#Luke 10 Good Samaritan",
+                    "version": "16ccdc790b887b76813eda884f3f5a656e924a182c44ffc4fcd3e6e268973754",
+                    "cards": 30,
+                    "tab": "Luke 10 Good Samaritan"
+                },
+                {
+                    "name": "Luke 11 Lord's Prayer",
+                    "source": "Bible 42 Luke.xlsx#Luke 11 Lord's Prayer",
+                    "version": "b605933df9d0ed501d507deaf4a497098e6019e92cc63c503aeacf5a46b301d8",
+                    "cards": 34,
+                    "tab": "Luke 11 Lord's Prayer"
+                },
+                {
+                    "name": "Luke 12 Rich fool",
+                    "source": "Bible 42 Luke.xlsx#Luke 12 Rich fool",
+                    "version": "95c98d2cc553242e7c2737be3b77a19beea98594c6a02262a417626f2f500209",
+                    "cards": 36,
+                    "tab": "Luke 12 Rich fool"
+                },
+                {
+                    "name": "Luke 13 Repent or perish",
+                    "source": "Bible 42 Luke.xlsx#Luke 13 Repent or perish",
+                    "version": "709658259001cd5a9c5519eedcc47385012c550cbd6931cc2b9a6edc526d4542",
+                    "cards": 25,
+                    "tab": "Luke 13 Repent or perish"
+                },
+                {
+                    "name": "Luke 14 Great supper",
+                    "source": "Bible 42 Luke.xlsx#Luke 14 Great supper",
+                    "version": "bee988be6da057fdcf97532820af166e63ce466aca9c00f6f735f3233c692624",
+                    "cards": 26,
+                    "tab": "Luke 14 Great supper"
+                },
+                {
+                    "name": "Luke 15 Prodigal son",
+                    "source": "Bible 42 Luke.xlsx#Luke 15 Prodigal son",
+                    "version": "8d87fc7fe2f43ef8fe7a42663866ea3f43c15bee8055dee7229e3d8b562c7f80",
+                    "cards": 23,
+                    "tab": "Luke 15 Prodigal son"
+                },
+                {
+                    "name": "Luke 16 Rich man and Lazarus",
+                    "source": "Bible 42 Luke.xlsx#Luke 16 Rich man and Lazarus",
+                    "version": "e728dcc2da81b8e5b4f819f6c78a4485211c00932eac7bf0a7ecfb3ba8a96446",
+                    "cards": 25,
+                    "tab": "Luke 16 Rich man and Lazarus"
+                },
+                {
+                    "name": "Luke 17 Ten lepers",
+                    "source": "Bible 42 Luke.xlsx#Luke 17 Ten lepers",
+                    "version": "4859e6c2f805037a3a13f3a96895207d02997327a29ca8e44add17ef19b2f99c",
+                    "cards": 21,
+                    "tab": "Luke 17 Ten lepers"
+                },
+                {
+                    "name": "Luke 18 Pharisee and publican",
+                    "source": "Bible 42 Luke.xlsx#Luke 18 Pharisee and publican",
+                    "version": "76941f8f66fcb3c467da1c8250bab17299e4e633967c14947f95e9fd9a39153e",
+                    "cards": 31,
+                    "tab": "Luke 18 Pharisee and publican"
+                },
+                {
+                    "name": "Luke 19 Zacchaeus",
+                    "source": "Bible 42 Luke.xlsx#Luke 19 Zacchaeus",
+                    "version": "13416ad7e91891d65fe7e93e7a6bce0d5588e409a676b018e4baed2942364300",
+                    "cards": 34,
+                    "tab": "Luke 19 Zacchaeus"
+                },
+                {
+                    "name": "Luke 20 Wicked husbandmen",
+                    "source": "Bible 42 Luke.xlsx#Luke 20 Wicked husbandmen",
+                    "version": "a6645c796eef168c58d495988ccf6811fbde1a7aab0e929bb737f8d6d1742300",
+                    "cards": 30,
+                    "tab": "Luke 20 Wicked husbandmen"
+                },
+                {
+                    "name": "Luke 21 Signs of the end",
+                    "source": "Bible 42 Luke.xlsx#Luke 21 Signs of the end",
+                    "version": "69d4bc230f53ce377512063ca90b4268196db1d7e304168571ccf803fbcc0572",
+                    "cards": 24,
+                    "tab": "Luke 21 Signs of the end"
+                },
+                {
+                    "name": "Luke 22 Last Supper",
+                    "source": "Bible 42 Luke.xlsx#Luke 22 Last Supper",
+                    "version": "b1d8378bc33ef79328e114f1725b4102b353b30b584b9148cf76a522a246a32b",
+                    "cards": 41,
+                    "tab": "Luke 22 Last Supper"
+                },
+                {
+                    "name": "Luke 23 Crucifixion",
+                    "source": "Bible 42 Luke.xlsx#Luke 23 Crucifixion",
+                    "version": "a95e1fc36ca6b2ca41808585ee672e4f82f6b28e4b3708b4e71f267cac55cb55",
+                    "cards": 36,
+                    "tab": "Luke 23 Crucifixion"
+                },
+                {
+                    "name": "Luke 24 Road to Emmaus",
+                    "source": "Bible 42 Luke.xlsx#Luke 24 Road to Emmaus",
+                    "version": "104cc8d4c6acceb16e59d2ecdfcd35116e0ba92819d370b955788f306f12101f",
+                    "cards": 33,
+                    "tab": "Luke 24 Road to Emmaus"
+                }
+            ]
+        },
+        {
+            "file": "Bible 43 John.xlsx",
+            "bytes": 35980,
+            "sha256": "9f62d029fe4ee44b80dfd55b7b203cde5016ab47f9b70373b7bbd3e644f18515",
+            "group": [
+                "Bible",
+                "43 John"
+            ],
+            "quizzes": [
+                {
+                    "name": "John 01 The Word",
+                    "source": "Bible 43 John.xlsx#John 01 The Word",
+                    "version": "a60919d55ffd70c8688b09ceb9b10d4853f72ad9ad9654b374c5bea7237cd189",
+                    "cards": 33,
+                    "tab": "John 01 The Word"
+                },
+                {
+                    "name": "John 02 Cana and the temple",
+                    "source": "Bible 43 John.xlsx#John 02 Cana and the temple",
+                    "version": "82a6582be4f7350521e36f227f8256cf25746f3d16b79b25306f8bda451bc753",
+                    "cards": 20,
+                    "tab": "John 02 Cana and the temple"
+                },
+                {
+                    "name": "John 03 Nicodemus",
+                    "source": "Bible 43 John.xlsx#John 03 Nicodemus",
+                    "version": "1512195afa9e4e7ec9ee02b6234e123b8f135b0c1a1158cb84990d646d800b8c",
+                    "cards": 22,
+                    "tab": "John 03 Nicodemus"
+                },
+                {
+                    "name": "John 04 Woman of Samaria",
+                    "source": "Bible 43 John.xlsx#John 04 Woman of Samaria",
+                    "version": "9036ee79bb38a130648f7ccb91f646a125554acfc7a4dfae9b6b37471be49d5a",
+                    "cards": 30,
+                    "tab": "John 04 Woman of Samaria"
+                },
+                {
+                    "name": "John 05 Pool of Bethesda",
+                    "source": "Bible 43 John.xlsx#John 05 Pool of Bethesda",
+                    "version": "bf9000ad9149c8d0f3a28ec1cd23447cc2b25b2db5375902371c9955b6ebf42d",
+                    "cards": 26,
+                    "tab": "John 05 Pool of Bethesda"
+                },
+                {
+                    "name": "John 06 Bread of life",
+                    "source": "Bible 43 John.xlsx#John 06 Bread of life",
+                    "version": "a043b315d2aa9f2c78ca35936f4debe99f719be00224e5cbee812d948a8d3143",
+                    "cards": 34,
+                    "tab": "John 06 Bread of life"
+                },
+                {
+                    "name": "John 07 Feast of tabernacles",
+                    "source": "Bible 43 John.xlsx#John 07 Feast of tabernacles",
+                    "version": "a47ba6a1a81b7c87398a314a8c293b6cb8aa11e356dcccbdd1bcd09a1b8074ff",
+                    "cards": 28,
+                    "tab": "John 07 Feast of tabernacles"
+                },
+                {
+                    "name": "John 08 Light of the world",
+                    "source": "Bible 43 John.xlsx#John 08 Light of the world",
+                    "version": "da05305d6a4630d2c88654b995ceff7d84a0e48615e3fbd501e9a324fc68714e",
+                    "cards": 27,
+                    "tab": "John 08 Light of the world"
+                },
+                {
+                    "name": "John 09 Man born blind",
+                    "source": "Bible 43 John.xlsx#John 09 Man born blind",
+                    "version": "331c1ef590a45be6c0576d069064524f3629c49906785b6bd986fefb7fa9abad",
+                    "cards": 23,
+                    "tab": "John 09 Man born blind"
+                },
+                {
+                    "name": "John 10 Good shepherd",
+                    "source": "Bible 43 John.xlsx#John 10 Good shepherd",
+                    "version": "bb26d9dba622f8b878292af2388cbce0b113b01a190c9bec51d38c771c856cec",
+                    "cards": 22,
+                    "tab": "John 10 Good shepherd"
+                },
+                {
+                    "name": "John 11 Raising of Lazarus",
+                    "source": "Bible 43 John.xlsx#John 11 Raising of Lazarus",
+                    "version": "d8c8c1bbedf249068fba0d00d22ab05eae0489d715282d5a2238b2002b8e0e58",
+                    "cards": 36,
+                    "tab": "John 11 Raising of Lazarus"
+                },
+                {
+                    "name": "John 12 Bethany and Jerusalem",
+                    "source": "Bible 43 John.xlsx#John 12 Bethany and Jerusalem",
+                    "version": "8259969746a68e5291dbbe447a5b1aa9a2997d0c29aae2b02152163794e679b0",
+                    "cards": 32,
+                    "tab": "John 12 Bethany and Jerusalem"
+                },
+                {
+                    "name": "John 13 Washing of feet",
+                    "source": "Bible 43 John.xlsx#John 13 Washing of feet",
+                    "version": "8216f6e49944bd4cce77e5d3a0cdd18c5d922c6759fa54c16acb9229c54b5032",
+                    "cards": 23,
+                    "tab": "John 13 Washing of feet"
+                },
+                {
+                    "name": "John 14 The Comforter",
+                    "source": "Bible 43 John.xlsx#John 14 The Comforter",
+                    "version": "c9cd6dc3f23c9c6469f943a84f972e4cb834aeb4af17f2a816a224484f426d70",
+                    "cards": 20,
+                    "tab": "John 14 The Comforter"
+                },
+                {
+                    "name": "John 15 The true vine",
+                    "source": "Bible 43 John.xlsx#John 15 The true vine",
+                    "version": "4d6821c513ba6d3c26b625adbbd31d867e190bf16d33ef6e5b16eca5339f8921",
+                    "cards": 17,
+                    "tab": "John 15 The true vine"
+                },
+                {
+                    "name": "John 16 Sorrow into joy",
+                    "source": "Bible 43 John.xlsx#John 16 Sorrow into joy",
+                    "version": "0d8131a4cbdb15c74656c14d67495d2151dd41c3488565e8a08dfec979dcfc8c",
+                    "cards": 17,
+                    "tab": "John 16 Sorrow into joy"
+                },
+                {
+                    "name": "John 17 That they may be one",
+                    "source": "Bible 43 John.xlsx#John 17 That they may be one",
+                    "version": "943a3dc8bc8faafa3b8d8653e5e4fc0adb009e07334fb49d118077b5425f53a6",
+                    "cards": 15,
+                    "tab": "John 17 That they may be one"
+                },
+                {
+                    "name": "John 18 Arrest and trial",
+                    "source": "Bible 43 John.xlsx#John 18 Arrest and trial",
+                    "version": "0bb83fc6d3ca44ac5497b7f4596428a9e84c19e6fb2854fd89337a8414c12d44",
+                    "cards": 25,
+                    "tab": "John 18 Arrest and trial"
+                },
+                {
+                    "name": "John 19 Crucifixion",
+                    "source": "Bible 43 John.xlsx#John 19 Crucifixion",
+                    "version": "4978665c7ffb936c726b2fec2eca67819b161bf40c4f452aeec7c25e826a7658",
+                    "cards": 27,
+                    "tab": "John 19 Crucifixion"
+                },
+                {
+                    "name": "John 20 The risen Lord",
+                    "source": "Bible 43 John.xlsx#John 20 The risen Lord",
+                    "version": "432d2633dba45cab2f1da0f03b0c70582c362bf21d760f8ecc07a88df13d968a",
+                    "cards": 18,
+                    "tab": "John 20 The risen Lord"
+                },
+                {
+                    "name": "John 21 By the sea of Tiberias",
+                    "source": "Bible 43 John.xlsx#John 21 By the sea of Tiberias",
+                    "version": "8489e55baf0fbe026a899d04123a3efa5261a4ae5bb87895e8d0948b80f82d7b",
+                    "cards": 19,
+                    "tab": "John 21 By the sea of Tiberias"
+                }
+            ]
+        },
+        {
+            "file": "Bible 66 Revelation.xlsx",
+            "bytes": 33433,
+            "sha256": "a1b156ea0cb5a382208eea08df16aad9cfcab45d77e6fe60d916ec9de515907a",
+            "group": [
+                "Bible",
+                "66 Revelation"
+            ],
+            "quizzes": [
+                {
+                    "name": "Revelation 01 Son of man",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 01 Son of man",
+                    "version": "8af1ee9b942a19c8e8e32a085838690f7e1e138e1b2ba8db459c9857d8449ea9",
+                    "cards": 28,
+                    "tab": "Revelation 01 Son of man"
+                },
+                {
+                    "name": "Revelation 02 Four churches",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 02 Four churches",
+                    "version": "d8e718457cb90569a8352c8b9b6257ecad581bb00f1b3ef32b7cad7f1d2a42ac",
+                    "cards": 30,
+                    "tab": "Revelation 02 Four churches"
+                },
+                {
+                    "name": "Revelation 03 Three churches",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 03 Three churches",
+                    "version": "5e0d91e9ceac9e4c2093035f8203a245b92704cc3f80e847f13042c74f4e54d5",
+                    "cards": 23,
+                    "tab": "Revelation 03 Three churches"
+                },
+                {
+                    "name": "Revelation 04 Throne in heaven",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 04 Throne in heaven",
+                    "version": "c481d9c72e9258d634241ed63d9bc2667c6d2e357cfe8a40d713c81d2e25cfc6",
+                    "cards": 18,
+                    "tab": "Revelation 04 Throne in heaven"
+                },
+                {
+                    "name": "Revelation 05 The Lamb",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 05 The Lamb",
+                    "version": "f92b96099b26da7b968c817c60affa48a09e5335a74ab1d4c971ed7580eb0660",
+                    "cards": 17,
+                    "tab": "Revelation 05 The Lamb"
+                },
+                {
+                    "name": "Revelation 06 Six seals",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 06 Six seals",
+                    "version": "d77ffff3f86c79ccf0201842575cdc54343ea126c45f1b6e8b8ae26555861dcf",
+                    "cards": 27,
+                    "tab": "Revelation 06 Six seals"
+                },
+                {
+                    "name": "Revelation 07 The sealed",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 07 The sealed",
+                    "version": "74d7991525cb1569abb2455d730644b0870781c71cf2dcb3feca437971e7bead",
+                    "cards": 19,
+                    "tab": "Revelation 07 The sealed"
+                },
+                {
+                    "name": "Revelation 08 Four trumpets",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 08 Four trumpets",
+                    "version": "499d4fe5bd4b67249f3227435295005111eb4016e47b5eb023a596c923d59cef",
+                    "cards": 17,
+                    "tab": "Revelation 08 Four trumpets"
+                },
+                {
+                    "name": "Revelation 09 Locusts",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 09 Locusts",
+                    "version": "743e6851361698218b952f8fc1251e4104968bbfed66b7a1ad1df55fb125b622",
+                    "cards": 24,
+                    "tab": "Revelation 09 Locusts"
+                },
+                {
+                    "name": "Revelation 10 Little book",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 10 Little book",
+                    "version": "a50449f98257a34dd19c4dcd52fe992457494b3805f152a9469b84c53e11aee0",
+                    "cards": 14,
+                    "tab": "Revelation 10 Little book"
+                },
+                {
+                    "name": "Revelation 11 Two witnesses",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 11 Two witnesses",
+                    "version": "a8c2b9a5997d6b9ec0277f5cbfb01db5c8c34c6fc83c66d079b4b50ad9a28d01",
+                    "cards": 21,
+                    "tab": "Revelation 11 Two witnesses"
+                },
+                {
+                    "name": "Revelation 12 Woman and dragon",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 12 Woman and dragon",
+                    "version": "37bf5520085bf423213a40594abc8e14758afa70a534b1be6b83a0c061094ae3",
+                    "cards": 24,
+                    "tab": "Revelation 12 Woman and dragon"
+                },
+                {
+                    "name": "Revelation 13 Two beasts",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 13 Two beasts",
+                    "version": "788244610123b1925b75d35715044e5ec687074792b34fc4742ee516c9d6bfda",
+                    "cards": 26,
+                    "tab": "Revelation 13 Two beasts"
+                },
+                {
+                    "name": "Revelation 14 Harvest",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 14 Harvest",
+                    "version": "0dc81161e6eb635f132c9d6e0ab5330340ba6e58066d346eed8bc9dc2174a616",
+                    "cards": 25,
+                    "tab": "Revelation 14 Harvest"
+                },
+                {
+                    "name": "Revelation 15 Seven angels",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 15 Seven angels",
+                    "version": "bfdcf2c482a71a94c7ea956824064e1f39c8cce8a704b50d831150aad94b3199",
+                    "cards": 14,
+                    "tab": "Revelation 15 Seven angels"
+                },
+                {
+                    "name": "Revelation 16 Seven vials",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 16 Seven vials",
+                    "version": "30152fb5b3e5dc380c01bd878a0ab55c4bbdaa43b06a4d638067d273f7f7aa74",
+                    "cards": 26,
+                    "tab": "Revelation 16 Seven vials"
+                },
+                {
+                    "name": "Revelation 17 Great whore",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 17 Great whore",
+                    "version": "98ec2fc4ce813af2b9266b04c10889177bacd1f2c3078e9986aa6f40932cba5e",
+                    "cards": 26,
+                    "tab": "Revelation 17 Great whore"
+                },
+                {
+                    "name": "Revelation 18 Fall of Babylon",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 18 Fall of Babylon",
+                    "version": "06d08d4f36c4722490a6191c575ffc88aff5886abb7ca88f7fae8fb492f45026",
+                    "cards": 24,
+                    "tab": "Revelation 18 Fall of Babylon"
+                },
+                {
+                    "name": "Revelation 19 Faithful and True",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 19 Faithful and True",
+                    "version": "f24e7eb86ab543090ad340be3cd50b8aba80b82c45baeba1872aac19bb77443e",
+                    "cards": 27,
+                    "tab": "Revelation 19 Faithful and True"
+                },
+                {
+                    "name": "Revelation 20 Thousand years",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 20 Thousand years",
+                    "version": "2fa4cc3e5b1fda6cd5297e8892f08240406d77d0fae7987e85585a0a1c06fe74",
+                    "cards": 19,
+                    "tab": "Revelation 20 Thousand years"
+                },
+                {
+                    "name": "Revelation 21 New Jerusalem",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 21 New Jerusalem",
+                    "version": "6dfbdbc4433f19043eb28231cfa2a6305aa2cc9805ad473bd7ba86f1bc4e6b95",
+                    "cards": 28,
+                    "tab": "Revelation 21 New Jerusalem"
+                },
+                {
+                    "name": "Revelation 22 River of life",
+                    "source": "Bible 66 Revelation.xlsx#Revelation 22 River of life",
+                    "version": "0431436c7fe011ad601811c9a7e31065648846696ee2c4fc23bcb90223fb808e",
+                    "cards": 23,
+                    "tab": "Revelation 22 River of life"
+                }
+            ]
+        },
+        {
             "file": "Chemical symbols.qzx",
             "bytes": 143,
             "sha256": "9163365c6a81c583897a66b85b5506078e6202fafc74678e3a58a40917d544b0",
@@ -1459,6 +2291,108 @@
             ]
         },
         {
+            "file": "GA 104 Apocalypse of St. John.xlsx",
+            "bytes": 44390,
+            "sha256": "172bac9e63e24e702e63fcb8c26410a14e35fe3e2f3f73669300c6ddcbc9746f",
+            "group": [
+                "GA",
+                "GA 104 Apocalypse of St. John"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 104 00 Introductory lecture",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 00 Introductory lecture",
+                    "version": "2eeb524800b4fd5f98833f1e5129d33e96496bf659d8f647af113a436f7d5c88",
+                    "cards": 58,
+                    "tab": "GA 104 00 Introductory lecture"
+                },
+                {
+                    "name": "GA 104 01 Initiation",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 01 Initiation",
+                    "version": "8b49afb48ff755c41b75dfb3f409cf8f667270c7ab28620a1fbff817d995bb93",
+                    "cards": 54,
+                    "tab": "GA 104 01 Initiation"
+                },
+                {
+                    "name": "GA 104 02 Four group-souls",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 02 Four group-souls",
+                    "version": "eac3b94e052343b428e656711fac7dbb989a4b9e2a29886455c8444bcdaeffe5",
+                    "cards": 51,
+                    "tab": "GA 104 02 Four group-souls"
+                },
+                {
+                    "name": "GA 104 03 Seven churches",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 03 Seven churches",
+                    "version": "69622b28ab0d702a7c40f8f99af6aea6b1e6087d0189888582f52789e931069c",
+                    "cards": 59,
+                    "tab": "GA 104 03 Seven churches"
+                },
+                {
+                    "name": "GA 104 04 Seven seals",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 04 Seven seals",
+                    "version": "ba66e56c167757427c45476eff1f0b3d1daa3ee77af391704f232a5c81cf36a9",
+                    "cards": 48,
+                    "tab": "GA 104 04 Seven seals"
+                },
+                {
+                    "name": "GA 104 05 Saturn, Sun and Moon",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 05 Saturn, Sun and Moon",
+                    "version": "216305a1d1884ea6e9f1a5a1799200056c98ff3264a7017dcd33e4bbf01c4529",
+                    "cards": 39,
+                    "tab": "GA 104 05 Saturn, Sun and Moon"
+                },
+                {
+                    "name": "GA 104 06 Atlantis to Golgotha",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 06 Atlantis to Golgotha",
+                    "version": "a67757f43cb3b3c97c12bcbd4efb149fda74c492725749183d387f88e01ce31c",
+                    "cards": 56,
+                    "tab": "GA 104 06 Atlantis to Golgotha"
+                },
+                {
+                    "name": "GA 104 07 The abyss",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 07 The abyss",
+                    "version": "17a352850ad7b2ef011d87847f456b08ba42c135e37434022b5c1cdc847da926",
+                    "cards": 56,
+                    "tab": "GA 104 07 The abyss"
+                },
+                {
+                    "name": "GA 104 08 Two-edged sword",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 08 Two-edged sword",
+                    "version": "e7a72483adecb71e575559735355d59be6f36a48fa82b30ff88a9509aabd5188",
+                    "cards": 56,
+                    "tab": "GA 104 08 Two-edged sword"
+                },
+                {
+                    "name": "GA 104 09 Seven-headed beast",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 09 Seven-headed beast",
+                    "version": "7c3a0da104dbf04b4988dc42ee01251ebccfe028f19f81539e51620cb42b6cf8",
+                    "cards": 49,
+                    "tab": "GA 104 09 Seven-headed beast"
+                },
+                {
+                    "name": "GA 104 10 Number seven",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 10 Number seven",
+                    "version": "661d0fef6b9e637b7cae6e62f138cccbb3cb6c48e7f45d190aeb810ba2a873a6",
+                    "cards": 56,
+                    "tab": "GA 104 10 Number seven"
+                },
+                {
+                    "name": "GA 104 11 Number 666",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 11 Number 666",
+                    "version": "c746975bd5cf66841ca821f414ab48199993e621aa8adac028d47491b4fb002c",
+                    "cards": 49,
+                    "tab": "GA 104 11 Number 666"
+                },
+                {
+                    "name": "GA 104 12 First, second death",
+                    "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 12 First, second death",
+                    "version": "31678dfac02f6b7b962a8360c390cfc01af95fe58b07dd4eeb7239f3dd7bb5e8",
+                    "cards": 52,
+                    "tab": "GA 104 12 First, second death"
+                }
+            ]
+        },
+        {
             "file": "GA 112 John and the Other Gospels.xlsx",
             "bytes": 48837,
             "sha256": "29b6dbb2b60e65e64637b00f3877b055ea32be15a3843f9792e7876500687c10",
@@ -1979,6 +2913,80 @@
                     "version": "87e47774c261cd6383e64ec99569eb3ad208389e7f3ab473aaf400d826e54fb1",
                     "cards": 57,
                     "tab": "GA 157 14 Perception"
+                }
+            ]
+        },
+        {
+            "file": "GA 234 Anthroposophy, an Introduction.xlsx",
+            "bytes": 26359,
+            "sha256": "f2f891ecc2aff79f4712ff0b1c3bac51caa9e76c67f85b80e396214ad1a190c1",
+            "group": [
+                "GA",
+                "GA 234 Anthroposophy, an Introduction"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 234 01 What men long for",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 01 What men long for",
+                    "version": "47f1b565161f8efffa9774de5022635fdd207e7b010c352d9c5cae237f5a1fa3",
+                    "cards": 48,
+                    "tab": "GA 234 01 What men long for"
+                },
+                {
+                    "name": "GA 234 02 Meditation",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 02 Meditation",
+                    "version": "ce54106ca891d7f0e80fdc770f3e419a977fc06bad9c85ac213be5ad34b249a0",
+                    "cards": 43,
+                    "tab": "GA 234 02 Meditation"
+                },
+                {
+                    "name": "GA 234 03 Science of Initiation",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 03 Science of Initiation",
+                    "version": "3fd40b9ed75d1fe3cd96355937df152c3f43d71969fb59e87cf111c0eb3d56aa",
+                    "cards": 38,
+                    "tab": "GA 234 03 Science of Initiation"
+                },
+                {
+                    "name": "GA 234 04 Inspiration",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 04 Inspiration",
+                    "version": "802df5b209101f122808f6d4f26447d1722baa7309f7cb8f153f8be3184fd56b",
+                    "cards": 50,
+                    "tab": "GA 234 04 Inspiration"
+                },
+                {
+                    "name": "GA 234 05 Love, Intuition, Ego",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 05 Love, Intuition, Ego",
+                    "version": "7e22a646bce592163e6f93ad59a2d462f06330a87062a82e3dfa247c88c3ae3f",
+                    "cards": 49,
+                    "tab": "GA 234 05 Love, Intuition, Ego"
+                },
+                {
+                    "name": "GA 234 06 Respiration, warmth",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 06 Respiration, warmth",
+                    "version": "17bbc64c627947c7d7e32c2cf8761e967e60e503638707437b0cd0a6f156e36d",
+                    "cards": 43,
+                    "tab": "GA 234 06 Respiration, warmth"
+                },
+                {
+                    "name": "GA 234 07 Dream life",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 07 Dream life",
+                    "version": "53c2ffcd437a8fda92ace525c23a0cded033113c4d45a9428289fb0cfe8fa565",
+                    "cards": 38,
+                    "tab": "GA 234 07 Dream life"
+                },
+                {
+                    "name": "GA 234 08 Building of destiny",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 08 Building of destiny",
+                    "version": "d52950a9e86e8f891f8c0c877e7164c7fb4043b7f0f5029fc976571d0bfdd91f",
+                    "cards": 39,
+                    "tab": "GA 234 08 Building of destiny"
+                },
+                {
+                    "name": "GA 234 09 Memory and real self",
+                    "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 09 Memory and real self",
+                    "version": "93c72827740db48bdc9e34428fb05f7c3437372392887a8b9761551cc06b1c77",
+                    "cards": 36,
+                    "tab": "GA 234 09 Memory and real self"
                 }
             ]
         },

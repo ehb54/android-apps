@@ -1,0 +1,15 @@
+{
+  "file": "GA 234 Anthroposophy, an Introduction.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA234/English/RSP1931/",
+  "tabs": [
+    {"id": "01", "name": "GA 234 01 What men long for", "page": "19240119p01.html"},
+    {"id": "02", "name": "GA 234 02 Meditation", "page": "19240120p01.html"},
+    {"id": "03", "name": "GA 234 03 Science of Initiation", "page": "19240127p01.html"},
+    {"id": "04", "name": "GA 234 04 Inspiration", "page": "19240201p01.html"},
+    {"id": "05", "name": "GA 234 05 Love, Intuition, Ego", "page": "19240202p01.html"},
+    {"id": "06", "name": "GA 234 06 Respiration, warmth", "page": "19240203p01.html"},
+    {"id": "07", "name": "GA 234 07 Dream life", "page": "19240208p01.html"},
+    {"id": "08", "name": "GA 234 08 Building of destiny", "page": "19240209p01.html"},
+    {"id": "09", "name": "GA 234 09 Memory and real self", "page": "19240210p01.html"}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "file": "Bible 66 Revelation.xlsx",
+  "base": "https://ebible.org/eng-kjv/",
+  "verses": true,
+  "public": true,
+  "tabs": [
+    {"id": "01", "name": "Revelation 01 Son of man", "page": "REV01.htm"},
+    {"id": "02", "name": "Revelation 02 Four churches", "page": "REV02.htm"},
+    {"id": "03", "name": "Revelation 03 Three churches", "page": "REV03.htm"},
+    {"id": "04", "name": "Revelation 04 Throne in heaven", "page": "REV04.htm"},
+    {"id": "05", "name": "Revelation 05 The Lamb", "page": "REV05.htm"},
+    {"id": "06", "name": "Revelation 06 Six seals", "page": "REV06.htm"},
+    {"id": "07", "name": "Revelation 07 The sealed", "page": "REV07.htm"},
+    {"id": "08", "name": "Revelation 08 Four trumpets", "page": "REV08.htm"},
+    {"id": "09", "name": "Revelation 09 Locusts", "page": "REV09.htm"},
+    {"id": "10", "name": "Revelation 10 Little book", "page": "REV10.htm"},
+    {"id": "11", "name": "Revelation 11 Two witnesses", "page": "REV11.htm"},
+    {"id": "12", "name": "Revelation 12 Woman and dragon", "page": "REV12.htm"},
+    {"id": "13", "name": "Revelation 13 Two beasts", "page": "REV13.htm"},
+    {"id": "14", "name": "Revelation 14 Harvest", "page": "REV14.htm"},
+    {"id": "15", "name": "Revelation 15 Seven angels", "page": "REV15.htm"},
+    {"id": "16", "name": "Revelation 16 Seven vials", "page": "REV16.htm"},
+    {"id": "17", "name": "Revelation 17 Great whore", "page": "REV17.htm"},
+    {"id": "18", "name": "Revelation 18 Fall of Babylon", "page": "REV18.htm"},
+    {"id": "19", "name": "Revelation 19 Faithful and True", "page": "REV19.htm"},
+    {"id": "20", "name": "Revelation 20 Thousand years", "page": "REV20.htm"},
+    {"id": "21", "name": "Revelation 21 New Jerusalem", "page": "REV21.htm"},
+    {"id": "22", "name": "Revelation 22 River of life", "page": "REV22.htm"}
+  ]
+}

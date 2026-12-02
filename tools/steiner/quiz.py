@@ -5,7 +5,7 @@ each of question, answer, and the paragraph(s) of the page the answer comes from
 
   quiz.py tabs    <book>             the tabs, with pages, paragraphs, words and cards
   quiz.py outline <book> <tab>       the paragraphs a tab covers: number, words, first words
-  quiz.py read    <book> <tab> [from[-to]]   their text (about 4500 words a time), from the archive
+  quiz.py read    <book> <tab> [from[-to]]   their text (about 3000 words a time), from the archive
   quiz.py check   <book> [tab]       format, overlaps, copied wording, and answers against their paragraphs
   quiz.py review  <book> <tab> [from]    each paragraph with its cards, and which paragraphs have none
   quiz.py build   [book ...]         the workbooks, in apps/quiz/samples (then regenerate the catalog)
@@ -24,7 +24,7 @@ from xml.sax.saxutils import escape
 
 HERE = Path(__file__).parent
 SAMPLES = HERE.parent.parent / "apps/quiz/samples"
-CHUNK = 4500        # words `read` prints at a time
+CHUNK = 3000        # words `read` prints at a time (more would not show inline)
 COPIED = 7          # words in a row shared with the text that `check` points out
 LONGEST_TAB = 31    # characters in a tab's name, Excel's limit
 
@@ -98,6 +98,43 @@ class Page(HTMLParser):
             self.text += data
 
 
+class Verses(HTMLParser):
+    """A chapter of the Bible on eBible.org: its verses are the paragraphs, numbered as in the Bible."""
+
+    def __init__(self):
+        super().__init__()
+        self.inside = False
+        self.number = None
+        self.label = False
+        self.verses = {}
+        self.paragraphs = []
+        self.headings = {}
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "div" and attrs.get("class") == "main":
+            self.inside = True
+        elif tag == "ul" and self.inside:       # the links after the last verse
+            self.inside = False
+        elif tag == "span" and attrs.get("class") == "verse":
+            self.number = int(attrs["id"][1:])
+            self.verses[self.number] = ""
+            self.label = True
+
+    def handle_endtag(self, tag):
+        if tag == "span":
+            self.label = False
+
+    def handle_data(self, data):
+        if self.inside and self.number and not self.label:
+            self.verses[self.number] += data
+
+    def close(self):
+        super().close()
+        assert sorted(self.verses) == list(range(1, len(self.verses) + 1)), "verses missing"
+        self.paragraphs = [re.sub(r"\s+", " ", self.verses[n]).strip() for n in sorted(self.verses)]
+
+
 pages = {}
 
 
@@ -107,11 +144,18 @@ def page(data, tab):
     for name in tab["page"].split():
         url = urllib.parse.urljoin(data["base"], name)
         if url not in pages:
-            time.sleep(0.3)
             request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            html = urllib.request.urlopen(request, timeout=60).read().decode("utf-8", "replace")
-            pages[url] = Page()
+            for attempt in range(4):            # a site that is slow now and then
+                time.sleep(0.3 + 5 * attempt)
+                try:
+                    html = urllib.request.urlopen(request, timeout=60).read().decode("utf-8", "replace")
+                    break
+                except OSError:
+                    if attempt == 3:
+                        raise
+            pages[url] = Verses() if data.get("verses") else Page()
             pages[url].feed(html)
+            pages[url].close()
         before = len(whole.paragraphs)
         whole.paragraphs += pages[url].paragraphs
         for n, headings in pages[url].headings.items():
@@ -202,14 +246,16 @@ def check(data, tab):
             if plain(row[side]) in seen:
                 error(f"same {label} twice: {row[side]}")
             seen[plain(row[side])] = row
-    copied = set().union(*(runs(text[n - 1], COPIED) for n in allowed))
+    # A text in the public domain (the King James Bible) may be quoted.
+    copied = set() if data.get("public") else set().union(*(runs(text[n - 1], COPIED) for n in allowed))
     for row in good:
         for cell in row[:2]:
             if runs(cell, COPIED) & copied:
                 print(f"  look: {COPIED} words in a row from the text: {cell}")
         if len(row[0]) > 160 or len(row[1]) > 90:
             print(f"  look: long: {row[0]} -> {row[1]}")
-        stems = {w[:5] for p in paragraphs(row) for w in re.findall(r"[^\W\d_]{4,}", text[p - 1].lower())}
+        # Cards spell the KJV's æ as ae, so that it can be typed.
+        stems = {w[:5] for p in paragraphs(row) for w in re.findall(r"[^\W\d_]{4,}", text[p - 1].lower().replace("æ", "ae"))}
         words = [w for w in re.findall(r"[^\W\d_]{4,}", row[1].lower()) if w not in SMALL]
         missing = [w for w in words if w[:5] not in stems]
         if words and len(missing) * 2 >= len(words):

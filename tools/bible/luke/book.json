@@ -1,0 +1,32 @@
+{
+  "file": "Bible 42 Luke.xlsx",
+  "base": "https://ebible.org/eng-kjv/",
+  "verses": true,
+  "public": true,
+  "tabs": [
+    {"id": "01", "name": "Luke 01 Births foretold", "page": "LUK01.htm"},
+    {"id": "02", "name": "Luke 02 Birth of Jesus", "page": "LUK02.htm"},
+    {"id": "03", "name": "Luke 03 John the Baptist", "page": "LUK03.htm"},
+    {"id": "04", "name": "Luke 04 Temptation, Nazareth", "page": "LUK04.htm"},
+    {"id": "05", "name": "Luke 05 Draught of fishes", "page": "LUK05.htm"},
+    {"id": "06", "name": "Luke 06 Sermon on the plain", "page": "LUK06.htm"},
+    {"id": "07", "name": "Luke 07 Centurion and widow", "page": "LUK07.htm"},
+    {"id": "08", "name": "Luke 08 Sower, Jairus", "page": "LUK08.htm"},
+    {"id": "09", "name": "Luke 09 Transfiguration", "page": "LUK09.htm"},
+    {"id": "10", "name": "Luke 10 Good Samaritan", "page": "LUK10.htm"},
+    {"id": "11", "name": "Luke 11 Lord's Prayer", "page": "LUK11.htm"},
+    {"id": "12", "name": "Luke 12 Rich fool", "page": "LUK12.htm"},
+    {"id": "13", "name": "Luke 13 Repent or perish", "page": "LUK13.htm"},
+    {"id": "14", "name": "Luke 14 Great supper", "page": "LUK14.htm"},
+    {"id": "15", "name": "Luke 15 Prodigal son", "page": "LUK15.htm"},
+    {"id": "16", "name": "Luke 16 Rich man and Lazarus", "page": "LUK16.htm"},
+    {"id": "17", "name": "Luke 17 Ten lepers", "page": "LUK17.htm"},
+    {"id": "18", "name": "Luke 18 Pharisee and publican", "page": "LUK18.htm"},
+    {"id": "19", "name": "Luke 19 Zacchaeus", "page": "LUK19.htm"},
+    {"id": "20", "name": "Luke 20 Wicked husbandmen", "page": "LUK20.htm"},
+    {"id": "21", "name": "Luke 21 Signs of the end", "page": "LUK21.htm"},
+    {"id": "22", "name": "Luke 22 Last Supper", "page": "LUK22.htm"},
+    {"id": "23", "name": "Luke 23 Crucifixion", "page": "LUK23.htm"},
+    {"id": "24", "name": "Luke 24 Road to Emmaus", "page": "LUK24.htm"}
+  ]
+}

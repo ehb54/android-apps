@@ -1,0 +1,29 @@
+{
+  "file": "Bible 43 John.xlsx",
+  "base": "https://ebible.org/eng-kjv/",
+  "verses": true,
+  "public": true,
+  "tabs": [
+    {"id": "01", "name": "John 01 The Word", "page": "JHN01.htm"},
+    {"id": "02", "name": "John 02 Cana and the temple", "page": "JHN02.htm"},
+    {"id": "03", "name": "John 03 Nicodemus", "page": "JHN03.htm"},
+    {"id": "04", "name": "John 04 Woman of Samaria", "page": "JHN04.htm"},
+    {"id": "05", "name": "John 05 Pool of Bethesda", "page": "JHN05.htm"},
+    {"id": "06", "name": "John 06 Bread of life", "page": "JHN06.htm"},
+    {"id": "07", "name": "John 07 Feast of tabernacles", "page": "JHN07.htm"},
+    {"id": "08", "name": "John 08 Light of the world", "page": "JHN08.htm"},
+    {"id": "09", "name": "John 09 Man born blind", "page": "JHN09.htm"},
+    {"id": "10", "name": "John 10 Good shepherd", "page": "JHN10.htm"},
+    {"id": "11", "name": "John 11 Raising of Lazarus", "page": "JHN11.htm"},
+    {"id": "12", "name": "John 12 Bethany and Jerusalem", "page": "JHN12.htm"},
+    {"id": "13", "name": "John 13 Washing of feet", "page": "JHN13.htm"},
+    {"id": "14", "name": "John 14 The Comforter", "page": "JHN14.htm"},
+    {"id": "15", "name": "John 15 The true vine", "page": "JHN15.htm"},
+    {"id": "16", "name": "John 16 Sorrow into joy", "page": "JHN16.htm"},
+    {"id": "17", "name": "John 17 That they may be one", "page": "JHN17.htm"},
+    {"id": "18", "name": "John 18 Arrest and trial", "page": "JHN18.htm"},
+    {"id": "19", "name": "John 19 Crucifixion", "page": "JHN19.htm"},
+    {"id": "20", "name": "John 20 The risen Lord", "page": "JHN20.htm"},
+    {"id": "21", "name": "John 21 By the sea of Tiberias", "page": "JHN21.htm"}
+  ]
+}

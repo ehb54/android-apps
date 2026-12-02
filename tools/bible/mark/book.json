@@ -1,0 +1,24 @@
+{
+  "file": "Bible 41 Mark.xlsx",
+  "base": "https://ebible.org/eng-kjv/",
+  "verses": true,
+  "public": true,
+  "tabs": [
+    {"id": "01", "name": "Mark 01 Baptism of Jesus", "page": "MRK01.htm"},
+    {"id": "02", "name": "Mark 02 Paralytic and sabbath", "page": "MRK02.htm"},
+    {"id": "03", "name": "Mark 03 The twelve chosen", "page": "MRK03.htm"},
+    {"id": "04", "name": "Mark 04 Sower and storm", "page": "MRK04.htm"},
+    {"id": "05", "name": "Mark 05 Legion and Jairus", "page": "MRK05.htm"},
+    {"id": "06", "name": "Mark 06 Death of John", "page": "MRK06.htm"},
+    {"id": "07", "name": "Mark 07 Tradition of the elders", "page": "MRK07.htm"},
+    {"id": "08", "name": "Mark 08 Peter's confession", "page": "MRK08.htm"},
+    {"id": "09", "name": "Mark 09 Transfiguration", "page": "MRK09.htm"},
+    {"id": "10", "name": "Mark 10 Great possessions", "page": "MRK10.htm"},
+    {"id": "11", "name": "Mark 11 Entry to Jerusalem", "page": "MRK11.htm"},
+    {"id": "12", "name": "Mark 12 Vineyard and tribute", "page": "MRK12.htm"},
+    {"id": "13", "name": "Mark 13 Signs of the end", "page": "MRK13.htm"},
+    {"id": "14", "name": "Mark 14 Last Supper", "page": "MRK14.htm"},
+    {"id": "15", "name": "Mark 15 Crucifixion", "page": "MRK15.htm"},
+    {"id": "16", "name": "Mark 16 Resurrection", "page": "MRK16.htm"}
+  ]
+}
