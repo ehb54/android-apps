@@ -2292,8 +2292,8 @@
         },
         {
             "file": "GA 104 Apocalypse of St. John.xlsx",
-            "bytes": 44390,
-            "sha256": "172bac9e63e24e702e63fcb8c26410a14e35fe3e2f3f73669300c6ddcbc9746f",
+            "bytes": 45804,
+            "sha256": "cd41467c8ee9f7a8be5bffa94871d7becf17daeded456a549e7e044a13c070f1",
             "group": [
                 "GA",
                 "GA 104 Apocalypse of St. John"
@@ -2302,14 +2302,14 @@
                 {
                     "name": "GA 104 00 Introductory lecture",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 00 Introductory lecture",
-                    "version": "2eeb524800b4fd5f98833f1e5129d33e96496bf659d8f647af113a436f7d5c88",
+                    "version": "e1d7cd7c40912c5729ea20a42483dd857d23e82b5ac955987755d5d495802611",
                     "cards": 58,
                     "tab": "GA 104 00 Introductory lecture"
                 },
                 {
                     "name": "GA 104 01 Initiation",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 01 Initiation",
-                    "version": "8b49afb48ff755c41b75dfb3f409cf8f667270c7ab28620a1fbff817d995bb93",
+                    "version": "074a70dc80e1785a3bfd1fb0e1063fd75e9eeaf580c32c2390368dda77d065b1",
                     "cards": 54,
                     "tab": "GA 104 01 Initiation"
                 },
@@ -2323,71 +2323,71 @@
                 {
                     "name": "GA 104 03 Seven churches",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 03 Seven churches",
-                    "version": "69622b28ab0d702a7c40f8f99af6aea6b1e6087d0189888582f52789e931069c",
-                    "cards": 59,
+                    "version": "d0f87a1c24c9770c8506fbc42a58f75b72a8a95cfddd43a34b1e3dc256d9e464",
+                    "cards": 60,
                     "tab": "GA 104 03 Seven churches"
                 },
                 {
                     "name": "GA 104 04 Seven seals",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 04 Seven seals",
-                    "version": "ba66e56c167757427c45476eff1f0b3d1daa3ee77af391704f232a5c81cf36a9",
-                    "cards": 48,
+                    "version": "b1cd6a5a6f8db3bea31e5ed2a362bf8c2c8d625a6c8c71e3986365fca919a894",
+                    "cards": 49,
                     "tab": "GA 104 04 Seven seals"
                 },
                 {
                     "name": "GA 104 05 Saturn, Sun and Moon",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 05 Saturn, Sun and Moon",
-                    "version": "216305a1d1884ea6e9f1a5a1799200056c98ff3264a7017dcd33e4bbf01c4529",
-                    "cards": 39,
+                    "version": "7bd1335800fe118987f55f48e14764045cf93db9dc5520f0da3891ee8910a8aa",
+                    "cards": 44,
                     "tab": "GA 104 05 Saturn, Sun and Moon"
                 },
                 {
                     "name": "GA 104 06 Atlantis to Golgotha",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 06 Atlantis to Golgotha",
-                    "version": "a67757f43cb3b3c97c12bcbd4efb149fda74c492725749183d387f88e01ce31c",
-                    "cards": 56,
+                    "version": "12c8632f9f22fda9bed6d87f013b4487e296d380ebfcb1f8f17d5596699991bf",
+                    "cards": 58,
                     "tab": "GA 104 06 Atlantis to Golgotha"
                 },
                 {
                     "name": "GA 104 07 The abyss",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 07 The abyss",
-                    "version": "17a352850ad7b2ef011d87847f456b08ba42c135e37434022b5c1cdc847da926",
-                    "cards": 56,
+                    "version": "1f2dc6c524685fa0908b4730900d4709ff8fa43669c0f06ad5425b4b23b174c5",
+                    "cards": 57,
                     "tab": "GA 104 07 The abyss"
                 },
                 {
                     "name": "GA 104 08 Two-edged sword",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 08 Two-edged sword",
-                    "version": "e7a72483adecb71e575559735355d59be6f36a48fa82b30ff88a9509aabd5188",
-                    "cards": 56,
+                    "version": "afb05a08355c69de37bad510c96d1b774044b8f480d29db489b3f9715a396999",
+                    "cards": 57,
                     "tab": "GA 104 08 Two-edged sword"
                 },
                 {
                     "name": "GA 104 09 Seven-headed beast",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 09 Seven-headed beast",
-                    "version": "7c3a0da104dbf04b4988dc42ee01251ebccfe028f19f81539e51620cb42b6cf8",
-                    "cards": 49,
+                    "version": "ec19c69e2adf56363259a05ef860fecfd15ee8f92b50fe27b79c0b62512358b3",
+                    "cards": 51,
                     "tab": "GA 104 09 Seven-headed beast"
                 },
                 {
                     "name": "GA 104 10 Number seven",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 10 Number seven",
-                    "version": "661d0fef6b9e637b7cae6e62f138cccbb3cb6c48e7f45d190aeb810ba2a873a6",
-                    "cards": 56,
+                    "version": "9ecb5e2f8297d2aa2c000ded9d527fc011adf19d33e4637774f97583be1ac68a",
+                    "cards": 60,
                     "tab": "GA 104 10 Number seven"
                 },
                 {
                     "name": "GA 104 11 Number 666",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 11 Number 666",
-                    "version": "c746975bd5cf66841ca821f414ab48199993e621aa8adac028d47491b4fb002c",
-                    "cards": 49,
+                    "version": "00c8b86aebcc4f0c837e1b0ee52d515bede65bcfd8d21fee9eefe433f8cc81e5",
+                    "cards": 55,
                     "tab": "GA 104 11 Number 666"
                 },
                 {
                     "name": "GA 104 12 First, second death",
                     "source": "GA 104 Apocalypse of St. John.xlsx#GA 104 12 First, second death",
-                    "version": "31678dfac02f6b7b962a8360c390cfc01af95fe58b07dd4eeb7239f3dd7bb5e8",
-                    "cards": 52,
+                    "version": "eaef7bd49253a420cb35a7fd699516f89a3051d1dc8f86cf7679afe8457e4b74",
+                    "cards": 55,
                     "tab": "GA 104 12 First, second death"
                 }
             ]
