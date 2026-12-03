@@ -2591,8 +2591,8 @@
         },
         {
             "file": "GA 136 Spiritual Beings.xlsx",
-            "bytes": 35935,
-            "sha256": "395b11f2e203849be40d354c7952dfece429b0b66c0c0b659084371c9f38f9e3",
+            "bytes": 45892,
+            "sha256": "69ef0778ea05384e06ea5d79a2f01e938ed4a76ab4977a539315ad8eb48001ac",
             "group": [
                 "GA",
                 "GA 136 Spiritual Beings"
@@ -2601,99 +2601,99 @@
                 {
                     "name": "GA 136 Lecture 01",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 01",
-                    "version": "d9c5dfe4eda232120c2206dd1b3ac98f2c9ee89e1a9039dee09c91aa195abd29",
-                    "cards": 34,
+                    "version": "fa9eda3da32a88a2ad4e7fcff7351d9c9393c6c0ef29781401880ce554b5f11a",
+                    "cards": 47,
                     "tab": "GA 136 Lecture 01"
                 },
                 {
                     "name": "GA 136 Lecture 02",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 02",
-                    "version": "8e888a8c008e966a2f93208e74f17d5c14b233944388fdde6de614d106ced538",
-                    "cards": 34,
+                    "version": "9209808cd6899d9bf8e2cc9e0956c5be5499192d574d7be05dd707b1f58c8eb0",
+                    "cards": 51,
                     "tab": "GA 136 Lecture 02"
                 },
                 {
                     "name": "GA 136 Lecture 03",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 03",
-                    "version": "0fe52bb86a4991785a3d342950c54e0b98cfc9c0bcdda59dbfd445e793c3aad1",
-                    "cards": 32,
+                    "version": "9052adcc7bd0ef42c3ff7fcb170358d5007541a1ad16d7b4fea1bc8cb0b3b3c4",
+                    "cards": 46,
                     "tab": "GA 136 Lecture 03"
                 },
                 {
                     "name": "GA 136 Lecture 04",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 04",
-                    "version": "bcd4a053b8628360ef70be4987c5919994c58193e9848407a625084fcb877e40",
-                    "cards": 32,
+                    "version": "4b0f5c06d1aa6acf3aecb241b3e88f7e953687d2f2da687de89a50b006d5d3e5",
+                    "cards": 49,
                     "tab": "GA 136 Lecture 04"
                 },
                 {
                     "name": "GA 136 Lecture 05",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 05",
-                    "version": "ed197e8bbe1df27d516d4c4dda0a88a568275ac75f6e442b06cf9bb63f822a59",
-                    "cards": 39,
+                    "version": "1f05da0675d42d936051adb64ff385709291583080c8db57c7941c2da938db93",
+                    "cards": 52,
                     "tab": "GA 136 Lecture 05"
                 },
                 {
                     "name": "GA 136 Lecture 06",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 06",
-                    "version": "eed9d73a0aff451e985287346e89daf557f000a18ed787e022e15a897dbe8593",
-                    "cards": 31,
+                    "version": "6e86406d7f140531b85bf8036e7a11ac8fd3e59abfb86ca977a4d03f1c642d74",
+                    "cards": 50,
                     "tab": "GA 136 Lecture 06"
                 },
                 {
                     "name": "GA 136 Lecture 07",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 07",
-                    "version": "926782de4b422c22ef85a62eb7b2ed9165950bbd0384060ecc2ad4906444e2b1",
-                    "cards": 34,
+                    "version": "e9714bd8001a9e39dc3fc2973183e8644559d540b7723d9f6975d311265a6856",
+                    "cards": 56,
                     "tab": "GA 136 Lecture 07"
                 },
                 {
                     "name": "GA 136 Lecture 08",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 08",
-                    "version": "5a34aa546dc5558844d8c708250605ba7021705121b90ee9c9599adfc66f91d8",
-                    "cards": 35,
+                    "version": "54dbf66e8e4f7f3cd0fbc5687f5f631155f838f8dc998d68130a9028791f76aa",
+                    "cards": 55,
                     "tab": "GA 136 Lecture 08"
                 },
                 {
                     "name": "GA 136 Lecture 09",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 09",
-                    "version": "5fdcafdd21821f72c11bf7600d63fe439b46316a4968212d5b3aa725c556322b",
-                    "cards": 40,
+                    "version": "0079ba3ab71639a67b52d2b8f97d06f5fddebb7d5e5ae80f37a6a48320da591c",
+                    "cards": 58,
                     "tab": "GA 136 Lecture 09"
                 },
                 {
                     "name": "GA 136 Lecture 10",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 10",
-                    "version": "3779b39f5d4de63e24aa15483cf8c94705cb520543d028636cc4571e87aa76ee",
-                    "cards": 39,
+                    "version": "1c7b1fb03f8d202c772498122fdac889f36f281d8f3c4db3a1cf0cd0ba08492a",
+                    "cards": 57,
                     "tab": "GA 136 Lecture 10"
                 },
                 {
                     "name": "GA 136 Kalevala",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Kalevala",
-                    "version": "c8800685457607b038225653cee7e1912b70a1f1de044cbb8b38952f964de9d4",
-                    "cards": 56,
+                    "version": "0cc1663b01759966535a39cf62d25eae300fac5566e1da82ff403885bc93976a",
+                    "cards": 58,
                     "tab": "GA 136 Kalevala"
                 },
                 {
                     "name": "GA 136 Occultism, Initiation",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Occultism, Initiation",
-                    "version": "066f1b3347064fb25559cca13bd8ad66a72af224d594a344520a01ed50e55b61",
-                    "cards": 55,
+                    "version": "64d3ee0f546e2490397d90b06dcb8556b27ea2c6a00938b79b7a3094e5bfe9ec",
+                    "cards": 57,
                     "tab": "GA 136 Occultism, Initiation"
                 },
                 {
                     "name": "GA 136 To the Russians 1912",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 To the Russians 1912",
-                    "version": "404124c7eb53088812eb7a2339562d0aaa6e7237ab2c3d440d612519f3fe4e6b",
-                    "cards": 46,
+                    "version": "b5efb0d55f8d9a86fcb56d0461aee0b62dc94422426f2389f78627d0fdddd3d1",
+                    "cards": 48,
                     "tab": "GA 136 To the Russians 1912"
                 },
                 {
                     "name": "GA 136 To the Russians 1913",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 To the Russians 1913",
-                    "version": "8366a87b222a489745ab0eec115999598b6d22e519935b665fa6308cff273a8c",
-                    "cards": 46,
+                    "version": "dd8d2d504d911d8553d31e0fbd1853e7dff47ebeb11c7c38a6cbdec5037e2ce9",
+                    "cards": 47,
                     "tab": "GA 136 To the Russians 1913"
                 }
             ]
