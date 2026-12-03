@@ -131,14 +131,15 @@ when the samples had grown to some 250 quizzes. Decisions made with eb:
 - **A group is a path** on the quiz (`Quiz.group`, `["German", "History"]`), with
   no list of groups anywhere: one exists as long as something is in it, and when
   the open one empties, the list shows the nearest one that is left.
-- **Samples bring their group.** The catalog names each file's (`SampleFile.group`),
-  from `sampleGroup` in `engine/Groups.kt`: German and the word list, GA and the
-  volume, Bible and the book ("40 Matthew": its place among the 66 books keeps them
-  in order), Chemistry, French; a new kind of sample gets a line there. A quiz that
-  was never moved is in its sample's group by the same rule, so samples added
-  before there were groups have theirs too. A group in the catalog that the app's
-  rule does not know is kept with the quiz when it is added, so new groups need
-  no new app.
+- **Samples bring their group.** The catalog names each file's
+  (`SampleFile.group`), from `sampleGroup` in `engine/Groups.kt`: German and the
+  word list, GA and the volume (or Topics, for topics gathered from several
+  volumes), Bible and the book ("40 Matthew": its place among the 66 books keeps
+  them in order), Chemistry, French; a new kind of sample gets a line there. A
+  quiz that was never moved is in its sample's group by the same rule, so samples
+  added before there were groups have theirs too. A group in the catalog that the
+  app's rule does not know is kept with the quiz when it is added, so new groups
+  need no new app.
 - **Any quiz can be moved:** *Move to group…* in its menu, to a group from the list
   or any name typed ("German / Own"; empty is the top). An update of the sample
   leaves it there. A new or imported quiz goes in the group open in the list.

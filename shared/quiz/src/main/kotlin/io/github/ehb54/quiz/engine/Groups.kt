@@ -30,6 +30,8 @@ fun sampleGroup(file: String): List<String> {
         name == "Amino acids" || name == "Chemical symbols" -> listOf("Chemistry")
         // A volume of Rudolf Steiner's complete edition: "GA 013 Occult Science".
         Regex("GA \\d{3}[a-z]? .+").matches(name) -> listOf("GA", name)
+        // Topics gathered from several volumes, one quiz each, after the volumes.
+        name == "Steiner topics" -> listOf("GA", "Topics")
         // A book of the Bible, numbered by its place among the 66 so the books keep their
         // order: "Bible 40 Matthew" is in Bible, 40 Matthew.
         Regex("Bible \\d{2} .+").matches(name) -> listOf("Bible", name.removePrefix("Bible "))

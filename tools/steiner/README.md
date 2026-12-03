@@ -23,6 +23,7 @@ with one tab, and so one quiz, per lecture, chapter or part of a long chapter.
 | `ga234` | *Anthroposophy, an Introduction*, nine lectures, Dornach 1924 |
 | `ga312` | *Spiritual Science and Medicine*, twenty lectures, 1920 |
 | `ga316` | *Course for Young Doctors*, lectures of 1924 |
+| `topics` | Topics gathered from several volumes, one quiz each: Scythianus |
 
 - **Source:** the English editions on the Rudolf Steiner Archive that each `book.json`
   names, whose terms the quizzes use. The translations are not ours to copy: pages are
@@ -35,8 +36,8 @@ with one tab, and so one quiz, per lecture, chapter or part of a long chapter.
   checking and stay out of the workbook. Lines starting with # are comments.
 - **Names decide the group:** a workbook called "GA 013 Occult Science.xlsx" puts its
   quizzes in the group GA, GA 013 Occult Science (`sampleGroup` in `shared/quiz`).
-- **`quiz.py`:** `tabs`, `outline`, `read`, `check`, `review`, `build`; run it without
-  arguments for what they do.
+- **`quiz.py`:** `tabs`, `outline`, `read`, `check`, `review`, `build`, `find`; run it
+  without arguments for what they do.
 - **Checked twice:** every volume was read against the text by someone other than its
   writer, with `quiz.py review`, which prints each paragraph with its cards and the
   paragraphs that have none. Do the same for a new one: in GA 4 to 13 alone that reading
@@ -45,6 +46,25 @@ with one tab, and so one quiz, per lecture, chapter or part of a long chapter.
 - **After a change:** `quiz.py check`, `quiz.py build`, then regenerate the catalog (the
   command is in `SampleCatalogTest`'s comment). A card whose question or answer changes
   starts again without its progress.
+
+## Topics
+
+`topics/` builds "Steiner topics.xlsx", in the group GA, Topics: one quiz for each topic
+Steiner speaks of in several volumes. A topic's tab names the passages it draws on, each
+a part of a page, `GA113/English/SOL/19090831p01.html#12-18` being paragraphs 12 to 18
+of that page as `outline` numbers a whole page (`#12` is one paragraph; the base is the
+archive's `Lectures/` folder). Their paragraphs are numbered through, and `read` and
+`review` head each part with its page's title.
+
+- **Finding the passages:** AnthroWiki's article on a topic lists where Steiner speaks of
+  it; `quiz.py find <pattern> GA113 GA093 ...` then gives the pages of those volumes, and
+  their paragraphs, that match. Translations spell names differently (Scythianus,
+  Skythianos), so the pattern allows for both (`s[ck]ythian`). Take a passage with
+  enough around it to make sense, not the whole lecture.
+- **Cards** ask about the topic and what the passages say of it, by the rules below;
+  a question names the volume where the sources differ or the place matters ("In GA 93,
+  ..."). Pick needs some twenty cards or more in a tab: a topic with less to say
+  becomes part of a wider one.
 
 ## Writing cards
 

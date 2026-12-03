@@ -3542,6 +3542,24 @@
                     "pictures": 6
                 }
             ]
+        },
+        {
+            "file": "Steiner topics.xlsx",
+            "bytes": 4375,
+            "sha256": "c2dda7e38254385fe8b8873fdd8c95fa63eb209803b9461aff0915c47fe5c2ca",
+            "group": [
+                "GA",
+                "Topics"
+            ],
+            "quizzes": [
+                {
+                    "name": "Scythianus",
+                    "source": "Steiner topics.xlsx#Scythianus",
+                    "version": "612b3f1dbbf9255e197ca5e844251886e7b64acc8ceca6a507b58f84c1a22561",
+                    "cards": 45,
+                    "tab": "Scythianus"
+                }
+            ]
         }
     ]
 }

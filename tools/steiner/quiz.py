@@ -9,6 +9,7 @@ each of question, answer, and the paragraph(s) of the page the answer comes from
   quiz.py check   <book> [tab]       format, overlaps, copied wording, and answers against their paragraphs
   quiz.py review  <book> <tab> [from]    each paragraph with its cards, and which paragraphs have none
   quiz.py build   [book ...]         the workbooks, in apps/quiz/samples (then regenerate the catalog)
+  quiz.py find    <pattern> <GA113 ...>  the volumes' English pages and paragraphs that match, for a topic
 
 Pages are read into memory and never saved: the translations are not ours to copy."""
 import json
@@ -59,6 +60,8 @@ class Page(HTMLParser):
         self.text = None
         self.paragraphs = []
         self.headings = {}
+        self.title = ""
+        self.in_title = False
 
     def flush(self):
         if self.text is not None:
@@ -74,7 +77,9 @@ class Page(HTMLParser):
         self.heading = False
 
     def handle_starttag(self, tag, attrs):
-        if tag == "main":
+        if tag == "title":
+            self.in_title = True
+        elif tag == "main":
             self.inside = True
         elif tag in ("script", "style"):
             self.skip += 1
@@ -86,7 +91,9 @@ class Page(HTMLParser):
             self.text += " "
 
     def handle_endtag(self, tag):
-        if tag in ("script", "style"):
+        if tag == "title":
+            self.in_title = False
+        elif tag in ("script", "style"):
             self.skip -= 1
         elif tag in ("p", "li", "main") or re.fullmatch("h[1-6]", tag):
             self.flush()
@@ -94,7 +101,9 @@ class Page(HTMLParser):
             self.inside = False
 
     def handle_data(self, data):
-        if self.inside and not self.skip and self.text is not None:
+        if self.in_title:
+            self.title += data
+        elif self.inside and not self.skip and self.text is not None:
             self.text += data
 
 
@@ -138,28 +147,49 @@ class Verses(HTMLParser):
 pages = {}
 
 
+def fetch(url):
+    # Some addresses have dashes and the like in them ("52_1906–1908.html").
+    request = urllib.request.Request(urllib.parse.quote(url, safe=":/%?=&"), headers={"User-Agent": "Mozilla/5.0"})
+    for attempt in range(4):            # a site that is slow now and then
+        time.sleep(0.3 + 5 * attempt)
+        try:
+            return urllib.request.urlopen(request, timeout=60).read().decode("utf-8", "replace")
+        except OSError:
+            if attempt == 3:
+                raise
+
+
+def load(url, verses=False):
+    """A page's paragraphs, kept in memory for this run only."""
+    if url not in pages:
+        pages[url] = Verses() if verses else Page()
+        pages[url].feed(fetch(url))
+        pages[url].close()
+    return pages[url]
+
+
+def title(found):
+    return re.sub(r"\s+\W+\s+Rudolf Steiner Archive$", "", " ".join(getattr(found, "title", "").split()))
+
+
 def page(data, tab):
-    """A tab's page; a tab may name several, whose paragraphs are then numbered through."""
+    """A tab's page; a tab may name several, whose paragraphs are then numbered through.
+    "page.html#12-18" (or "#12") takes only those paragraphs of a page, headed by its title,
+    and a full address names a page of another volume: a topic gathered from several."""
     whole = Page()
     for name in tab["page"].split():
-        url = urllib.parse.urljoin(data["base"], name)
-        if url not in pages:
-            request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            for attempt in range(4):            # a site that is slow now and then
-                time.sleep(0.3 + 5 * attempt)
-                try:
-                    html = urllib.request.urlopen(request, timeout=60).read().decode("utf-8", "replace")
-                    break
-                except OSError:
-                    if attempt == 3:
-                        raise
-            pages[url] = Verses() if data.get("verses") else Page()
-            pages[url].feed(html)
-            pages[url].close()
-        before = len(whole.paragraphs)
-        whole.paragraphs += pages[url].paragraphs
-        for n, headings in pages[url].headings.items():
-            whole.headings.setdefault(before + n, []).extend(headings)
+        address, _, part = name.partition("#")
+        found = load(urllib.parse.urljoin(data["base"], address), data.get("verses"))
+        first, _, last = part.partition("-")
+        first, last = int(first or 1), int(last or first or len(found.paragraphs))
+        assert 1 <= first <= last <= len(found.paragraphs), f"{address} has no paragraphs {part}"
+        before = len(whole.paragraphs) - first + 1
+        whole.paragraphs += found.paragraphs[first - 1:last]
+        if part:
+            whole.headings.setdefault(before + first, []).append(f"{title(found) or address}, ¶{part} of its page")
+        for n, headings in found.headings.items():
+            if first <= n <= last:
+                whole.headings.setdefault(before + n, []).extend(headings)
     return whole
 
 
@@ -195,6 +225,32 @@ def read(data, tab, span):
             print("##", heading)
         print(f"[{n}] {text}\n")
     print("-- end of the tab")
+
+
+ARCHIVE = "https://rsarchive.org/Lectures/"
+
+
+def find_words(pattern, volumes):
+    """The English pages of volumes on the archive (GA113) whose text matches a pattern, and where."""
+    for volume in volumes:
+        index = f"{ARCHIVE}{volume}/"
+        try:
+            links = {urllib.parse.urljoin(index, link) for link in re.findall(r'href="([^"#]+\.html)"', fetch(index))}
+        except OSError as error:
+            print(f"{volume}: {error}")
+            continue
+        links = sorted(link for link in links if link.startswith(index) and "/German/" not in link)
+        print(f"{volume}: {len(links)} pages", flush=True)
+        for link in links:
+            try:
+                found = load(link)
+            except OSError as error:            # an index may link to a page that is gone
+                print(f"  {link.removeprefix(ARCHIVE)}: {error}")
+                continue
+            hits = [n for n, text in enumerate(found.paragraphs, 1) if re.search(pattern, text, re.I)]
+            if hits:
+                print(f"  {link.removeprefix(ARCHIVE)} ¶{', '.join(map(str, hits))} "
+                      f"of {len(found.paragraphs)}: {title(found)}", flush=True)
 
 
 def plain(text):
@@ -338,13 +394,18 @@ def main(command, *args):
         for name in args or sorted(p.parent.name for p in HERE.glob("*/book.json")):
             build(book(name))
         return
+    if command == "find":
+        find_words(args[0], args[1:])
+        return
     data = book(args[0])
     tabs = [find(data, args[1])] if len(args) > 1 else data["tabs"]
     if command == "tabs":
         for tab in tabs:
             numbers = covered(data, tab)
             words = sum(len(page(data, tab).paragraphs[n - 1].split()) for n in numbers)
-            print(f"{tab['id']:4} {tab['name']:31} {tab['page']:22} ¶{numbers[0]}-{numbers[-1]} "
+            parts = tab["page"].split()
+            where = parts[0] if len(parts) == 1 else f"{len(parts)} passages"
+            print(f"{tab['id']:4} {tab['name']:31} {where:22} ¶{numbers[0]}-{numbers[-1]} "
                   f"{words} words, {len(cards(data, tab))} cards")
     elif command == "check":
         if sum(check(data, tab) for tab in tabs):
