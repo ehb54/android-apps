@@ -2918,8 +2918,8 @@
         },
         {
             "file": "GA 234 Anthroposophy, an Introduction.xlsx",
-            "bytes": 26359,
-            "sha256": "f2f891ecc2aff79f4712ff0b1c3bac51caa9e76c67f85b80e396214ad1a190c1",
+            "bytes": 28074,
+            "sha256": "3470172bb0d57c8592a644d8376c0f0a1331f74e7e8ec44149a3460eed2f2a24",
             "group": [
                 "GA",
                 "GA 234 Anthroposophy, an Introduction"
@@ -2928,64 +2928,64 @@
                 {
                     "name": "GA 234 01 What men long for",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 01 What men long for",
-                    "version": "47f1b565161f8efffa9774de5022635fdd207e7b010c352d9c5cae237f5a1fa3",
-                    "cards": 48,
+                    "version": "c89de48547ce6c9360d92042a4558f0eb3c827516ba4552d82f1ba57dc8fdd30",
+                    "cards": 50,
                     "tab": "GA 234 01 What men long for"
                 },
                 {
                     "name": "GA 234 02 Meditation",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 02 Meditation",
-                    "version": "ce54106ca891d7f0e80fdc770f3e419a977fc06bad9c85ac213be5ad34b249a0",
-                    "cards": 43,
+                    "version": "fc0ab00e13ad7d49159878d58cb8aa8a66ac3c2ceca4193d5ec9bc197211d8b0",
+                    "cards": 46,
                     "tab": "GA 234 02 Meditation"
                 },
                 {
                     "name": "GA 234 03 Science of Initiation",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 03 Science of Initiation",
-                    "version": "3fd40b9ed75d1fe3cd96355937df152c3f43d71969fb59e87cf111c0eb3d56aa",
-                    "cards": 38,
+                    "version": "a443707f7fa959f847a61187423ac01e4e23733a80097918e3400edba90c8dbd",
+                    "cards": 47,
                     "tab": "GA 234 03 Science of Initiation"
                 },
                 {
                     "name": "GA 234 04 Inspiration",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 04 Inspiration",
-                    "version": "802df5b209101f122808f6d4f26447d1722baa7309f7cb8f153f8be3184fd56b",
-                    "cards": 50,
+                    "version": "8f06fe44bdbe887f82dbb987facd8e5386e506a846e52fcf1920b0352064adb3",
+                    "cards": 55,
                     "tab": "GA 234 04 Inspiration"
                 },
                 {
                     "name": "GA 234 05 Love, Intuition, Ego",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 05 Love, Intuition, Ego",
-                    "version": "7e22a646bce592163e6f93ad59a2d462f06330a87062a82e3dfa247c88c3ae3f",
-                    "cards": 49,
+                    "version": "9cccb9b4e633f1517757f1711ff3fc62c1345a3e66c264724ccbf36f7dcc5663",
+                    "cards": 50,
                     "tab": "GA 234 05 Love, Intuition, Ego"
                 },
                 {
                     "name": "GA 234 06 Respiration, warmth",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 06 Respiration, warmth",
-                    "version": "17bbc64c627947c7d7e32c2cf8761e967e60e503638707437b0cd0a6f156e36d",
-                    "cards": 43,
+                    "version": "ddd2ed5c0c0383edf203bad61c702c4f7445c877cdd2b791ad1bc1db85176ba6",
+                    "cards": 45,
                     "tab": "GA 234 06 Respiration, warmth"
                 },
                 {
                     "name": "GA 234 07 Dream life",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 07 Dream life",
-                    "version": "53c2ffcd437a8fda92ace525c23a0cded033113c4d45a9428289fb0cfe8fa565",
-                    "cards": 38,
+                    "version": "1aa0e3f76124188652980df6320ef969e8514090f26a70c96e5ef320418eec4c",
+                    "cards": 40,
                     "tab": "GA 234 07 Dream life"
                 },
                 {
                     "name": "GA 234 08 Building of destiny",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 08 Building of destiny",
-                    "version": "d52950a9e86e8f891f8c0c877e7164c7fb4043b7f0f5029fc976571d0bfdd91f",
-                    "cards": 39,
+                    "version": "317a26139cc20e9153b6b415ef48970175f8008ac331bda04e234f299d51453a",
+                    "cards": 42,
                     "tab": "GA 234 08 Building of destiny"
                 },
                 {
                     "name": "GA 234 09 Memory and real self",
                     "source": "GA 234 Anthroposophy, an Introduction.xlsx#GA 234 09 Memory and real self",
-                    "version": "93c72827740db48bdc9e34428fb05f7c3437372392887a8b9761551cc06b1c77",
-                    "cards": 36,
+                    "version": "e0e13cf930687692a6042cde6461ac7259e2b92eaa11704725803723981ecc18",
+                    "cards": 38,
                     "tab": "GA 234 09 Memory and real self"
                 }
             ]
