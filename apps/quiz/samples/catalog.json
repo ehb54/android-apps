@@ -2591,8 +2591,8 @@
         },
         {
             "file": "GA 136 Spiritual Beings.xlsx",
-            "bytes": 22051,
-            "sha256": "a1e546eb5058469c6b50c0469085d98e25e6054a8291f4170c02661027acba2f",
+            "bytes": 35935,
+            "sha256": "395b11f2e203849be40d354c7952dfece429b0b66c0c0b659084371c9f38f9e3",
             "group": [
                 "GA",
                 "GA 136 Spiritual Beings"
@@ -2667,6 +2667,34 @@
                     "version": "3779b39f5d4de63e24aa15483cf8c94705cb520543d028636cc4571e87aa76ee",
                     "cards": 39,
                     "tab": "GA 136 Lecture 10"
+                },
+                {
+                    "name": "GA 136 Kalevala",
+                    "source": "GA 136 Spiritual Beings.xlsx#GA 136 Kalevala",
+                    "version": "c8800685457607b038225653cee7e1912b70a1f1de044cbb8b38952f964de9d4",
+                    "cards": 56,
+                    "tab": "GA 136 Kalevala"
+                },
+                {
+                    "name": "GA 136 Occultism, Initiation",
+                    "source": "GA 136 Spiritual Beings.xlsx#GA 136 Occultism, Initiation",
+                    "version": "066f1b3347064fb25559cca13bd8ad66a72af224d594a344520a01ed50e55b61",
+                    "cards": 55,
+                    "tab": "GA 136 Occultism, Initiation"
+                },
+                {
+                    "name": "GA 136 To the Russians 1912",
+                    "source": "GA 136 Spiritual Beings.xlsx#GA 136 To the Russians 1912",
+                    "version": "404124c7eb53088812eb7a2339562d0aaa6e7237ab2c3d440d612519f3fe4e6b",
+                    "cards": 46,
+                    "tab": "GA 136 To the Russians 1912"
+                },
+                {
+                    "name": "GA 136 To the Russians 1913",
+                    "source": "GA 136 Spiritual Beings.xlsx#GA 136 To the Russians 1913",
+                    "version": "8366a87b222a489745ab0eec115999598b6d22e519935b665fa6308cff273a8c",
+                    "cards": 46,
+                    "tab": "GA 136 To the Russians 1913"
                 }
             ]
         },

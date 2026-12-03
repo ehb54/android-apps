@@ -11,6 +11,10 @@
     {"id": "07", "name": "GA 136 Lecture 07", "page": "19120410p01.html"},
     {"id": "08", "name": "GA 136 Lecture 08", "page": "19120411a01.html"},
     {"id": "09", "name": "GA 136 Lecture 09", "page": "19120413p01.html"},
-    {"id": "10", "name": "GA 136 Lecture 10", "page": "19120414p01.html"}
+    {"id": "10", "name": "GA 136 Lecture 10", "page": "19120414p01.html"},
+    {"id": "11", "name": "GA 136 Kalevala", "page": "https://rsarchive.org/Lectures/GA158/English/SOL/19120409p01.html"},
+    {"id": "12", "name": "GA 136 Occultism, Initiation", "page": "https://rsarchive.org/Lectures/GA136/English/SOL/19120412p01.html"},
+    {"id": "13", "name": "GA 136 To the Russians 1912", "page": "https://rsarchive.org/Lectures/GA158/English/SOL/19120411p01.html"},
+    {"id": "14", "name": "GA 136 To the Russians 1913", "page": "https://rsarchive.org/Lectures/GA158/English/SOL/19130605p01.html"}
   ]
 }
