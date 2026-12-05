@@ -6,6 +6,12 @@
     <issue id="UnusedResources">
         <ignore regexp="core_ui_" />
     </issue>
+    <!-- Quiz's German with Sie is German in XF, a private-use region code chosen so
+         that no real region gets it (values-de-rXF; apps/quiz/DESIGN.md, Languages). -->
+    <issue id="WrongRegion">
+        <ignore path="**/values-de-rXF" />
+        <ignore regexp="\bXF\b" />
+    </issue>
     <!-- An androidx library's own lint checks were built for another lint
          version and are skipped; not something this code can fix. -->
     <issue id="ObsoleteLintCustomCheck" severity="ignore" />

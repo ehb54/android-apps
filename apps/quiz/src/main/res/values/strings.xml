@@ -17,7 +17,7 @@
     <string name="language_title">Language</string>
     <string name="language_system">System language</string>
     <!-- Each language's name in itself, the same whatever the app's language. German
-         comes twice: du (values-de) and Sie (values-b+de+formal, which holds only the
+         comes twice: du (values-de) and Sie (values-de-rXF, which holds only the
          strings that speak to the user). -->
     <string name="language_de" translatable="false">Deutsch (du)</string>
     <string name="language_de_formal" translatable="false">Deutsch (Sie)</string>

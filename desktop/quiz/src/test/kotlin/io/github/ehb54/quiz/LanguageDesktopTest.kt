@@ -24,7 +24,7 @@ import java.util.Locale
 /**
  * The app's language on the desktop, set up as Main.kt does: read at the start,
  * changed in the ⋮ menu and shown at once. German with Sie comes from
- * values-b+de+formal, and each language has the desktop's own wording ("Click").
+ * values-de-rXF, and each language has the desktop's own wording ("Click").
  */
 class LanguageDesktopTest {
     @get:Rule
@@ -50,7 +50,7 @@ class LanguageDesktopTest {
         try {
             val app = Application("Quiz", folder.root)
             // Chosen on an earlier run: German with Sie.
-            saveLanguage(app.filesDir, "de-formal")
+            saveLanguage(app.filesDir, "de-XF")
             applySavedLanguage(app.filesDir)
             compose.setContent {
                 val vm = viewModel<QuizViewModel>()

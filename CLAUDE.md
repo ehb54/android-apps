@@ -318,7 +318,7 @@ and have not had a native speaker's review. When text is added or changed:
   the build otherwise. Text that is only a format (`%1$s · %2$s`) or a name the
   same in every language is `translatable="false"`.
 - German speaks with du in `values-de`. A string that speaks to the user (an
-  imperative, du, dein) also goes into `values-b+de+formal` with Sie, which holds
+  imperative, du, dein) also goes into `values-de-rXF` with Sie, which holds
   only such strings. Nothing checks this, so look.
 - French puts a no-break space (`\u00A0`) before : ; ? and ! and uses ’ for the
   apostrophe. French counts 0 as `one`, so its `one` forms keep the `%d`. French

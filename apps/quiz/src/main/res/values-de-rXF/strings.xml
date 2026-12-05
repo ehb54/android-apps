@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- German that speaks to the user as Sie (Deutsch (Sie) in the app's Language
-     dialog, the tag de-formal). Only the strings that differ from values-de, the
-     du German, are here; the rest come from there. -->
+     dialog, the tag de-XF: XF is a private-use region code that stands for Sie).
+     Only the strings that differ from values-de, the du German, are here; the
+     rest come from there. -->
 <resources>
     <string name="no_quizzes">Noch keine Quizze. Tippen Sie auf +, um eins anzulegen. Über das Menü ⋮ importieren Sie Quizdateien (.qzx, .zip oder Excel-.xlsx mit einem Quiz pro Tabellenblatt) und finden Beispielquizze zum Hinzufügen.</string>
     <string name="sample_failed">%1$s konnte nicht hinzugefügt werden. Prüfen Sie die Verbindung und versuchen Sie es noch einmal.</string>

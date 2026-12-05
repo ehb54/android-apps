@@ -28,7 +28,7 @@ class DesktopWordingTest {
         val languages = android.listFiles { file -> file.name.startsWith("values-") }.orEmpty()
         assertTrue("no translations in $android", languages.isNotEmpty())
         for (language in languages) {
-            // Only what that folder translates: values-b+de+formal leaves the rest to values-de.
+            // Only what that folder translates: values-de-rXF leaves the rest to values-de.
             val translated = names(File(language, "strings.xml")) intersect own
             val missing = translated - names(File(desktop, "${language.name}/strings.xml"))
             assertTrue("desktop/quiz/src/main/res/${language.name} lacks $missing", missing.isEmpty())

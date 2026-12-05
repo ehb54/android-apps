@@ -10,7 +10,7 @@ import java.io.File
 
 private const val LANGUAGE_FILE = "language"
 
-/** The chosen language as a BCP 47 tag ("de", "de-formal", "fr"), or "" to follow the system. */
+/** The chosen language as a BCP 47 tag ("de", "de-XF" for German with Sie, "fr"), or "" to follow the system. */
 fun savedLanguage(root: File): String =
     runCatching { File(root, LANGUAGE_FILE).takeIf { it.isFile }?.readText()?.trim() }.getOrNull().orEmpty()
 

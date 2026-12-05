@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- German, speaking to the user as du. values-b+de+formal holds the strings that
+<!-- German, speaking to the user as du. values-de-rXF holds the strings that
      differ for Sie; a new string here that speaks to the user goes there too. -->
 <resources>
     <!-- Common -->

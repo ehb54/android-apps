@@ -14,7 +14,7 @@ import org.junit.Test
 /**
  * The app's language, chosen in the ⋮ menu: kept for the next start, shown at
  * once (the activity starts over in it), and German both with du and with Sie,
- * Sie from values-b+de+formal over values-de.
+ * Sie from values-de-rXF over values-de.
  */
 class LanguageUiTest : QuizUiTest() {
     private val files get() = ApplicationProvider.getApplicationContext<Context>().filesDir
@@ -28,7 +28,7 @@ class LanguageUiTest : QuizUiTest() {
     @Test
     fun theLanguageIsChosenInTheApp() {
         // Chosen on an earlier run: German with Sie.
-        saveLanguage(files, "de-formal")
+        saveLanguage(files, "de-XF")
         ActivityScenario.launch(MainActivity::class.java).use {
             compose.waitForText("Tippen Sie auf +", substring = true)
             // Text that is the same with du and Sie comes from values-de.

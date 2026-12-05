@@ -13,8 +13,8 @@ class LanguageTest {
     fun theChosenLanguageIsKeptUntilTheSystemsIsChosenAgain() {
         val root = folder.newFolder()
         assertEquals("", savedLanguage(root))
-        saveLanguage(root, "de-formal")
-        assertEquals("de-formal", savedLanguage(root))
+        saveLanguage(root, "de-XF")
+        assertEquals("de-XF", savedLanguage(root))
         saveLanguage(root, "fr")
         assertEquals("fr", savedLanguage(root))
         saveLanguage(root, "")

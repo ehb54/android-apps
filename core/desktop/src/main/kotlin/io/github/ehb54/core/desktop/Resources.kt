@@ -32,8 +32,8 @@ interface ResourceTable {
  * Android resources on the desktop: the strings, plurals and vector icons of
  * the Android app (and core/ui), looked up by the same `R` ids, so screens
  * written for Android run unchanged. Text follows the default locale
- * (`values-de` for German, falling back to `values`; a variant such as
- * de-formal reads `values-b+de+formal` over `values-de`). An app that changes
+ * (`values-de` for German, falling back to `values`; German in a region,
+ * de-AT, reads `values-de-rAT` over `values-de`). An app that changes
  * the default locale gets the new language's text from the next lookup on.
  */
 object Resources {
@@ -151,8 +151,6 @@ object Resources {
             "values",
             "values-${locale.language}",
             locale.country.takeIf { it.isNotEmpty() }?.let { "values-${locale.language}-r$it" },
-            // A variant, de-formal: Android's BCP 47 folder name for it.
-            locale.variant.takeIf { it.isNotEmpty() }?.let { "values-b+${locale.language}+${it.lowercase()}" },
         )
         val builder = DocumentBuilderFactory.newInstance().newDocumentBuilder()
         for (folder in folders) {

@@ -22,12 +22,13 @@ import io.github.ehb54.quiz.R
 
 /**
  * The languages Quiz speaks, as BCP 47 tags, each named in itself; "" follows
- * the system's language (English where Quiz has no translation for it).
+ * the system's language (English where Quiz has no translation for it). German
+ * with Sie is German in XF, a private-use region (values-de-rXF).
  */
 private val languages = listOf(
     "" to R.string.language_system,
     "de" to R.string.language_de,
-    "de-formal" to R.string.language_de_formal,
+    "de-XF" to R.string.language_de_formal,
     "en" to R.string.language_en,
     "es" to R.string.language_es,
     "fr" to R.string.language_fr,

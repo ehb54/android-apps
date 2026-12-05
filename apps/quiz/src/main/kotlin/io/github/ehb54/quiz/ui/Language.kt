@@ -26,7 +26,7 @@ private fun chosenTag(context: Context): String = chosen ?: savedLanguage(contex
  * [base] with its text in the language chosen in the app. MainActivity wraps its
  * context in it, and the view model takes its messages from it. It also makes
  * that language the default locale, for numbers formatted without a context.
- * A tag with a variant ("de-formal") finds `values-b+de+formal` first, then `values-de`.
+ * German with Sie, "de-XF", finds `values-de-rXF` first, then `values-de`.
  */
 fun inAppLanguage(base: Context): Context {
     val tag = chosenTag(base)

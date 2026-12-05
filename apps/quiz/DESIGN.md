@@ -539,8 +539,13 @@ and German with du or Sie as the user's choice.
 - **System language** follows the phone or computer; one Quiz has no
   translation for gets English.
 - **du and Sie are two locales.** `values-de` speaks with du; Sie is the tag
-  `de-formal`, whose `values-b+de+formal` holds only the dozen strings that speak
-  to the user. Android looks in a variant's folder first, then in the language's.
+  `de-XF`, whose `values-de-rXF` holds only the dozen strings that speak to the
+  user. Android looks in a region's folder first, then in the language's, so the
+  rest comes from `values-de`. XF is a private-use region code (ISO 3166 keeps
+  XA to XZ for private use; Android's pseudolocales take XA and XB), so no phone
+  set to German gets Sie by chance. A BCP 47 variant (`values-b+de+formal`) was
+  tried first: aapt2 compiles the folder but cannot link it ("invalid locale
+  'de-'").
   French speaks with vous and Spanish with tú, as apps usually do.
 - **On Android** the choice wraps MainActivity's context (`ui/Language.kt`), and a
   change recreates the activity, keeping the view model, whose messages come from
