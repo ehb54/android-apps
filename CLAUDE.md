@@ -101,6 +101,9 @@ The `android` CLI that replaced `sdkmanager` reports usage to Google unless it g
 - Plain Kotlin logic (engines, file formats, storage) lives in `shared/<app>/`
   with JVM unit tests in its `src/test/`. Keep it free of Android classes so it
   stays testable and the desktop app can use it.
+- Tests read English text. JVM tests run in English whatever the computer's
+  language (`user.language` in build-logic's `Jvm.kt`); Robolectric's default
+  is English too.
 - UI tests run the real app on **Robolectric** (the Android framework on the JVM),
   with no device or emulator: see `apps/quiz/src/test/.../QuizUiTest.kt`. What it
   took to make them work:
@@ -278,7 +281,7 @@ Keep these so publishing an app is a Console task, not a code rewrite:
 - Release builds keep R8 and resource shrinking on. Code reached by reflection needs
   keep rules in `apps/<name>/proguard-rules.pro`.
 - Upload `.aab` files (`bundleRelease`), not APKs.
-- All UI text in string resources (plurals for counts), so apps can be translated.
+- All UI text in string resources (plurals for counts), translated (see Languages).
 - Edge-to-edge: `enableEdgeToEdge()` plus Scaffold insets (enforced on Android 15+).
 - Backups: each app's `res/xml/data_extraction_rules.xml` (Android 12+) and
   `res/xml/backup_rules.xml` (older) must exclude anything that must not leave the
@@ -302,6 +305,31 @@ Keep these so publishing an app is a Console task, not a code rewrite:
   (the sha256 is published next to each distribution on services.gradle.org), and
   update the `FROM gradle:<v>-jdk21` line in `docker/Dockerfile`.
 - New SDK command-line tools: `CMDLINE_TOOLS` in `docker/Dockerfile`.
+
+## Languages
+
+Quiz speaks English, German (du and Sie), French and Spanish, picked in its ⋮
+menu (`apps/quiz/DESIGN.md`, Languages); core/ui, core/desktop and the starter
+carry the same languages. The translations were written by Claude in 2026-12
+and have not had a native speaker's review. When text is added or changed:
+
+- Every translatable string in `values/strings.xml` goes into `values-de`,
+  `values-fr` and `values-es` in the same change; lint's MissingTranslation fails
+  the build otherwise. Text that is only a format (`%1$s · %2$s`) or a name the
+  same in every language is `translatable="false"`.
+- German speaks with du in `values-de`. A string that speaks to the user (an
+  imperative, du, dein) also goes into `values-b+de+formal` with Sie, which holds
+  only such strings. Nothing checks this, so look.
+- French puts a no-break space (`\u00A0`) before : ; ? and ! and uses ’ for the
+  apostrophe. French counts 0 as `one`, so its `one` forms keep the `%d`. French
+  and Spanish plurals have a `many` form (round millions) that lint asks for,
+  here the same as `other`.
+- Desktop wording (`desktop/<app>/src/main/res`, "Click" for "Tap") needs every
+  language too, the formal German included where the Android app has one;
+  Quiz's `DesktopWordingTest` checks it.
+- A new language: a `values-<code>` folder in each module above, an entry in
+  Quiz's `ui/LanguageDialog.kt` with its name in `values/strings.xml`
+  (untranslatable, in itself), and the desktop wording.
 
 ## Conventions
 

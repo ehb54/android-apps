@@ -5,8 +5,10 @@ import org.gradle.api.JavaVersion
 import org.gradle.api.Project
 import org.gradle.api.plugins.BasePluginExtension
 import org.gradle.api.plugins.JavaPluginExtension
+import org.gradle.api.tasks.testing.Test
 import org.gradle.kotlin.dsl.configure
 import org.gradle.kotlin.dsl.dependencies
+import org.gradle.kotlin.dsl.withType
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.dsl.KotlinJvmProjectExtension
 
@@ -34,6 +36,12 @@ internal fun Project.configureKotlinJvm() {
     }
     dependencies {
         add("testImplementation", libs.library("junit"))
+    }
+    // Tests read the English text: run them in English whatever the computer's
+    // language, or a desktop test would see the app's German or French.
+    tasks.withType<Test>().configureEach {
+        systemProperty("user.language", "en")
+        systemProperty("user.country", "US")
     }
     registerUnitTests("test")
 }

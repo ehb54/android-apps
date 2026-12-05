@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Desktop wording in German (Sie), for the strings the Android app's
+     values-b+de+formal has; the rest come from values-de. -->
+<resources>
+    <string name="no_quizzes">Noch keine Quizze. Klicken Sie auf +, um eins anzulegen. Über das Menü ⋮ importieren Sie Quizdateien (.qzx, .zip oder Excel-.xlsx mit einem Quiz pro Tabellenblatt) und finden Beispielquizze zum Hinzufügen.</string>
+    <string name="match_hint">Klicken Sie auf jeder Seite eine Kachel an – zwei, die zusammengehören.</string>
+</resources>

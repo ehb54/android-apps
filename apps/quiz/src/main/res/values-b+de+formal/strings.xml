@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- German that speaks to the user as Sie (Deutsch (Sie) in the app's Language
+     dialog, the tag de-formal). Only the strings that differ from values-de, the
+     du German, are here; the rest come from there. -->
+<resources>
+    <string name="no_quizzes">Noch keine Quizze. Tippen Sie auf +, um eins anzulegen. Über das Menü ⋮ importieren Sie Quizdateien (.qzx, .zip oder Excel-.xlsx mit einem Quiz pro Tabellenblatt) und finden Beispielquizze zum Hinzufügen.</string>
+    <string name="sample_failed">%1$s konnte nicht hinzugefügt werden. Prüfen Sie die Verbindung und versuchen Sie es noch einmal.</string>
+    <plurals name="samples_failed">
+        <item quantity="one">%d Beispielquiz konnte nicht hinzugefügt werden. Prüfen Sie die Verbindung und versuchen Sie es noch einmal.</item>
+        <item quantity="other">%d Beispielquizze konnten nicht hinzugefügt werden. Prüfen Sie die Verbindung und versuchen Sie es noch einmal.</item>
+    </plurals>
+    <string name="match_hint">Tippen Sie auf jeder Seite eine Kachel an – zwei, die zusammengehören.</string>
+    <string name="not_a_pair">Kein Paar. Versuchen Sie es noch einmal.</string>
+    <string name="pick_hint">Wählen Sie, was dazugehört.</string>
+    <string name="not_that_one">Das ist es nicht. Versuchen Sie es noch einmal.</string>
+    <string name="wrong">Nicht ganz. Versuchen Sie es noch einmal.</string>
+    <string name="too_slow">Zu langsam. Versuchen Sie es noch einmal.</string>
+    <plurals name="finish_first">
+        <item quantity="one">Beenden Sie erst das Quiz: noch %d Karte.</item>
+        <item quantity="other">Beenden Sie erst das Quiz: noch %d Karten.</item>
+    </plurals>
+    <string name="speed_confused">Ebenfalls als Fehler gezählt, weil Sie ihre Antworten bei anderen Karten gewählt haben:</string>
+    <string name="summary_confused">Ebenfalls als Fehler gezählt, weil Sie ihre Antworten bei anderen Karten eingegeben haben:</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Desktop wording in French; see values/strings.xml. -->
+<resources>
+    <string name="no_quizzes">Aucun quiz pour l’instant. Cliquez sur + pour en créer un. Le menu ⋮ importe des fichiers de quiz (.qzx, .zip ou Excel .xlsx avec un quiz par onglet) et propose des quiz d’exemple à ajouter.</string>
+    <string name="match_hint">Cliquez sur une tuile de chaque côté\u00A0: deux qui vont ensemble.</string>
+    <string name="play_failed">Le son n’a pas pu être lu. Sur ordinateur, seuls les sons WAV et MP3 sont lus.</string>
+</resources>

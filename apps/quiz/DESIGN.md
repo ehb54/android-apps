@@ -524,6 +524,36 @@ count is one glance away without extra rows (chosen with eb).
 - Counts and levels follow the range; due counts also follow the threshold. The
   cards-per-session cap only limits what the Start button takes.
 
+## Languages
+
+Added 2026-12-05 (eb: the app "is all in english. we should make it
+multilingual", German first, then French and Spanish). eb chose a language
+picker in the app, since the S8+'s Android 9 has no per-app language setting,
+and German with du or Sie as the user's choice.
+
+- **⋮, Language…** lists System language, Deutsch (du), Deutsch (Sie), English,
+  Español and Français, each named in itself. The entry keeps the English word in
+  every translation ("Sprache (Language)…"), so a language picked by mistake can
+  be undone. A pick shows at once and is kept in the data folder's `language`
+  file (`data/Language.kt`), so it follows the quizzes to a new phone.
+- **System language** follows the phone or computer; one Quiz has no
+  translation for gets English.
+- **du and Sie are two locales.** `values-de` speaks with du; Sie is the tag
+  `de-formal`, whose `values-b+de+formal` holds only the dozen strings that speak
+  to the user. Android looks in a variant's folder first, then in the language's.
+  French speaks with vous and Spanish with tú, as apps usually do.
+- **On Android** the choice wraps MainActivity's context (`ui/Language.kt`), and a
+  change recreates the activity, keeping the view model, whose messages come from
+  the same wrapped context. The app bundle keeps every language
+  (`bundle.language.enableSplit = false`); Play would otherwise install only the
+  phone's own.
+- **On the desktop** the choice is the default locale, set before the window
+  opens; a change sets it again and composes the screens afresh around the same
+  view model (`desktop/quiz`'s `ui/Language.kt`, `InAppLanguage`).
+- **Not translated:** the quizzes themselves (the samples' names, groups, cards
+  and hints are content), the download site, and issue reports, which are sent in
+  English (the problem categories are translated on screen only).
+
 ## On the desktop
 
 eb asked for Quiz on macOS (14 and newer, Intel and Apple silicon), with Windows
@@ -537,7 +567,8 @@ it rather than replacing it.
   `~/.local/share/quiz`.
 - Escape is Back, with the same rule: a running session cannot be left, and
   closing the window keeps it for next time, as on the phone.
-- Wording that speaks of tapping has desktop text in `desktop/quiz/src/main/res`.
+- Wording that speaks of tapping has desktop text in `desktop/quiz/src/main/res`,
+  in every language (`DesktopWordingTest` checks).
 - Only WAV and MP3 sounds play on the desktop (see Sounds).
 - A timed session pauses when the window loses focus, as the phone's does when
   the app leaves the screen (see Speed mode, Pausing).
@@ -603,6 +634,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `apps/quiz`: `ui/AfterAnswer.kt` | The whole card after a right answer, when it holds more than the question showed |
 | `apps/quiz`: `ui/Paused.kt`, `ui/Away.kt` | Pausing a timed session; noticing the app has left the screen (`desktop/quiz` has its own `ui/Away.kt`: the window losing focus) |
 | `apps/quiz`: `ui/QuizViewModel.kt` | Screen state; every change is saved on one disk thread, in order |
+| `apps/quiz`: `ui/Language.kt`, `ui/LanguageDialog.kt` | The language chosen in the app, and its dialog (`desktop/quiz` has its own `ui/Language.kt`); the choice is saved by `shared/quiz`'s `data/Language.kt` |
 | `apps/quiz`: `ui/Browse.kt` | Groups on screen: search and filters, group rows, the Move to group dialog |
 | `apps/quiz`: `ui/FitTiles.kt` | The text size and row heights that show Match tiles and Pick choices whole |
 | `apps/quiz`: `ui/*Screen.kt`, `ui/CardEditor.kt` | Compose screens (`ui/SpeedScreen.kt`: Speed mode's results between levels) |

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Desktop wording in Spanish; see values/strings.xml. -->
+<resources>
+    <string name="no_quizzes">Aún no hay cuestionarios. Haz clic en + para crear uno. El menú ⋮ importa archivos de cuestionario (.qzx, .zip o Excel .xlsx con un cuestionario por pestaña) y muestra cuestionarios de ejemplo para añadir.</string>
+    <string name="match_hint">Haz clic en una ficha de cada lado: dos que vayan juntas.</string>
+    <string name="play_failed">No se pudo reproducir el sonido. En el ordenador solo se reproducen sonidos WAV y MP3.</string>
+</resources>

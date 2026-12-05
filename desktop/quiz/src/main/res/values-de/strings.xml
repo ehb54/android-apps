@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Desktop wording in German (du); see values/strings.xml. -->
+<resources>
+    <string name="no_quizzes">Noch keine Quizze. Klicke auf +, um eins anzulegen. Über das Menü ⋮ importierst du Quizdateien (.qzx, .zip oder Excel-.xlsx mit einem Quiz pro Tabellenblatt) und findest Beispielquizze zum Hinzufügen.</string>
+    <string name="match_hint">Klicke auf jeder Seite eine Kachel an – zwei, die zusammengehören.</string>
+    <string name="play_failed">Der Ton ließ sich nicht abspielen. Am Computer spielen nur WAV- und MP3-Töne.</string>
+</resources>

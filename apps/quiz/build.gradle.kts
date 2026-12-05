@@ -8,6 +8,13 @@ android {
     defaultConfig {
         applicationId = "io.github.ehb54.quiz"
     }
+    // The language is picked in the app (ui/Language.kt), so every phone needs every
+    // language: Play would otherwise install only the phone's own.
+    bundle {
+        language {
+            enableSplit = false
+        }
+    }
     // Robolectric UI tests need the app's resources and assets.
     testOptions {
         unitTests {

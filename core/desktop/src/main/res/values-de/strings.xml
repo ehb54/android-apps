@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_desktop_open">Öffnen</string>
+    <string name="core_desktop_save">Speichern</string>
+    <string name="core_desktop_choose_picture">Bild auswählen</string>
+</resources>

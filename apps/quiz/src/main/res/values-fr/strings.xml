@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French, speaking to the user as vous. French typography puts a no-break space
+     (\u00A0) before : ; ? and !. Plurals: French counts 0 as one, and has a "many"
+     form for round millions, here the same as other. -->
+<resources>
+    <!-- Common -->
+    <string name="more">Plus d’options</string>
+    <string name="back">Retour</string>
+    <string name="about">À propos</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="delete">Supprimer</string>
+
+    <string name="language">Langue (Language)…</string>
+    <string name="language_title">Langue</string>
+    <string name="language_system">Langue du système</string>
+
+    <!-- Quiz list -->
+    <string name="new_quiz">Nouveau quiz</string>
+    <string name="quiz_name">Nom du quiz</string>
+    <string name="import_quiz">Importer un fichier de quiz…</string>
+    <string name="sample_quizzes">Quiz d’exemple…</string>
+    <string name="no_quizzes">Aucun quiz pour l’instant. Touchez + pour en créer un. Le menu ⋮ importe des fichiers de quiz (.qzx, .zip ou Excel .xlsx avec un quiz par onglet) et propose des quiz d’exemple à ajouter.</string>
+    <plurals name="card_count">
+        <item quantity="one">%d carte</item>
+        <item quantity="many">%d cartes</item>
+        <item quantity="other">%d cartes</item>
+    </plurals>
+    <string name="levels_line">Niveau %1$s</string>
+
+    <!-- Groups, and the flat view that searching or filtering gives -->
+    <plurals name="group_count">
+        <item quantity="one">%d groupe</item>
+        <item quantity="many">%d groupes</item>
+        <item quantity="other">%d groupes</item>
+    </plurals>
+    <plurals name="quiz_count">
+        <item quantity="one">%d quiz</item>
+        <item quantity="many">%d quiz</item>
+        <item quantity="other">%d quiz</item>
+    </plurals>
+    <plurals name="added_count">
+        <item quantity="one">%d ajouté</item>
+        <item quantity="many">%d ajoutés</item>
+        <item quantity="other">%d ajoutés</item>
+    </plurals>
+    <string name="search">Rechercher</string>
+    <string name="search_in">Rechercher dans %1$s</string>
+    <string name="clear_search">Effacer la recherche</string>
+    <string name="filters">Filtres</string>
+    <string name="filter_pictures">Images</string>
+    <string name="filter_sounds">Sons</string>
+    <string name="filter_due">À revoir</string>
+    <string name="filter_started">Commencés</string>
+    <string name="filter_not_added">Non ajoutés</string>
+    <string name="filter_update">Mise à jour disponible</string>
+    <string name="nothing_found">Aucun résultat.</string>
+    <string name="move_to_group">Déplacer vers un groupe…</string>
+    <string name="move">Déplacer</string>
+    <string name="group_name">Groupe</string>
+    <string name="group_hint">Une barre oblique place un groupe dans un autre\u00A0: Allemand / Histoire. Vide, c’est le premier niveau.</string>
+    <string name="no_group">Aucun groupe</string>
+    <string name="moved_to">Déplacé vers %1$s.</string>
+    <string name="moved_to_top">Sorti de son groupe.</string>
+
+    <!-- Sample library -->
+    <string name="samples_title">Quiz d’exemple</string>
+    <string name="check_updates">Rechercher des mises à jour</string>
+    <string name="add_all">Tout ajouter</string>
+    <string name="update_all">Tout mettre à jour</string>
+    <string name="library_loading">Consultation du site de téléchargement…</string>
+    <string name="library_online">À jour avec le site de téléchargement. Les quiz ajoutés fonctionnent hors ligne.</string>
+    <string name="library_offline">Le site de téléchargement est inaccessible\u00A0; voici donc la liste telle qu’elle a été vue la dernière fois. Les exemples intégrés à l’application peuvent toujours être ajoutés.</string>
+    <string name="library_none">Aucun exemple à afficher.</string>
+    <string name="sample_built_in">intégré à l’application</string>
+    <string name="sample_download">%1$s à télécharger</string>
+    <plurals name="picture_count">
+        <item quantity="one">%d image</item>
+        <item quantity="many">%d images</item>
+        <item quantity="other">%d images</item>
+    </plurals>
+    <plurals name="sound_count">
+        <item quantity="one">%d son</item>
+        <item quantity="many">%d sons</item>
+        <item quantity="other">%d sons</item>
+    </plurals>
+    <string name="sample_added">ajouté</string>
+    <string name="sample_added_as">ajouté sous le nom %1$s</string>
+    <string name="sample_update_available">mise à jour disponible</string>
+    <string name="add">Ajouter</string>
+    <string name="update">Mettre à jour</string>
+    <string name="remove">Retirer</string>
+    <string name="add_named">Ajouter %1$s</string>
+    <string name="update_named">Mettre à jour %1$s</string>
+    <string name="remove_named">Retirer %1$s</string>
+    <string name="add_all_of">Tout ajouter de %1$s</string>
+    <string name="update_all_of">Tout mettre à jour dans %1$s</string>
+    <string name="remove_sample_confirm">Retirer %1$s\u00A0? Ses cartes et votre progression disparaissent\u00A0; l’exemple peut être ajouté à nouveau.</string>
+    <string name="sample_added_message">%1$s ajouté.</string>
+    <string name="sample_updated_message">%1$s mis à jour. La progression sur les cartes inchangées est conservée.</string>
+    <string name="sample_removed">%1$s retiré.</string>
+    <string name="sample_failed">Impossible d’ajouter %1$s. Vérifiez la connexion et réessayez.</string>
+    <plurals name="samples_added">
+        <item quantity="one">%d quiz d’exemple ajouté.</item>
+        <item quantity="many">%d quiz d’exemple ajoutés.</item>
+        <item quantity="other">%d quiz d’exemple ajoutés.</item>
+    </plurals>
+    <plurals name="samples_updated">
+        <item quantity="one">%d quiz d’exemple mis à jour.</item>
+        <item quantity="many">%d quiz d’exemple mis à jour.</item>
+        <item quantity="other">%d quiz d’exemple mis à jour.</item>
+    </plurals>
+    <plurals name="samples_failed">
+        <item quantity="one">Impossible d’ajouter %d quiz d’exemple. Vérifiez la connexion et réessayez.</item>
+        <item quantity="many">Impossible d’ajouter %d quiz d’exemple. Vérifiez la connexion et réessayez.</item>
+        <item quantity="other">Impossible d’ajouter %d quiz d’exemple. Vérifiez la connexion et réessayez.</item>
+    </plurals>
+    <string name="samples_all_here">Tous les quiz d’exemple sont déjà là.</string>
+    <string name="samples_up_to_date">Tous les exemples ajoutés sont à jour.</string>
+
+    <!-- One quiz -->
+    <string name="rename">Renommer</string>
+    <string name="export">Exporter…</string>
+    <string name="reset_stats">Réinitialiser les statistiques</string>
+    <string name="reset_stats_confirm">Oublier tous les niveaux et compteurs de %1$s\u00A0?</string>
+    <string name="delete_quiz">Supprimer le quiz</string>
+    <string name="delete_quiz_confirm">Supprimer %1$s et toutes ses cartes\u00A0? Cette action est irréversible.</string>
+    <string name="mode_type">Écrire</string>
+    <string name="mode_pick">Choisir</string>
+    <string name="mode_match">Associer</string>
+    <string name="mode_speed">Vitesse</string>
+    <string name="threshold">Seuil</string>
+    <string name="timer">Limite de temps</string>
+    <string name="block_size">Paires par bloc</string>
+    <string name="choices">Choix</string>
+    <string name="timer_off">aucune</string>
+    <string name="shuffle">Mélanger</string>
+    <string name="tighten">Réduire la limite de temps</string>
+    <string name="sound_after">Jouer le son après la réponse</string>
+    <string name="range">Cartes</string>
+    <string name="range_from">de</string>
+    <string name="range_to">à</string>
+    <string name="session_size">Cartes par séance</string>
+    <string name="all_cards">toutes</string>
+    <plurals name="due_in_all">
+        <item quantity="one">%d à revoir en tout</item>
+        <item quantity="many">%d à revoir en tout</item>
+        <item quantity="other">%d à revoir en tout</item>
+    </plurals>
+    <string name="level">niveau %1$d</string>
+    <plurals name="start_due">
+        <item quantity="one">Commencer (%d carte à revoir)</item>
+        <item quantity="many">Commencer (%d cartes à revoir)</item>
+        <item quantity="other">Commencer (%d cartes à revoir)</item>
+    </plurals>
+    <plurals name="start_speed">
+        <item quantity="one">Commencer le niveau %2$d (%1$d carte)</item>
+        <item quantity="many">Commencer le niveau %2$d (%1$d cartes)</item>
+        <item quantity="other">Commencer le niveau %2$d (%1$d cartes)</item>
+    </plurals>
+    <plurals name="continue_speed">
+        <item quantity="one">Continuer le niveau %2$d (%1$d carte)</item>
+        <item quantity="many">Continuer le niveau %2$d (%1$d cartes)</item>
+        <item quantity="other">Continuer le niveau %2$d (%1$d cartes)</item>
+    </plurals>
+    <string name="speed_level_time">niveau %1$d · %2$.1f s</string>
+    <string name="slowest_line">Les plus lentes\u00A0: %1$s</string>
+    <string name="card_time">%1$s\u00A0: %2$.1f s</string>
+    <string name="nothing_due">Aucune carte à revoir à ce seuil.</string>
+
+    <!-- Card editor -->
+    <string name="add_card">Ajouter une carte</string>
+    <string name="edit_card">Modifier la carte</string>
+    <string name="side_a">Face A</string>
+    <string name="side_b">Face B</string>
+    <string name="use_picture">Utiliser une image</string>
+    <string name="remove_picture">Retirer l’image</string>
+    <string name="picture">Image</string>
+    <string name="picture_failed">Cette image n’a pas pu être utilisée.</string>
+    <string name="use_sound">Utiliser un son</string>
+    <string name="remove_sound">Retirer le son</string>
+    <string name="sound">Son</string>
+    <string name="sound_number">Son %1$d</string>
+    <string name="play_sound">Lire le son</string>
+    <string name="stop_sound">Arrêter le son</string>
+    <string name="sound_failed">Ce son n’a pas pu être utilisé. MP3, AAC (M4A), Ogg Vorbis, WAV et FLAC fonctionnent.</string>
+    <string name="play_failed">Le son n’a pas pu être lu.</string>
+    <string name="file_text">Son texte, affiché après la réponse</string>
+    <string name="after_sound">Son après la réponse</string>
+    <string name="add_after_sound">Ajouter un son pour après la réponse</string>
+
+    <!-- Asking -->
+    <string name="round">Tour %1$d</string>
+    <plurals name="cards_left">
+        <item quantity="one">%d restante</item>
+        <item quantity="many">%d restantes</item>
+        <item quantity="other">%d restantes</item>
+    </plurals>
+    <string name="match_hint">Touchez une tuile de chaque côté\u00A0: deux qui vont ensemble.</string>
+    <string name="not_a_pair">Ce n’est pas une paire. Réessayez.</string>
+    <string name="pick_hint">Choisissez ce qui va avec.</string>
+    <string name="not_that_one">Pas celle-ci. Réessayez.</string>
+    <string name="answer">Réponse</string>
+    <string name="check">Vérifier</string>
+    <string name="show_answer">Afficher la réponse</string>
+    <string name="peek">Coup d’œil</string>
+    <string name="hint">Indice</string>
+    <string name="hint_help">Affiché seulement avec Coup d’œil, qui compte comme une erreur</string>
+    <string name="report_issue">Signaler un problème</string>
+    <string name="report_about_card">Envoyés avec\u00A0: cette carte, le quiz, et les versions de l’application et du système.</string>
+    <string name="report_about_choices">Envoyés avec\u00A0: cette carte et ses choix, le quiz, et les versions de l’application et du système.</string>
+    <string name="report_about_tiles">Envoyés avec\u00A0: les tuiles à l’écran (celle choisie en premier), le quiz, et les versions de l’application et du système.</string>
+    <string name="report_picture">Image incorrecte</string>
+    <string name="report_sound">Son ou voix incorrects</string>
+    <string name="report_text">Mot ou orthographe incorrects</string>
+    <string name="report_hint">Anglais (indice) incorrect</string>
+    <string name="report_pair">Ces deux-là ne vont pas ensemble</string>
+    <string name="report_other">Autre chose</string>
+    <string name="report_note">Ce qui ne va pas (facultatif)</string>
+    <string name="report_send">Envoyer</string>
+    <string name="report_sent">Signalement envoyé. Merci.</string>
+    <string name="report_saved">Signalement enregistré. Il partira dès que l’application aura accès à Internet.</string>
+    <string name="look_back">Revenir en arrière</string>
+    <plurals name="look_back_position">
+        <item quantity="one">%d carte en arrière</item>
+        <item quantity="many">%d cartes en arrière</item>
+        <item quantity="other">%d cartes en arrière</item>
+    </plurals>
+    <string name="look_back_earlier">Précédente</string>
+    <string name="look_back_later">Suivante</string>
+    <string name="look_back_return">Retour au quiz</string>
+    <string name="answer_is">La réponse est</string>
+    <string name="hide_answer">La masquer et répondre</string>
+    <string name="wrong">Pas tout à fait. Réessayez.</string>
+    <string name="too_slow">Trop tard. Réessayez.</string>
+    <string name="right_answer">Exact.</string>
+    <string name="next_card">Suivante</string>
+    <string name="leave_title">Quitter cette séance\u00A0?</string>
+    <string name="leave_text">Sortie de secours pour les tests\u00A0: la séance se termine maintenant. Les cartes déjà répondues gardent leurs résultats\u00A0; les autres ne sont pas posées.</string>
+    <string name="leave">Quitter</string>
+    <plurals name="finish_first">
+        <item quantity="one">Terminez d’abord le quiz\u00A0: encore %d carte.</item>
+        <item quantity="many">Terminez d’abord le quiz\u00A0: encore %d cartes.</item>
+        <item quantity="other">Terminez d’abord le quiz\u00A0: encore %d cartes.</item>
+    </plurals>
+
+    <!-- Pausing a timed session -->
+    <string name="pause">Pause</string>
+    <string name="paused">En pause</string>
+    <string name="paused_text">Le chronomètre est arrêté et la carte masquée. Le temps écoulé avant la pause compte toujours.</string>
+    <string name="resume">Reprendre</string>
+    <!-- Speed mode -->
+    <string name="level_counter">Niveau %1$d</string>
+    <string name="stop">Arrêter</string>
+    <string name="stop_title">Arrêter l’entraînement de vitesse\u00A0?</string>
+    <string name="stop_text">Les cartes choisies jusqu’ici gardent leur niveau de vitesse, et la prochaine série reprend au niveau %1$d.</string>
+    <string name="keep_going">Continuer</string>
+    <string name="level_done">Niveau %1$d terminé</string>
+    <string name="level_stopped">Arrêté au niveau %1$d</string>
+    <string name="level_answered">%1$d sur %2$d choisies</string>
+    <string name="speed_average">Moyenne %1$.1f s</string>
+    <string name="speed_average_was">Moyenne %1$.1f s (niveau %2$d\u00A0: %3$.1f s)</string>
+    <string name="speed_median">Médiane %1$.1f s</string>
+    <string name="speed_median_was">Médiane %1$.1f s (niveau %2$d\u00A0: %3$.1f s)</string>
+    <string name="speed_range">La plus rapide %1$.1f s · la plus lente %2$.1f s</string>
+    <string name="speed_slowest">Cartes les plus lentes\u00A0:</string>
+    <string name="speed_confused">Également comptées comme manquées, car vous avez choisi leurs réponses pour d’autres cartes\u00A0:</string>
+    <string name="speed_limit">Limite de temps au niveau %1$d\u00A0: %2$.1f s</string>
+    <string name="go_on">Passer au niveau %1$d</string>
+
+    <!-- Done -->
+    <string name="done_title">Terminé</string>
+    <string name="summary_first_try">Justes du premier coup\u00A0: %1$d sur %2$d</string>
+    <plurals name="summary_misses">
+        <item quantity="one">%d erreur</item>
+        <item quantity="many">%d erreurs</item>
+        <item quantity="other">%d erreurs</item>
+    </plurals>
+    <plurals name="summary_rounds">
+        <item quantity="one">%d tour</item>
+        <item quantity="many">%d tours</item>
+        <item quantity="other">%d tours</item>
+    </plurals>
+    <string name="summary_times">Temps de réponse\u00A0: le plus court %1$.1f s, en moyenne %2$.1f s, le plus long %3$.1f s</string>
+    <string name="summary_confused">Également comptées comme manquées, car vous avez tapé leurs réponses pour d’autres cartes\u00A0:</string>
+
+    <!-- Files -->
+    <string name="imported_quiz">Quiz importé</string>
+    <plurals name="imported">
+        <item quantity="one">%d carte importée.</item>
+        <item quantity="many">%d cartes importées.</item>
+        <item quantity="other">%d cartes importées.</item>
+    </plurals>
+    <plurals name="imported_quizzes">
+        <item quantity="one">%d quiz importé.</item>
+        <item quantity="many">%d quiz importés, un par onglet.</item>
+        <item quantity="other">%d quiz importés, un par onglet.</item>
+    </plurals>
+    <string name="import_failed">Ce fichier n’a pas pu être lu comme un quiz.</string>
+    <string name="exported">Exporté.</string>
+    <string name="export_failed">Le quiz n’a pas pu être exporté.</string>
+    <string name="save_failed">Les modifications n’ont pas pu être enregistrées.</string>
+    <plurals name="unreadable_files">
+        <item quantity="one">%d fichier de quiz n’a pas pu être lu et a été laissé tel quel.</item>
+        <item quantity="many">%d fichiers de quiz n’ont pas pu être lus et ont été laissés tels quels.</item>
+        <item quantity="other">%d fichiers de quiz n’ont pas pu être lus et ont été laissés tels quels.</item>
+    </plurals>
+</resources>

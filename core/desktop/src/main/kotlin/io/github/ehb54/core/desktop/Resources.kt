@@ -32,7 +32,9 @@ interface ResourceTable {
  * Android resources on the desktop: the strings, plurals and vector icons of
  * the Android app (and core/ui), looked up by the same `R` ids, so screens
  * written for Android run unchanged. Text follows the default locale
- * (`values-de` for German, falling back to `values`).
+ * (`values-de` for German, falling back to `values`; a variant such as
+ * de-formal reads `values-b+de+formal` over `values-de`). An app that changes
+ * the default locale gets the new language's text from the next lookup on.
  */
 object Resources {
     private class Loaded(
@@ -42,10 +44,19 @@ object Resources {
         val colors: Map<String, String>,
     )
 
-    private val tables: Map<Int, Loaded> by lazy {
-        ServiceLoader.load(ResourceTable::class.java, Resources::class.java.classLoader)
-            .associate { it.packageId to load(it) }
-    }
+    /** Each module's resources in one locale, loaded the first time text in that locale is asked for. */
+    private val byLocale = mutableMapOf<Locale, Map<Int, Loaded>>()
+
+    private val tables: Map<Int, Loaded>
+        get() {
+            val locale = Locale.getDefault()
+            return synchronized(byLocale) {
+                byLocale.getOrPut(locale) {
+                    ServiceLoader.load(ResourceTable::class.java, Resources::class.java.classLoader)
+                        .associate { it.packageId to load(it, locale) }
+                }
+            }
+        }
 
     private val vectors = mutableMapOf<Int, ImageVector>()
 
@@ -131,16 +142,17 @@ object Resources {
     private fun format(template: String, args: Array<out Any>) =
         if (args.isEmpty()) template else String.format(Locale.getDefault(), template, *args)
 
-    private fun load(table: ResourceTable): Loaded {
+    private fun load(table: ResourceTable, locale: Locale): Loaded {
         val strings = mutableMapOf<String, String>()
         val plurals = mutableMapOf<String, Map<String, String>>()
         val colors = mutableMapOf<String, String>()
-        val locale = Locale.getDefault()
         // Most general first, so the locale's own folder wins.
         val folders = listOfNotNull(
             "values",
             "values-${locale.language}",
             locale.country.takeIf { it.isNotEmpty() }?.let { "values-${locale.language}-r$it" },
+            // A variant, de-formal: Android's BCP 47 folder name for it.
+            locale.variant.takeIf { it.isNotEmpty() }?.let { "values-b+${locale.language}+${it.lowercase()}" },
         )
         val builder = DocumentBuilderFactory.newInstance().newDocumentBuilder()
         for (folder in folders) {

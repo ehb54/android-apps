@@ -70,6 +70,7 @@ fun QuizListScreen(
     fun back() = onBrowse { it.copy(path = path).back() }
     var creating by rememberSaveable { mutableStateOf(false) }
     var about by rememberSaveable { mutableStateOf(false) }
+    var language by rememberSaveable { mutableStateOf(false) }
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) onImport(uri)
     }
@@ -86,6 +87,7 @@ fun QuizListScreen(
                         listOf(
                             R.string.import_quiz to { importer.launch(arrayOf("*/*")) },
                             R.string.sample_quizzes to onSamples,
+                            R.string.language to { language = true },
                             R.string.about to { about = true },
                         ),
                     )
@@ -152,6 +154,9 @@ fun QuizListScreen(
             creating = false
             onCreate(it)
         }
+    }
+    if (language) {
+        LanguageDialog(onDismiss = { language = false })
     }
     if (about) {
         AlertDialog(

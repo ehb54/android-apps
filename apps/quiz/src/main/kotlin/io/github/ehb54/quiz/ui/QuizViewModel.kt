@@ -1006,10 +1006,12 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     /** A card sound could not be played (its file is missing, or Android can't play its format). */
     fun soundFailed() = message(text(R.string.play_failed))
 
-    private fun text(@StringRes id: Int, vararg args: Any) = getApplication<Application>().getString(id, *args)
+    // Messages in the language chosen in the app, which the Application itself does not follow.
+    private fun text(@StringRes id: Int, vararg args: Any) =
+        inAppLanguage(getApplication<Application>()).getString(id, *args)
 
     private fun plural(@PluralsRes id: Int, count: Int) =
-        getApplication<Application>().resources.getQuantityString(id, count, count)
+        inAppLanguage(getApplication<Application>()).resources.getQuantityString(id, count, count)
 
     // Last in the class: it starts at once and, when the disk answers fast enough, gets
     // past its waits before the constructor is done, so everything must be set up by then.

@@ -29,4 +29,6 @@ dependencies {
 tasks.withType<Test>().configureEach {
     // The UI test reads the repository's samples instead of the download site.
     systemProperty("quiz.samples", rootDir.resolve("apps/quiz/samples").toURI().toString())
+    // DesktopWordingTest compares the desktop's res folder with the Android app's.
+    systemProperty("quiz.root", rootDir.path)
 }

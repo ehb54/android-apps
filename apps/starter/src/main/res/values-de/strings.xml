@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="taps">
+        <item quantity="one">%d-mal getippt</item>
+        <item quantity="other">%d-mal getippt</item>
+    </plurals>
+</resources>

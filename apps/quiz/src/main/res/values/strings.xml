@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Quiz</string>
+    <string name="app_name" translatable="false">Quiz</string>
 
     <!-- Common -->
     <string name="more">More options</string>
@@ -11,34 +11,48 @@
     <string name="save">Save</string>
     <string name="delete">Delete</string>
 
+    <!-- Language: the ⋮ menu's entry and its dialog. A translation of the entry keeps
+         the English word, so someone who picked a language by mistake can find the way back. -->
+    <string name="language">Language…</string>
+    <string name="language_title">Language</string>
+    <string name="language_system">System language</string>
+    <!-- Each language's name in itself, the same whatever the app's language. German
+         comes twice: du (values-de) and Sie (values-b+de+formal, which holds only the
+         strings that speak to the user). -->
+    <string name="language_de" translatable="false">Deutsch (du)</string>
+    <string name="language_de_formal" translatable="false">Deutsch (Sie)</string>
+    <string name="language_en" translatable="false">English</string>
+    <string name="language_es" translatable="false">Español</string>
+    <string name="language_fr" translatable="false">Français</string>
+
     <!-- Quiz list -->
     <string name="new_quiz">New quiz</string>
     <string name="quiz_name">Quiz name</string>
     <string name="import_quiz">Import quiz file…</string>
     <string name="sample_quizzes">Sample quizzes…</string>
     <string name="no_quizzes">No quizzes yet. Tap + to make one. The ⋮ menu imports quiz files (.qzx, .zip, or Excel .xlsx with one quiz per tab) and lists sample quizzes to add.</string>
-    <string name="two_parts">%1$s · %2$s</string>
+    <string name="two_parts" translatable="false">%1$s · %2$s</string>
     <plurals name="card_count">
         <item quantity="one">%d card</item>
         <item quantity="other">%d cards</item>
     </plurals>
     <!-- A mode or direction with the number of cards due for it, e.g. "Pick 2". -->
-    <string name="label_due">%1$s %2$s</string>
+    <string name="label_due" translatable="false">%1$s %2$s</string>
     <!-- In place of the number when nothing is due: a check and the level every card has reached, e.g. "✓2". -->
-    <string name="cleared_to">✓%1$d</string>
+    <string name="cleared_to" translatable="false">✓%1$d</string>
     <!-- Due counts on the quiz list, one per direction: "→14" for A -> B, "←3" for B -> A. -->
-    <string name="due_ab">→%1$s</string>
-    <string name="due_ba">←%1$s</string>
+    <string name="due_ab" translatable="false">→%1$s</string>
+    <string name="due_ba" translatable="false">←%1$s</string>
     <!-- Both directions' counts after a mode's name: "→14 ←3". -->
-    <string name="both_ways">%1$s %2$s</string>
+    <string name="both_ways" translatable="false">%1$s %2$s</string>
     <!-- How many cards are at each level, e.g. "Level 2: 10 · 3: 4". -->
     <string name="levels_line">Level %1$s</string>
-    <string name="level_cards">%1$d: %2$d</string>
+    <string name="level_cards" translatable="false">%1$d: %2$d</string>
 
     <!-- Groups, and the flat view that searching or filtering gives -->
     <!-- A group and one in it: "German › History". -->
-    <string name="group_in">%1$s › %2$s</string>
-    <string name="group_arrow">›</string>
+    <string name="group_in" translatable="false">%1$s › %2$s</string>
+    <string name="group_arrow" translatable="false">›</string>
     <plurals name="group_count">
         <item quantity="one">%d group</item>
         <item quantity="other">%d groups</item>
@@ -129,8 +143,8 @@
     <string name="reset_stats_confirm">Forget all levels and counts in %1$s?</string>
     <string name="delete_quiz">Delete quiz</string>
     <string name="delete_quiz_confirm">Delete %1$s and all its cards? This cannot be undone.</string>
-    <string name="direction_ab">A → B</string>
-    <string name="direction_ba">B → A</string>
+    <string name="direction_ab" translatable="false">A → B</string>
+    <string name="direction_ba" translatable="false">B → A</string>
     <string name="mode_type">Type</string>
     <string name="mode_pick">Pick</string>
     <string name="mode_match">Match</string>
@@ -140,7 +154,7 @@
     <string name="block_size">Pairs per block</string>
     <string name="choices">Choices</string>
     <string name="timer_off">off</string>
-    <string name="seconds">%1$d s</string>
+    <string name="seconds" translatable="false">%1$d s</string>
     <string name="shuffle">Shuffle</string>
     <string name="tighten">Tighten the time limit</string>
     <string name="sound_after">Play the sound after the answer</string>

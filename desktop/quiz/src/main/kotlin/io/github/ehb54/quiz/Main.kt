@@ -16,16 +16,22 @@ import io.github.ehb54.core.desktop.LocalAppWindow
 import io.github.ehb54.core.desktop.LocalBackDispatcher
 import io.github.ehb54.core.desktop.Resources
 import io.github.ehb54.core.desktop.stringResource
+import io.github.ehb54.core.desktop.viewModel
 import io.github.ehb54.core.desktop.waitForIdle
+import io.github.ehb54.quiz.ui.InAppLanguage
 import io.github.ehb54.quiz.ui.QuizApp
+import io.github.ehb54.quiz.ui.QuizViewModel
+import io.github.ehb54.quiz.ui.applySavedLanguage
 
 /**
  * Quiz on the desktop: one window, phone-shaped to start with, showing the
  * Android app's screens. Escape is Back. Quizzes live in the system's
- * application data folder (see core/desktop's AppFolders).
+ * application data folder (see core/desktop's AppFolders), and so does the
+ * language chosen in the app (ui/Language.kt).
  */
 fun main() {
-    Application("Quiz")
+    val app = Application("Quiz")
+    applySavedLanguage(app.filesDir)
     application {
         val back = remember { BackDispatcher() }
         val icon = rememberVectorPainter(
@@ -39,8 +45,13 @@ fun main() {
             onKeyEvent = back::onKeyEvent,
         ) {
             CompositionLocalProvider(LocalBackDispatcher provides back, LocalAppWindow provides window) {
+                // Made outside InAppLanguage, so a change of language keeps it.
+                val vm = viewModel<QuizViewModel>()
+                val info = BuildInfo(BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE, BuildConfig.BUILD_TIME)
                 AppTheme {
-                    QuizApp(BuildInfo(BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE, BuildConfig.BUILD_TIME))
+                    InAppLanguage {
+                        QuizApp(info, vm)
+                    }
                 }
             }
         }
