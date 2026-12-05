@@ -1,0 +1,110 @@
+{
+  "file": "German reading 4 Legends.xlsx",
+  "public": true,
+  "tabs": [
+    {
+      "id": "01",
+      "name": "Frau Holla",
+      "parts": [
+        {
+          "book": 76558,
+          "start": "Frau Holla zieht umher.",
+          "until": "6.",
+          "first": "In der Weihnacht"
+        },
+        {
+          "book": 76558,
+          "start": "Frau Holla und der treue Eckart.",
+          "until": "8.",
+          "first": "In Thüringen"
+        },
+        {
+          "book": 76558,
+          "start": "Frau Holla und der Bauer.",
+          "until": "9.",
+          "first": "Frau Holla zog"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Rotbart und Tannhäuser",
+      "parts": [
+        {
+          "book": 76558,
+          "start": "Friedrich Rothbart auf dem Kyfhäuser.",
+          "until": "24.",
+          "first": "Von diesem Kaiser"
+        },
+        {
+          "book": 76558,
+          "start": "Der Tannhäuser.",
+          "until": "171.",
+          "first": "Der edle Tannhäuser"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Kobold und wilder Jäger",
+      "parts": [
+        {
+          "book": 76558,
+          "start": "Der Kobold in der Mühle.",
+          "until": "74.",
+          "first": "Es machten einmal"
+        },
+        {
+          "book": 76558,
+          "start": "Der wilde Jäger Hackelberg.",
+          "until": "172.",
+          "first": "Vorzeiten soll"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Riesen",
+      "parts": [
+        {
+          "book": 76558,
+          "start": "Das Riesen-Spielzeug.",
+          "until": "18.",
+          "first": "Im Elsass"
+        },
+        {
+          "book": 76558,
+          "start": "Frau Hütt.",
+          "until": "234.",
+          "first": "In uralten Zeiten"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Mäuseturm und Glockenguss",
+      "parts": [
+        {
+          "book": 76558,
+          "start": "Der binger Mäusethurm.",
+          "until": "242.",
+          "first": "Zu Bingen"
+        },
+        {
+          "book": 76558,
+          "start": "Der Glockenguß zu Breslau.",
+          "until": "126.",
+          "first": "Als die Glocke"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Die Kinder zu Hameln",
+      "book": 76558,
+      "start": "Die Kinder zu Hameln.",
+      "until": "245.",
+      "first": "Im Jahr 1284"
+    }
+  ]
+}

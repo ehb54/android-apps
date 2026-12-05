@@ -1,0 +1,122 @@
+old	new
+# Old spellings in the tales that tools/wordlists/oldspelling.tsv does not change, read the same
+# way (case-sensitive; a * stands for more letters). ß after a short vowel, then th, dt and the like.
+*nuß*	*nuss*
+Nuß*	Nuss*
+Nuß	Nuss
+*häßlich*	*hässlich*
+Häßlich*	Hässlich*
+häßlich*	hässlich*
+gräßlich*	grässlich*
+Bißlein	Bisslein
+bißchen	bisschen
+Bißchen	Bisschen
+beßre	bessre
+laßt	lasst
+Laßt	Lasst
+Verlaß	Verlass
+Miß*	Miss*
+miß*	miss*
+Sonnenroß	Sonnenross
+Sturmroß	Sturmross
+bewußt	bewusst
+gewußt	gewusst
+wüßte	wüsste
+müßt	müsst
+müßte	müsste
+müßten	müssten
+wißt	wisst
+iß	iss
+eßt	esst
+faßte	fasste
+faßten	fassten
+gefaßt	gefasst
+erfaßte	erfasste
+zusammengefaßt	zusammengefasst
+paßt	passt
+paßte	passte
+preßte	presste
+haßte	hasste
+verhaßt*	verhasst*
+küßte	küsste
+küßten	küssten
+geküßt	geküsst
+vergiß	vergiss
+goß	goss
+schoß	schoss
+Rathhaus	Rathaus
+Stadtthore	Stadttore
+Theuerung	Teuerung
+thue	tue
+Thue	Tue
+gethan	getan
+gerathen	geraten
+nöthig*	nötig*
+rieth	riet
+roth*	rot*
+todt	tot
+gräßlich	grässlich
+deßwegen	deswegen
+# Grimm keep the Low German form of her name; she is known as Schneewittchen.
+Sneewittchen*	Schneewittchen*
+Sneewittchen	Schneewittchen
+# Reported while the cards were written (2026-12).
+frißt	frisst
+rauh	rau
+rauh*	rau*
+erstemal	erste Mal
+erstenmal	ersten Mal
+zweitenmal	zweiten Mal
+drittenmal	dritten Mal
+mit einem male	mit einem Male
+heute abend	heute Abend
+heut abend	heut Abend
+im voraus	im Voraus
+aufs neue	aufs Neue
+von neuem	von Neuem
+im übrigen	im Übrigen
+um so	umso
+zu nutze	zunutze
+zu statten	zustatten
+übersäet	übersät
+giebt	gibt
+Giebt	Gibt
+gieb	gib
+Gieb	Gib
+thut	tut
+Thut	Tut
+allzuglücklich	allzu glücklich
+erwiedern	erwidern
+erwiederte*	erwiderte*
+erwiederte	erwiderte
+wiederhallte	widerhallte
+gebahren	gebaren
+numeriert	nummeriert
+greulich*	gräulich*
+Dälle	Delle
+behend*	behänd*
+blos	bloß
+gottseelig*	gottselig*
+gejagd	gejagt
+Elsaß	Elsass
+Gebürgen	Gebirgen
+Ue*	Ü*
+Thurm	Turm
+sammt	samt
+sammlen	sammeln
+Krahn	Kran
+funfzig	fünfzig
+Burgermeister*	Bürgermeister*
+Burgermeister	Bürgermeister
+Rothbart	Rotbart
+Glockenguß	Glockenguss
+# Only in the books named: elsewhere the old form is another word (hohl, Stil).
+hohlen	holen	76558
+Stil	Stiel	56192
+# The same at the start of a sentence.
+Im übrigen	Im Übrigen
+Um so	Umso
+Aufs neue	Aufs Neue
+Von neuem	Von Neuem
+Heute abend	Heute Abend
+Im voraus	Im Voraus

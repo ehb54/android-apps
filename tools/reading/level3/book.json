@@ -1,0 +1,55 @@
+{
+  "file": "German reading 3 More tales.xlsx",
+  "public": true,
+  "tabs": [
+    {
+      "id": "01",
+      "name": "Tölpelhans",
+      "book": 19163,
+      "start": "Tölpelhans.",
+      "until": "Fünf in einer Schote."
+    },
+    {
+      "id": "02",
+      "name": "Die Goldmaria und die Pechmaria",
+      "book": 63465,
+      "start": "Die Goldmaria und die Pechmaria.",
+      "until": "Hirsedieb."
+    },
+    {
+      "id": "03",
+      "name": "Dornröschen",
+      "book": 77905,
+      "start": "Dornröschen",
+      "until": "Die Hochzeit der Frau Füchsin"
+    },
+    {
+      "id": "04",
+      "name": "Das hässliche Entlein",
+      "book": 19163,
+      "start": "Das häßliche Entlein.",
+      "until": "Die Stopfnadel."
+    },
+    {
+      "id": "05",
+      "name": "Des Kaisers Nachtigall",
+      "book": 19163,
+      "start": "Des Kaisers Nachtigall.",
+      "until": "Die Schneekönigin."
+    },
+    {
+      "id": "06",
+      "name": "Die sieben Raben",
+      "book": 63465,
+      "start": "Die sieben Raben.",
+      "until": "Das Tränenkrüglein."
+    },
+    {
+      "id": "07",
+      "name": "Der standhafte Zinnsoldat",
+      "book": 19163,
+      "start": "Der standhafte Zinnsoldat.",
+      "until": "Des Kaisers Nachtigall."
+    }
+  ]
+}

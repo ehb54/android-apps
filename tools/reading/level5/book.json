@@ -1,0 +1,36 @@
+{
+  "file": "German reading 5 Myths.xlsx",
+  "public": true,
+  "tabs": [
+    {
+      "id": "01",
+      "name": "Der Götter Erscheinen",
+      "book": 56192,
+      "start": "Der Götter Erscheinen.",
+      "until": "Der Menschen Werden und Wachsen."
+    },
+    {
+      "id": "02",
+      "name": "Thrym und der Hammer",
+      "book": 56192,
+      "start": "Im Zeichen des Hammers.",
+      "until": "Wodans Wunschmädchen.",
+      "to": 38
+    },
+    {
+      "id": "03",
+      "name": "Um Baldur",
+      "book": 56192,
+      "start": "Um Baldur.",
+      "until": "Der letzte Kampf."
+    },
+    {
+      "id": "04",
+      "name": "Der letzte Kampf",
+      "book": 56192,
+      "start": "Der letzte Kampf.",
+      "until": "_Hermanns, des Cheruskers_.",
+      "to": 67
+    }
+  ]
+}

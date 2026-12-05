@@ -3286,6 +3286,269 @@
             ]
         },
         {
+            "file": "German reading 1 Short tales.xlsx",
+            "bytes": 10800,
+            "sha256": "95ff665828a7fa00674c5a84f26b585e9b3692754136ca9702208071a4937018",
+            "group": [
+                "German",
+                "Reading",
+                "1 Short tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Der Fuchs und das Pferd",
+                    "source": "German reading 1 Short tales.xlsx#Der Fuchs und das Pferd",
+                    "version": "9ce9901110dce99d3d1499a156314ec84ccd0b27b7001cc337b2cfc44215dc37",
+                    "cards": 13,
+                    "tab": "Der Fuchs und das Pferd"
+                },
+                {
+                    "name": "Rotkäppchen",
+                    "source": "German reading 1 Short tales.xlsx#Rotkäppchen",
+                    "version": "2104d39d68be7bf579d8ba341daf700dd5762a1fcf75d7e914ae00254b067b94",
+                    "cards": 29,
+                    "tab": "Rotkäppchen"
+                },
+                {
+                    "name": "Rumpelstilzchen",
+                    "source": "German reading 1 Short tales.xlsx#Rumpelstilzchen",
+                    "version": "d5bb0d3758123a536e52ec84a34de63aff6d30df6a296b779668e1fb93aa5c98",
+                    "cards": 27,
+                    "tab": "Rumpelstilzchen"
+                },
+                {
+                    "name": "Die sieben Geißlein",
+                    "source": "German reading 1 Short tales.xlsx#Die sieben Geißlein",
+                    "version": "0dfb6211d755c7ef947f18a55bfc9f257430cca32225d854143c8d09355a7f42",
+                    "cards": 26,
+                    "tab": "Die sieben Geißlein"
+                },
+                {
+                    "name": "Frau Holle",
+                    "source": "German reading 1 Short tales.xlsx#Frau Holle",
+                    "version": "6b0a18973494d5213cdef69e84fd19b9a422a14af47493649423ce0b1a949e18",
+                    "cards": 27,
+                    "tab": "Frau Holle"
+                },
+                {
+                    "name": "Der Froschkönig",
+                    "source": "German reading 1 Short tales.xlsx#Der Froschkönig",
+                    "version": "59b92fd311b34b331f53772f69127405491ee3dde6de7b49255a26fc223b32f0",
+                    "cards": 32,
+                    "tab": "Der Froschkönig"
+                }
+            ]
+        },
+        {
+            "file": "German reading 2 Famous tales.xlsx",
+            "bytes": 15153,
+            "sha256": "584864b2f653cf8329e76e644a8e32550f6a6f3f2d0269f6b42fe612129076b2",
+            "group": [
+                "German",
+                "Reading",
+                "2 Famous tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Hänsel und Gretel",
+                    "source": "German reading 2 Famous tales.xlsx#Hänsel und Gretel",
+                    "version": "9f76d82abe885f8afd0047fa0169d93acbca329d069a719f062ba47ebb869f0d",
+                    "cards": 45,
+                    "tab": "Hänsel und Gretel"
+                },
+                {
+                    "name": "Hans im Glück",
+                    "source": "German reading 2 Famous tales.xlsx#Hans im Glück",
+                    "version": "34664d20c5bf2d86d58871b3715962a983ba6a07e0a2948db13f8a047e31fc6e",
+                    "cards": 37,
+                    "tab": "Hans im Glück"
+                },
+                {
+                    "name": "Schneewittchen",
+                    "source": "German reading 2 Famous tales.xlsx#Schneewittchen",
+                    "version": "33db85fa622bb064787f11049536e9f7b3267aaad135d278e80875801b4a84e3",
+                    "cards": 45,
+                    "tab": "Schneewittchen"
+                },
+                {
+                    "name": "Die Bremer Stadtmusikanten",
+                    "source": "German reading 2 Famous tales.xlsx#Die Bremer Stadtmusikanten",
+                    "version": "dd0891d23cf5b6cbc3f76e11a60320867af14cc856385511a6c2dde2e9849464",
+                    "cards": 26,
+                    "tab": "Die Bremer Stadtmusikanten"
+                },
+                {
+                    "name": "Aschenputtel",
+                    "source": "German reading 2 Famous tales.xlsx#Aschenputtel",
+                    "version": "dfada8f81c6d531ee291318b1bc6898e3b0916eb0df4ccb328a16f572332268a",
+                    "cards": 44,
+                    "tab": "Aschenputtel"
+                },
+                {
+                    "name": "Das tapfere Schneiderlein",
+                    "source": "German reading 2 Famous tales.xlsx#Das tapfere Schneiderlein",
+                    "version": "32d2538467b28f423346516b3600b655632ea8e5fa085d01b8cea51323c0a4f8",
+                    "cards": 44,
+                    "tab": "Das tapfere Schneiderlein"
+                }
+            ]
+        },
+        {
+            "file": "German reading 3 More tales.xlsx",
+            "bytes": 15506,
+            "sha256": "a6c5451045e61bbfc3029999e4cbe9b53426da8af501ea367cd168960f056d7a",
+            "group": [
+                "German",
+                "Reading",
+                "3 More tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Tölpelhans",
+                    "source": "German reading 3 More tales.xlsx#Tölpelhans",
+                    "version": "7e1186e53995116976f66a1775c9b80358319a0427d9212e10410de191b45463",
+                    "cards": 24,
+                    "tab": "Tölpelhans"
+                },
+                {
+                    "name": "Die Goldmaria und die Pechmaria",
+                    "source": "German reading 3 More tales.xlsx#Die Goldmaria und die Pechmaria",
+                    "version": "ce193f8b26addc14ad91f277f86f2f18ca47b112d98ef92895dae5ef17664e6d",
+                    "cards": 21,
+                    "tab": "Die Goldmaria und die Pechmaria"
+                },
+                {
+                    "name": "Dornröschen",
+                    "source": "German reading 3 More tales.xlsx#Dornröschen",
+                    "version": "8d1dd68c3dd8fc132d5a267b219ec06e48c36d18aefe09c3108391c6346966a3",
+                    "cards": 25,
+                    "tab": "Dornröschen"
+                },
+                {
+                    "name": "Das hässliche Entlein",
+                    "source": "German reading 3 More tales.xlsx#Das hässliche Entlein",
+                    "version": "0f078ba0f07feaa1fb265ad8ac8895db3adae5e41caed5fcde85b254cec1efb9",
+                    "cards": 43,
+                    "tab": "Das hässliche Entlein"
+                },
+                {
+                    "name": "Des Kaisers Nachtigall",
+                    "source": "German reading 3 More tales.xlsx#Des Kaisers Nachtigall",
+                    "version": "d91bd0e62f83da6a0e71fee9a430d43ab9348c8f5240d8470072461e774a34b2",
+                    "cards": 44,
+                    "tab": "Des Kaisers Nachtigall"
+                },
+                {
+                    "name": "Die sieben Raben",
+                    "source": "German reading 3 More tales.xlsx#Die sieben Raben",
+                    "version": "497552701a4acae8c1d026ff0ad7055b7a0e91f3d91213dde051a7ee6c1a9fd0",
+                    "cards": 26,
+                    "tab": "Die sieben Raben"
+                },
+                {
+                    "name": "Der standhafte Zinnsoldat",
+                    "source": "German reading 3 More tales.xlsx#Der standhafte Zinnsoldat",
+                    "version": "28d97420381f41810c8d5477508bfd7d7cb0b5132bbfe1526f8479b084d0fb8d",
+                    "cards": 30,
+                    "tab": "Der standhafte Zinnsoldat"
+                }
+            ]
+        },
+        {
+            "file": "German reading 4 Legends.xlsx",
+            "bytes": 10920,
+            "sha256": "8298eb863ccaf61199d37d59aa80c55c461af49ddb6de92e838e7911d718777e",
+            "group": [
+                "German",
+                "Reading",
+                "4 Legends"
+            ],
+            "quizzes": [
+                {
+                    "name": "Frau Holla",
+                    "source": "German reading 4 Legends.xlsx#Frau Holla",
+                    "version": "2a0efca688cd497c6cd663bb6240082dec415e2324e24fa5c43942b299f31c1b",
+                    "cards": 17,
+                    "tab": "Frau Holla"
+                },
+                {
+                    "name": "Rotbart und Tannhäuser",
+                    "source": "German reading 4 Legends.xlsx#Rotbart und Tannhäuser",
+                    "version": "5e4c8c1c2b970c6d69a36180f4ac49944bf8c3e1fe1458a3f1bdc7e0f05d05b3",
+                    "cards": 22,
+                    "tab": "Rotbart und Tannhäuser"
+                },
+                {
+                    "name": "Kobold und wilder Jäger",
+                    "source": "German reading 4 Legends.xlsx#Kobold und wilder Jäger",
+                    "version": "59d90a03a75e6c47e5d5320235decf5ddd107b4344247fa6386a49db6c735ace",
+                    "cards": 30,
+                    "tab": "Kobold und wilder Jäger"
+                },
+                {
+                    "name": "Riesen",
+                    "source": "German reading 4 Legends.xlsx#Riesen",
+                    "version": "6481ec484a1e56b0765ded9de9c3167bc4c4e4dff52f721018027f4530b05b45",
+                    "cards": 20,
+                    "tab": "Riesen"
+                },
+                {
+                    "name": "Mäuseturm und Glockenguss",
+                    "source": "German reading 4 Legends.xlsx#Mäuseturm und Glockenguss",
+                    "version": "3b009cd1824c596f7b0bf534269b68ddd1bc17cbd35de98972411909c8992ab4",
+                    "cards": 18,
+                    "tab": "Mäuseturm und Glockenguss"
+                },
+                {
+                    "name": "Die Kinder zu Hameln",
+                    "source": "German reading 4 Legends.xlsx#Die Kinder zu Hameln",
+                    "version": "0db9dfaff05c4c8e7bf99172d81e4d712626fd8682ad36ff28227a703acc4be9",
+                    "cards": 22,
+                    "tab": "Die Kinder zu Hameln"
+                }
+            ]
+        },
+        {
+            "file": "German reading 5 Myths.xlsx",
+            "bytes": 10003,
+            "sha256": "bd1ed97ef6c15bca3fe1b2a633810ffc2c95c94fef1204562e666f0b5a131dfc",
+            "group": [
+                "German",
+                "Reading",
+                "5 Myths"
+            ],
+            "quizzes": [
+                {
+                    "name": "Der Götter Erscheinen",
+                    "source": "German reading 5 Myths.xlsx#Der Götter Erscheinen",
+                    "version": "27bb3a48742393c55b18d7b5e8c0b569f6e77b28c31c87e4ee114f6439e049e5",
+                    "cards": 32,
+                    "tab": "Der Götter Erscheinen"
+                },
+                {
+                    "name": "Thrym und der Hammer",
+                    "source": "German reading 5 Myths.xlsx#Thrym und der Hammer",
+                    "version": "f1b0fb737834ec6bd0fbc0f7cbd6fafaf97c37dfef0c727dcd5ae8b5ba44d920",
+                    "cards": 25,
+                    "tab": "Thrym und der Hammer"
+                },
+                {
+                    "name": "Um Baldur",
+                    "source": "German reading 5 Myths.xlsx#Um Baldur",
+                    "version": "30bb21cc42732f45edc5a4903f559d66aef92c0a4339c6ff458399897a5c1b5b",
+                    "cards": 46,
+                    "tab": "Um Baldur"
+                },
+                {
+                    "name": "Der letzte Kampf",
+                    "source": "German reading 5 Myths.xlsx#Der letzte Kampf",
+                    "version": "5221c16f5b78b23034842d2d5cb3a5990a42931d62a422cd99d5fe6799b7bb1a",
+                    "cards": 41,
+                    "tab": "Der letzte Kampf"
+                }
+            ]
+        },
+        {
             "file": "German starter.xlsx",
             "bytes": 2113,
             "sha256": "35f820a7091c25b679d3dbcaffb90a5cc6d26dc3ba55b8091d462753bdb1fcc7",

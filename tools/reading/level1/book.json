@@ -1,0 +1,49 @@
+{
+  "file": "German reading 1 Short tales.xlsx",
+  "public": true,
+  "tabs": [
+    {
+      "id": "01",
+      "name": "Der Fuchs und das Pferd",
+      "book": 77905,
+      "start": "Der Fuchs und das Pferd",
+      "until": "Die Lebenszeit"
+    },
+    {
+      "id": "02",
+      "name": "Rotkäppchen",
+      "book": 77905,
+      "start": "Rotkäppchen",
+      "until": "Der Hund und der Sperling"
+    },
+    {
+      "id": "03",
+      "name": "Rumpelstilzchen",
+      "book": 77905,
+      "start": "Rumpelstilzchen",
+      "until": "Schneeweißchen und Rosenrot"
+    },
+    {
+      "id": "04",
+      "name": "Die sieben Geißlein",
+      "book": 77905,
+      "start": "Der Wolf und die sieben jungen Geisslein",
+      "until": "Die Scholle",
+      "heading": "Der Wolf und die sieben jungen Geißlein"
+    },
+    {
+      "id": "05",
+      "name": "Frau Holle",
+      "book": 77905,
+      "start": "Frau Holle",
+      "until": "Die drei Vügelkens"
+    },
+    {
+      "id": "06",
+      "name": "Der Froschkönig",
+      "book": 77905,
+      "start": "Der Froschkönig oder der eiserne Heinrich",
+      "until": "Der Wolf und die sieben jungen Geisslein"
+    }
+  ]
+}

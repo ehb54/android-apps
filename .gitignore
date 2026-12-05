@@ -26,6 +26,9 @@ local.properties
 __pycache__/
 /tools/wordlists/work/
 
+# German reading quizzes: Gutenberg books (tools/reading)
+/tools/reading/cache/
+
 # Picture pipeline (tools/pictures): venv, generated images, scratch
 /tools/pictures/.venv/
 /tools/pictures/*/raw/

@@ -26,6 +26,9 @@ fun sampleGroup(file: String): List<String> {
     return when {
         list != null -> listOf("German", list)
         name == "German starter" -> listOf("German", "Starter")
+        // Reading quizzes, all in German, a level each: "German reading 1 Short tales" is in
+        // German, Reading, 1 Short tales.
+        Regex("German reading \\d .+").matches(name) -> listOf("German", "Reading", name.removePrefix("German reading "))
         name == "French words" -> listOf("French")
         name == "Amino acids" || name == "Chemical symbols" -> listOf("Chemistry")
         // A volume of Rudolf Steiner's complete edition: "GA 013 Occult Science".
