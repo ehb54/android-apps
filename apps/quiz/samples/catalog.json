@@ -3020,8 +3020,8 @@
         },
         {
             "file": "GA 312 Spiritual Science and Medicine.xlsx",
-            "bytes": 60055,
-            "sha256": "e1e2875ac743b4535a4ebf5b4158a34554345fff3b5c0d5cf36b15a7f79f9511",
+            "bytes": 64213,
+            "sha256": "334a81a241b0aa10615eea1cc4355101b36f7136f605968e7563697451912a99",
             "group": [
                 "GA",
                 "GA 312 Spiritual Science and Medicine"
@@ -3030,141 +3030,141 @@
                 {
                     "name": "GA 312 01 What Is Sickness?",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 01 What Is Sickness?",
-                    "version": "15b6e0f0c0f8374de2cf65f0eeb42f5a59011c2bbf2fb021875ce982b242e618",
-                    "cards": 45,
+                    "version": "7cf10ce0b2194176a1c5eabd92d6fce87b415aafeb9042d27886e5ffd73be1b2",
+                    "cards": 46,
                     "tab": "GA 312 01 What Is Sickness?"
                 },
                 {
                     "name": "GA 312 02 Heart and Polarity",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 02 Heart and Polarity",
-                    "version": "e780eb1113e705d60f68483ed056e1e7abbb47569adb29676a60f116d2d794e0",
-                    "cards": 47,
+                    "version": "b1813656ecd7adacb84ae8404f4ebbeb4021a628243ffdcfed04c8ae6230eca0",
+                    "cards": 48,
                     "tab": "GA 312 02 Heart and Polarity"
                 },
                 {
                     "name": "GA 312 03 Formative Forces",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 03 Formative Forces",
-                    "version": "45b6538d9ef8d6fbd1755182b0f274f658325bf0a9f5c7aea5f732a0daa45a2a",
-                    "cards": 45,
+                    "version": "3d5af624c0149b6f6eb7ffd2ef47df61b200a8518b249a40ea7e2e7d6c44be89",
+                    "cards": 48,
                     "tab": "GA 312 03 Formative Forces"
                 },
                 {
                     "name": "GA 312 04 Light and Microbes",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 04 Light and Microbes",
-                    "version": "8de36bbf919b71e5578124068a314e306096867dd45de0ea68e7be3e32055288",
-                    "cards": 47,
+                    "version": "69a43eda0ec996fa67d5540a2d67a2834c02cbb809da7b6d0375d646b5d6fbfb",
+                    "cards": 49,
                     "tab": "GA 312 04 Light and Microbes"
                 },
                 {
                     "name": "GA 312 05 Salt and Phosphorus",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 05 Salt and Phosphorus",
-                    "version": "4ee0aa282b9047b7dbe5d523b81617dc86a5f977976d8667bbd99d95cf10d35f",
-                    "cards": 49,
+                    "version": "05efc2f43f51b5b995b1ccadedbe9f4eb0b42cc5d35c00ad85553c99fd4ed8ff",
+                    "cards": 54,
                     "tab": "GA 312 05 Salt and Phosphorus"
                 },
                 {
                     "name": "GA 312 06 Planets and Metals",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 06 Planets and Metals",
-                    "version": "51016fd490d9755c1aa751294ddbe27ebe1cc7e20c373f6a51ea34b40f1bdae6",
-                    "cards": 51,
+                    "version": "7297a76e728b2445f315abd3881c1a65e8989608426a9f7002a274b2a01b1fa4",
+                    "cards": 53,
                     "tab": "GA 312 06 Planets and Metals"
                 },
                 {
                     "name": "GA 312 07 Illness and Age",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 07 Illness and Age",
-                    "version": "7a3edc86278a754d8e4c00b6dc4880166150c7d4f10ad6fbd24ce6b07f7961ab",
-                    "cards": 45,
+                    "version": "74c1c1bf28e055d0a46343185e78739453a36bd21f9e630d401d95c3cf841509",
+                    "cards": 48,
                     "tab": "GA 312 07 Illness and Age"
                 },
                 {
                     "name": "GA 312 08 Taste and Smell",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 08 Taste and Smell",
-                    "version": "7d0e09caeab723d2430b597f94d6ee36bbea9953ce48c09524846633e57570b7",
-                    "cards": 40,
+                    "version": "add4651a921c4ab5ee5be3256b3e2b23b2c5300d8a85e65d07d5a9683339f566",
+                    "cards": 42,
                     "tab": "GA 312 08 Taste and Smell"
                 },
                 {
                     "name": "GA 312 09 Organs and Weather",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 09 Organs and Weather",
-                    "version": "46715635457c7df53170c899c2fb3e79a56c46a6b48b1e6c7d4fe1c8b9aa2bca",
-                    "cards": 49,
+                    "version": "f30c2bc5eacbe1efa75aeffc95283923d803425233b513ce3d9e8aba07647405",
+                    "cards": 55,
                     "tab": "GA 312 09 Organs and Weather"
                 },
                 {
                     "name": "GA 312 10 Plant Remedies",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 10 Plant Remedies",
-                    "version": "37e3c4a8d13b6ea258b83cef1f91ea4421863c60431404a7e9749c0700e3ca86",
-                    "cards": 54,
+                    "version": "c8b4fa8338acba2c67e26aeb8ee0046dec3f7365c6b447f4daf12778566d7488",
+                    "cards": 55,
                     "tab": "GA 312 10 Plant Remedies"
                 },
                 {
                     "name": "GA 312 11 Carbon and Light",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 11 Carbon and Light",
-                    "version": "2240e4a7c98e13ca8e938f3b52db212f53bf75b4a1041cbec965f0ee58fcfcad",
-                    "cards": 50,
+                    "version": "57efe1abf612ab767109d02acc273c493ddaed6d70e08f8f250193082c0ee8ae",
+                    "cards": 55,
                     "tab": "GA 312 11 Carbon and Light"
                 },
                 {
                     "name": "GA 312 12 Albumen and Iron",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 12 Albumen and Iron",
-                    "version": "391b3a5435a5d10d16aeed6694afb6a3be6f6d8e6c41bb1b86de362c47ab2a02",
-                    "cards": 49,
+                    "version": "6fc4ba27f27593de308e595e4a77a6267a68ead86f402fb51f38109084cd58c2",
+                    "cards": 52,
                     "tab": "GA 312 12 Albumen and Iron"
                 },
                 {
                     "name": "GA 312 13 Tumors and Insanity",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 13 Tumors and Insanity",
-                    "version": "091a2492194f34327fc9a69f0be9ef4c734248f208b1517acb3a4b881fb3148b",
-                    "cards": 49,
+                    "version": "e365c4412088f4c397e314ec164fd36b572b621ccbd481f4afffad2a12f0b7fc",
+                    "cards": 55,
                     "tab": "GA 312 13 Tumors and Insanity"
                 },
                 {
                     "name": "GA 312 14 Eye, Ear and Ego",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 14 Eye, Ear and Ego",
-                    "version": "8d5336ec255e8240ae1955a161beb9f2c1e51a4aa4e21fd062692394cd3d447b",
-                    "cards": 47,
+                    "version": "08689e8b2dc8de2857d9fa6bd53f4acb4e9dbb7066f319a0566fcc8929b3d61e",
+                    "cards": 54,
                     "tab": "GA 312 14 Eye, Ear and Ego"
                 },
                 {
                     "name": "GA 312 15 Diabetes and Spleen",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 15 Diabetes and Spleen",
-                    "version": "4e98d6e1bff009c381b83c2e19f5e0cdd36da8b922330cbfeed8499b47e0aafb",
-                    "cards": 49,
+                    "version": "d012427f1e67d8db900548f0bf804bd5b8c777fac61aba52294840a7e5e2ed60",
+                    "cards": 55,
                     "tab": "GA 312 15 Diabetes and Spleen"
                 },
                 {
                     "name": "GA 312 16 Massage and Color",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 16 Massage and Color",
-                    "version": "c5c660394cae06e1ef8d6d2345441d00aeac22112e9744b222ae92d65e03edfd",
-                    "cards": 51,
+                    "version": "49aae662be9b9d9a8ac660ee1031e5134ee3984b3592882904190c2057ca1488",
+                    "cards": 55,
                     "tab": "GA 312 16 Massage and Color"
                 },
                 {
                     "name": "GA 312 17 Teeth and Diet",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 17 Teeth and Diet",
-                    "version": "6945b25087d2719c761fdd76274b15dc5c3a26d6758faa30e94ebd612f881f22",
-                    "cards": 50,
+                    "version": "d9a5318445007c7133c24dc19e1e299090840b8eeff9462842deef217fd08783",
+                    "cards": 54,
                     "tab": "GA 312 17 Teeth and Diet"
                 },
                 {
                     "name": "GA 312 18 Epidemics",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 18 Epidemics",
-                    "version": "5db193244fb49a92c5bbaea1cca20f97c78f4dccdb677b95c6e606935a4f5938",
-                    "cards": 49,
+                    "version": "15b5e2b19ff849df016bb6b1dd7598c74d93b199ab9d4a44a514d3798187d8d4",
+                    "cards": 51,
                     "tab": "GA 312 18 Epidemics"
                 },
                 {
                     "name": "GA 312 19 Heredity, Antimony",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 19 Heredity, Antimony",
-                    "version": "406b62648ac9c56efccf6778dc92c224f49d810b75b9fdf4aa82b5448f03f27e",
-                    "cards": 51,
+                    "version": "0dd93ddc310128e559ff907d43aade2847cc7ffa696abad8c41d49ed963133f4",
+                    "cards": 55,
                     "tab": "GA 312 19 Heredity, Antimony"
                 },
                 {
                     "name": "GA 312 20 Taste and the Metals",
                     "source": "GA 312 Spiritual Science and Medicine.xlsx#GA 312 20 Taste and the Metals",
-                    "version": "7d600449af39cec6533bf71b5ed0b51db04ff21dbb0071725c5da2615b696146",
-                    "cards": 52,
+                    "version": "72333ebc80842132c6b7bce5f8d41935f6a4f8d63b7b3450ca0f2a19fa2ab5a5",
+                    "cards": 55,
                     "tab": "GA 312 20 Taste and the Metals"
                 }
             ]
