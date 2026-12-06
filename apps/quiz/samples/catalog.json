@@ -2591,8 +2591,8 @@
         },
         {
             "file": "GA 136 Spiritual Beings.xlsx",
-            "bytes": 45892,
-            "sha256": "69ef0778ea05384e06ea5d79a2f01e938ed4a76ab4977a539315ad8eb48001ac",
+            "bytes": 47094,
+            "sha256": "7f68336b28041d5a162fc9b349f1d08c4451776f1d9751af2f79e96ede8ad977",
             "group": [
                 "GA",
                 "GA 136 Spiritual Beings"
@@ -2601,36 +2601,36 @@
                 {
                     "name": "GA 136 Lecture 01",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 01",
-                    "version": "fa9eda3da32a88a2ad4e7fcff7351d9c9393c6c0ef29781401880ce554b5f11a",
-                    "cards": 47,
+                    "version": "97447926c30c7997d9c1b14da181f1f3001297eac431fedb94b2dc6da8585b2e",
+                    "cards": 48,
                     "tab": "GA 136 Lecture 01"
                 },
                 {
                     "name": "GA 136 Lecture 02",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 02",
-                    "version": "9209808cd6899d9bf8e2cc9e0956c5be5499192d574d7be05dd707b1f58c8eb0",
-                    "cards": 51,
+                    "version": "1f0fa7f582b3d3d6a14cccbff0ea1ed0987509641822aa8712a9a79857f0724d",
+                    "cards": 53,
                     "tab": "GA 136 Lecture 02"
                 },
                 {
                     "name": "GA 136 Lecture 03",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 03",
-                    "version": "9052adcc7bd0ef42c3ff7fcb170358d5007541a1ad16d7b4fea1bc8cb0b3b3c4",
-                    "cards": 46,
+                    "version": "8e024c2c054f1cbb48abdafa2c5b47eecb450a2a83ebf1cb3b9038a0370c7a39",
+                    "cards": 49,
                     "tab": "GA 136 Lecture 03"
                 },
                 {
                     "name": "GA 136 Lecture 04",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 04",
-                    "version": "4b0f5c06d1aa6acf3aecb241b3e88f7e953687d2f2da687de89a50b006d5d3e5",
-                    "cards": 49,
+                    "version": "f7f99eeb2bfc614880b5ce123354ebc9a8cd72478e26d22bbda4c49d2bef2ca5",
+                    "cards": 51,
                     "tab": "GA 136 Lecture 04"
                 },
                 {
                     "name": "GA 136 Lecture 05",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 05",
-                    "version": "1f05da0675d42d936051adb64ff385709291583080c8db57c7941c2da938db93",
-                    "cards": 52,
+                    "version": "7351578e745f0c30ae087e328f9420518f1da4c23b32b44094d3ed65b2da1d6a",
+                    "cards": 53,
                     "tab": "GA 136 Lecture 05"
                 },
                 {
@@ -2643,57 +2643,57 @@
                 {
                     "name": "GA 136 Lecture 07",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 07",
-                    "version": "e9714bd8001a9e39dc3fc2973183e8644559d540b7723d9f6975d311265a6856",
-                    "cards": 56,
+                    "version": "ccc83f458ed174975bfaa13f963aefcd311f8d0b4a6bd219bb2e1b07ad224a7d",
+                    "cards": 55,
                     "tab": "GA 136 Lecture 07"
                 },
                 {
                     "name": "GA 136 Lecture 08",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 08",
-                    "version": "54dbf66e8e4f7f3cd0fbc5687f5f631155f838f8dc998d68130a9028791f76aa",
+                    "version": "99856bd7df9faef71017e0b9eab7e475446b8cbc94bc03eb9ddc5ed29d6647f6",
                     "cards": 55,
                     "tab": "GA 136 Lecture 08"
                 },
                 {
                     "name": "GA 136 Lecture 09",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 09",
-                    "version": "0079ba3ab71639a67b52d2b8f97d06f5fddebb7d5e5ae80f37a6a48320da591c",
-                    "cards": 58,
+                    "version": "5ea1b8d7c4f867fce76a3b03be4424b6da846be7278dd02046b4c65a41073173",
+                    "cards": 56,
                     "tab": "GA 136 Lecture 09"
                 },
                 {
                     "name": "GA 136 Lecture 10",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Lecture 10",
-                    "version": "1c7b1fb03f8d202c772498122fdac889f36f281d8f3c4db3a1cf0cd0ba08492a",
-                    "cards": 57,
+                    "version": "6636e2c4383dbf775a9dba164022ddf032d5de26c871466534dcf70cd9ddbc16",
+                    "cards": 56,
                     "tab": "GA 136 Lecture 10"
                 },
                 {
                     "name": "GA 136 Kalevala",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Kalevala",
-                    "version": "0cc1663b01759966535a39cf62d25eae300fac5566e1da82ff403885bc93976a",
+                    "version": "10bbecc747c36e980f469973598df09807369e0c2af5a09c44495a033a2ec793",
                     "cards": 58,
                     "tab": "GA 136 Kalevala"
                 },
                 {
                     "name": "GA 136 Occultism, Initiation",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 Occultism, Initiation",
-                    "version": "64d3ee0f546e2490397d90b06dcb8556b27ea2c6a00938b79b7a3094e5bfe9ec",
-                    "cards": 57,
+                    "version": "2728c1a7a3b2b079b877e32abbc9cf2cb0c757ae982af8c907fbd25f2017b80f",
+                    "cards": 56,
                     "tab": "GA 136 Occultism, Initiation"
                 },
                 {
                     "name": "GA 136 To the Russians 1912",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 To the Russians 1912",
-                    "version": "b5efb0d55f8d9a86fcb56d0461aee0b62dc94422426f2389f78627d0fdddd3d1",
-                    "cards": 48,
+                    "version": "5a095d90ca8829210a6bdcc442aff2a810f6edd855251e8b862bae5cc780af16",
+                    "cards": 55,
                     "tab": "GA 136 To the Russians 1912"
                 },
                 {
                     "name": "GA 136 To the Russians 1913",
                     "source": "GA 136 Spiritual Beings.xlsx#GA 136 To the Russians 1913",
-                    "version": "dd8d2d504d911d8553d31e0fbd1853e7dff47ebeb11c7c38a6cbdec5037e2ce9",
-                    "cards": 47,
+                    "version": "5b41733e9ba8ff2eb7cf4646ae23ef0f2d8ac14c331256c5d7d7f314e140b76f",
+                    "cards": 53,
                     "tab": "GA 136 To the Russians 1913"
                 }
             ]
@@ -3286,6 +3286,39 @@
             ]
         },
         {
+            "file": "German reading 1 Short tales words.xlsx",
+            "bytes": 11491,
+            "sha256": "75e5d9fe0fc175e895cf17425005f01a17e994adcf52a01825d637aa0a9c34c9",
+            "group": [
+                "German",
+                "Reading",
+                "1 Short tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 1 nouns",
+                    "source": "German reading 1 Short tales words.xlsx#Reading 1 nouns",
+                    "version": "819d46e252ac47c1703903325068c01b0646f75e6644f9a1938b24084bd520b6",
+                    "cards": 202,
+                    "tab": "Reading 1 nouns"
+                },
+                {
+                    "name": "Reading 1 verbs",
+                    "source": "German reading 1 Short tales words.xlsx#Reading 1 verbs",
+                    "version": "b5a8f3c675a5b2082ba5ec38d75dcbcd24db5e1f968b226dc498e7a451b2b7c5",
+                    "cards": 175,
+                    "tab": "Reading 1 verbs"
+                },
+                {
+                    "name": "Reading 1 adjectives & adverbs",
+                    "source": "German reading 1 Short tales words.xlsx#Reading 1 adjectives & adverbs",
+                    "version": "ddfc3fd16abb6ef3a6f2f36128934ea7af11e0ee2e576aec1d7708f754c76bbb",
+                    "cards": 131,
+                    "tab": "Reading 1 adjectives & adverbs"
+                }
+            ]
+        },
+        {
             "file": "German reading 1 Short tales.xlsx",
             "bytes": 10800,
             "sha256": "95ff665828a7fa00674c5a84f26b585e9b3692754136ca9702208071a4937018",
@@ -3340,6 +3373,39 @@
             ]
         },
         {
+            "file": "German reading 2 Famous tales words.xlsx",
+            "bytes": 16584,
+            "sha256": "196e94312a26324d2bf5417dc6511dfd8fde6d98b1bf8153b72221928e1e0724",
+            "group": [
+                "German",
+                "Reading",
+                "2 Famous tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 2 nouns",
+                    "source": "German reading 2 Famous tales words.xlsx#Reading 2 nouns",
+                    "version": "0686d1382a91e3246b3dc5a0fcdcf05bdba71e11daf8337dbfb2dfa9072edb51",
+                    "cards": 343,
+                    "tab": "Reading 2 nouns"
+                },
+                {
+                    "name": "Reading 2 verbs",
+                    "source": "German reading 2 Famous tales words.xlsx#Reading 2 verbs",
+                    "version": "741589f7aaffbdc7892514a805950dcdd75ee8be79bd568e7b03bda9dfb0e8f7",
+                    "cards": 269,
+                    "tab": "Reading 2 verbs"
+                },
+                {
+                    "name": "Reading 2 adjectives & adverbs",
+                    "source": "German reading 2 Famous tales words.xlsx#Reading 2 adjectives & adverbs",
+                    "version": "4feae1f03ff126b80264fdadf530e176867bb879899377a77559f3a9fa8f5de7",
+                    "cards": 128,
+                    "tab": "Reading 2 adjectives & adverbs"
+                }
+            ]
+        },
+        {
             "file": "German reading 2 Famous tales.xlsx",
             "bytes": 15153,
             "sha256": "584864b2f653cf8329e76e644a8e32550f6a6f3f2d0269f6b42fe612129076b2",
@@ -3390,6 +3456,39 @@
                     "version": "32d2538467b28f423346516b3600b655632ea8e5fa085d01b8cea51323c0a4f8",
                     "cards": 44,
                     "tab": "Das tapfere Schneiderlein"
+                }
+            ]
+        },
+        {
+            "file": "German reading 3 More tales words.xlsx",
+            "bytes": 13768,
+            "sha256": "fd1c2c93b631b6a7ebadc3b13dbf1586a11fbbe07c658e0d8491ddac20f4cfa1",
+            "group": [
+                "German",
+                "Reading",
+                "3 More tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 3 nouns",
+                    "source": "German reading 3 More tales words.xlsx#Reading 3 nouns",
+                    "version": "ba608e964cfc10011963cc19568d040c59958c02d0848cea993f870eb681b385",
+                    "cards": 280,
+                    "tab": "Reading 3 nouns"
+                },
+                {
+                    "name": "Reading 3 verbs",
+                    "source": "German reading 3 More tales words.xlsx#Reading 3 verbs",
+                    "version": "5367f1248c8e4f15d6ddc71f414fe6286865ddebba9395868f63f015536efe02",
+                    "cards": 173,
+                    "tab": "Reading 3 verbs"
+                },
+                {
+                    "name": "Reading 3 adjectives & adverbs",
+                    "source": "German reading 3 More tales words.xlsx#Reading 3 adjectives & adverbs",
+                    "version": "3ece75eeff91c1aa9d6513c99182ce71062a273f23cddb160fad39716c1b5497",
+                    "cards": 117,
+                    "tab": "Reading 3 adjectives & adverbs"
                 }
             ]
         },
@@ -3455,6 +3554,39 @@
             ]
         },
         {
+            "file": "German reading 4 Legends words.xlsx",
+            "bytes": 7638,
+            "sha256": "493f6678eb5040e495fd0e087b647c7c073400a3c861ddd3fd08aa9dc72d9f14",
+            "group": [
+                "German",
+                "Reading",
+                "4 Legends"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 4 nouns",
+                    "source": "German reading 4 Legends words.xlsx#Reading 4 nouns",
+                    "version": "8466d66ada1eda065ecc8668e4a85d9fc3bb42d5a93495006b9423629382b48c",
+                    "cards": 124,
+                    "tab": "Reading 4 nouns"
+                },
+                {
+                    "name": "Reading 4 verbs",
+                    "source": "German reading 4 Legends words.xlsx#Reading 4 verbs",
+                    "version": "8c4b516e48191fd1d72a84295102a280e238f011a88e8aaeb7de9605fb9f0218",
+                    "cards": 80,
+                    "tab": "Reading 4 verbs"
+                },
+                {
+                    "name": "Reading 4 adjectives & adverbs",
+                    "source": "German reading 4 Legends words.xlsx#Reading 4 adjectives & adverbs",
+                    "version": "b3fec1151c20fdd3411a28711f4568ff2266ee4a95ac3eda0447f4eaa4dcaf3c",
+                    "cards": 53,
+                    "tab": "Reading 4 adjectives & adverbs"
+                }
+            ]
+        },
+        {
             "file": "German reading 4 Legends.xlsx",
             "bytes": 10920,
             "sha256": "8298eb863ccaf61199d37d59aa80c55c461af49ddb6de92e838e7911d718777e",
@@ -3505,6 +3637,39 @@
                     "version": "0db9dfaff05c4c8e7bf99172d81e4d712626fd8682ad36ff28227a703acc4be9",
                     "cards": 22,
                     "tab": "Die Kinder zu Hameln"
+                }
+            ]
+        },
+        {
+            "file": "German reading 5 Myths words.xlsx",
+            "bytes": 12570,
+            "sha256": "9e3f7d6c288a267620f1362845858db962e59ee807f4cc65c3d9e540668cc94f",
+            "group": [
+                "German",
+                "Reading",
+                "5 Myths"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 5 nouns",
+                    "source": "German reading 5 Myths words.xlsx#Reading 5 nouns",
+                    "version": "469db25be4de249b29844ba673b036da75ed843409caf3a14ffdbe7007b1dc87",
+                    "cards": 256,
+                    "tab": "Reading 5 nouns"
+                },
+                {
+                    "name": "Reading 5 verbs",
+                    "source": "German reading 5 Myths words.xlsx#Reading 5 verbs",
+                    "version": "87255083078ef2db408ff594f6d62726b50c8e1c6a27942417a075fc9fe583c2",
+                    "cards": 163,
+                    "tab": "Reading 5 verbs"
+                },
+                {
+                    "name": "Reading 5 adjectives & adverbs",
+                    "source": "German reading 5 Myths words.xlsx#Reading 5 adjectives & adverbs",
+                    "version": "10b25a2591d332b65e2341a1cabcd81ffa7f7db85f1edded840b7b5d296960b0",
+                    "cards": 84,
+                    "tab": "Reading 5 adjectives & adverbs"
                 }
             ]
         },

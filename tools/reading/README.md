@@ -155,3 +155,68 @@ also right for it (print the tab's answers as a list and go through every questi
 German correct and natural, the question plain enough for the level, the answer in the
 nominative and typeable? Then coverage: a turning point without a card gets one. Rerun
 `reading.py check`.
+
+## Vocabulary
+
+German → English words to learn before reading, a workbook per level next to its reading
+quizzes: *German reading 1 Short tales words* has the tabs *Reading 1 nouns*, *Reading 1
+verbs* and *Reading 1 adjectives & adverbs*, and sits in the same group as *German reading 1
+Short tales*, before it in the list. Each list holds only words no earlier level's list has.
+Within a tab the words come in the order the tales first use them, so the first cards are the
+first tale's. Numbers are left out, and names, pronouns, articles, prepositions and
+conjunctions.
+
+- **Which words:** every noun, verb, adjective and adverb of a level's tales and its cards. A
+  word joins the list of the first level where it is in a question or an answer, or has
+  occurred twice in the tales so far; a word met once is left to the reader until it comes
+  back. Reviewed, that makes 2,578 words: 508, 740, 570, 257 and 503 for levels 1 to 5.
+- **`vocab.py`** (run it without arguments for its commands) and the folder `words/`:
+  `counts.tsv` (`vocab.py count`: every content word with its count per level, the forms seen
+  and an example sentence; tagged by spaCy's `de_core_news_md` as in `tools/wordlists`, which
+  `count` needs: the versions are in `tools/wordlists/Dockerfile`), `lemmas.tsv` (lemmas the
+  tagger gets wrong, after the word lists' own `lemmas.tsv`) and `review.tsv`, every decision,
+  which is the source of truth. A strong verb's past often comes back from the tagger as its
+  own lemma (fing, rief); `count` maps it to its verb through the forms in the word lists'
+  reviewed verbs.
+- **After a change of the tales or cards:** `vocab.py count`, `vocab.py pending <dir>` for the
+  words still to review (as batches, with the word lists' German and English filled in where
+  they have the word), review them, `vocab.py merge <files>`, `vocab.py lists` until no gloss
+  is used twice, `vocab.py build`, then regenerate the catalog.
+
+### Reviewing words
+
+The input is a batch from `pending`: lemma, kind (the tagger's part of speech), the level whose
+list it joins, its count, the forms seen, an example from the tales, and the German side and
+English of the word lists' review where they have the word (`from` names the list). Write one
+row per input row, in the same order, with the header
+`lemma	kind	decision	part	german	english	note` (tabs between columns), lemma and kind
+copied unchanged; `vocab.py check <file>` checks it.
+
+- **`decision`:** `keep`, or `drop` with the reason in `note`: `name` (people, places, a tale's
+  figures known by name: Rumpelstilzchen, Hänsel, Odin, Thor, Walhall; but keep common nouns
+  that are figures, der Wolf, die Hexe); `number` (vier, vierter, erste, zweimal, the numbers
+  and ordinals); `function word` (pronouns, articles, prepositions, conjunctions,
+  interjections such as ach or ei, tagged as something else); `tagger artifact` (not a word,
+  or a word that cannot be told from its forms and example); `dialect`.
+- **`part`:** `noun`, `verb`, `adj` or `adv`, as a dictionary lists the word: an adjective
+  also used as an adverb (schnell, laut) is `adj`. A participle used as an adjective is `adj`
+  when dictionaries list it so (verwunschen, bekannt), otherwise its verb (`verb`, the
+  infinitive). Adjectives and adverbs share a tab, so this only moves a word between nouns,
+  verbs and the rest.
+- **`german`:** the card's German side. Nouns with the article of the sense the tales use, in
+  the nominative singular (`der Wolf`; `die Leute` for a noun with no singular; a noun made
+  from an adjective as dictionaries list it, `der Alte`). Diminutives the tales use as words of
+  their own are nouns too (`das Männchen`, `das Geißlein`). Verbs in the infinitive, separable
+  ones whole (`anfangen`), with `sich ` when the tales use them reflexively (`sich freuen`).
+  Adjectives and adverbs in their base form (`klein`, not kleine or kleiner). When the
+  tagger's lemma is wrong but the word is clear from the forms and the example (schaeltn,
+  forms schalt: `schelten`), write the right word and note `lemma`; if that word is already on
+  a list, the build keeps it once. Today's spelling throughout.
+- **`english`:** one short gloss for the sense the tales use, as in the word lists: 1 to 4
+  words, lowercase unless English capitalizes it, no article for nouns, no "to" for verbs, no
+  commas, brackets or slashes, since a typed answer must be typed whole. Adjectives get an
+  adjective (`quick`), adverbs an adverb (`soon`). Each English gloss must belong to one word
+  only among the nouns, the verbs, and the adjectives and adverbs, over all five levels, or the
+  English → German card has two right answers: pick a distinct accurate word (Pferd horse, Ross
+  steed, Gaul nag; jetzt now, nun well now). The word lists' English is reviewed, so keep it
+  unless it is the wrong sense for the tales.
