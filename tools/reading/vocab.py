@@ -336,8 +336,9 @@ def build():
         show_lists()
         sys.exit("review every word and give each a gloss of its own first")
     for level, tabs in out.items():
-        number = level.removeprefix("level")
-        sheets = [(f"Reading {number} {tab}", cards) for tab, cards in tabs.items() if cards]
+        # "1.0 Nouns": before the level's tales, "1.1 …", in the app's list (reading.number).
+        number = reading.number(level, 0)
+        sheets = [(f"{number} {tab.capitalize()}", cards) for tab, cards in tabs.items() if cards]
         quiz.workbook(quiz.SAMPLES / title(level), sheets)
 
 

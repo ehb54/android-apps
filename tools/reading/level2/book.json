@@ -4,21 +4,21 @@
   "tabs": [
     {
       "id": "01",
-      "name": "Hänsel und Gretel",
+      "name": "2.1 Hänsel und Gretel",
       "book": 77905,
       "start": "Hänsel und Gretel",
       "until": "Von dem Fischer un syner Fru"
     },
     {
       "id": "02",
-      "name": "Hans im Glück",
+      "name": "2.2 Hans im Glück",
       "book": 77905,
       "start": "Hans im Glück",
       "until": "Das Wasser des Lebens"
     },
     {
       "id": "03",
-      "name": "Schneewittchen",
+      "name": "2.3 Schneewittchen",
       "book": 77905,
       "start": "Sneewittchen",
       "until": "Die Geschenke des kleinen Volkes",
@@ -26,21 +26,21 @@
     },
     {
       "id": "04",
-      "name": "Die Bremer Stadtmusikanten",
+      "name": "2.4 Die Bremer Stadtmusikanten",
       "book": 77905,
       "start": "Die Bremer Stadtmusikanten",
       "until": "Das tapfere Schneiderlein"
     },
     {
       "id": "05",
-      "name": "Aschenputtel",
+      "name": "2.5 Aschenputtel",
       "book": 77905,
       "start": "Aschenputtel",
       "until": "Hänsel und Gretel"
     },
     {
       "id": "06",
-      "name": "Das tapfere Schneiderlein",
+      "name": "2.6 Das tapfere Schneiderlein",
       "book": 77905,
       "start": "Das tapfere Schneiderlein",
       "until": "Daumesdick"

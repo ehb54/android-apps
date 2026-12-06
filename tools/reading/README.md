@@ -40,6 +40,12 @@ quiz, per tale (or a few short legends that belong together).
 - **Names decide the group:** "German reading 1 Short tales.xlsx" puts its quizzes in German,
   Reading, 1 Short tales (`sampleGroup` in `shared/quiz`). File names stay in plain ASCII, since
   the app downloads them by name; the quizzes themselves have German names.
+- **Numbered names:** the app lists a group's quizzes by name, so each name starts with its
+  level and its place: *1.0 Nouns*, *1.0 Verbs* and *1.0 Adjectives & adverbs* are level 1's
+  words (see Vocabulary), then *1.1 Der Fuchs und das Pferd* to *1.6 Der Froschkönig* its
+  tales, from easiest to hardest. A level of more than 9 tales numbers them with two digits
+  (1.01). `reading.py` refuses a name out of step (`number`), so a tale added in the middle of
+  a level renumbers the ones after it.
 - **`reading.py`:** `tabs`, `outline`, `read`, `check`, `review`, `build` (those of
   `tools/steiner/quiz.py`), `rank` and `lines`; run it without arguments for what they do.
 - **After a change:** `reading.py check <level>`, `reading.py build`, then regenerate the
@@ -159,9 +165,9 @@ nominative and typeable? Then coverage: a turning point without a card gets one.
 ## Vocabulary
 
 German → English words to learn before reading, a workbook per level next to its reading
-quizzes: *German reading 1 Short tales words* has the tabs *Reading 1 nouns*, *Reading 1
-verbs* and *Reading 1 adjectives & adverbs*, and sits in the same group as *German reading 1
-Short tales*, before it in the list. Each list holds only words no earlier level's list has.
+quizzes: *German reading 1 Short tales words* has the tabs *1.0 Nouns*, *1.0 Verbs* and *1.0
+Adjectives & adverbs*, and sits in the same group as *German reading 1 Short tales*, before
+its tales in the list. Each list holds only words no earlier level's list has.
 Within a tab the words come in the order the tales first use them, so the first cards are the
 first tale's. Numbers are left out, and names, pronouns, articles, prepositions and
 conjunctions.
