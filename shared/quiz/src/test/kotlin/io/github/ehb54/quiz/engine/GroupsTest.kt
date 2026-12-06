@@ -20,6 +20,7 @@ class GroupsTest {
         assertEquals(listOf("GA", "GA 013 Occult Science"), sampleGroup("GA 013 Occult Science.xlsx"))
         assertEquals(listOf("GA", "Topics"), sampleGroup("Steiner topics.xlsx"))
         assertEquals(listOf("Bible", "40 Matthew"), sampleGroup("Bible 40 Matthew.xlsx"))
+        assertEquals(listOf("Rosicrucian", "1616 Chymical Wedding"), sampleGroup("Rosicrucian 1616 Chymical Wedding.xlsx"))
         assertEquals(listOf("Chemistry"), sampleGroup("Amino acids.qzx"))
         assertEquals(emptyList<String>(), sampleGroup("Shapes.zip"))
         assertEquals("a name that only starts alike", emptyList<String>(), sampleGroup("Corelli.zip"))

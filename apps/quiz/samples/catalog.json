@@ -3819,6 +3819,116 @@
             ]
         },
         {
+            "file": "Rosicrucian 1614 Fama Fraternitatis.xlsx",
+            "bytes": 7014,
+            "sha256": "94df152d785c4a3f07d2bb6011c1c4f0f47cc75dbd16f274928d41079fcd26ea",
+            "group": [
+                "Rosicrucian",
+                "1614 Fama Fraternitatis"
+            ],
+            "quizzes": [
+                {
+                    "name": "Fama 1 C.R. and the brothers",
+                    "source": "Rosicrucian 1614 Fama Fraternitatis.xlsx#Fama 1 C.R. and the brothers",
+                    "version": "139d9bf11fe011c66bb847f524ea80a2cf38428980cea66162353c8ad17fe6ce",
+                    "cards": 45,
+                    "tab": "Fama 1 C.R. and the brothers"
+                },
+                {
+                    "name": "Fama 2 The vault and the faith",
+                    "source": "Rosicrucian 1614 Fama Fraternitatis.xlsx#Fama 2 The vault and the faith",
+                    "version": "a6c687093fa6fab3a848939a2786c3f009a56f100bcbf2981c992240ef5242cc",
+                    "cards": 42,
+                    "tab": "Fama 2 The vault and the faith"
+                }
+            ]
+        },
+        {
+            "file": "Rosicrucian 1615 Confessio Fraternitatis.xlsx",
+            "bytes": 4556,
+            "sha256": "79031a08531abab3ea2c431d641f909bcd4cfab41c155140a81cb3ce25a1cf17",
+            "group": [
+                "Rosicrucian",
+                "1615 Confessio Fraternitatis"
+            ],
+            "quizzes": [
+                {
+                    "name": "Confessio Fraternitatis",
+                    "source": "Rosicrucian 1615 Confessio Fraternitatis.xlsx#Confessio Fraternitatis",
+                    "version": "2475a03e8f2d5d6d4c8d88a5f4c65c2c01515b58a38e86413daaf2654c375f7e",
+                    "cards": 47,
+                    "tab": "Confessio Fraternitatis"
+                }
+            ]
+        },
+        {
+            "file": "Rosicrucian 1616 Chymical Wedding.xlsx",
+            "bytes": 25581,
+            "sha256": "7b52e6f1d4184d24bb17ab60ba229432ab55a367dae67fd3c40198044238b8b2",
+            "group": [
+                "Rosicrucian",
+                "1616 Chymical Wedding"
+            ],
+            "quizzes": [
+                {
+                    "name": "Day 1 The invitation",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 1 The invitation",
+                    "version": "650b639d0976e3b4a7031e8247e1d2773b3bc4656415f6808493b8d65c8c5d2d",
+                    "cards": 32,
+                    "tab": "Day 1 The invitation"
+                },
+                {
+                    "name": "Day 2 The gates and the hall",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 2 The gates and the hall",
+                    "version": "8e0ec3308a22f8128e6b3447fdb20ccbb310bf6fcb0342ad153be5608a23dcd0",
+                    "cards": 51,
+                    "tab": "Day 2 The gates and the hall"
+                },
+                {
+                    "name": "Day 3 The weighing",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 3 The weighing",
+                    "version": "2eaeaec2cd9b756bb7a3464f8f00063d8dc7f00032ad4cd7cb5b3fe598a0fe38",
+                    "cards": 54,
+                    "tab": "Day 3 The weighing"
+                },
+                {
+                    "name": "Day 3 Globe and riddles",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 3 Globe and riddles",
+                    "version": "ad2c2bb1c899d00c429434c6744d41ab7d95913701187f881e0622fd68890c2b",
+                    "cards": 51,
+                    "tab": "Day 3 Globe and riddles"
+                },
+                {
+                    "name": "Day 4 The comedy and beheadings",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 4 The comedy and beheadings",
+                    "version": "13e01dff5eada5b5b86e6f5849bb12fd31b545c7780390f34747f1d7867557da",
+                    "cards": 55,
+                    "tab": "Day 4 The comedy and beheadings"
+                },
+                {
+                    "name": "Day 5 Venus and the voyage",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 5 Venus and the voyage",
+                    "version": "de0bdf94f495834cc9825da34a55303b8e476f21af0247a4d299d6a5757b64e5",
+                    "cards": 32,
+                    "tab": "Day 5 Venus and the voyage"
+                },
+                {
+                    "name": "Day 6 The work in the Tower",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 6 The work in the Tower",
+                    "version": "89e83fcdb4a0a43b76c8a58928e38b25907513c2ad52383618e1adfa23483ab6",
+                    "cards": 55,
+                    "tab": "Day 6 The work in the Tower"
+                },
+                {
+                    "name": "Day 7 Knights and the Porter",
+                    "source": "Rosicrucian 1616 Chymical Wedding.xlsx#Day 7 Knights and the Porter",
+                    "version": "b53f78fd8ca1178bd1d65a9f3cc5e7a25fa900aee4f80da2bdcbf0515b81eee1",
+                    "cards": 39,
+                    "tab": "Day 7 Knights and the Porter"
+                }
+            ]
+        },
+        {
             "file": "Shapes.zip",
             "bytes": 7793,
             "sha256": "cf51461a0b92a613b48a169a45d9f27ee93ef1a5cdeabc78b7d1a3a5c08c72ec",

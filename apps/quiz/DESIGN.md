@@ -136,9 +136,10 @@ when the samples had grown to some 250 quizzes. Decisions made with eb:
   word list (or Reading and the level, for the German reading quizzes), GA and
   the volume (or Topics, for topics gathered from several volumes), Bible and the
   book ("40 Matthew": its place among the 66 books keeps them in order),
-  Chemistry, French; a new kind of sample gets a line there. A
-  quiz that was never moved is in its sample's group by the same rule, so samples
-  added before there were groups have theirs too. A group in the catalog that the
+  Rosicrucian and the text ("1614 Fama Fraternitatis": the year of its first
+  print keeps the three in order), Chemistry, French; a new kind of sample
+  gets a line there. A quiz that was never moved is in its sample's group by
+  the same rule, so samples added before there were groups have theirs too. A group in the catalog that the
   app's rule does not know is kept with the quiz when it is added, so new groups
   need no new app.
 - **Any quiz can be moved:** *Move to group…* in its menu, to a group from the list
