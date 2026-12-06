@@ -2700,8 +2700,8 @@
         },
         {
             "file": "GA 148 The Fifth Gospel.xlsx",
-            "bytes": 60218,
-            "sha256": "b7bbcaab1ed2a6b369cbf2a9640c217ed1527528138c5efb6bf37f62cdcb9156",
+            "bytes": 58875,
+            "sha256": "051ad269b78a87438b5b404657df3a5883966794070b1de1742f9f61899cdc93",
             "group": [
                 "GA",
                 "GA 148 The Fifth Gospel"
@@ -2710,15 +2710,15 @@
                 {
                     "name": "GA 148 01 Oslo 1",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 01 Oslo 1",
-                    "version": "0afb87787484f853fa66e417d46edb91e3048fda8fced3079ce32d5a717bea36",
-                    "cards": 46,
+                    "version": "fd785646b19a865e604e637e2203630f739f56b32b46210cac14d018c277b0f0",
+                    "cards": 48,
                     "tab": "GA 148 01 Oslo 1"
                 },
                 {
                     "name": "GA 148 02 Oslo 2",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 02 Oslo 2",
-                    "version": "cc250b8a40322542769af55fef41253c7a8fe5d4354908247a38803463468ff1",
-                    "cards": 48,
+                    "version": "0a136542572da28a12ed886c54651d33b402d7a73dc4a290d2ff1459bc949eb8",
+                    "cards": 49,
                     "tab": "GA 148 02 Oslo 2"
                 },
                 {
@@ -2731,106 +2731,106 @@
                 {
                     "name": "GA 148 04 Oslo 4",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 04 Oslo 4",
-                    "version": "e78591390cb8fbc9570654074dc3a42bf5f6eb611d5238cbdb876e3bd0682f1f",
-                    "cards": 55,
+                    "version": "3a8b68b56e5e5a5e586bfdab4d3de40696acd37e10f1e2e0e055d9db757f8342",
+                    "cards": 53,
                     "tab": "GA 148 04 Oslo 4"
                 },
                 {
                     "name": "GA 148 05 Oslo 5",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 05 Oslo 5",
-                    "version": "e92e0b2f9f229f93e3ea582cd89ce70015e9a4b7c2086dc012f197d7f287d544",
+                    "version": "757dc2a55f354216d0c6df76db43bc5dd3ca00696ac507cf81507a9f4589d3d5",
                     "cards": 71,
                     "tab": "GA 148 05 Oslo 5"
                 },
                 {
                     "name": "GA 148 06 Berlin 1",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 06 Berlin 1",
-                    "version": "086717b98a16a6ccf968c3e46ae77f58ad712b64c6be12bc7ec9f7d747ce9aeb",
-                    "cards": 54,
+                    "version": "264c37ded7a3a9e041cf699a95022c72c7c0e819a29718a815e3944f05c11694",
+                    "cards": 52,
                     "tab": "GA 148 06 Berlin 1"
                 },
                 {
                     "name": "GA 148 07 Berlin 2",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 07 Berlin 2",
-                    "version": "69fb73f3255d0b4aa24e2fffc33728ca72ae1b23110fefbc1c191851c8f8c010",
-                    "cards": 53,
+                    "version": "74606777100f6030c2f8bbcfd50885b312b3c2a4f375de9d394abdaf75251417",
+                    "cards": 51,
                     "tab": "GA 148 07 Berlin 2"
                 },
                 {
                     "name": "GA 148 08 Hamburg",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 08 Hamburg",
-                    "version": "2b5569f19cbd6ddd5adb2abcb676a0ccdcc44a0f21aedaf79451c0783254d295",
+                    "version": "3a6f39200c16a9f6370b31f9563701aa02d24fd6f9dac98d8a46befeb78d8077",
                     "cards": 55,
                     "tab": "GA 148 08 Hamburg"
                 },
                 {
                     "name": "GA 148 09 Berlin 3",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 09 Berlin 3",
-                    "version": "948660edf68161729dbc12c0911e132297a390f720f334fc0cfbcf3b14de418c",
-                    "cards": 65,
+                    "version": "e16170cfba640bff1e46e597159cdcb72f71e1a4a90a0f92507ac0663edb6a40",
+                    "cards": 57,
                     "tab": "GA 148 09 Berlin 3"
                 },
                 {
                     "name": "GA 148 10 Stuttgart 1",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 10 Stuttgart 1",
-                    "version": "457c3f75efaf5744765594b598512e385b7d3620bff26528832eab016cf8e92f",
-                    "cards": 53,
+                    "version": "b99f353e08d72046ddd6fc58d7d37a0f09271920c25c5f0ff911d89cc10a9afb",
+                    "cards": 55,
                     "tab": "GA 148 10 Stuttgart 1"
                 },
                 {
                     "name": "GA 148 11 Stuttgart 2",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 11 Stuttgart 2",
-                    "version": "de3392b45fd92d73352fbee46264ad2747dd7cb4c3c0723352d39fe6164ef570",
-                    "cards": 38,
+                    "version": "9a31f56f79c0c30cd890fcb4394e010e3f6cfed7723e69d861c00979a77fd23b",
+                    "cards": 33,
                     "tab": "GA 148 11 Stuttgart 2"
                 },
                 {
                     "name": "GA 148 12 Munich 1",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 12 Munich 1",
-                    "version": "f7f3eac5385f0a13df39b8556583dbe58d6b6c3111f0d0282deec5ac3cdccbce",
-                    "cards": 58,
+                    "version": "d4066df6a53fdf012674779f1d2fc1e2519da9bf4eab4969da4e7d7198c04d91",
+                    "cards": 55,
                     "tab": "GA 148 12 Munich 1"
                 },
                 {
                     "name": "GA 148 13 Munich 2",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 13 Munich 2",
-                    "version": "1a4357a9662b188e413600fd4c4d9e13ffb6b5ddee521fe19057cd3543112824",
-                    "cards": 55,
+                    "version": "f7a6fa71d0068184bf6ea0a761e3636ba06fe4e07ef1c709d9079d75d485845a",
+                    "cards": 54,
                     "tab": "GA 148 13 Munich 2"
                 },
                 {
                     "name": "GA 148 14 Cologne 1",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 14 Cologne 1",
-                    "version": "d6a9b575d4ac2c0987d511aa866ef9c93c97c6b74532ba50dc8db448bc986fa3",
-                    "cards": 59,
+                    "version": "f36765582b87cce503cd4428f183c05453ae120dd66d8674019c8bba418faf92",
+                    "cards": 55,
                     "tab": "GA 148 14 Cologne 1"
                 },
                 {
                     "name": "GA 148 15 Cologne 2",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 15 Cologne 2",
-                    "version": "b817a170feaea8910263f48db26c299d9abfc116d49e1fa31c28dd7924e1128b",
-                    "cards": 58,
+                    "version": "faeefd4a3550868860a9477a2d58f9ce69d89380e860dfe527b534984471d17a",
+                    "cards": 55,
                     "tab": "GA 148 15 Cologne 2"
                 },
                 {
                     "name": "GA 148 16 Berlin 4",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 16 Berlin 4",
-                    "version": "eac71e0c52885ef13082f9843bf9b3b5fa48d21c78b8ce97812fa2246518d2b1",
-                    "cards": 58,
+                    "version": "850edddcdd97c3494dfb263129b500f82493b2e193fefeb4c05342a9468c8ef5",
+                    "cards": 55,
                     "tab": "GA 148 16 Berlin 4"
                 },
                 {
                     "name": "GA 148 17 Berlin 5",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 17 Berlin 5",
-                    "version": "4e62dc3d0dca30ef8705f9dd6908c454b4e5dfc7973fd67761da25e6e321a554",
-                    "cards": 57,
+                    "version": "af12728393eedae07f1c9bd319dc5fdd777efcef5536ee23837fd3672a40efe8",
+                    "cards": 53,
                     "tab": "GA 148 17 Berlin 5"
                 },
                 {
                     "name": "GA 148 18 Berlin 6",
                     "source": "GA 148 The Fifth Gospel.xlsx#GA 148 18 Berlin 6",
-                    "version": "9a41cda8a3ee17746156c4f343428811440771dcfa8c0a720e7b95767e0f6a9b",
-                    "cards": 58,
+                    "version": "dd99277183e6310f76d925edb9cda62afa067b4f9c2f84dc4a88756876f1714c",
+                    "cards": 54,
                     "tab": "GA 148 18 Berlin 6"
                 }
             ]
