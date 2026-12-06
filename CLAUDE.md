@@ -333,6 +333,17 @@ and have not had a native speaker's review. When text is added or changed:
   Quiz's `ui/LanguageDialog.kt` with its name in `values/strings.xml`
   (untranslatable, in itself), and the desktop wording.
 
+## Landing changes
+
+Several sessions work on different quizzes at once (eb, 2026-12), so changes reach
+`main` only through pull requests, never by merging into a local `main` and pushing it:
+
+- Work on a branch of its own (a worktree when the main checkout is busy), push that
+  branch and open a pull request against `main`. CI runs on it; merge when eb says so.
+- Files every quiz change regenerates, above all `apps/quiz/samples/catalog.json`,
+  are where branches collide: rebase the branch on `main`, rebuild the workbooks and
+  regenerate the catalog there, never hand-merge the catalog.
+
 ## Conventions
 
 - Kotlin official style, 4 spaces, trailing commas (`.editorconfig`).
