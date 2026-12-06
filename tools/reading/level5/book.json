@@ -4,14 +4,14 @@
   "tabs": [
     {
       "id": "01",
-      "name": "Der Götter Erscheinen",
+      "name": "5.1 Der Götter Erscheinen",
       "book": 56192,
       "start": "Der Götter Erscheinen.",
       "until": "Der Menschen Werden und Wachsen."
     },
     {
       "id": "02",
-      "name": "Thrym und der Hammer",
+      "name": "5.2 Thrym und der Hammer",
       "book": 56192,
       "start": "Im Zeichen des Hammers.",
       "until": "Wodans Wunschmädchen.",
@@ -19,14 +19,14 @@
     },
     {
       "id": "03",
-      "name": "Um Baldur",
+      "name": "5.3 Um Baldur",
       "book": 56192,
       "start": "Um Baldur.",
       "until": "Der letzte Kampf."
     },
     {
       "id": "04",
-      "name": "Der letzte Kampf",
+      "name": "5.4 Der letzte Kampf",
       "book": 56192,
       "start": "Der letzte Kampf.",
       "until": "_Hermanns, des Cheruskers_.",
