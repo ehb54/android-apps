@@ -361,6 +361,11 @@ def sheet(rows):
 def build(data):
     tabs = [(tab["name"], cards(data, tab)) for tab in data["tabs"]]
     assert all(rows for _, rows in tabs), "a tab has no cards"
+    workbook(SAMPLES / data["file"], tabs)
+
+
+def workbook(path, tabs):
+    """An .xlsx file of (tab name, [(question, answer, ...)]): the first two columns."""
     numbers = range(1, len(tabs) + 1)
     rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
     files = {
@@ -380,7 +385,6 @@ def build(data):
         + "</Relationships>",
         **{f"xl/worksheets/sheet{n}.xml": sheet(rows) for n, (_, rows) in zip(numbers, tabs)},
     }
-    path = SAMPLES / data["file"]
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as out:
         for name, xml in files.items():
             # A fixed date, so the same questions give the same file.

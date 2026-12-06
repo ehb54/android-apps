@@ -15,6 +15,9 @@ import io.github.ehb54.quiz.model.mediaKind
 /** The word lists of tools/wordlists: their files' names start with the list's name. */
 private val wordLists = listOf("Children's books", "Core", "Fairy tales", "Goethe", "History")
 
+/** A German reading level's file, its quizzes or their words: the level is the group. */
+private val readingLevel = Regex("German reading (\\d .+?)( words)?")
+
 /**
  * The group a sample [file] belongs to. The catalog carries it too, so a file
  * this version does not know can still bring its own; this is for the samples
@@ -27,8 +30,9 @@ fun sampleGroup(file: String): List<String> {
         list != null -> listOf("German", list)
         name == "German starter" -> listOf("German", "Starter")
         // Reading quizzes, all in German, a level each: "German reading 1 Short tales" is in
-        // German, Reading, 1 Short tales.
-        Regex("German reading \\d .+").matches(name) -> listOf("German", "Reading", name.removePrefix("German reading "))
+        // German, Reading, 1 Short tales, and so are the words to learn first, "German reading
+        // 1 Short tales words" (listed before it, since files go by name).
+        readingLevel.matches(name) -> listOf("German", "Reading", readingLevel.matchEntire(name)!!.groupValues[1])
         name == "French words" -> listOf("French")
         name == "Amino acids" || name == "Chemical symbols" -> listOf("Chemistry")
         // A volume of Rudolf Steiner's complete edition: "GA 013 Occult Science".

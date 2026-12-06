@@ -3286,6 +3286,39 @@
             ]
         },
         {
+            "file": "German reading 1 Short tales words.xlsx",
+            "bytes": 11491,
+            "sha256": "75e5d9fe0fc175e895cf17425005f01a17e994adcf52a01825d637aa0a9c34c9",
+            "group": [
+                "German",
+                "Reading",
+                "1 Short tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 1 nouns",
+                    "source": "German reading 1 Short tales words.xlsx#Reading 1 nouns",
+                    "version": "819d46e252ac47c1703903325068c01b0646f75e6644f9a1938b24084bd520b6",
+                    "cards": 202,
+                    "tab": "Reading 1 nouns"
+                },
+                {
+                    "name": "Reading 1 verbs",
+                    "source": "German reading 1 Short tales words.xlsx#Reading 1 verbs",
+                    "version": "b5a8f3c675a5b2082ba5ec38d75dcbcd24db5e1f968b226dc498e7a451b2b7c5",
+                    "cards": 175,
+                    "tab": "Reading 1 verbs"
+                },
+                {
+                    "name": "Reading 1 adjectives & adverbs",
+                    "source": "German reading 1 Short tales words.xlsx#Reading 1 adjectives & adverbs",
+                    "version": "ddfc3fd16abb6ef3a6f2f36128934ea7af11e0ee2e576aec1d7708f754c76bbb",
+                    "cards": 131,
+                    "tab": "Reading 1 adjectives & adverbs"
+                }
+            ]
+        },
+        {
             "file": "German reading 1 Short tales.xlsx",
             "bytes": 10800,
             "sha256": "95ff665828a7fa00674c5a84f26b585e9b3692754136ca9702208071a4937018",
@@ -3340,6 +3373,39 @@
             ]
         },
         {
+            "file": "German reading 2 Famous tales words.xlsx",
+            "bytes": 16584,
+            "sha256": "196e94312a26324d2bf5417dc6511dfd8fde6d98b1bf8153b72221928e1e0724",
+            "group": [
+                "German",
+                "Reading",
+                "2 Famous tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 2 nouns",
+                    "source": "German reading 2 Famous tales words.xlsx#Reading 2 nouns",
+                    "version": "0686d1382a91e3246b3dc5a0fcdcf05bdba71e11daf8337dbfb2dfa9072edb51",
+                    "cards": 343,
+                    "tab": "Reading 2 nouns"
+                },
+                {
+                    "name": "Reading 2 verbs",
+                    "source": "German reading 2 Famous tales words.xlsx#Reading 2 verbs",
+                    "version": "741589f7aaffbdc7892514a805950dcdd75ee8be79bd568e7b03bda9dfb0e8f7",
+                    "cards": 269,
+                    "tab": "Reading 2 verbs"
+                },
+                {
+                    "name": "Reading 2 adjectives & adverbs",
+                    "source": "German reading 2 Famous tales words.xlsx#Reading 2 adjectives & adverbs",
+                    "version": "4feae1f03ff126b80264fdadf530e176867bb879899377a77559f3a9fa8f5de7",
+                    "cards": 128,
+                    "tab": "Reading 2 adjectives & adverbs"
+                }
+            ]
+        },
+        {
             "file": "German reading 2 Famous tales.xlsx",
             "bytes": 15153,
             "sha256": "584864b2f653cf8329e76e644a8e32550f6a6f3f2d0269f6b42fe612129076b2",
@@ -3390,6 +3456,39 @@
                     "version": "32d2538467b28f423346516b3600b655632ea8e5fa085d01b8cea51323c0a4f8",
                     "cards": 44,
                     "tab": "Das tapfere Schneiderlein"
+                }
+            ]
+        },
+        {
+            "file": "German reading 3 More tales words.xlsx",
+            "bytes": 13768,
+            "sha256": "fd1c2c93b631b6a7ebadc3b13dbf1586a11fbbe07c658e0d8491ddac20f4cfa1",
+            "group": [
+                "German",
+                "Reading",
+                "3 More tales"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 3 nouns",
+                    "source": "German reading 3 More tales words.xlsx#Reading 3 nouns",
+                    "version": "ba608e964cfc10011963cc19568d040c59958c02d0848cea993f870eb681b385",
+                    "cards": 280,
+                    "tab": "Reading 3 nouns"
+                },
+                {
+                    "name": "Reading 3 verbs",
+                    "source": "German reading 3 More tales words.xlsx#Reading 3 verbs",
+                    "version": "5367f1248c8e4f15d6ddc71f414fe6286865ddebba9395868f63f015536efe02",
+                    "cards": 173,
+                    "tab": "Reading 3 verbs"
+                },
+                {
+                    "name": "Reading 3 adjectives & adverbs",
+                    "source": "German reading 3 More tales words.xlsx#Reading 3 adjectives & adverbs",
+                    "version": "3ece75eeff91c1aa9d6513c99182ce71062a273f23cddb160fad39716c1b5497",
+                    "cards": 117,
+                    "tab": "Reading 3 adjectives & adverbs"
                 }
             ]
         },
@@ -3455,6 +3554,39 @@
             ]
         },
         {
+            "file": "German reading 4 Legends words.xlsx",
+            "bytes": 7638,
+            "sha256": "493f6678eb5040e495fd0e087b647c7c073400a3c861ddd3fd08aa9dc72d9f14",
+            "group": [
+                "German",
+                "Reading",
+                "4 Legends"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 4 nouns",
+                    "source": "German reading 4 Legends words.xlsx#Reading 4 nouns",
+                    "version": "8466d66ada1eda065ecc8668e4a85d9fc3bb42d5a93495006b9423629382b48c",
+                    "cards": 124,
+                    "tab": "Reading 4 nouns"
+                },
+                {
+                    "name": "Reading 4 verbs",
+                    "source": "German reading 4 Legends words.xlsx#Reading 4 verbs",
+                    "version": "8c4b516e48191fd1d72a84295102a280e238f011a88e8aaeb7de9605fb9f0218",
+                    "cards": 80,
+                    "tab": "Reading 4 verbs"
+                },
+                {
+                    "name": "Reading 4 adjectives & adverbs",
+                    "source": "German reading 4 Legends words.xlsx#Reading 4 adjectives & adverbs",
+                    "version": "b3fec1151c20fdd3411a28711f4568ff2266ee4a95ac3eda0447f4eaa4dcaf3c",
+                    "cards": 53,
+                    "tab": "Reading 4 adjectives & adverbs"
+                }
+            ]
+        },
+        {
             "file": "German reading 4 Legends.xlsx",
             "bytes": 10920,
             "sha256": "8298eb863ccaf61199d37d59aa80c55c461af49ddb6de92e838e7911d718777e",
@@ -3505,6 +3637,39 @@
                     "version": "0db9dfaff05c4c8e7bf99172d81e4d712626fd8682ad36ff28227a703acc4be9",
                     "cards": 22,
                     "tab": "Die Kinder zu Hameln"
+                }
+            ]
+        },
+        {
+            "file": "German reading 5 Myths words.xlsx",
+            "bytes": 12570,
+            "sha256": "9e3f7d6c288a267620f1362845858db962e59ee807f4cc65c3d9e540668cc94f",
+            "group": [
+                "German",
+                "Reading",
+                "5 Myths"
+            ],
+            "quizzes": [
+                {
+                    "name": "Reading 5 nouns",
+                    "source": "German reading 5 Myths words.xlsx#Reading 5 nouns",
+                    "version": "469db25be4de249b29844ba673b036da75ed843409caf3a14ffdbe7007b1dc87",
+                    "cards": 256,
+                    "tab": "Reading 5 nouns"
+                },
+                {
+                    "name": "Reading 5 verbs",
+                    "source": "German reading 5 Myths words.xlsx#Reading 5 verbs",
+                    "version": "87255083078ef2db408ff594f6d62726b50c8e1c6a27942417a075fc9fe583c2",
+                    "cards": 163,
+                    "tab": "Reading 5 verbs"
+                },
+                {
+                    "name": "Reading 5 adjectives & adverbs",
+                    "source": "German reading 5 Myths words.xlsx#Reading 5 adjectives & adverbs",
+                    "version": "10b25a2591d332b65e2341a1cabcd81ffa7f7db85f1edded840b7b5d296960b0",
+                    "cards": 84,
+                    "tab": "Reading 5 adjectives & adverbs"
                 }
             ]
         },

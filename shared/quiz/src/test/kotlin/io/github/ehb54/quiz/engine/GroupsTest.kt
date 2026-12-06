@@ -17,6 +17,7 @@ class GroupsTest {
         assertEquals(listOf("German", "Children's books"), sampleGroup("Children's books verb pictures ERNIE.zip"))
         assertEquals(listOf("German", "Starter"), sampleGroup("German starter.xlsx"))
         assertEquals(listOf("German", "Reading", "1 Short tales"), sampleGroup("German reading 1 Short tales.xlsx"))
+        assertEquals("its words", listOf("German", "Reading", "1 Short tales"), sampleGroup("German reading 1 Short tales words.xlsx"))
         assertEquals(listOf("GA", "GA 013 Occult Science"), sampleGroup("GA 013 Occult Science.xlsx"))
         assertEquals(listOf("GA", "Topics"), sampleGroup("Steiner topics.xlsx"))
         assertEquals(listOf("Bible", "40 Matthew"), sampleGroup("Bible 40 Matthew.xlsx"))
