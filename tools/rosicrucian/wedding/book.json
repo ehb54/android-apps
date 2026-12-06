@@ -1,0 +1,15 @@
+{
+  "file": "Rosicrucian 1616 Chymical Wedding.xlsx",
+  "public": true,
+  "source": {"archive": "ChymicalWeddingOfChristianRosenkreutz/Chymical Wedding of Christian Rosenkreutz_djvu.txt"},
+  "tabs": [
+    {"id": "01", "name": "Day 1 The invitation", "source": {"start": "The  First  Day", "until": "The  Second  Day"}},
+    {"id": "02", "name": "Day 2 The gates and the hall", "source": {"start": "The  Second  Day", "until": "The  Third  Day"}},
+    {"id": "03", "name": "Day 3 The weighing", "source": {"start": "The  Third  Day", "until": "The  Fourth  Day"}, "to": 47},
+    {"id": "04", "name": "Day 3 Globe and riddles", "source": {"start": "The  Third  Day", "until": "The  Fourth  Day"}, "from": 48},
+    {"id": "05", "name": "Day 4 The comedy and beheadings", "source": {"start": "The  Fourth  Day", "until": "The  Fifth  Day"}},
+    {"id": "06", "name": "Day 5 Venus and the voyage", "source": {"start": "The  Fifth  Day", "until": "The  Sixth  Day"}},
+    {"id": "07", "name": "Day 6 The work in the Tower", "source": {"start": "The  Sixth  Day", "until": "The  Seventh  Day"}},
+    {"id": "08", "name": "Day 7 Knights and the Porter", "source": {"start": "The  Seventh  Day"}}
+  ]
+}

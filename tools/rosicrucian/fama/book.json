@@ -1,0 +1,9 @@
+{
+  "file": "Rosicrucian 1614 Fama Fraternitatis.xlsx",
+  "public": true,
+  "source": {"wikisource": "The Fame and Confession of the Fraternity of R. C./Fama Fraternitatis", "to": 34},
+  "tabs": [
+    {"id": "01", "name": "Fama 1 C.R. and the brothers", "to": 17},
+    {"id": "02", "name": "Fama 2 The vault and the faith", "from": 18}
+  ]
+}

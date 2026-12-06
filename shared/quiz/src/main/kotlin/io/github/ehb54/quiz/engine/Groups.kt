@@ -42,6 +42,9 @@ fun sampleGroup(file: String): List<String> {
         // A book of the Bible, numbered by its place among the 66 so the books keep their
         // order: "Bible 40 Matthew" is in Bible, 40 Matthew.
         Regex("Bible \\d{2} .+").matches(name) -> listOf("Bible", name.removePrefix("Bible "))
+        // The Rosicrucian texts, by the year of their first print so they keep their order:
+        // "Rosicrucian 1614 Fama Fraternitatis" is in Rosicrucian, 1614 Fama Fraternitatis.
+        Regex("Rosicrucian \\d{4} .+").matches(name) -> listOf("Rosicrucian", name.removePrefix("Rosicrucian "))
         else -> emptyList()
     }
 }

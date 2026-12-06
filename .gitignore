@@ -29,6 +29,9 @@ __pycache__/
 # German reading quizzes: Gutenberg books (tools/reading)
 /tools/reading/cache/
 
+# Rosicrucian quizzes: the texts from Wikisource and archive.org (tools/rosicrucian)
+/tools/rosicrucian/cache/
+
 # Picture pipeline (tools/pictures): venv, generated images, scratch
 /tools/pictures/.venv/
 /tools/pictures/*/raw/

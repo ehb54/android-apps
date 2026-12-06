@@ -1,0 +1,13 @@
+{
+  "file": "Rosicrucian 1615 Confessio Fraternitatis.xlsx",
+  "public": true,
+  "source": {"parts": [
+    {"wikisource": "The Fame and Confession of the Fraternity of R. C./Fama Fraternitatis", "from": 35,
+     "heading": "A Preface of the Confession (printed after the Fama)"},
+    {"wikisource": "The Fame and Confession of the Fraternity of R. C./Confessio Fraternitatis",
+     "heading": "Confessio Fraternitatis"}
+  ]},
+  "tabs": [
+    {"id": "01", "name": "Confessio Fraternitatis"}
+  ]
+}
