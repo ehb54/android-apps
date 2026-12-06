@@ -235,6 +235,7 @@
     <string name="report_about_card">Sent along: this card, the quiz, and the app and system versions.</string>
     <string name="report_about_choices">Sent along: this card and its choices, the quiz, and the app and system versions.</string>
     <string name="report_about_tiles">Sent along: the tiles on screen (a picked one first), the quiz, and the app and system versions.</string>
+    <string name="report_about_screen">Sent along: which screen this is, the quiz if one is open, and the app and system versions.</string>
     <string name="report_picture">Picture wrong</string>
     <string name="report_sound">Sound or voice wrong</string>
     <string name="report_text">Word or spelling wrong</string>

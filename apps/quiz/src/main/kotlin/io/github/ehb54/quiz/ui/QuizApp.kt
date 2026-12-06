@@ -9,6 +9,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import io.github.ehb54.core.ui.BuildInfo
+import io.github.ehb54.quiz.data.ReportScreen
 import io.github.ehb54.quiz.engine.allGroups
 import io.github.ehb54.quiz.engine.path
 
@@ -20,13 +21,16 @@ fun QuizApp(info: BuildInfo, vm: QuizViewModel = viewModel()) {
     LaunchedEffect(vm) {
         vm.messages.collect { snackbar.showSnackbar(it) }
     }
-    CompositionLocalProvider(LocalSoundPlayer provides rememberSoundPlayer(vm::soundFailed)) {
-        CurrentScreen(state, vm, snackbar, info)
+    CompositionLocalProvider(
+        LocalSoundPlayer provides rememberSoundPlayer(vm::soundFailed),
+        LocalBuildInfo provides info,
+    ) {
+        CurrentScreen(state, vm, snackbar)
     }
 }
 
 @Composable
-private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarHostState, info: BuildInfo) {
+private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarHostState) {
     // A card answered right that shows more once answered comes first, even before a session's summary.
     val after = state.after
     val afterQuiz = state.quiz(after?.quizId)
@@ -50,12 +54,12 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
             quizzes = state.quizzes,
             browse = state.browse,
             snackbar = snackbar,
-            info = info,
             onOpen = vm::openQuiz,
             onCreate = vm::createQuiz,
             onImport = vm::importQuiz,
             onSamples = vm::openSamples,
             onBrowse = vm::browse,
+            onReport = { problem, note -> vm.reportScreen(ReportScreen.QuizList, null, problem, note) },
         )
         is Screen.QuizDetail -> {
             val quiz = state.quiz(screen.quizId)
@@ -85,7 +89,9 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
         }
         Screen.Samples -> SamplesScreen(state, vm, snackbar)
         Screen.Done -> state.summary?.let { summary ->
-            DoneScreen(summary, state.quiz(summary.quizId)?.name.orEmpty(), vm::closeSummary)
+            DoneScreen(summary, state.quiz(summary.quizId)?.name.orEmpty(), vm::closeSummary) { problem, note ->
+                vm.reportScreen(ReportScreen.Summary, summary.quizId, problem, note)
+            }
         }
     }
 }

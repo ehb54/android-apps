@@ -40,6 +40,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
+import io.github.ehb54.quiz.data.ReportProblem
 import io.github.ehb54.quiz.engine.Session
 import io.github.ehb54.quiz.engine.Stopwatch
 import io.github.ehb54.quiz.model.Quiz
@@ -74,9 +75,10 @@ fun AskingScreen(
     var typed by rememberSaveable(attempt) { mutableStateOf("") }
     var reporting by rememberSaveable { mutableStateOf(false) }
     var lookingBack by rememberSaveable { mutableStateOf(false) }
+    var about by rememberSaveable { mutableStateOf(false) }
     // The clock starts when the card shows, or when its sound has played, and
-    // stops while paused, reporting or looking back.
-    val clockStopped = paused || reporting || lookingBack
+    // stops while paused, reporting, looking back or showing About.
+    val clockStopped = paused || reporting || lookingBack || about
     val clock = remember(attempt, revealed) { Stopwatch(SystemClock::elapsedRealtime, running = !clockStopped) }
     LaunchedEffect(clock, clockStopped) { clock.running = !clockStopped }
     if (session.timed) WhenAway(vm::pause)
@@ -112,6 +114,7 @@ fun AskingScreen(
                     }
                     RoundCounter(session.round, session.remaining, vm::abandonSession)
                     if (session.timed && !paused) PauseButton(vm::pause)
+                    OverflowMenu(onAbout = { about = it })
                 },
             )
         },
@@ -170,12 +173,23 @@ fun AskingScreen(
     }
 }
 
+/** A session's summary. OK, the back arrow and Back all go back to the quiz; the flag reports the screen. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun DoneScreen(summary: Summary, quizName: String, onClose: () -> Unit) {
+fun DoneScreen(summary: Summary, quizName: String, onClose: () -> Unit, onReport: (ReportProblem, String) -> Unit) {
     BackHandler(onBack = onClose)
-    Scaffold(topBar = { TopAppBar(title = { Text(quizName, maxLines = 1, overflow = TextOverflow.Ellipsis) }) }) {
-            insets ->
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(quizName, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                navigationIcon = { BackIcon(onClose) },
+                actions = {
+                    ScreenReportButton(onReport)
+                    OverflowMenu()
+                },
+            )
+        },
+    ) { insets ->
         Column(
             Modifier
                 .fillMaxSize()

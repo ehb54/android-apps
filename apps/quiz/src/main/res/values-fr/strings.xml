@@ -211,6 +211,7 @@
     <string name="report_about_card">Envoyés avec\u00A0: cette carte, le quiz, et les versions de l’application et du système.</string>
     <string name="report_about_choices">Envoyés avec\u00A0: cette carte et ses choix, le quiz, et les versions de l’application et du système.</string>
     <string name="report_about_tiles">Envoyés avec\u00A0: les tuiles à l’écran (celle choisie en premier), le quiz, et les versions de l’application et du système.</string>
+    <string name="report_about_screen">Envoyés avec\u00A0: l’écran dont il s’agit, le quiz s’il y en a un d’ouvert, et les versions de l’application et du système.</string>
     <string name="report_picture">Image incorrecte</string>
     <string name="report_sound">Son ou voix incorrects</string>
     <string name="report_text">Mot ou orthographe incorrects</string>

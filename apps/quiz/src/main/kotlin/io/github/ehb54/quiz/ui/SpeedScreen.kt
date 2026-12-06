@@ -23,6 +23,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
+import io.github.ehb54.quiz.data.ReportScreen
 import io.github.ehb54.quiz.engine.LevelResult
 import io.github.ehb54.quiz.engine.Session
 import io.github.ehb54.quiz.model.Quiz
@@ -39,8 +40,17 @@ fun SpeedLevelScreen(quiz: Quiz, session: Session, result: LevelResult, vm: Quiz
     BackHandler(onBack = vm::endSpeed)
     val direction = session.direction
     val next = session.speed ?: return
-    Scaffold(topBar = { TopAppBar(title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) }) }) {
-            insets ->
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                actions = {
+                    ScreenReportButton { problem, note -> vm.reportScreen(ReportScreen.SpeedLevel, quiz.id, problem, note) }
+                    OverflowMenu()
+                },
+            )
+        },
+    ) { insets ->
         Column(
             Modifier
                 .fillMaxSize()

@@ -465,6 +465,19 @@ sees the form (`data/Reports.kt`).
   The keyboard can cover Send (on eb's Android 9 phone the dialog does not
   shrink for it), so Done on the keyboard puts it away, as does choosing from
   the list.
+- **Every screen** has the flag and the ⋮ menu, which always ends in About
+  (eb's report, 2026-12-05: "flag as well as ⋮ → About on every page"). On a
+  screen with no cards on it (the quiz list, a quiz's page, the sample
+  library, a summary, Speed between levels) the flag reports the screen:
+  *Something else*, chosen already, and the note, with the screen's name as
+  the Mode ("Quiz list", "Quiz page", "Sample quizzes", "Summary", "Speed
+  level", `ReportScreen`), the quiz if one is open, and "(none)" for what it
+  has no answer to, rather than an empty answer the form might refuse. Once
+  notes are off, such a report says only which screen it came from. In a
+  session About stops a timed card's clock, as the report dialog does; the
+  flag stays hidden while paused, but ⋮ does not. A session's summary also
+  has the back arrow, which goes back to the quiz as OK and Back do (eb's
+  report, 2026-12-01).
 - **What goes with it** (questions of the form, `REPORT_FIELDS`): Problem,
   Note, Quiz (name, and a sample's file and version), Mode ("Pick A → B, round
   1"), Cards, App (version name and code) and Device (Android version and

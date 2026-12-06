@@ -197,6 +197,7 @@
     <string name="report_about_card">Mitgesendet werden: diese Karte, das Quiz sowie die Version von App und System.</string>
     <string name="report_about_choices">Mitgesendet werden: diese Karte und ihre Antwortoptionen, das Quiz sowie die Version von App und System.</string>
     <string name="report_about_tiles">Mitgesendet werden: die Kacheln auf dem Bildschirm (eine gewählte zuerst), das Quiz sowie die Version von App und System.</string>
+    <string name="report_about_screen">Mitgesendet werden: welche Seite das ist, das geöffnete Quiz, falls eines offen ist, sowie die Version von App und System.</string>
     <string name="report_picture">Bild falsch</string>
     <string name="report_sound">Ton oder Stimme falsch</string>
     <string name="report_text">Wort oder Schreibweise falsch</string>

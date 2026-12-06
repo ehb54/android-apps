@@ -170,6 +170,7 @@ fun MatchScreen(
                     LookBackButton(seen) { lookingBack = true }
                     ReportButton { reporting = true }
                     RoundCounter(session.round, session.remaining, vm::abandonSession)
+                    OverflowMenu()
                 },
             )
         },

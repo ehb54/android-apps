@@ -110,11 +110,12 @@ fun PickScreen(
     }
     var reporting by rememberSaveable { mutableStateOf(false) }
     var lookingBack by rememberSaveable { mutableStateOf(false) }
+    var about by rememberSaveable { mutableStateOf(false) }
     val card = session.current?.let(quiz::card) ?: return
     val direction = session.direction
-    // The clock starts when the card shows, or when its sound has played, and
-    // stops while paused (or while asked whether to stop, reporting or looking back).
-    val clockStopped = paused || confirmStop || reporting || lookingBack
+    // The clock starts when the card shows, or when its sound has played, and stops
+    // while paused (or while asked whether to stop, reporting, looking back or showing About).
+    val clockStopped = paused || confirmStop || reporting || lookingBack || about
     val clock = remember(session.round, card.id, session.missesOnCurrent) {
         Stopwatch(SystemClock::elapsedRealtime, running = !clockStopped)
     }
@@ -149,6 +150,7 @@ fun PickScreen(
                     RoundCounter(session.round, session.remaining, vm::abandonSession, level = speed?.level)
                     if (session.timed && !paused) PauseButton(vm::pause)
                     if (speed != null) TextButton(onClick = vm::stopSpeed) { Text(stringResource(R.string.stop)) }
+                    OverflowMenu(onAbout = { about = it })
                 },
             )
         },

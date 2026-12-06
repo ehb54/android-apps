@@ -38,11 +38,31 @@ import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportForm
 import io.github.ehb54.quiz.data.ReportProblem
 
-/** The top bar's Report an issue button, in Type, Pick, Speed, Match and after an answer. */
+/**
+ * The top bar's Report an issue button, on every screen: in Type, Pick, Speed,
+ * Match and after an answer it reports the cards; elsewhere, [ScreenReportButton].
+ */
 @Composable
 fun ReportButton(onClick: () -> Unit) {
     IconButton(onClick = onClick) {
         Icon(painterResource(R.drawable.ic_report), contentDescription = stringResource(R.string.report_issue))
+    }
+}
+
+/**
+ * The flag on a screen with no cards on it (the quiz list, a quiz's page, the
+ * sample library, a summary): the report says which screen it is, and the
+ * quiz if one is open, with "Something else" and the note. [onSend] sends it.
+ */
+@Composable
+fun ScreenReportButton(onSend: (ReportProblem, String) -> Unit) {
+    var reporting by rememberSaveable { mutableStateOf(false) }
+    ReportButton { reporting = true }
+    if (reporting) {
+        ReportDialog(R.string.report_about_screen, listOf(ReportProblem.Other), { reporting = false }) { problem, note ->
+            reporting = false
+            onSend(problem, note)
+        }
     }
 }
 
@@ -54,10 +74,19 @@ fun ReportButton(onClick: () -> Unit) {
  * so Done on the keyboard puts it away, and so does choosing from the list.
  */
 @Composable
-fun ReportDialog(@StringRes about: Int, hints: Boolean, onDismiss: () -> Unit, onSend: (ReportProblem, String) -> Unit) {
-    var problem by rememberSaveable { mutableStateOf<ReportProblem?>(null) }
+fun ReportDialog(@StringRes about: Int, hints: Boolean, onDismiss: () -> Unit, onSend: (ReportProblem, String) -> Unit) =
+    ReportDialog(about, ReportProblem.entries.filter { hints || it != ReportProblem.Hint }, onDismiss, onSend)
+
+/** Report an issue with [problems] to choose from; the only one is chosen already. */
+@Composable
+fun ReportDialog(
+    @StringRes about: Int,
+    problems: List<ReportProblem>,
+    onDismiss: () -> Unit,
+    onSend: (ReportProblem, String) -> Unit,
+) {
+    var problem by rememberSaveable { mutableStateOf(problems.singleOrNull()) }
     var note by rememberSaveable { mutableStateOf("") }
-    val problems = ReportProblem.entries.filter { hints || it != ReportProblem.Hint }
     val keyboard = LocalSoftwareKeyboardController.current
     val focus = LocalFocusManager.current
     fun putKeyboardAway() {

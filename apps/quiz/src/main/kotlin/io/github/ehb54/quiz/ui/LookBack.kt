@@ -87,7 +87,10 @@ fun LookBack(
                         }
                     },
                     title = { Text(pluralStringResource(R.plurals.look_back_position, back, back)) },
-                    actions = { ReportButton { reporting = true } },
+                    actions = {
+                        ReportButton { reporting = true }
+                        OverflowMenu()
+                    },
                 )
             },
         ) { insets ->

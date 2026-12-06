@@ -210,6 +210,7 @@
     <string name="report_about_card">Se envía también: esta tarjeta, el cuestionario y las versiones de la app y del sistema.</string>
     <string name="report_about_choices">Se envía también: esta tarjeta y sus opciones, el cuestionario y las versiones de la app y del sistema.</string>
     <string name="report_about_tiles">Se envía también: las fichas en pantalla (primero la elegida), el cuestionario y las versiones de la app y del sistema.</string>
+    <string name="report_about_screen">Se envía también: qué pantalla es esta, el cuestionario si hay uno abierto y las versiones de la app y del sistema.</string>
     <string name="report_picture">Imagen incorrecta</string>
     <string name="report_sound">Sonido o voz incorrectos</string>
     <string name="report_text">Palabra u ortografía incorrectas</string>

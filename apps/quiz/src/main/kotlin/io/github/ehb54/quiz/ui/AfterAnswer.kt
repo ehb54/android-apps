@@ -72,12 +72,16 @@ fun AfterAnswerScreen(
     if (playSound) card.afterSound(direction)?.let { PlayOnce("${card.id}:$direction", File(mediaDir, it)) }
     val focus = remember { FocusRequester() }
     var peeked by rememberSaveable(card.id, direction) { mutableStateOf(false) }
-    LaunchedEffect(reporting, peeked) { if (!reporting) focus.requestFocus() }
+    var about by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(reporting, peeked, about) { if (!reporting && !about) focus.requestFocus() }
     Scaffold(
         topBar = {
             TopAppBar(
                 title = { Text(quizName, maxLines = 1, overflow = TextOverflow.Ellipsis) },
-                actions = { ReportButton { reporting = true } },
+                actions = {
+                    ReportButton { reporting = true }
+                    OverflowMenu(onAbout = { about = it })
+                },
             )
         },
     ) { insets ->

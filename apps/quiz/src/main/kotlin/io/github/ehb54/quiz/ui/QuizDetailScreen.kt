@@ -49,6 +49,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
+import io.github.ehb54.quiz.data.ReportScreen
 import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.engine.speedCards
 import io.github.ehb54.quiz.engine.speedContinues
@@ -98,6 +99,7 @@ fun QuizDetailScreen(quiz: Quiz, groups: List<List<String>>, vm: QuizViewModel, 
                     }
                 },
                 actions = {
+                    ScreenReportButton { problem, note -> vm.reportScreen(ReportScreen.QuizPage, quiz.id, problem, note) }
                     OverflowMenu(
                         listOf(
                             R.string.rename to { dialog = DetailDialog.Rename },

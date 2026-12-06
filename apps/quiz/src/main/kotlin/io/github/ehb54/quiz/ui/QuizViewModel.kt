@@ -13,7 +13,9 @@ import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.QuizStore
 import io.github.ehb54.quiz.data.Report
 import io.github.ehb54.quiz.data.ReportForm
+import io.github.ehb54.quiz.data.REPORT_NONE
 import io.github.ehb54.quiz.data.ReportProblem
+import io.github.ehb54.quiz.data.ReportScreen
 import io.github.ehb54.quiz.data.SampleLibrary
 import io.github.ehb54.quiz.data.parseFormLink
 import io.github.ehb54.quiz.data.reportCards
@@ -927,10 +929,24 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
             else -> return
         }
         val (quiz, mode, cards) = about
+        queueReport(problem, note, reportQuiz(quiz), mode, cards)
+    }
+
+    /**
+     * Reports [problem] (and [note]) on [screen], a screen with no cards on it,
+     * with the quiz [quizId] if one is open there.
+     */
+    fun reportScreen(screen: ReportScreen, quizId: String?, problem: ReportProblem, note: String) {
+        val quiz = _state.value.quiz(quizId)
+        queueReport(problem, note, quiz?.let(::reportQuiz) ?: REPORT_NONE, screen.form, REPORT_NONE)
+    }
+
+    /** Puts a report in the outbox, on disk too, and sends what waits there. */
+    private fun queueReport(problem: ReportProblem, note: String, quiz: String, mode: String, cards: String) {
         val report = Report(
             problem = problem.form,
             note = note.trim(),
-            quiz = reportQuiz(quiz),
+            quiz = quiz,
             mode = mode,
             cards = cards,
             app = "Quiz ${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE})",

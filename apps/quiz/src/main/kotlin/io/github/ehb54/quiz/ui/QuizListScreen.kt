@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.HorizontalDivider
@@ -22,7 +21,6 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -35,9 +33,8 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import io.github.ehb54.core.ui.BuildInfo
-import io.github.ehb54.core.ui.BuildInfoCard
 import io.github.ehb54.quiz.R
+import io.github.ehb54.quiz.data.ReportProblem
 import io.github.ehb54.quiz.engine.Filter
 import io.github.ehb54.quiz.engine.existing
 import io.github.ehb54.quiz.engine.isIn
@@ -59,17 +56,16 @@ fun QuizListScreen(
     quizzes: List<Quiz>,
     browse: Browse,
     snackbar: SnackbarHostState,
-    info: BuildInfo,
     onOpen: (String) -> Unit,
     onCreate: (String) -> Unit,
     onImport: (Uri) -> Unit,
     onSamples: () -> Unit,
     onBrowse: ((Browse) -> Browse) -> Unit,
+    onReport: (ReportProblem, String) -> Unit,
 ) {
     val path = remember(quizzes, browse.path) { existing(quizzes, browse.path) { it.path } }
     fun back() = onBrowse { it.copy(path = path).back() }
     var creating by rememberSaveable { mutableStateOf(false) }
-    var about by rememberSaveable { mutableStateOf(false) }
     var language by rememberSaveable { mutableStateOf(false) }
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) onImport(uri)
@@ -83,12 +79,12 @@ fun QuizListScreen(
                 title = { GroupTitle(path, stringResource(R.string.app_name)) },
                 navigationIcon = { if (browse.flat || path.isNotEmpty()) BackIcon(::back) },
                 actions = {
+                    ScreenReportButton(onReport)
                     OverflowMenu(
                         listOf(
                             R.string.import_quiz to { importer.launch(arrayOf("*/*")) },
                             R.string.sample_quizzes to onSamples,
                             R.string.language to { language = true },
-                            R.string.about to { about = true },
                         ),
                     )
                 },
@@ -157,14 +153,6 @@ fun QuizListScreen(
     }
     if (language) {
         LanguageDialog(onDismiss = { language = false })
-    }
-    if (about) {
-        AlertDialog(
-            onDismissRequest = { about = false },
-            title = { Text(stringResource(R.string.about)) },
-            text = { BuildInfoCard(info) },
-            confirmButton = { TextButton(onClick = { about = false }) { Text(stringResource(R.string.ok)) } },
-        )
     }
 }
 

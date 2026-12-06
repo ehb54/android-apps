@@ -37,6 +37,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
+import io.github.ehb54.quiz.data.ReportScreen
 import io.github.ehb54.quiz.engine.Filter
 import io.github.ehb54.quiz.engine.SampleEntry
 import io.github.ehb54.quiz.engine.SampleFile
@@ -84,6 +85,7 @@ fun SamplesScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarHostState
                 title = { GroupTitle(path, stringResource(R.string.samples_title)) },
                 navigationIcon = { BackIcon(::back) },
                 actions = {
+                    ScreenReportButton { problem, note -> vm.reportScreen(ReportScreen.Samples, null, problem, note) }
                     OverflowMenu(
                         listOf(
                             R.string.check_updates to vm::refreshLibrary,

@@ -39,6 +39,21 @@ enum class ReportProblem(val form: String) {
     Other("Something else"),
 }
 
+/**
+ * A screen with no cards on it, whose flag reports the screen itself; [form] is
+ * what the form records as the report's Mode, whatever the app's language.
+ */
+enum class ReportScreen(val form: String) {
+    QuizList("Quiz list"),
+    QuizPage("Quiz page"),
+    Samples("Sample quizzes"),
+    Summary("Summary"),
+    SpeedLevel("Speed level"),
+}
+
+/** What a report has in a question with nothing to say, rather than leaving it empty. */
+const val REPORT_NONE = "(none)"
+
 /** One report, as the form's questions take it (see [REPORT_FIELDS]). */
 @Serializable
 data class Report(

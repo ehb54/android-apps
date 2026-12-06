@@ -27,6 +27,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.ImageBitmap
@@ -38,6 +39,8 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import io.github.ehb54.core.ui.BuildInfo
+import io.github.ehb54.core.ui.BuildInfoCard
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.loadImage
 import io.github.ehb54.quiz.model.Card
@@ -50,16 +53,28 @@ import kotlinx.coroutines.withContext
 import java.io.File
 import io.github.ehb54.core.ui.R as CoreR
 
-/** The ⋮ button in a top bar, with its menu of (label, action) entries. */
+/** Which build this is, for About; [QuizApp] provides it. */
+val LocalBuildInfo = staticCompositionLocalOf<BuildInfo?> { null }
+
+/**
+ * The ⋮ button in a top bar, on every screen, with its menu of (label, action)
+ * [entries] and, last, About. [onAbout] hears when About opens and closes, so a
+ * timed card's clock can stop meanwhile.
+ */
 @Composable
-fun OverflowMenu(entries: List<Pair<Int, () -> Unit>>) {
+fun OverflowMenu(entries: List<Pair<Int, () -> Unit>> = emptyList(), onAbout: (Boolean) -> Unit = {}) {
     var open by remember { mutableStateOf(false) }
+    var about by rememberSaveable { mutableStateOf(false) }
+    fun showAbout(shown: Boolean) {
+        about = shown
+        onAbout(shown)
+    }
     Box {
         IconButton(onClick = { open = true }) {
             Icon(painterResource(CoreR.drawable.core_ui_ic_more), stringResource(R.string.more))
         }
         DropdownMenu(expanded = open, onDismissRequest = { open = false }) {
-            entries.forEach { (label, action) ->
+            (entries + (R.string.about to { showAbout(true) })).forEach { (label, action) ->
                 DropdownMenuItem(
                     text = { Text(stringResource(label)) },
                     onClick = {
@@ -69,6 +84,14 @@ fun OverflowMenu(entries: List<Pair<Int, () -> Unit>>) {
                 )
             }
         }
+    }
+    if (about) {
+        AlertDialog(
+            onDismissRequest = { showAbout(false) },
+            title = { Text(stringResource(R.string.about)) },
+            text = { LocalBuildInfo.current?.let { BuildInfoCard(it) } },
+            confirmButton = { TextButton(onClick = { showAbout(false) }) { Text(stringResource(R.string.ok)) } },
+        )
     }
 }
 
