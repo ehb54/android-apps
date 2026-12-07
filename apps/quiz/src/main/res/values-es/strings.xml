@@ -177,6 +177,7 @@
 
     <!-- Card editor -->
     <string name="add_card">Añadir tarjeta</string>
+    <string name="read_text">Leer el texto</string>
     <string name="edit_card">Editar tarjeta</string>
     <string name="side_a">Cara A</string>
     <string name="side_b">Cara B</string>

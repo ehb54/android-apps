@@ -246,6 +246,13 @@ data class Quiz(
     /** Speed mode: where runs have got to, per direction; null before a run's first right pick. */
     val speedAToB: SpeedPlace? = null,
     val speedBToA: SpeedPlace? = null,
+    /**
+     * A text to read with the quiz, a paragraph each (a tale its questions are on); empty for
+     * none. It comes from a workbook tab's third column, and a sample's update replaces it.
+     */
+    val text: List<String> = emptyList(),
+    /** Where reading [text] stopped: the paragraph at the top, from 0. */
+    val readAt: Int = 0,
 ) {
     fun card(id: Long) = cards.find { it.id == id }
 
@@ -323,8 +330,8 @@ data class Quiz(
     fun mediaFiles(): Set<String> = cards.flatMap { listOfNotNull(it.mediaA, it.mediaB, it.soundA, it.soundB) }.toSet()
 
     /**
-     * This quiz with [fresh]'s cards, e.g. a newer version of a sample. Keeps
-     * the name, settings and statistics of cards whose sides did not change.
+     * This quiz with [fresh]'s cards and text, e.g. a newer version of a sample. Keeps
+     * the name, settings, the place in the text and statistics of cards whose sides did not change.
      */
     fun replacedBy(fresh: Quiz): Quiz {
         val previous = cards.associateBy { it.contentKey() }
@@ -348,6 +355,7 @@ data class Quiz(
             nextCardId = replaced.size + 1L,
             source = fresh.source,
             sourceVersion = fresh.sourceVersion,
+            text = fresh.text,
         )
     }
 }

@@ -59,6 +59,7 @@ import io.github.ehb54.quiz.engine.readLimited
 import io.github.ehb54.quiz.engine.readXlsx
 import io.github.ehb54.quiz.engine.revealAnswer
 import io.github.ehb54.quiz.engine.sampleEntries
+import io.github.ehb54.quiz.engine.textFromSheet
 import io.github.ehb54.quiz.engine.sampleGroup
 import io.github.ehb54.quiz.engine.sha256
 import io.github.ehb54.quiz.engine.startMatch
@@ -100,6 +101,7 @@ sealed interface Screen {
     data object Loading : Screen
     data object QuizList : Screen
     data class QuizDetail(val quizId: String) : Screen
+    data class Reading(val quizId: String) : Screen
     data object Asking : Screen
     data object Matching : Screen
     data object Done : Screen
@@ -260,6 +262,15 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     // Navigation
 
     fun openQuiz(id: String) = _state.update { it.copy(screen = Screen.QuizDetail(id)) }
+
+    /** Opens the quiz [id]'s text to read, where reading it stopped. */
+    fun readText(id: String) = _state.update { it.copy(screen = Screen.Reading(id)) }
+
+    /** Back from reading the quiz [id]'s text to its page, keeping the [paragraph] at the top for next time. */
+    fun closeText(id: String, paragraph: Int) {
+        if (_state.value.quiz(id)?.readAt != paragraph) changeQuiz(id) { it.copy(readAt = paragraph) }
+        openQuiz(id)
+    }
 
     fun showList() = _state.update { it.copy(screen = Screen.QuizList) }
 
@@ -755,7 +766,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         val actual = sampleEntries(file.file, bytes).first { it.source == entry.source }
         val quiz = if (entry.tab != null) {
             val sheet = readXlsx(unzip(bytes.inputStream())).first { it.name == entry.tab }
-            newQuiz(sheet.name, cardsFromSheet(sheet))
+            newQuiz(sheet.name, cardsFromSheet(sheet)).copy(text = textFromSheet(sheet))
         } else {
             readQuizzes(file.file, bytes).single()
         }
@@ -850,7 +861,9 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         if (!isZip(bytes)) return listOf(newQuiz(name, parseQzx(bytes.toString(Charsets.UTF_8))))
         val entries = unzip(bytes.inputStream())
         if (isXlsx(entries)) {
-            return readXlsx(entries).map { newQuiz(it.name, cardsFromSheet(it)) }.filter { it.cards.isNotEmpty() }
+            return readXlsx(entries)
+                .map { newQuiz(it.name, cardsFromSheet(it)).copy(text = textFromSheet(it)) }
+                .filter { it.cards.isNotEmpty() }
         }
         var quiz = newQuiz(name, emptyList())
         val bundle = quizBundle(entries)

@@ -197,6 +197,7 @@
 
     <!-- Card editor -->
     <string name="add_card">Add card</string>
+    <string name="read_text">Read the text</string>
     <string name="edit_card">Edit card</string>
     <string name="side_a">Side A</string>
     <string name="side_b">Side B</string>

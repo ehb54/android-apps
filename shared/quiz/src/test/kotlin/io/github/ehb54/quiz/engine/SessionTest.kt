@@ -138,9 +138,9 @@ class SessionTest {
 
     @Test
     fun replacingAQuizKeepsProgressOnUnchangedCards() {
-        var old = quiz("cat" to "chat", "dog" to "chien").copy(name = "My French")
+        var old = quiz("cat" to "chat", "dog" to "chien").copy(name = "My French", text = listOf("Old."), readAt = 1)
         old = old.replaceCard(old.cards[0].copy(statsAToB = Stats(asked = 3, rightFirst = 2)))
-        val fresh = quiz("dog" to "chien", "cat" to "chat", "bird" to "oiseau").copy(sourceVersion = "v2")
+        val fresh = quiz("dog" to "chien", "cat" to "chat", "bird" to "oiseau").copy(sourceVersion = "v2", text = listOf("New.", "Text."))
 
         val replaced = old.replacedBy(fresh)
         assertEquals("My French", replaced.name)
@@ -150,6 +150,8 @@ class SessionTest {
         assertEquals(Stats(), replaced.cards[2].statsAToB)
         assertEquals(4L, replaced.nextCardId)
         assertEquals("v2", replaced.sourceVersion)
+        assertEquals("the new text, read from where reading stopped", listOf("New.", "Text."), replaced.text)
+        assertEquals(1, replaced.readAt)
     }
 
     @Test

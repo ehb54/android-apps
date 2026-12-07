@@ -70,6 +70,18 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
                 LaunchedEffect(screen) { vm.showList() }
             }
         }
+        is Screen.Reading -> {
+            val quiz = state.quiz(screen.quizId)
+            if (quiz != null) {
+                ReadingScreen(
+                    quiz,
+                    onClose = { paragraph -> vm.closeText(quiz.id, paragraph) },
+                    onReport = { problem, note -> vm.reportScreen(ReportScreen.Reading, quiz.id, problem, note) },
+                )
+            } else {
+                LaunchedEffect(screen) { vm.showList() }
+            }
+        }
         Screen.Asking -> {
             val session = state.session
             val quiz = state.quiz(session?.quizId)

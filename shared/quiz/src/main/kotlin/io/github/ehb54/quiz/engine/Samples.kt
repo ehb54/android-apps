@@ -56,6 +56,13 @@ fun sampleStatus(entry: SampleEntry, added: Quiz?): SampleStatus = when {
 fun sha256(bytes: ByteArray): String =
     MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
 
+/**
+ * A workbook tab's fingerprint: its cards as .qzx, then its text a paragraph a line. A
+ * tab with no text keeps the fingerprint it had before quizzes had texts.
+ */
+fun sheetVersion(cards: List<QzxCard>, text: List<String>): String =
+    sha256((formatQzx(cards) + text.joinToString("") { "\n$it" }).toByteArray())
+
 /** The quizzes in one sample file: one per non-empty workbook tab, otherwise one named after the file. */
 fun sampleEntries(file: String, bytes: ByteArray): List<SampleEntry> {
     val name = file.substringBeforeLast('.').ifBlank { file }
@@ -66,7 +73,8 @@ fun sampleEntries(file: String, bytes: ByteArray): List<SampleEntry> {
     if (isXlsx(entries)) {
         return readXlsx(entries).mapNotNull { sheet ->
             val cards = cardsFromSheet(sheet).takeIf { it.isNotEmpty() } ?: return@mapNotNull null
-            SampleEntry(sheet.name, "$file#${sheet.name}", sha256(formatQzx(cards).toByteArray()), cards.size, tab = sheet.name)
+            val version = sheetVersion(cards, textFromSheet(sheet))
+            SampleEntry(sheet.name, "$file#${sheet.name}", version, cards.size, tab = sheet.name)
         }
     }
     val bundle = quizBundle(entries)

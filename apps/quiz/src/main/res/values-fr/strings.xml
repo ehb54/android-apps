@@ -178,6 +178,7 @@
 
     <!-- Card editor -->
     <string name="add_card">Ajouter une carte</string>
+    <string name="read_text">Lire le texte</string>
     <string name="edit_card">Modifier la carte</string>
     <string name="side_a">Face A</string>
     <string name="side_b">Face B</string>
