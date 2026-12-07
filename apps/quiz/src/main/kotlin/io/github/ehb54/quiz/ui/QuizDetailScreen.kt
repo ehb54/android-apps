@@ -56,6 +56,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportScreen
+import io.github.ehb54.quiz.engine.exportsAsZip
 import io.github.ehb54.quiz.engine.matchesQuery
 import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.engine.speedCards
@@ -115,10 +116,10 @@ fun QuizDetailScreen(quiz: Quiz, groups: List<List<String>>, vm: QuizViewModel, 
                             R.string.rename to { dialog = DetailDialog.Rename },
                             R.string.move_to_group to { dialog = DetailDialog.Move },
                             R.string.export to {
-                                if (quiz.mediaFiles().isEmpty()) {
-                                    exportText.launch("${quiz.name}.qzx")
-                                } else {
+                                if (exportsAsZip(quiz)) {
                                     exportZip.launch("${quiz.name}.zip")
+                                } else {
+                                    exportText.launch("${quiz.name}.qzx")
                                 }
                             },
                             R.string.reset_stats to { dialog = DetailDialog.Reset },

@@ -1,5 +1,6 @@
 package io.github.ehb54.quiz.engine
 
+import io.github.ehb54.quiz.model.Quiz
 import io.github.ehb54.quiz.model.isSound
 import io.github.ehb54.quiz.model.mediaKind
 import java.io.File
@@ -19,6 +20,8 @@ import java.util.zip.ZipOutputStream
  * "!name.mp3" the sound, by the file's extension (the original used a leading
  * "!" for sides that ran a program to show a molecule). What a side shows only
  * after the answer follows, and a card's hint ends a line (see [parseSide]).
+ * The quiz's text to read, if it has one, is a .txt file of the .qzx file's
+ * name next to it, a paragraph after each blank line (see [parseText]).
  */
 data class QzxCard(val a: String, val b: String)
 
@@ -95,7 +98,29 @@ fun formatQzx(cards: List<QzxCard>): String =
 
 private fun oneLine(text: String) = text.replace(Regex("[\r\n]+"), " ")
 
-class QuizBundle(val qzx: String, val files: Map<String, ByteArray>)
+/**
+ * A quiz's text to read from a .txt file: paragraphs separated by blank lines.
+ * A paragraph's own line breaks and runs of spaces become one space, so text
+ * wrapped by an editor reads as written.
+ */
+fun parseText(text: String): List<String> =
+    text.removePrefix("\uFEFF").split(Regex("\r?\n[ \t]*\r?\n"))
+        .map { it.replace(Regex("\\s+"), " ").trim() }
+        .filter { it.isNotEmpty() }
+
+/** A quiz's text as [parseText] reads it, a blank line between paragraphs. */
+fun formatText(paragraphs: List<String>): String =
+    paragraphs.map { it.replace(Regex("\\s+"), " ").trim() }.filter { it.isNotEmpty() }
+        .joinToString("") { "$it\n\n" }.removeSuffix("\n")
+
+/**
+ * Whether [quiz] exports as a zip rather than plain .qzx, which has no room for
+ * pictures, sounds, hints or a text.
+ */
+fun exportsAsZip(quiz: Quiz): Boolean =
+    quiz.mediaFiles().isNotEmpty() || quiz.cards.any { it.hint.isNotBlank() } || quiz.text.isNotEmpty()
+
+class QuizBundle(val qzx: String, val files: Map<String, ByteArray>, val text: List<String> = emptyList())
 
 fun isZip(bytes: ByteArray) =
     bytes.size >= 4 && bytes[0] == 'P'.code.toByte() && bytes[1] == 'K'.code.toByte() &&
@@ -117,9 +142,13 @@ fun unzip(input: InputStream, maxBytes: Long = MAX_IMPORT_BYTES): Map<String, By
     return entries
 }
 
-/** The first .qzx file and every picture and sound among unzipped [entries], keyed by file name without folders. */
+/**
+ * The first .qzx file, the text in the .txt file of its name beside it, and
+ * every picture and sound among unzipped [entries], keyed by file name without folders.
+ */
 fun quizBundle(entries: Map<String, ByteArray>): QuizBundle {
     var qzx: String? = null
+    var qzxPath = ""
     val files = mutableMapOf<String, ByteArray>()
     for ((path, bytes) in entries) {
         val name = path.substringAfterLast('/')
@@ -127,11 +156,13 @@ fun quizBundle(entries: Map<String, ByteArray>): QuizBundle {
         val extension = name.substringAfterLast('.', "").lowercase()
         if (extension == "qzx" && qzx == null) {
             qzx = bytes.toString(Charsets.UTF_8)
+            qzxPath = path
         } else if (mediaKind(name) != null) {
             files[name] = bytes
         }
     }
-    return QuizBundle(qzx ?: throw IOException("no .qzx file in the zip"), files)
+    val text = entries[qzxPath.substringBeforeLast('.') + ".txt"]?.toString(Charsets.UTF_8)
+    return QuizBundle(qzx ?: throw IOException("no .qzx file in the zip"), files, text?.let(::parseText).orEmpty())
 }
 
 fun readZip(input: InputStream, maxBytes: Long = MAX_IMPORT_BYTES) = quizBundle(unzip(input, maxBytes))
@@ -151,12 +182,26 @@ fun readLimited(input: InputStream, budget: Long = MAX_IMPORT_BYTES): ByteArray 
     return buffer.toByteArray()
 }
 
-/** Writes a zip with [name].qzx and the given pictures and sounds (zip entry name to file). */
-fun writeZip(output: OutputStream, name: String, qzx: String, files: Map<String, File>) {
+/**
+ * Writes a zip with [name].qzx, the given pictures and sounds (zip entry name to
+ * file) and, if there is one, the quiz's [text] as [name].txt.
+ */
+fun writeZip(
+    output: OutputStream,
+    name: String,
+    qzx: String,
+    files: Map<String, File>,
+    text: List<String> = emptyList(),
+) {
     ZipOutputStream(output).use { zip ->
         zip.putNextEntry(ZipEntry("$name.qzx"))
         zip.write(qzx.toByteArray(Charsets.UTF_8))
         zip.closeEntry()
+        if (text.isNotEmpty()) {
+            zip.putNextEntry(ZipEntry("$name.txt"))
+            zip.write(formatText(text).toByteArray(Charsets.UTF_8))
+            zip.closeEntry()
+        }
         for ((entryName, file) in files) {
             zip.putNextEntry(ZipEntry(entryName))
             file.inputStream().use { it.copyTo(zip) }

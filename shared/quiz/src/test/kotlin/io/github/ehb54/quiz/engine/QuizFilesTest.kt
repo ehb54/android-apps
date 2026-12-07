@@ -1,5 +1,6 @@
 package io.github.ehb54.quiz.engine
 
+import io.github.ehb54.quiz.model.Quiz
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -87,6 +88,45 @@ class QuizFilesTest {
         val sides = listOf("!hand.webp ?hand", "!hand.mp3 die Hand ?hand", "!hand.webp die Hand !hand.mp3 ?hand")
         for (side in sides) assertEquals(side, formatSide(parseSide(side, files)))
         assertEquals("!hand.webp", formatSide(QzxSide("", "hand.webp", hint = " ")))
+    }
+
+    @Test
+    fun aZipCarriesTheQuizsTextBesideItsQzx() {
+        val out = ByteArrayOutputStream()
+        val text = listOf("Der Fuchs und das Pferd", "Es hatte ein Bauer ein treues Pferd.", "Da ging das Pferd fort.")
+        writeZip(out, "1.1b Der Fuchs", "Pferd\nhorse\n", emptyMap(), text)
+        val entries = unzip(out.toByteArray().inputStream())
+        assertEquals(setOf("1.1b Der Fuchs.qzx", "1.1b Der Fuchs.txt"), entries.keys)
+        assertEquals(
+            "Der Fuchs und das Pferd\n\nEs hatte ein Bauer ein treues Pferd.\n\nDa ging das Pferd fort.\n",
+            entries.getValue("1.1b Der Fuchs.txt").toString(Charsets.UTF_8),
+        )
+        assertEquals(text, quizBundle(entries).text)
+
+        // Only the .txt of the .qzx file's name is its text; a zip with none has no text.
+        val qzx = "a\nb\n".toByteArray()
+        assertEquals(emptyList<String>(), quizBundle(mapOf("q.qzx" to qzx, "notes.txt" to "x".toByteArray())).text)
+        assertEquals(listOf("x"), quizBundle(mapOf("d/q.qzx" to qzx, "d/q.txt" to "x".toByteArray())).text)
+    }
+
+    @Test
+    fun aTextFileHasAParagraphAfterEachBlankLine() {
+        // Written in an editor: wrapped lines, Windows line ends, a blank line holding spaces, several blank lines.
+        val written = "\uFEFFOnce upon\r\na time.\r\n  \r\nThe end.\n\n\n\nReally.\n"
+        assertEquals(listOf("Once upon a time.", "The end.", "Really."), parseText(written))
+        val paragraphs = listOf("Once  upon a time.", " ", "The end.")
+        assertEquals(listOf("Once upon a time.", "The end."), parseText(formatText(paragraphs)))
+        assertEquals("", formatText(emptyList()))
+        assertEquals(emptyList<String>(), parseText(""))
+    }
+
+    @Test
+    fun aQuizExportsAsAZipWhenPlainQzxHasNoRoomForIt() {
+        val plain = Quiz("q", "words").addCard("Hund", "dog")
+        assertFalse(exportsAsZip(plain))
+        assertTrue(exportsAsZip(plain.addCard("Hand", "hand", mediaA = "hand.webp")))
+        assertTrue(exportsAsZip(plain.addCard("Hand", "hand", hint = "body")))
+        assertTrue(exportsAsZip(plain.copy(text = listOf("Es war einmal."))))
     }
 
     @Test(expected = java.io.IOException::class)
