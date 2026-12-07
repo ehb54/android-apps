@@ -47,6 +47,10 @@ quiz, per tale (or a few short legends that belong together).
   *1.6b Der Froschkönig*. A level of more than 9 tales numbers them with two digits (1.01b).
   `reading.py` refuses a name out of step (`number`), so a tale added in the middle of a level
   renumbers the ones after it.
+- **The tale to read:** each workbook tab carries its tale in a third column, a paragraph a
+  cell, which the app shows under *Read the text* on the quiz's page: each part's heading,
+  then the paragraphs the tab covers, whole, in today's spelling (`text_of`; the cards' paragraph
+  numbers count pieces, see Paragraphs).
 - **`reading.py`:** `tabs`, `outline`, `read`, `check`, `review`, `build` (those of
   `tools/steiner/quiz.py`), `rank` and `lines`; run it without arguments for what they do.
 - **After a change:** `reading.py check <level>`, `reading.py build`, then regenerate the

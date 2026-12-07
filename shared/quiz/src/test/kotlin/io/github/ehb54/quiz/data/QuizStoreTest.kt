@@ -18,7 +18,8 @@ class QuizStoreTest {
     @Test
     fun quizzesAndSessionSurviveARestart() {
         val root = folder.newFolder()
-        val quiz = Quiz("q1", "French").addCard("cat", "chat").addCard("dog", "chien")
+        val quiz = Quiz("q1", "French", text = listOf("Le chat.", "Le chien."), readAt = 1)
+            .addCard("cat", "chat").addCard("dog", "chien")
         QuizStore(root).apply {
             saveQuiz(quiz)
             saveSession(startSession(quiz))

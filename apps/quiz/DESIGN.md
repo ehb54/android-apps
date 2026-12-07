@@ -112,6 +112,8 @@ is dropped, as the original import did.
   phone): each tab becomes its own quiz, named after the tab, with side A from
   the first column and side B from the second. Rows missing either side are
   left out, and a tab with no complete rows gives no quiz (`engine/Spreadsheet.kt`).
+  A third column is a text to read with the quiz, a paragraph a cell (see
+  Reading a text).
 - **One user.** The original kept statistics per user name; the phone has one.
 - **Editing.** Cards are added, edited (statistics kept) and deleted on the
   phone; quizzes are created, renamed, reset and deleted, and so are whole
@@ -465,6 +467,29 @@ looking counts.
 - **Not kept:** the list belongs to the session and to the running app; a
   session picked up after the app was closed starts with none.
 
+## Reading a text
+
+Added 2026-12-06 (eb: "it would be nice to have the full text of the story
+available to read, e.g. on 1.1b"). Of the options offered (a reader in the
+app, pages on the download site linked from the quiz, an e-book), eb took
+the reader.
+
+- **A quiz can carry a text** (`Quiz.text`, a paragraph each): a workbook
+  tab's third column, top to bottom, a paragraph a cell, blank cells left
+  out (`textFromSheet`). The German reading samples carry their tales so, in
+  today's spelling, each part's heading first (`tools/reading`).
+- **Read the text** comes first on the page of a quiz that has one: read,
+  then quiz. It opens the text, one paragraph after another, to scroll
+  through and select (to copy a word or look it up). The top bar has the
+  back arrow, the flag (reporting the screen as "Reading") and ⋮.
+- **It opens where reading stopped:** Back keeps the paragraph then at the
+  top (`Quiz.readAt`), saved with the quiz.
+- **Samples:** the text is part of a tab's fingerprint (`sheetVersion`), so
+  a changed text offers an update, which replaces it and keeps the place. A
+  tab with no text keeps the fingerprint it always had.
+- **Not yet:** Export does not carry the text (.qzx and .zip have no place
+  for it), and the app cannot edit it.
+
 ## Report an issue
 
 Added 2026-11-14 (eb: a way to say when a pair's voice or picture is wrong,
@@ -484,10 +509,10 @@ sees the form (`data/Reports.kt`).
 - **Every screen** has the flag and the ⋮ menu, which always ends in About
   (eb's report, 2026-12-05: "flag as well as ⋮ → About on every page"). On a
   screen with no cards on it (the quiz list, a quiz's page, the sample
-  library, a summary, Speed between levels) the flag reports the screen:
+  library, a summary, Speed between levels, a quiz's text) the flag reports the screen:
   *Something else*, chosen already, and the note, with the screen's name as
   the Mode ("Quiz list", "Quiz page", "Sample quizzes", "Summary", "Speed
-  level", `ReportScreen`), the quiz if one is open, and "(none)" for what it
+  level", "Reading", `ReportScreen`), the quiz if one is open, and "(none)" for what it
   has no answer to, rather than an empty answer the form might refuse. Once
   notes are off, such a report says only which screen it came from. In a
   session About stops a timed card's clock, as the report dialog does; the
@@ -672,7 +697,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `apps/quiz`: `ui/Language.kt`, `ui/LanguageDialog.kt` | The language chosen in the app, and its dialog (`desktop/quiz` has its own `ui/Language.kt`); the choice is saved by `shared/quiz`'s `data/Language.kt` |
 | `apps/quiz`: `ui/Browse.kt` | Groups on screen: search and filters, group rows, the Move to group dialog |
 | `apps/quiz`: `ui/FitTiles.kt` | The text size and row heights that show Match tiles and Pick choices whole |
-| `apps/quiz`: `ui/*Screen.kt`, `ui/CardEditor.kt` | Compose screens (`ui/SpeedScreen.kt`: Speed mode's results between levels) |
+| `apps/quiz`: `ui/*Screen.kt`, `ui/CardEditor.kt` | Compose screens (`ui/SpeedScreen.kt`: Speed mode's results between levels; `ui/ReadingScreen.kt`: a quiz's text) |
 | `desktop/quiz`: `Main.kt` | The desktop window; Escape is Back |
 | `apps/quiz/src/main/assets/samples/` | Samples built into the app (small; they work offline) |
 | `apps/quiz/samples/` | Online-only samples and `catalog.json`, which lists both kinds; published to the download site |

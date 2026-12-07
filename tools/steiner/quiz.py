@@ -350,22 +350,36 @@ def review(data, tab, start):
     print("-- end of the tab")
 
 
-def sheet(rows):
-    cell = lambda ref, text: f'<c r="{ref}" t="inlineStr"><is><t>{escape(text)}</t></is></c>'
-    body = "".join(f'<row r="{n}">{cell(f"A{n}", r[0])}{cell(f"B{n}", r[1])}</row>' for n, r in enumerate(rows, 1))
+def sheet(rows, text=()):
+    """A tab: the cards' question and answer in columns A and B, and the text to read with the
+    quiz, if any, a paragraph a row in column C (the app's Read the text)."""
+    cell = lambda ref, value: f'<c r="{ref}" t="inlineStr"><is><t>{escape(value)}</t></is></c>'
+    body = "".join(
+        f'<row r="{n}">'
+        + (cell(f"A{n}", rows[n - 1][0]) + cell(f"B{n}", rows[n - 1][1]) if n <= len(rows) else "")
+        + (cell(f"C{n}", text[n - 1]) if n <= len(text) else "")
+        + "</row>"
+        for n in range(1, max(len(rows), len(text)) + 1))
+    third = '<col min="3" max="3" width="90" customWidth="1"/>' if text else ""
     return ('<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
-            '<cols><col min="1" max="1" width="90" customWidth="1"/><col min="2" max="2" width="60" customWidth="1"/></cols>'
+            f'<cols><col min="1" max="1" width="90" customWidth="1"/><col min="2" max="2" width="60" customWidth="1"/>{third}</cols>'
             f"<sheetData>{body}</sheetData></worksheet>")
 
 
+def text_of(data, tab):
+    """A tab's text to read in the app, a paragraph each: none here (tools/reading gives its tales')."""
+    return []
+
+
 def build(data):
-    tabs = [(tab["name"], cards(data, tab)) for tab in data["tabs"]]
-    assert all(rows for _, rows in tabs), "a tab has no cards"
+    tabs = [(tab["name"], cards(data, tab), text_of(data, tab)) for tab in data["tabs"]]
+    assert all(rows for _, rows, _ in tabs), "a tab has no cards"
     workbook(SAMPLES / data["file"], tabs)
 
 
 def workbook(path, tabs):
-    """An .xlsx file of (tab name, [(question, answer, ...)]): the first two columns."""
+    """An .xlsx file of (tab name, [(question, answer, ...)][, text]): the first two columns, and
+    the text, a list of paragraphs, in the third."""
     numbers = range(1, len(tabs) + 1)
     rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
     files = {
@@ -378,19 +392,19 @@ def workbook(path, tabs):
         "_rels/.rels": '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
         f'<Relationship Id="rId1" Type="{rel}/officeDocument" Target="xl/workbook.xml"/></Relationships>',
         "xl/workbook.xml": f'<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="{rel}"><sheets>'
-        + "".join(f'<sheet name="{escape(name)}" sheetId="{n}" r:id="rId{n}"/>' for n, (name, _) in zip(numbers, tabs))
+        + "".join(f'<sheet name="{escape(tab[0])}" sheetId="{n}" r:id="rId{n}"/>' for n, tab in zip(numbers, tabs))
         + "</sheets></workbook>",
         "xl/_rels/workbook.xml.rels": '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
         + "".join(f'<Relationship Id="rId{n}" Type="{rel}/worksheet" Target="worksheets/sheet{n}.xml"/>' for n in numbers)
         + "</Relationships>",
-        **{f"xl/worksheets/sheet{n}.xml": sheet(rows) for n, (_, rows) in zip(numbers, tabs)},
+        **{f"xl/worksheets/sheet{n}.xml": sheet(*tab[1:]) for n, tab in zip(numbers, tabs)},
     }
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as out:
         for name, xml in files.items():
             # A fixed date, so the same questions give the same file.
             out.writestr(zipfile.ZipInfo(name, (2026, 11, 28, 0, 0, 0)),
                          '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' + xml, zipfile.ZIP_DEFLATED)
-    print(path.name, sum(len(rows) for _, rows in tabs), "cards in", len(tabs), "tabs")
+    print(path.name, sum(len(tab[1]) for tab in tabs), "cards in", len(tabs), "tabs")
 
 
 def main(command, *args):

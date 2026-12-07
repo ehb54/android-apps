@@ -117,6 +117,11 @@ def clean(text, book=None):
 
 
 def section(number, start, until, first=None):
+    """A section's paragraphs (see `paragraphs`) in `pieces`, as the cards number them."""
+    return [piece for p in paragraphs(number, start, until, first) for piece in pieces(p)]
+
+
+def paragraphs(number, start, until, first=None):
     """The paragraphs of a book from the line that reads `start` (after its table of contents:
     the last line that reads so before `until`) up to the line that reads `until`, or the end;
     with `first`, from the paragraph that begins with it (Grimm's legends name their sources
@@ -128,12 +133,12 @@ def section(number, start, until, first=None):
     starts = [i for i, line in enumerate(lines[:end]) if line == start]
     assert starts, f"{number}: no line reads {start!r} before {until!r}"
     text = "\n".join(lines[starts[-1] + 1:end])
-    paragraphs = [p for p in (clean(block, number) for block in re.split(r"\n\s*\n", text)) if p]
+    found = [p for p in (clean(block, number) for block in re.split(r"\n\s*\n", text)) if p]
     if first:
-        found = [n for n, p in enumerate(paragraphs) if p.startswith(first)]
-        assert found, f"{number}: no paragraph of {start!r} begins {first!r}"
-        paragraphs = paragraphs[found[0]:]
-    return [piece for p in paragraphs if not re.fullmatch(r"[*\s]+", p) for piece in pieces(p)]
+        starts = [n for n, p in enumerate(found) if p.startswith(first)]
+        assert starts, f"{number}: no paragraph of {start!r} begins {first!r}"
+        found = found[starts[0]:]
+    return [p for p in found if not re.fullmatch(r"[*\s]+", p)]
 
 
 PIECE = 100         # words: a longer paragraph is numbered in pieces of about this size
@@ -155,6 +160,24 @@ def pieces(paragraph):
     return out
 
 
+def text_of(data, tab):
+    """A tab's text to read in the app (its workbook tab's third column): each part's heading,
+    then the paragraphs the tab covers, whole ("from" and "to" count `pieces`)."""
+    covered = set(quiz.covered(data, tab))
+    out, number = [], 0
+    for part in tab.get("parts", [tab]):
+        out.append(clean(part.get("heading", part["start"]), part["book"]))
+        for paragraph in paragraphs(part["book"], part["start"], part.get("until"), part.get("first")):
+            kept = []
+            for piece in pieces(paragraph):
+                number += 1
+                if number in covered:
+                    kept.append(piece)
+            if kept:
+                out.append(" ".join(kept))
+    return out
+
+
 def page(data, tab):
     """A tab's text: its parts (a tale each), their paragraphs numbered through."""
     whole = quiz.Page()
@@ -166,6 +189,7 @@ def page(data, tab):
 
 
 quiz.page = page
+quiz.text_of = text_of
 
 
 # --- rank --------------------------------------------------------------------

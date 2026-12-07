@@ -7,7 +7,8 @@ import javax.xml.parsers.DocumentBuilderFactory
 
 /**
  * Excel workbooks (.xlsx), as Google Sheets and Excel save them: each tab can
- * become a quiz, side A from its first column and side B from its second.
+ * become a quiz, side A from its first column and side B from its second, and a
+ * text to read with it from its third.
  */
 class Sheet(val name: String, val rows: List<List<String>>)
 
@@ -42,6 +43,11 @@ fun cardsFromSheet(sheet: Sheet): List<QzxCard> = sheet.rows.mapNotNull { row ->
     val a = row.getOrNull(0).orEmpty().replace(whitespace, " ").trim()
     val b = row.getOrNull(1).orEmpty().replace(whitespace, " ").trim()
     if (a.isNotEmpty() && b.isNotEmpty()) QzxCard(a, b) else null
+}
+
+/** A tab's third column, top to bottom: the text to read with its quiz, a paragraph a cell; blank cells left out. */
+fun textFromSheet(sheet: Sheet): List<String> = sheet.rows.mapNotNull { row ->
+    row.getOrNull(2).orEmpty().replace(whitespace, " ").trim().takeIf { it.isNotEmpty() }
 }
 
 private fun readRows(worksheet: Element, shared: List<String>): List<List<String>> {

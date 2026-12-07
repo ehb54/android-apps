@@ -49,6 +49,7 @@ enum class ReportScreen(val form: String) {
     Samples("Sample quizzes"),
     Summary("Summary"),
     SpeedLevel("Speed level"),
+    Reading("Reading"),
 }
 
 /** What a report has in a question with nothing to say, rather than leaving it empty. */

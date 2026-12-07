@@ -27,6 +27,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
@@ -135,6 +136,17 @@ fun QuizDetailScreen(quiz: Quiz, groups: List<List<String>>, vm: QuizViewModel, 
         snackbarHost = { SnackbarHost(snackbar) },
     ) { insets ->
         LazyColumn(contentPadding = insets) {
+            // A quiz with a text (a tale its questions are on) offers it first: read, then quiz.
+            if (quiz.text.isNotEmpty()) {
+                item {
+                    OutlinedButton(
+                        onClick = { vm.readText(quiz.id) },
+                        modifier = Modifier.fillMaxWidth().padding(start = 16.dp, top = 16.dp, end = 16.dp),
+                    ) {
+                        Text(stringResource(R.string.read_text))
+                    }
+                }
+            }
             item {
                 SessionSettings(quiz, onChange = { vm.updateSettings(quiz.id, it) }, onStart = { vm.startQuiz(quiz.id) })
                 HorizontalDivider()

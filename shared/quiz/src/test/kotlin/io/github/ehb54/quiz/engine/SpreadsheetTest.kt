@@ -2,6 +2,7 @@ package io.github.ehb54.quiz.engine
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.ByteArrayOutputStream
@@ -63,6 +64,28 @@ class SpreadsheetTest {
             cardsFromSheet(nouns),
         )
         assertTrue(cardsFromSheet(explanation).isEmpty())
+    }
+
+    @Test
+    fun theThirdColumnIsATextToRead() {
+        val tale = Sheet(
+            "Tale",
+            listOf(
+                listOf("Who?", "a fox", " Once upon\n a  time. "),
+                listOf("Where?", "in the wood"),
+                listOf("", "", "  "),
+                listOf("", "", "The end."),
+            ),
+        )
+        assertEquals("a paragraph a cell, blank ones left out", listOf("Once upon a time.", "The end."), textFromSheet(tale))
+        assertEquals("rows of text alone are no cards", 2, cardsFromSheet(tale).size)
+        val (nouns, _) = readXlsx(unzip(workbook().inputStream()))
+        assertTrue(textFromSheet(nouns).isEmpty())
+
+        // A tab's fingerprint takes in its text, and is what it always was without one.
+        val cards = cardsFromSheet(tale)
+        assertEquals(sha256(formatQzx(cards).toByteArray()), sheetVersion(cards, emptyList()))
+        assertNotEquals(sheetVersion(cards, emptyList()), sheetVersion(cards, textFromSheet(tale)))
     }
 
     @Test
