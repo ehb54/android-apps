@@ -116,6 +116,12 @@
     <string name="reset_stats_confirm">Alle Stufen und Zähler in %1$s vergessen?</string>
     <string name="delete_quiz">Quiz löschen</string>
     <string name="delete_quiz_confirm">%1$s und alle seine Karten löschen? Das lässt sich nicht rückgängig machen.</string>
+    <string name="delete_group">Gruppe löschen</string>
+    <plurals name="delete_group_confirm">
+        <item quantity="one">Die Gruppe %1$s und ihr %2$d Quiz mit allen Karten löschen? Das lässt sich nicht rückgängig machen.</item>
+        <item quantity="other">Die Gruppe %1$s und ihre %2$d Quizze mit allen Karten löschen? Das lässt sich nicht rückgängig machen.</item>
+    </plurals>
+    <string name="search_cards">Karten suchen</string>
     <string name="mode_type">Schreiben</string>
     <string name="mode_pick">Auswählen</string>
     <string name="mode_match">Zuordnen</string>

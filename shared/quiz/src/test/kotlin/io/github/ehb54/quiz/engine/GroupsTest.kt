@@ -1,5 +1,6 @@
 package io.github.ehb54.quiz.engine
 
+import io.github.ehb54.quiz.model.Card
 import io.github.ehb54.quiz.model.Quiz
 import io.github.ehb54.quiz.model.QuizMode
 import io.github.ehb54.quiz.model.QuizSettings
@@ -93,6 +94,19 @@ class GroupsTest {
         assertTrue("a blank search finds all", matchesQuery("  ", "Core pictures", path))
         assertTrue("umlauts as typed without them", matchesQuery("fuesse", "Füße", emptyList()))
         assertFalse(matchesQuery("german verbs", "Children's books nouns", path))
+    }
+
+    @Test
+    fun aCardSearchLooksAtBothSidesAndTheHint() {
+        val card = Card(1, a = "der Fingerhut", b = "thimble", hint = "for sewing")
+        assertTrue("side A", card.matchesQuery("fingerhut"))
+        assertTrue("side B", card.matchesQuery("THIMBLE"))
+        assertTrue("the hint", card.matchesQuery("sewing"))
+        assertTrue("words from both sides, any order", card.matchesQuery("thimble der"))
+        assertTrue("a blank search finds all", card.matchesQuery(" "))
+        assertTrue("umlauts as typed without them", Card(2, a = "die Füße").matchesQuery("fuesse"))
+        assertFalse(card.matchesQuery("needle"))
+        assertFalse("a file's name is not its text", Card(3, mediaA = "hand.wav", b = "die Hand").matchesQuery("wav"))
     }
 
     @Test

@@ -49,7 +49,10 @@ import io.github.ehb54.core.ui.R as CoreR
 
 private val quizFilters = listOf(Filter.Pictures, Filter.Sounds, Filter.Due, Filter.Started)
 
-/** The quizzes, in their groups; searching or filtering lists them flat instead. */
+/**
+ * The quizzes, in their groups; searching or filtering lists them flat instead.
+ * An open group's menu can delete it with all it holds ([onDeleteGroup]), after asking.
+ */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun QuizListScreen(
@@ -62,11 +65,13 @@ fun QuizListScreen(
     onSamples: () -> Unit,
     onBrowse: ((Browse) -> Browse) -> Unit,
     onReport: (ReportProblem, String) -> Unit,
+    onDeleteGroup: (List<String>) -> Unit,
 ) {
     val path = remember(quizzes, browse.path) { existing(quizzes, browse.path) { it.path } }
     fun back() = onBrowse { it.copy(path = path).back() }
     var creating by rememberSaveable { mutableStateOf(false) }
     var language by rememberSaveable { mutableStateOf(false) }
+    var deleting by rememberSaveable { mutableStateOf(false) }
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) onImport(uri)
     }
@@ -81,10 +86,12 @@ fun QuizListScreen(
                 actions = {
                     ScreenReportButton(onReport)
                     OverflowMenu(
-                        listOf(
+                        listOfNotNull(
                             R.string.import_quiz to { importer.launch(arrayOf("*/*")) },
                             R.string.sample_quizzes to onSamples,
                             R.string.language to { language = true },
+                            // In a group, at any depth: the group and everything in it.
+                            if (path.isEmpty()) null else R.string.delete_group to { deleting = true },
                         ),
                     )
                 },
@@ -153,6 +160,17 @@ fun QuizListScreen(
     }
     if (language) {
         LanguageDialog(onDismiss = { language = false })
+    }
+    if (deleting && path.isNotEmpty()) {
+        val count = quizzes.count { it.path.isIn(path) }
+        ConfirmDialog(
+            pluralStringResource(R.plurals.delete_group_confirm, count, path.last(), count),
+            R.string.delete_group,
+            onDismiss = { deleting = false },
+        ) {
+            deleting = false
+            onDeleteGroup(path)
+        }
     }
 }
 

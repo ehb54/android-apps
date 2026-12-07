@@ -114,7 +114,15 @@ is dropped, as the original import did.
   left out, and a tab with no complete rows gives no quiz (`engine/Spreadsheet.kt`).
 - **One user.** The original kept statistics per user name; the phone has one.
 - **Editing.** Cards are added, edited (statistics kept) and deleted on the
-  phone; quizzes are created, renamed, reset and deleted.
+  phone; quizzes are created, renamed, reset and deleted, and so are whole
+  groups (see Groups).
+- **Searching a quiz's cards.** Added 2026-12-06 (eb's report from a quiz's
+  page: "Nice to have search here e.g. to search both sides if text"). A field
+  above the card list shows only the cards with every word typed, in either
+  side's text or the hint, in any order, case and accents ignored as in the quiz
+  list's search (`Card.matchesQuery` in `engine/Groups.kt`), with how many match.
+  Each card keeps its number in the quiz. A picture or a sound counts only by the
+  text it has with it.
 
 ## Groups
 
@@ -153,6 +161,12 @@ when the samples had grown to some 250 quizzes. Decisions made with eb:
   Sounds, Due now (in the mode the quiz is set to) and Started; in the sample
   library Pictures, Sounds, Not added and Update available. Filters in use stay in
   sight; the cross in the field, or Back, leaves the flat view.
+- **Deleting a group.** Added 2026-12-06 (eb's report: "Should be able to delete a
+  quiz tree node from every level somehow"). A group open in the quiz list, at
+  any depth, has *Delete group* in its menu. It asks first, naming the group and
+  how many quizzes it holds, then deletes every quiz in it and in the groups
+  within it, with the pictures and sounds no other quiz uses; the list then shows
+  the nearest group left. Samples among them can be added again.
 
 ## Match mode
 

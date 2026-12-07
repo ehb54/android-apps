@@ -60,6 +60,7 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
             onSamples = vm::openSamples,
             onBrowse = vm::browse,
             onReport = { problem, note -> vm.reportScreen(ReportScreen.QuizList, null, problem, note) },
+            onDeleteGroup = vm::deleteGroup,
         )
         is Screen.QuizDetail -> {
             val quiz = state.quiz(screen.quizId)

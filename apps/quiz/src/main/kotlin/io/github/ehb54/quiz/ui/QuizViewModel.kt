@@ -44,6 +44,7 @@ import io.github.ehb54.quiz.engine.formatGroup
 import io.github.ehb54.quiz.engine.formatQzx
 import io.github.ehb54.quiz.engine.formatSide
 import io.github.ehb54.quiz.engine.goOn
+import io.github.ehb54.quiz.engine.isIn
 import io.github.ehb54.quiz.engine.isXlsx
 import io.github.ehb54.quiz.engine.isZip
 import io.github.ehb54.quiz.engine.pairTiles
@@ -305,6 +306,23 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         persist {
             store.deleteQuiz(id)
             store.deleteMedia(quiz.mediaFiles())
+        }
+    }
+
+    /**
+     * Deletes every quiz in the group [path] and in the groups within it, with the
+     * pictures and sounds no other quiz uses. The list then shows the nearest group left.
+     */
+    fun deleteGroup(path: List<String>) {
+        if (path.isEmpty()) return
+        val (gone, kept) = _state.value.quizzes.partition { it.path.isIn(path) }
+        if (gone.isEmpty()) return
+        val ids = gone.map { it.id }.toSet()
+        _state.update { s -> s.copy(quizzes = s.quizzes.filterNot { it.id in ids }) }
+        val unused = gone.flatMap { it.mediaFiles() }.toSet() - kept.flatMap { it.mediaFiles() }.toSet()
+        persist {
+            ids.forEach { store.deleteQuiz(it) }
+            store.deleteMedia(unused)
         }
     }
 
