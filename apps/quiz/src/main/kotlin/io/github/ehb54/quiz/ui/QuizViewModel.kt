@@ -40,6 +40,7 @@ import io.github.ehb54.quiz.engine.Step
 import io.github.ehb54.quiz.engine.buildCatalog
 import io.github.ehb54.quiz.engine.cardsFromSheet
 import io.github.ehb54.quiz.engine.existing
+import io.github.ehb54.quiz.engine.exportsAsZip
 import io.github.ehb54.quiz.engine.formatGroup
 import io.github.ehb54.quiz.engine.formatQzx
 import io.github.ehb54.quiz.engine.formatSide
@@ -854,7 +855,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
 
     /**
      * New quizzes from a file: one named after [fileName] from .qzx text or a zip
-     * with pictures or sounds, or one per non-empty tab, named after the tab, from an Excel workbook.
+     * with pictures, sounds or a text, or one per non-empty tab, named after the tab, from an Excel workbook.
      */
     private fun readQuizzes(fileName: String, bytes: ByteArray): List<Quiz> {
         val name = fileName.substringBeforeLast('.').ifBlank { fileName }
@@ -865,8 +866,8 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
                 .map { newQuiz(it.name, cardsFromSheet(it)).copy(text = textFromSheet(it)) }
                 .filter { it.cards.isNotEmpty() }
         }
-        var quiz = newQuiz(name, emptyList())
         val bundle = quizBundle(entries)
+        var quiz = newQuiz(name, emptyList()).copy(text = bundle.text)
         // A side "!name" is the zip's picture or sound of that name, stored once however many cards use it.
         val stored = mutableMapOf<String, String?>()
         fun media(entry: String?): String? {
@@ -892,8 +893,8 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         cards.fold(Quiz(UUID.randomUUID().toString(), name)) { quiz, card -> quiz.addCard(card.a, card.b) }
 
     /**
-     * Plain .qzx when the quiz has no pictures, sounds or hints; otherwise a zip
-     * with them, each card's hint ending its side A.
+     * Plain .qzx when the quiz has no pictures, sounds, hints or text; otherwise a
+     * zip with them, each card's hint ending its side A (see [exportsAsZip]).
      */
     private fun writeQuiz(quiz: Quiz, out: OutputStream) {
         fun side(text: String, media: String?, sound: String?, hint: String? = null) =
@@ -901,11 +902,11 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         val qzx = formatQzx(
             quiz.cards.map { QzxCard(side(it.a, it.mediaA, it.soundA, it.hint), side(it.b, it.mediaB, it.soundB)) },
         )
-        val files = quiz.mediaFiles()
-        if (files.isEmpty() && quiz.cards.all { it.hint.isBlank() }) {
-            out.write(qzx.toByteArray(Charsets.UTF_8))
+        if (exportsAsZip(quiz)) {
+            val files = quiz.mediaFiles().associateWith { store.mediaFile(it) }
+            writeZip(out, quiz.name.replace(Regex("[/\\\\]"), "_"), qzx, files, quiz.text)
         } else {
-            writeZip(out, quiz.name.replace(Regex("[/\\\\]"), "_"), qzx, files.associateWith { store.mediaFile(it) })
+            out.write(qzx.toByteArray(Charsets.UTF_8))
         }
     }
 

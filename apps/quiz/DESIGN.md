@@ -106,8 +106,10 @@ is dropped, as the original import did.
 - **Zip files carry pictures and sounds:** a `.zip` holds one `.qzx` file plus
   the files, and a side written `!name.png` is the picture of that name,
   `!name.mp3` the sound (by the extension). What a side shows after the
-  answer follows it (see Sounds: After the answer). Export writes `.qzx` when
-  a quiz has neither and `.zip` when it has either.
+  answer follows it (see Sounds: After the answer). A quiz's text to read is
+  a `.txt` file of the `.qzx` file's name beside it (see Reading a text).
+  Export writes `.qzx` when a quiz has no pictures, sounds, hints or text,
+  and `.zip` otherwise (`exportsAsZip`).
 - **Excel workbooks** (`.xlsx`, for example a Google Sheet downloaded on the
   phone): each tab becomes its own quiz, named after the tab, with side A from
   the first column and side B from the second. Rows missing either side are
@@ -487,8 +489,13 @@ the reader.
 - **Samples:** the text is part of a tab's fingerprint (`sheetVersion`), so
   a changed text offers an update, which replaces it and keeps the place. A
   tab with no text keeps the fingerprint it always had.
-- **Not yet:** Export does not carry the text (.qzx and .zip have no place
-  for it), and the app cannot edit it.
+- **Export carries it** (2026-12-07, eb: "make export carry the text too"):
+  plain .qzx has no room for it, so a quiz with a text exports as a zip,
+  the text beside the .qzx as a .txt file of the same name, a paragraph
+  after each blank line. Import reads it back; a .txt made by hand works
+  too, its wrapped lines joined into paragraphs (`parseText`). The place
+  reached in the text is not exported, like the statistics.
+- **Not yet:** the app cannot edit a text.
 
 ## Report an issue
 
