@@ -125,6 +125,13 @@
     <string name="reset_stats_confirm">¿Olvidar todos los niveles y recuentos de %1$s?</string>
     <string name="delete_quiz">Eliminar cuestionario</string>
     <string name="delete_quiz_confirm">¿Eliminar %1$s y todas sus tarjetas? No se puede deshacer.</string>
+    <string name="delete_group">Eliminar grupo</string>
+    <plurals name="delete_group_confirm">
+        <item quantity="one">¿Eliminar el grupo %1$s y su %2$d cuestionario, con todas sus tarjetas? No se puede deshacer.</item>
+        <item quantity="many">¿Eliminar el grupo %1$s y sus %2$d cuestionarios, con todas sus tarjetas? No se puede deshacer.</item>
+        <item quantity="other">¿Eliminar el grupo %1$s y sus %2$d cuestionarios, con todas sus tarjetas? No se puede deshacer.</item>
+    </plurals>
+    <string name="search_cards">Buscar tarjetas</string>
     <string name="mode_type">Escribir</string>
     <string name="mode_pick">Elegir</string>
     <string name="mode_match">Emparejar</string>

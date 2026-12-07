@@ -97,6 +97,16 @@ fun matchesQuery(query: String, name: String, path: List<String>): Boolean {
     return searchForm(query).split(' ').all { it in text }
 }
 
+/**
+ * Whether every word of [query] is in this card's text, either side or its hint
+ * (a quiz page's search), whatever the case, accents or order. Pictures and
+ * sounds count only by the text a side has with them.
+ */
+fun Card.matchesQuery(query: String): Boolean {
+    val text = searchForm(listOf(a, b, hint).joinToString(" "))
+    return searchForm(query).split(' ').all { it in text }
+}
+
 /** Letters and digits only, one space between words, as [normalizeAnswer] compares them ("Children's" -> "childrens"). */
 private fun searchForm(text: String) =
     normalizeAnswer(text).replace("'", "").replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim()

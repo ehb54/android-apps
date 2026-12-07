@@ -143,6 +143,12 @@
     <string name="reset_stats_confirm">Forget all levels and counts in %1$s?</string>
     <string name="delete_quiz">Delete quiz</string>
     <string name="delete_quiz_confirm">Delete %1$s and all its cards? This cannot be undone.</string>
+    <string name="delete_group">Delete group</string>
+    <plurals name="delete_group_confirm">
+        <item quantity="one">Delete the group %1$s and its %2$d quiz, with all its cards? This cannot be undone.</item>
+        <item quantity="other">Delete the group %1$s and its %2$d quizzes, with all their cards? This cannot be undone.</item>
+    </plurals>
+    <string name="search_cards">Search cards</string>
     <string name="direction_ab" translatable="false">A → B</string>
     <string name="direction_ba" translatable="false">B → A</string>
     <string name="mode_type">Type</string>

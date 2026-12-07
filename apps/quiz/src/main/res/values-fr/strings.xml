@@ -126,6 +126,13 @@
     <string name="reset_stats_confirm">Oublier tous les niveaux et compteurs de %1$s\u00A0?</string>
     <string name="delete_quiz">Supprimer le quiz</string>
     <string name="delete_quiz_confirm">Supprimer %1$s et toutes ses cartes\u00A0? Cette action est irréversible.</string>
+    <string name="delete_group">Supprimer le groupe</string>
+    <plurals name="delete_group_confirm">
+        <item quantity="one">Supprimer le groupe %1$s et son %2$d quiz, avec toutes ses cartes\u00A0? Cette action est irréversible.</item>
+        <item quantity="many">Supprimer le groupe %1$s et ses %2$d quiz, avec toutes leurs cartes\u00A0? Cette action est irréversible.</item>
+        <item quantity="other">Supprimer le groupe %1$s et ses %2$d quiz, avec toutes leurs cartes\u00A0? Cette action est irréversible.</item>
+    </plurals>
+    <string name="search_cards">Rechercher des cartes</string>
     <string name="mode_type">Écrire</string>
     <string name="mode_pick">Choisir</string>
     <string name="mode_match">Associer</string>
