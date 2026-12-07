@@ -1,19 +1,21 @@
 """Vocabulary for the German reading quizzes: German → English cards for the nouns, verbs,
 adjectives and adverbs that a level's tales and questions use and no earlier level's list has,
-a workbook per level ("German reading 1 Short tales words.xlsx"), to learn before reading.
+a workbook per level ("German reading 1 Short tales words.xlsx"), to learn before reading: its
+nouns, verbs and adjectives & adverbs ("1.0 Nouns"), and each tale's new words in one quiz
+("1.1a Words", before the tale, "1.1b Der Fuchs und das Pferd").
 
   vocab.py count                  words/counts.tsv: every such word of every level, with its
-                                  count per level (needs spaCy, see README.md)
+                                  count per level and its tales (needs spaCy, see README.md)
   vocab.py pending <dir> [batch]  the words the lists take that words/review.tsv has not decided,
                                   as review batches <dir>/words-NN.tsv, with the word lists' glosses
   vocab.py check <file>           checks a reviewed batch
   vocab.py merge <file>...        adds reviewed batches to words/review.tsv, checking each row
-  vocab.py lists                  what each level's list holds, and glosses used twice
+  vocab.py lists                  what each level's and tale's list holds, and glosses used twice
   vocab.py build                  the workbooks, in apps/quiz/samples (then regenerate the catalog)
 
 A word joins the list of the first level where it is in a question or an answer, or where it has
-occurred twice in the tales so far (a word met once is left to the reader until it comes back).
-README.md says how the cards are reviewed."""
+occurred twice in the tales so far (a word met once is left to the reader until it comes back),
+and so to the list of a tale. README.md says how the cards are reviewed."""
 import collections
 import csv
 import itertools
@@ -35,6 +37,8 @@ KINDS = ["noun", "verb", "adj", "adv"]
 TAG_KIND = {"NN": "noun", "ADJA": "adj", "ADJD": "adj", "ADV": "adv", "PWAV": "adv"}
 TABS = {"noun": "nouns", "verb": "verbs", "adj": "adjectives & adverbs", "adv": "adjectives & adverbs"}
 EXAMPLE = 160       # characters: a longer sentence is cut at a word near this
+# English verbs with no infinitive: können is "can" on a tale's list, not "to can".
+MODALS = {"can", "could", "may", "might", "must", "ought", "shall", "should", "will", "would"}
 
 
 def read_tsv(path):
@@ -134,23 +138,26 @@ def count():
             cards = [side for card in quiz.cards(data, tab) for side in card[:2]]
             for source, texts in (("text", text), ("card", cards)):
                 for lemma, kind, form, sentence in tag(nlp, texts, verbs, forms, fixes):
+                    here = f"{level}/{tab['id']}"
                     row = seen.setdefault((lemma, kind), {
-                        "lemma": lemma, "kind": kind, "first": f"{level}/{tab['id']}", "card": "",
+                        "lemma": lemma, "kind": kind, "first": here, "second": "", "card": "",
                         "forms": collections.Counter(), "example": "",
                         **{level: 0 for level in LEVELS}})
                     if source == "text":
                         row[level] += 1
+                        if not row["second"] and sum(row[level] for level in LEVELS) == 2:
+                            row["second"] = here
                         if not row["example"] or len(row["example"]) > EXAMPLE >= len(sentence):
                             row["example"] = sentence
                     elif not row["card"]:
-                        row["card"] = f"{level}/{tab['id']}"
+                        row["card"] = here
                         row["example"] = row["example"] or sentence
                     row["forms"][form] += 1
     rows = sorted(seen.values(), key=lambda r: (r["first"], -sum(r[level] for level in LEVELS), r["lemma"]))
     for row in rows:
         row["forms"] = "; ".join(f for f, _ in row["forms"].most_common(4))
         row["example"] = shorten(re.sub(r"\s+", " ", row["example"]).strip())
-    write_tsv(WORDS / "counts.tsv", rows, ["lemma", "kind", "first", "card", *LEVELS, "forms", "example"])
+    write_tsv(WORDS / "counts.tsv", rows, ["lemma", "kind", "first", "second", "card", *LEVELS, "forms", "example"])
     print(f"{len(rows)} words -> {WORDS / 'counts.tsv'}")
 
 
@@ -172,12 +179,20 @@ def level_of(row):
     return None
 
 
+def tale_of(row):
+    """The tale whose list takes the word ("level1/02"), in the level that takes it: where it is
+    first in a card, or is read the second time."""
+    return min(tale for tale in (row["second"], row["card"]) if tale)
+
+
 def counted():
-    """The counted words a list takes, each with the level it joins."""
+    """The counted words a list takes, each with the level and the tale it joins."""
     rows = []
     for row in read_tsv(WORDS / "counts.tsv"):
         row["level"] = level_of(row)
         if row["level"]:
+            row["tale"] = tale_of(row)
+            assert row["tale"].startswith(row["level"] + "/"), f"{row['lemma']}: {row['tale']}"
             rows.append(row)
     return rows
 
@@ -287,9 +302,12 @@ def merge(files):
 
 def lists():
     """Each level's cards by tab: the kept words in the order the tales first use them, a word
-    on the list of the first level that takes it (a fixed lemma can meet its word again)."""
+    on the list of the first level that takes it (a fixed lemma can meet its word again); and
+    each tale's cards ("level1/02"), all kinds in one list, a verb's English with "to"
+    (unless it is a modal), so a noun and a verb can share a word ("die Arbeit", "arbeiten")."""
     done = reviewed()
     out = {level: {tab: [] for tab in dict.fromkeys(TABS.values())} for level in LEVELS}
+    tales = collections.defaultdict(list)
     seen, undecided = set(), 0
     for row in sorted(counted(), key=lambda r: (r["level"], r["first"], -sum(int(r[level]) for level in LEVELS))):
         review = done.get((row["lemma"], row["kind"]))
@@ -301,7 +319,9 @@ def lists():
             continue
         seen.add((tab, review["german"]))
         out[row["level"]][tab].append((review["german"], review["english"]))
-    return out, undecided
+        to = "to " if review["part"] == "verb" and review["english"].split()[0] not in MODALS else ""
+        tales[row["tale"]].append((review["german"], to + review["english"]))
+    return out, tales, undecided
 
 
 def repeated(out):
@@ -315,12 +335,27 @@ def repeated(out):
             for english, words in glosses.items() if len(words) > 1}
 
 
+def repeated_in_tales(tales):
+    """English glosses, or German words, given to two cards of one tale's list."""
+    found = {}
+    for tale, cards in tales.items():
+        for side in (0, 1):
+            by = collections.defaultdict(list)
+            for card in cards:
+                by[card[side].lower()].append(card[1 - side])
+            found.update({(tale, text): others for text, others in by.items() if len(others) > 1})
+    return found
+
+
 def show_lists():
-    out, undecided = lists()
+    out, tales, undecided = lists()
     for level, tabs in out.items():
-        print(level, ", ".join(f"{len(cards)} {tab}" for tab, cards in tabs.items()))
+        print(level, ", ".join(f"{len(cards)} {tab}" for tab, cards in tabs.items()),
+              "| tales:", ", ".join(str(len(cards)) for tale, cards in sorted(tales.items()) if tale.startswith(level + "/")))
     for (tab, english), words in sorted(repeated(out).items()):
         print(f"repeated in {tab}: {english}: {', '.join(words)}")
+    for (tale, text), others in sorted(repeated_in_tales(tales).items()):
+        print(f"repeated in {tale}: {text}: {', '.join(others)}")
     if undecided:
         print(f"{undecided} words not reviewed yet: run pending")
 
@@ -330,15 +365,16 @@ def title(level):
 
 
 def build():
-    out, undecided = lists()
-    clashes = repeated(out)
-    if undecided or clashes:
+    out, tales, undecided = lists()
+    if undecided or repeated(out) or repeated_in_tales(tales):
         show_lists()
         sys.exit("review every word and give each a gloss of its own first")
     for level, tabs in out.items():
-        # "1.0 Nouns": before the level's tales, "1.1 …", in the app's list (reading.number).
-        number = reading.number(level, 0)
-        sheets = [(f"{number} {tab.capitalize()}", cards) for tab, cards in tabs.items() if cards]
+        # In the app's list (reading.number): "1.0 Nouns" before the level's tales, and "1.1a
+        # Words" before the tale "1.1b Der Fuchs und das Pferd".
+        sheets = [(f"{reading.number(level, 0)} {tab.capitalize()}", cards) for tab, cards in tabs.items() if cards]
+        for place, tab in enumerate(quiz.book(level)["tabs"], 1):
+            sheets.append((f"{reading.number(level, place)}a Words", tales[f"{level}/{tab['id']}"]))
         quiz.workbook(quiz.SAMPLES / title(level), sheets)
 
 

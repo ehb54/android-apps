@@ -4,49 +4,49 @@
   "tabs": [
     {
       "id": "01",
-      "name": "3.1 Tölpelhans",
+      "name": "3.1b Tölpelhans",
       "book": 19163,
       "start": "Tölpelhans.",
       "until": "Fünf in einer Schote."
     },
     {
       "id": "02",
-      "name": "3.2 Goldmaria und Pechmaria",
+      "name": "3.2b Goldmaria und Pechmaria",
       "book": 63465,
       "start": "Die Goldmaria und die Pechmaria.",
       "until": "Hirsedieb."
     },
     {
       "id": "03",
-      "name": "3.3 Dornröschen",
+      "name": "3.3b Dornröschen",
       "book": 77905,
       "start": "Dornröschen",
       "until": "Die Hochzeit der Frau Füchsin"
     },
     {
       "id": "04",
-      "name": "3.4 Das hässliche Entlein",
+      "name": "3.4b Das hässliche Entlein",
       "book": 19163,
       "start": "Das häßliche Entlein.",
       "until": "Die Stopfnadel."
     },
     {
       "id": "05",
-      "name": "3.5 Des Kaisers Nachtigall",
+      "name": "3.5b Des Kaisers Nachtigall",
       "book": 19163,
       "start": "Des Kaisers Nachtigall.",
       "until": "Die Schneekönigin."
     },
     {
       "id": "06",
-      "name": "3.6 Die sieben Raben",
+      "name": "3.6b Die sieben Raben",
       "book": 63465,
       "start": "Die sieben Raben.",
       "until": "Das Tränenkrüglein."
     },
     {
       "id": "07",
-      "name": "3.7 Der standhafte Zinnsoldat",
+      "name": "3.7b Der standhafte Zinnsoldat",
       "book": 19163,
       "start": "Der standhafte Zinnsoldat.",
       "until": "Des Kaisers Nachtigall."

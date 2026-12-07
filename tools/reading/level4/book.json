@@ -4,7 +4,7 @@
   "tabs": [
     {
       "id": "01",
-      "name": "4.1 Frau Holla",
+      "name": "4.1b Frau Holla",
       "parts": [
         {
           "book": 76558,
@@ -28,7 +28,7 @@
     },
     {
       "id": "02",
-      "name": "4.2 Rotbart und Tannhäuser",
+      "name": "4.2b Rotbart und Tannhäuser",
       "parts": [
         {
           "book": 76558,
@@ -46,7 +46,7 @@
     },
     {
       "id": "03",
-      "name": "4.3 Kobold und wilder Jäger",
+      "name": "4.3b Kobold und wilder Jäger",
       "parts": [
         {
           "book": 76558,
@@ -64,7 +64,7 @@
     },
     {
       "id": "04",
-      "name": "4.4 Riesen",
+      "name": "4.4b Riesen",
       "parts": [
         {
           "book": 76558,
@@ -82,7 +82,7 @@
     },
     {
       "id": "05",
-      "name": "4.5 Mäuseturm und Glockenguss",
+      "name": "4.5b Mäuseturm und Glockenguss",
       "parts": [
         {
           "book": 76558,
@@ -100,7 +100,7 @@
     },
     {
       "id": "06",
-      "name": "4.6 Die Kinder zu Hameln",
+      "name": "4.6b Die Kinder zu Hameln",
       "book": 76558,
       "start": "Die Kinder zu Hameln.",
       "until": "245.",
