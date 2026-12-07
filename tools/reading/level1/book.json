@@ -4,28 +4,28 @@
   "tabs": [
     {
       "id": "01",
-      "name": "1.1 Der Fuchs und das Pferd",
+      "name": "1.1b Der Fuchs und das Pferd",
       "book": 77905,
       "start": "Der Fuchs und das Pferd",
       "until": "Die Lebenszeit"
     },
     {
       "id": "02",
-      "name": "1.2 Rotkäppchen",
+      "name": "1.2b Rotkäppchen",
       "book": 77905,
       "start": "Rotkäppchen",
       "until": "Der Hund und der Sperling"
     },
     {
       "id": "03",
-      "name": "1.3 Rumpelstilzchen",
+      "name": "1.3b Rumpelstilzchen",
       "book": 77905,
       "start": "Rumpelstilzchen",
       "until": "Schneeweißchen und Rosenrot"
     },
     {
       "id": "04",
-      "name": "1.4 Die sieben Geißlein",
+      "name": "1.4b Die sieben Geißlein",
       "book": 77905,
       "start": "Der Wolf und die sieben jungen Geisslein",
       "until": "Die Scholle",
@@ -33,14 +33,14 @@
     },
     {
       "id": "05",
-      "name": "1.5 Frau Holle",
+      "name": "1.5b Frau Holle",
       "book": 77905,
       "start": "Frau Holle",
       "until": "Die drei Vügelkens"
     },
     {
       "id": "06",
-      "name": "1.6 Der Froschkönig",
+      "name": "1.6b Der Froschkönig",
       "book": 77905,
       "start": "Der Froschkönig oder der eiserne Heinrich",
       "until": "Der Wolf und die sieben jungen Geisslein"

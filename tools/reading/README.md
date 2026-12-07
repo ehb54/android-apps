@@ -42,10 +42,11 @@ quiz, per tale (or a few short legends that belong together).
   the app downloads them by name; the quizzes themselves have German names.
 - **Numbered names:** the app lists a group's quizzes by name, so each name starts with its
   level and its place: *1.0 Nouns*, *1.0 Verbs* and *1.0 Adjectives & adverbs* are level 1's
-  words (see Vocabulary), then *1.1 Der Fuchs und das Pferd* to *1.6 Der Froschkönig* its
-  tales, from easiest to hardest. A level of more than 9 tales numbers them with two digits
-  (1.01). `reading.py` refuses a name out of step (`number`), so a tale added in the middle of
-  a level renumbers the ones after it.
+  words (see Vocabulary), then its tales from easiest to hardest, each after its own new
+  words: *1.1a Words*, *1.1b Der Fuchs und das Pferd*, *1.2a Words*, *1.2b Rotkäppchen*, to
+  *1.6b Der Froschkönig*. A level of more than 9 tales numbers them with two digits (1.01b).
+  `reading.py` refuses a name out of step (`number`), so a tale added in the middle of a level
+  renumbers the ones after it.
 - **`reading.py`:** `tabs`, `outline`, `read`, `check`, `review`, `build` (those of
   `tools/steiner/quiz.py`), `rank` and `lines`; run it without arguments for what they do.
 - **After a change:** `reading.py check <level>`, `reading.py build`, then regenerate the
@@ -166,19 +167,24 @@ nominative and typeable? Then coverage: a turning point without a card gets one.
 
 German → English words to learn before reading, a workbook per level next to its reading
 quizzes: *German reading 1 Short tales words* has the tabs *1.0 Nouns*, *1.0 Verbs* and *1.0
-Adjectives & adverbs*, and sits in the same group as *German reading 1 Short tales*, before
-its tales in the list. Each list holds only words no earlier level's list has.
-Within a tab the words come in the order the tales first use them, so the first cards are the
-first tale's. Numbers are left out, and names, pronouns, articles, prepositions and
-conjunctions.
+Adjectives & adverbs*, the level's words all at once, and *1.1a Words* to *1.6a Words*, the
+same words a tale at a time, all kinds in one quiz, each listed before its tale (*1.1b Der
+Fuchs und das Pferd*). It sits in the same group as *German reading 1 Short tales*. Each list
+holds only words no earlier list has. Within a tab the words come in the order the tales first
+use them, so the first cards are the first tale's. Numbers are left out, and names, pronouns,
+articles, prepositions and conjunctions.
 
 - **Which words:** every noun, verb, adjective and adverb of a level's tales and its cards. A
   word joins the list of the first level where it is in a question or an answer, or has
   occurred twice in the tales so far; a word met once is left to the reader until it comes
-  back. Reviewed, that makes 2,578 words: 508, 740, 570, 257 and 503 for levels 1 to 5.
+  back. Reviewed, that makes 2,578 words: 508, 740, 570, 257 and 503 for levels 1 to 5. A
+  tale's list takes a word by the same rule, tale by tale, so a level's tale lists hold the
+  words of its three lists. On a tale's list a verb's English starts with "to" (`to work`,
+  next to `die Arbeit`, work), unless it is a modal (können, can).
 - **`vocab.py`** (run it without arguments for its commands) and the folder `words/`:
-  `counts.tsv` (`vocab.py count`: every content word with its count per level, the forms seen
-  and an example sentence; tagged by spaCy's `de_core_news_md` as in `tools/wordlists`, which
+  `counts.tsv` (`vocab.py count`: every content word with its count per level, the tales
+  where it is first read, read the second time and first in a card, the forms seen and an
+  example sentence; tagged by spaCy's `de_core_news_md` as in `tools/wordlists`, which
   `count` needs: the versions are in `tools/wordlists/Dockerfile`), `lemmas.tsv` (lemmas the
   tagger gets wrong, after the word lists' own `lemmas.tsv`) and `review.tsv`, every decision,
   which is the source of truth. A strong verb's past often comes back from the tagger as its
@@ -224,5 +230,7 @@ copied unchanged; `vocab.py check <file>` checks it.
   adjective (`quick`), adverbs an adverb (`soon`). Each English gloss must belong to one word
   only among the nouns, the verbs, and the adjectives and adverbs, over all five levels, or the
   English → German card has two right answers: pick a distinct accurate word (Pferd horse, Ross
-  steed, Gaul nag; jetzt now, nun well now). The word lists' English is reviewed, so keep it
-  unless it is the wrong sense for the tales.
+  steed, Gaul nag; jetzt now, nun well now). A tale's list mixes the kinds, so there a noun's
+  gloss must also differ from an adjective's (das Silber silver, silbern made of silver); a
+  verb's differs by its "to". The word lists' English is reviewed, so keep it unless it is the
+  wrong sense for the tales.

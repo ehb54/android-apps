@@ -30,10 +30,11 @@ CACHE = HERE / "cache"
 
 
 def number(level, place):
-    """What the name of a level's quiz starts with: "1.2" for level 1's second tale, as book.json
-    lists them from easiest to hardest, and "1.0" for its words (vocab.py). The app lists a
-    group's quizzes by name, so a level's words come first and then its tales in that order; a
-    level of more than 9 tales numbers them with two digits ("1.01")."""
+    """What the names of a level's quizzes start with: "1.2" for level 1's second tale, as
+    book.json lists them from easiest to hardest, and "1.0" for the level's words (vocab.py).
+    The app lists a group's quizzes by name, so a level's words come first, then its tales in
+    that order, each after its own new words: "1.2a Words", "1.2b Rotkäppchen". A level of
+    more than 9 tales numbers them with two digits ("1.01b")."""
     digits = len(str(len(BOOK(level)["tabs"])))
     return f"{level.removeprefix('level')}.{place:0{digits}}"
 
@@ -41,8 +42,8 @@ def number(level, place):
 def book(name):
     data = BOOK(name)
     for place, tab in enumerate(data["tabs"], 1):
-        assert tab["name"].startswith(number(name, place) + " "), \
-            f"{tab['name']}: the name of tab {place} starts with {number(name, place)}"
+        assert tab["name"].startswith(number(name, place) + "b "), \
+            f"{tab['name']}: the name of tab {place} starts with {number(name, place)}b"
     return data
 
 
