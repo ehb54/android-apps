@@ -2699,6 +2699,274 @@
             ]
         },
         {
+            "file": "GA 137 Man in the Light of Occultism.xlsx",
+            "bytes": 36118,
+            "sha256": "00a6a2b66ea898149d1cce3fc78af4242748b2bc7afa967057e384af8be2cfe5",
+            "group": [
+                "GA",
+                "GA 137 Man in the Light of Occultism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 137 Lecture 01",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 01",
+                    "version": "76981baa3a42bae579197e35cb78cd302902905aa92394777d62022ae872a2f6",
+                    "cards": 58,
+                    "tab": "GA 137 Lecture 01"
+                },
+                {
+                    "name": "GA 137 Lecture 02",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 02",
+                    "version": "289413090536a5904c245a87bad37d8a4306630fcd6ccc723e35584a503f20ce",
+                    "cards": 44,
+                    "tab": "GA 137 Lecture 02"
+                },
+                {
+                    "name": "GA 137 Lecture 03",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 03",
+                    "version": "027890aa76ee23320798574f15cd2129088a919f1dba56eba81e3c7d32dddee1",
+                    "cards": 51,
+                    "tab": "GA 137 Lecture 03"
+                },
+                {
+                    "name": "GA 137 Lecture 04",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 04",
+                    "version": "ee3ac0a5202fc94cf4d882becdb310f3ee7cfb4596f139368b2440becbf557f4",
+                    "cards": 56,
+                    "tab": "GA 137 Lecture 04"
+                },
+                {
+                    "name": "GA 137 Lecture 05",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 05",
+                    "version": "95a155cf82e03f5f8571c50c0ced36c4e479f1b0b8938200d70d191784a73d5c",
+                    "cards": 52,
+                    "tab": "GA 137 Lecture 05"
+                },
+                {
+                    "name": "GA 137 Lecture 06",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 06",
+                    "version": "b694d3c9b62f815f2c04dc085e39be191e10a1760f2d7496db33b87776c9fb22",
+                    "cards": 55,
+                    "tab": "GA 137 Lecture 06"
+                },
+                {
+                    "name": "GA 137 Lecture 07",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 07",
+                    "version": "ba520a2077b94c174c1d3ae29f5964ec9353fade3e388174438b6c5f4d957576",
+                    "cards": 58,
+                    "tab": "GA 137 Lecture 07"
+                },
+                {
+                    "name": "GA 137 Lecture 08",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 08",
+                    "version": "e040e7b22f57b501b2daa357be10b04ce6dd459beed51e4ebb8bdb718bf08608",
+                    "cards": 56,
+                    "tab": "GA 137 Lecture 08"
+                },
+                {
+                    "name": "GA 137 Lecture 09",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 09",
+                    "version": "67a7e205140d05005b83ccfba1fe437669293ec7c6ead9b2b89647df62526eef",
+                    "cards": 58,
+                    "tab": "GA 137 Lecture 09"
+                },
+                {
+                    "name": "GA 137 Lecture 10",
+                    "source": "GA 137 Man in the Light of Occultism.xlsx#GA 137 Lecture 10",
+                    "version": "89f993578c4a82dc346830ed446e2f818f692971929ff18d67432eb1421bdd4d",
+                    "cards": 63,
+                    "tab": "GA 137 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 138 Initiation and the Passing Moment.xlsx",
+            "bytes": 29425,
+            "sha256": "2e3ad5d0a324976239869a7e0f78fd0fbbb643a6456e6a57d79ac54bca83f8bd",
+            "group": [
+                "GA",
+                "GA 138 Initiation and the Passing Moment"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 138 Lecture 01",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Lecture 01",
+                    "version": "bfba116dabb27c1e10ecfb24a88c56626dd7209c28bb94790e2daadb83b27923",
+                    "cards": 44,
+                    "tab": "GA 138 Lecture 01"
+                },
+                {
+                    "name": "GA 138 Lecture 02",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Lecture 02",
+                    "version": "889e87a816390665c88922a3087cc37a4d0c087d5d894cce2176dec745de09c0",
+                    "cards": 50,
+                    "tab": "GA 138 Lecture 02"
+                },
+                {
+                    "name": "GA 138 Lecture 03",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Lecture 03",
+                    "version": "1fa6fb05ce77197de0be6e226ac5b0aeeff1be38ada721c7f92669df9beb49fd",
+                    "cards": 49,
+                    "tab": "GA 138 Lecture 03"
+                },
+                {
+                    "name": "GA 138 Lecture 04",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Lecture 04",
+                    "version": "a4b7d8ed72f28ec8ddba27993288e1a2683cc0d707e03af872ea4bee57d3c7cf",
+                    "cards": 50,
+                    "tab": "GA 138 Lecture 04"
+                },
+                {
+                    "name": "GA 138 Lecture 05",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Lecture 05",
+                    "version": "62ff4b94e63b13332ab03ac1084f8e609443a4f78aca2d7652f19759bfbf4a2c",
+                    "cards": 55,
+                    "tab": "GA 138 Lecture 05"
+                },
+                {
+                    "name": "GA 138 Lecture 06",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Lecture 06",
+                    "version": "e11959faf43cf3ff49dd60cd102dc2f077dc48edba47d1ba5920813ba6dbcd0e",
+                    "cards": 53,
+                    "tab": "GA 138 Lecture 06"
+                },
+                {
+                    "name": "GA 138 Lecture 07",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Lecture 07",
+                    "version": "295239b534cfbf5edff313191da1536791acf95614eef1d24b90b7068fa56ac4",
+                    "cards": 56,
+                    "tab": "GA 138 Lecture 07"
+                },
+                {
+                    "name": "GA 138 Raphael, Goethe, Grimm",
+                    "source": "GA 138 Initiation and the Passing Moment.xlsx#GA 138 Raphael, Goethe, Grimm",
+                    "version": "06eecbc95f17b5542610ac81444cd8940ad554c7d2f3382125a089c810b07266",
+                    "cards": 48,
+                    "tab": "GA 138 Raphael, Goethe, Grimm"
+                }
+            ]
+        },
+        {
+            "file": "GA 139 Gospel of St. Mark.xlsx",
+            "bytes": 37905,
+            "sha256": "5b6be668fd4fcc084bda6e2676c225e221b5736894b740fab843634986ac2e15",
+            "group": [
+                "GA",
+                "GA 139 Gospel of St. Mark"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 139 Lecture 01",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 01",
+                    "version": "0dbeaec1d2476e685dfac384e043d38b4f0504a552ac28f7c2771115185c22e2",
+                    "cards": 56,
+                    "tab": "GA 139 Lecture 01"
+                },
+                {
+                    "name": "GA 139 Lecture 02",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 02",
+                    "version": "231a1738588d049a992975e08c52a5e73c1087cbc63c121975c2dddb4d60e648",
+                    "cards": 57,
+                    "tab": "GA 139 Lecture 02"
+                },
+                {
+                    "name": "GA 139 Lecture 03",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 03",
+                    "version": "c4688a5e81b87ab1783ebff7cdda114b64cd16d8631b1e80943fc3455a4bf60b",
+                    "cards": 61,
+                    "tab": "GA 139 Lecture 03"
+                },
+                {
+                    "name": "GA 139 Lecture 04",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 04",
+                    "version": "07f9e5d14a8c4e5c171bd3ed365af1a4bb9adeba9332e16e8c8868d7f080f21c",
+                    "cards": 57,
+                    "tab": "GA 139 Lecture 04"
+                },
+                {
+                    "name": "GA 139 Lecture 05",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 05",
+                    "version": "6891679401ec33799035e8c3d6c57cf5651cfc0b3e1f72b4a757e8ba90a4d249",
+                    "cards": 55,
+                    "tab": "GA 139 Lecture 05"
+                },
+                {
+                    "name": "GA 139 Lecture 06",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 06",
+                    "version": "ba97bba52771a73cb4d2372d73eb2cdf70940b0967a41bd898e2a530abfaa2ec",
+                    "cards": 54,
+                    "tab": "GA 139 Lecture 06"
+                },
+                {
+                    "name": "GA 139 Lecture 07",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 07",
+                    "version": "7186e807b181b309a782f619a731129eafad0f62bdf8cdfa9246ecc43cbd3182",
+                    "cards": 57,
+                    "tab": "GA 139 Lecture 07"
+                },
+                {
+                    "name": "GA 139 Lecture 08",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 08",
+                    "version": "d21f590d59c1c0919465d744b83e09760c7c4d7beb9c78a9e616062ca4a0b7ca",
+                    "cards": 48,
+                    "tab": "GA 139 Lecture 08"
+                },
+                {
+                    "name": "GA 139 Lecture 09",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 09",
+                    "version": "f3fe0ee29fbde97cfcf36fe68feec97716c2045cfab0922a6fa6c524b31148c3",
+                    "cards": 47,
+                    "tab": "GA 139 Lecture 09"
+                },
+                {
+                    "name": "GA 139 Lecture 10",
+                    "source": "GA 139 Gospel of St. Mark.xlsx#GA 139 Lecture 10",
+                    "version": "f5e91b7314599aa5d1f93c82e8da5906c2a90da4d9745a910d98850c16b323fd",
+                    "cards": 61,
+                    "tab": "GA 139 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 144 Mysteries of the East.xlsx",
+            "bytes": 14928,
+            "sha256": "8d8a30107398730d2bec9287992ed7c4965b80a84305a622eb7cc3f623cbc2d0",
+            "group": [
+                "GA",
+                "GA 144 Mysteries of the East"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 144 Lecture 01",
+                    "source": "GA 144 Mysteries of the East.xlsx#GA 144 Lecture 01",
+                    "version": "5c16caaeda43d8a1537b6c207c360d1b108cfc79525e67f58b8edfc174b7f97f",
+                    "cards": 56,
+                    "tab": "GA 144 Lecture 01"
+                },
+                {
+                    "name": "GA 144 Lecture 02",
+                    "source": "GA 144 Mysteries of the East.xlsx#GA 144 Lecture 02",
+                    "version": "a466eb9e38f6f4f53c451eac096cb1c9d385dc8cf9e4edf7c1cdc3ec353eed31",
+                    "cards": 47,
+                    "tab": "GA 144 Lecture 02"
+                },
+                {
+                    "name": "GA 144 Lecture 03",
+                    "source": "GA 144 Mysteries of the East.xlsx#GA 144 Lecture 03",
+                    "version": "6b7fbee4459c7c6a5a75cfc6eba5798e017efff79a787e8d7dcbc4a293a402bd",
+                    "cards": 49,
+                    "tab": "GA 144 Lecture 03"
+                },
+                {
+                    "name": "GA 144 Lecture 04",
+                    "source": "GA 144 Mysteries of the East.xlsx#GA 144 Lecture 04",
+                    "version": "a17dfc76d8093c891062980dbf43c799224cf50c45e755bc61348f4653b040ac",
+                    "cards": 56,
+                    "tab": "GA 144 Lecture 04"
+                }
+            ]
+        },
+        {
             "file": "GA 148 The Fifth Gospel.xlsx",
             "bytes": 58875,
             "sha256": "051ad269b78a87438b5b404657df3a5883966794070b1de1742f9f61899cdc93",

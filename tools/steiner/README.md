@@ -18,6 +18,10 @@ with one tab, and so one quiz, per lecture, chapter or part of a long chapter.
 | `ga112` | *The Gospel of St. John and Its Relation to the Other Gospels*, fourteen lectures, Kassel 1909 |
 | `ga121` | *The Mission of the Individual Folk Souls*, eleven lectures, Oslo 1910 |
 | `ga136` | *The Spiritual Beings in the Heavenly Bodies and in the Kingdoms of Nature*, ten lectures, with the talks editions print beside them: the public lectures on the Kalevala and on occultism and initiation, and two addresses to the Russian members (1912, 1913; on the archive partly under GA 158) |
+| `ga137` | *Man in the Light of Occultism, Theosophy and Philosophy*, ten lectures, Oslo 1912 |
+| `ga138` | *Initiation, Eternity and the Passing Moment*, seven lectures, Munich 1912, with the special lecture of 30 August on Raphael, Goethe and Herman Grimm, which that edition leaves out (from the archive's SOL translation) |
+| `ga139` | *The Gospel of St. Mark*, ten lectures, Basel 1912 |
+| `ga144` | *The Mysteries of the East and of Christianity*, four lectures, Berlin 1913 |
 | `ga148` | *The Fifth Gospel*, eighteen lectures, 1913 and 1914, from three editions |
 | `ga157` | *The Destinies of Individuals and of Nations*, fourteen lectures, 1914 and 1915 |
 | `ga234` | *Anthroposophy, an Introduction*, nine lectures, Dornach 1924 |

@@ -1,0 +1,16 @@
+{
+  "file": "GA 137 Man in the Light of Occultism.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA137/English/RSP1964/",
+  "tabs": [
+    {"id": "01", "name": "GA 137 Lecture 01", "page": "19120602p01.html"},
+    {"id": "02", "name": "GA 137 Lecture 02", "page": "19120604p01.html"},
+    {"id": "03", "name": "GA 137 Lecture 03", "page": "19120605p01.html"},
+    {"id": "04", "name": "GA 137 Lecture 04", "page": "19120606p01.html"},
+    {"id": "05", "name": "GA 137 Lecture 05", "page": "19120607p01.html"},
+    {"id": "06", "name": "GA 137 Lecture 06", "page": "19120608p01.html"},
+    {"id": "07", "name": "GA 137 Lecture 07", "page": "19120609p01.html"},
+    {"id": "08", "name": "GA 137 Lecture 08", "page": "19120610p01.html"},
+    {"id": "09", "name": "GA 137 Lecture 09", "page": "19120611p01.html"},
+    {"id": "10", "name": "GA 137 Lecture 10", "page": "19120612p01.html"}
+  ]
+}
