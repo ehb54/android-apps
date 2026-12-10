@@ -1,0 +1,10 @@
+{
+  "file": "GA 144 Mysteries of the East.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA144/English/RSP1972/",
+  "tabs": [
+    {"id": "01", "name": "GA 144 Lecture 01", "page": "19130203p01.html"},
+    {"id": "02", "name": "GA 144 Lecture 02", "page": "19130204p01.html"},
+    {"id": "03", "name": "GA 144 Lecture 03", "page": "19130205p01.html"},
+    {"id": "04", "name": "GA 144 Lecture 04", "page": "19130207p01.html"}
+  ]
+}

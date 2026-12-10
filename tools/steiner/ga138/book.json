@@ -1,0 +1,14 @@
+{
+  "file": "GA 138 Initiation and the Passing Moment.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA138/English/AP1980/",
+  "tabs": [
+    {"id": "01", "name": "GA 138 Lecture 01", "page": "19120825p01.html"},
+    {"id": "02", "name": "GA 138 Lecture 02", "page": "19120826p01.html"},
+    {"id": "03", "name": "GA 138 Lecture 03", "page": "19120827p01.html"},
+    {"id": "04", "name": "GA 138 Lecture 04", "page": "19120828p01.html"},
+    {"id": "05", "name": "GA 138 Lecture 05", "page": "19120829p01.html"},
+    {"id": "06", "name": "GA 138 Lecture 06", "page": "19120830p01.html#1-27"},
+    {"id": "07", "name": "GA 138 Lecture 07", "page": "19120831p01.html"},
+    {"id": "08", "name": "GA 138 Raphael, Goethe, Grimm", "page": "https://rsarchive.org/Lectures/GA138/English/SOL/19120830a01.html"}
+  ]
+}
