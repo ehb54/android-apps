@@ -127,6 +127,16 @@ is dropped, as the original import did.
   list's search (`Card.matchesQuery` in `engine/Groups.kt`), with how many match.
   Each card keeps its number in the quiz. A picture or a sound counts only by the
   text it has with it.
+- **Copying a card's text.** Added 2026-12-12 (eb's reports from the Latin
+  prompts of the Fama Fraternitatis quiz: "Copy to clipboard", "Perhaps a copy
+  icon?"), to look a text up elsewhere. A text prompt has a copy button beside it
+  in Type, Pick and Speed, and so does each side's text after the answer and in
+  Look back. It puts that text on the clipboard as plain text, and its icon turns
+  into a check for a moment, since Android 9 says nothing itself. A file's own
+  text, which waits for the answer, and Match tiles have none. Leaving the app to
+  paste the text pauses a timed session, as any leaving does (see Speed mode:
+  Pausing).
+  `ui/Clipboard.kt`; the desktop has its own, with Java's clipboard.
 
 ## Groups
 
@@ -700,6 +710,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `apps/quiz`: `ui/SoundPlayer.kt` | Playing sounds (Android's media classes live here only; `desktop/quiz` has its own, with Java Sound and JLayer for MP3) |
 | `apps/quiz`: `ui/AfterAnswer.kt` | The whole card after a right answer, when it holds more than the question showed |
 | `apps/quiz`: `ui/Paused.kt`, `ui/Away.kt` | Pausing a timed session; noticing the app has left the screen (`desktop/quiz` has its own `ui/Away.kt`: the window losing focus) |
+| `apps/quiz`: `ui/Clipboard.kt` | Putting a card's text on the clipboard (`desktop/quiz` has its own, with Java's clipboard) |
 | `apps/quiz`: `ui/QuizViewModel.kt` | Screen state; every change is saved on one disk thread, in order |
 | `apps/quiz`: `ui/Language.kt`, `ui/LanguageDialog.kt` | The language chosen in the app, and its dialog (`desktop/quiz` has its own `ui/Language.kt`); the choice is saved by `shared/quiz`'s `data/Language.kt` |
 | `apps/quiz`: `ui/Browse.kt` | Groups on screen: search and filters, group rows, the Move to group dialog |

@@ -212,6 +212,8 @@
     <string name="sound_number">Sound %1$d</string>
     <string name="play_sound">Play sound</string>
     <string name="stop_sound">Stop sound</string>
+    <string name="copy_text">Copy the text</string>
+    <string name="copied">Copied</string>
     <string name="sound_failed">That sound could not be used. MP3, AAC (M4A), Ogg Vorbis, WAV and FLAC work.</string>
     <string name="play_failed">The sound could not be played.</string>
     <!-- A picture's or a sound's own text (the word it says), shown only after the answer. -->
