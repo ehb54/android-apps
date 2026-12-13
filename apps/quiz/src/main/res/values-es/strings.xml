@@ -204,6 +204,8 @@
     <string name="sound_number">Sonido %1$d</string>
     <string name="play_sound">Reproducir sonido</string>
     <string name="stop_sound">Detener sonido</string>
+    <string name="copy_text">Copiar el texto</string>
+    <string name="copied">Copiado</string>
     <string name="sound_failed">No se pudo usar ese sonido. Funcionan MP3, AAC (M4A), Ogg Vorbis, WAV y FLAC.</string>
     <string name="play_failed">No se pudo reproducir el sonido.</string>
     <string name="file_text">Su texto, que se muestra tras la respuesta</string>
