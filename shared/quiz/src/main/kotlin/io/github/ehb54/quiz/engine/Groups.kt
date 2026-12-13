@@ -45,6 +45,9 @@ fun sampleGroup(file: String): List<String> {
         // The Rosicrucian texts, by the year of their first print so they keep their order:
         // "Rosicrucian 1614 Fama Fraternitatis" is in Rosicrucian, 1614 Fama Fraternitatis.
         Regex("Rosicrucian \\d{4} .+").matches(name) -> listOf("Rosicrucian", name.removePrefix("Rosicrucian "))
+        // H. P. Blavatsky's works, by the year of their first print: "Blavatsky 1888 Secret
+        // Doctrine" is in Blavatsky, 1888 Secret Doctrine.
+        Regex("Blavatsky \\d{4} .+").matches(name) -> listOf("Blavatsky", name.removePrefix("Blavatsky "))
         else -> emptyList()
     }
 }

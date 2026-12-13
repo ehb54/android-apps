@@ -850,6 +850,241 @@
             ]
         },
         {
+            "file": "Blavatsky 1888 Secret Doctrine.xlsx",
+            "bytes": 98514,
+            "sha256": "26624d8bab3cc06724dff0bedaa51257b509f7723f4b6da301af169fa0aa5864",
+            "group": [
+                "Blavatsky",
+                "1888 Secret Doctrine"
+            ],
+            "quizzes": [
+                {
+                    "name": "SD 01 Preface and Introductory",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 01 Preface and Introductory",
+                    "version": "e5ca8c4a31f94b6e672ff522039acd5280fb7aad5ed93758b6114b98d75dd76a",
+                    "cards": 25,
+                    "tab": "SD 01 Preface and Introductory"
+                },
+                {
+                    "name": "SD 02 Proem",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 02 Proem",
+                    "version": "678cb8d5b49187dc7aba13e0a4dcff309d769627880927b32d92721b34703e23",
+                    "cards": 48,
+                    "tab": "SD 02 Proem"
+                },
+                {
+                    "name": "SD 03 The Stanzas, Stanza I",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 03 The Stanzas, Stanza I",
+                    "version": "3bfec2fa7a1edd0d444a4c3aa7baf0aca6d55ac0030679728ab238edac10e0d0",
+                    "cards": 46,
+                    "tab": "SD 03 The Stanzas, Stanza I"
+                },
+                {
+                    "name": "SD 04 Stanzas II and III",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 04 Stanzas II and III",
+                    "version": "27fd4fed326f56905ef8470742265e1a7c561b599809abd2a1fa8e18807088d8",
+                    "cards": 53,
+                    "tab": "SD 04 Stanzas II and III"
+                },
+                {
+                    "name": "SD 05 Stanza IV",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 05 Stanza IV",
+                    "version": "48cac3b5c55829cea6d1375388b9d45c728a3e4fcec2a69fb5ac9983a77fa00a",
+                    "cards": 34,
+                    "tab": "SD 05 Stanza IV"
+                },
+                {
+                    "name": "SD 06 Stanza V",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 06 Stanza V",
+                    "version": "bfcee1244618a48b2763552591b68f746155ccf4b7ff0a5d1a7cf4f23067d727",
+                    "cards": 55,
+                    "tab": "SD 06 Stanza V"
+                },
+                {
+                    "name": "SD 07 Stanza VI, misconceptions",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 07 Stanza VI, misconceptions",
+                    "version": "6bc555e20e7e72a095cb3644127e388d71bc8ef94d1fc56f0a3adef37f917405",
+                    "cards": 50,
+                    "tab": "SD 07 Stanza VI, misconceptions"
+                },
+                {
+                    "name": "SD 08 Globes and Monads",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 08 Globes and Monads",
+                    "version": "a2c0c7fcb5c61f9bce40d3fa0a15957b78c13e276e016af779e7a57fd659ed3c",
+                    "cards": 50,
+                    "tab": "SD 08 Globes and Monads"
+                },
+                {
+                    "name": "SD 09 Stanza VI continued",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 09 Stanza VI continued",
+                    "version": "fd7e2aed0d8b7cca2ebe64887f2a484f5698eeebf67789d5590350fdabdbb71e",
+                    "cards": 38,
+                    "tab": "SD 09 Stanza VI continued"
+                },
+                {
+                    "name": "SD 10 Stanza VII 1",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 10 Stanza VII 1",
+                    "version": "a507cd062fe923d724fd5b68b80f47ae5040931fbeb419bc9a2611a704a98703",
+                    "cards": 42,
+                    "tab": "SD 10 Stanza VII 1"
+                },
+                {
+                    "name": "SD 11 Stanza VII 2",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 11 Stanza VII 2",
+                    "version": "f88b063e90476a8f6837981f98accf6275c28084c120126955d041ab8a295efa",
+                    "cards": 51,
+                    "tab": "SD 11 Stanza VII 2"
+                },
+                {
+                    "name": "SD 12 Summing Up",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 12 Summing Up",
+                    "version": "c05b2bdda7c8c287fcb218cf465f7ca67cc6f683a4916d5eddb7d6e437d6ac9c",
+                    "cards": 52,
+                    "tab": "SD 12 Summing Up"
+                },
+                {
+                    "name": "SD 13 Symbolism 1",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 13 Symbolism 1",
+                    "version": "dc8e71e9c44e517cfa0a84a94a24d647bcfbe28f31e64d3dbbd1eeecff03296a",
+                    "cards": 42,
+                    "tab": "SD 13 Symbolism 1"
+                },
+                {
+                    "name": "SD 14 Symbolism 2, Addenda",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 14 Symbolism 2, Addenda",
+                    "version": "2809590138d7845554b59d25a7607298f1d7508a7404025fa054704bf3efa4e2",
+                    "cards": 42,
+                    "tab": "SD 14 Symbolism 2, Addenda"
+                },
+                {
+                    "name": "SD 15 Anthropogenesis stanzas",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 15 Anthropogenesis stanzas",
+                    "version": "1e18d9292f29a2e9a677554272924e89296ed4a1866855ab6b138be3f71a984c",
+                    "cards": 40,
+                    "tab": "SD 15 Anthropogenesis stanzas"
+                },
+                {
+                    "name": "SD 16 Stanzas I and II",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 16 Stanzas I and II",
+                    "version": "d579152941370ae1a9974b320c12343487e8df22c176049382abf554aa07233e",
+                    "cards": 51,
+                    "tab": "SD 16 Stanzas I and II"
+                },
+                {
+                    "name": "SD 17 Stanzas III and IV",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 17 Stanzas III and IV",
+                    "version": "aae3b295b80ad15d6055d12afb68b648021687453ca8b245b2a7b68487853f93",
+                    "cards": 53,
+                    "tab": "SD 17 Stanzas III and IV"
+                },
+                {
+                    "name": "SD 18 Stanza V, Second Race",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 18 Stanza V, Second Race",
+                    "version": "fa9e165da9b2c702f7d24cd8d18db7c209d466d7988b5bb02b5d4f636420a788",
+                    "cards": 30,
+                    "tab": "SD 18 Stanza V, Second Race"
+                },
+                {
+                    "name": "SD 19 Stanza VI, Sweat-born",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 19 Stanza VI, Sweat-born",
+                    "version": "d024c4d60dd9cbffa33cdb0ee575143a52193269b9326d21b7f7baf4f2ba9a8c",
+                    "cards": 38,
+                    "tab": "SD 19 Stanza VI, Sweat-born"
+                },
+                {
+                    "name": "SD 20 Stanza VII",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 20 Stanza VII",
+                    "version": "f63013bf11a5811d89cd2a3508132aa82384b13e42655396b23f5de80b2b4aab",
+                    "cards": 51,
+                    "tab": "SD 20 Stanza VII"
+                },
+                {
+                    "name": "SD 21 Stanza VIII, First Fall",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 21 Stanza VIII, First Fall",
+                    "version": "d95d915691bd1e886953e9c779eb0f94e3754e9f321ae60e47a17e41a2d47aa2",
+                    "cards": 27,
+                    "tab": "SD 21 Stanza VIII, First Fall"
+                },
+                {
+                    "name": "SD 22 Stanza IX",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 22 Stanza IX",
+                    "version": "f2444166f90dc8173f031f2533f484d1d28b8201f20ed8adabb99134a3c94c49",
+                    "cards": 46,
+                    "tab": "SD 22 Stanza IX"
+                },
+                {
+                    "name": "SD 23 Stanza X, Fourth Race",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 23 Stanza X, Fourth Race",
+                    "version": "30558cdb7e303b3e96957416d8ef0ec9c22acb863a080bfe35257a78ee582722",
+                    "cards": 42,
+                    "tab": "SD 23 Stanza X, Fourth Race"
+                },
+                {
+                    "name": "SD 24 The early Races",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 24 The early Races",
+                    "version": "1d120bb1d526aa5835c3f9576450320067043c54e8dd072fc15a32399e269982",
+                    "cards": 40,
+                    "tab": "SD 24 The early Races"
+                },
+                {
+                    "name": "SD 25 Third Eye, Manus",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 25 Third Eye, Manus",
+                    "version": "a297f0e2ea9ac2e5b517090431f8f4653ee45aca9ba6f207aee3202942c8845f",
+                    "cards": 54,
+                    "tab": "SD 25 Third Eye, Manus"
+                },
+                {
+                    "name": "SD 26 Stanza XI",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 26 Stanza XI",
+                    "version": "bb03fedda350f95e99f436d44752098e2bb74b8262110bb4b30d7a52f396168f",
+                    "cards": 42,
+                    "tab": "SD 26 Stanza XI"
+                },
+                {
+                    "name": "SD 27 Stanza XII, Instructors",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 27 Stanza XII, Instructors",
+                    "version": "b39cad76f6f7e5ea2af98ed91ff6fca4dbc076cbf0d9b86bd44f1b03765d54f1",
+                    "cards": 34,
+                    "tab": "SD 27 Stanza XII, Instructors"
+                },
+                {
+                    "name": "SD 28 Satanic Myth, Persia",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 28 Satanic Myth, Persia",
+                    "version": "ea36be7056f04a06a1ea7350998c1aee17776b86f553056ff105a90d2bbaa508",
+                    "cards": 34,
+                    "tab": "SD 28 Satanic Myth, Persia"
+                },
+                {
+                    "name": "SD 29 The Curse",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 29 The Curse",
+                    "version": "e06c7c762ec875b56f6478fac199149eb504b3a4f5ae5639f44c51bae316ecfd",
+                    "cards": 40,
+                    "tab": "SD 29 The Curse"
+                },
+                {
+                    "name": "SD 30 Fragments, Conclusion",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 30 Fragments, Conclusion",
+                    "version": "151d94ccd1a057df58dd9f055482fba72777fa616c6e57df0c80dff22245512d",
+                    "cards": 52,
+                    "tab": "SD 30 Fragments, Conclusion"
+                },
+                {
+                    "name": "SD 31 World-Religions 1",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 31 World-Religions 1",
+                    "version": "20ed5f6410a5ad3fa263bc5c55c56e68349ded6421206efc3773719391f34ab0",
+                    "cards": 32,
+                    "tab": "SD 31 World-Religions 1"
+                },
+                {
+                    "name": "SD 32 World-Religions 2",
+                    "source": "Blavatsky 1888 Secret Doctrine.xlsx#SD 32 World-Religions 2",
+                    "version": "9bd1faac622f4aab959bafe1214f3f66b310ab6ea0c91e8c40d0060867138f99",
+                    "cards": 35,
+                    "tab": "SD 32 World-Religions 2"
+                }
+            ]
+        },
+        {
             "file": "Chemical symbols.qzx",
             "bytes": 143,
             "sha256": "9163365c6a81c583897a66b85b5506078e6202fafc74678e3a58a40917d544b0",
