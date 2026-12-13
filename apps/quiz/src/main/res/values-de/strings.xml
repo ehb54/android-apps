@@ -177,6 +177,8 @@
     <string name="sound_number">Ton %1$d</string>
     <string name="play_sound">Ton abspielen</string>
     <string name="stop_sound">Ton anhalten</string>
+    <string name="copy_text">Text kopieren</string>
+    <string name="copied">Kopiert</string>
     <string name="sound_failed">Dieser Ton ließ sich nicht verwenden. MP3, AAC (M4A), Ogg Vorbis, WAV und FLAC funktionieren.</string>
     <string name="play_failed">Der Ton ließ sich nicht abspielen.</string>
     <string name="file_text">Sein Text, nach der Antwort angezeigt</string>

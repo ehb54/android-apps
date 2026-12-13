@@ -113,7 +113,7 @@ fun AfterAnswerScreen(
     }
 }
 
-/** One side with everything it holds: its picture, its sound's button and its text. */
+/** One side with everything it holds: its picture, its sound's button and its text, which can be copied. */
 @Composable
 internal fun WholeSide(card: Card, sideA: Boolean, mediaDir: File) {
     val media = if (sideA) card.mediaA else card.mediaB
@@ -129,6 +129,9 @@ internal fun WholeSide(card: Card, sideA: Boolean, mediaDir: File) {
     }
     Row(verticalAlignment = Alignment.CenterVertically) {
         if (sound != null) SoundButton(File(mediaDir, sound))
-        if (text.isNotBlank()) Text(text, style = MaterialTheme.typography.headlineMedium)
+        if (text.isNotBlank()) {
+            Text(text, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.headlineMedium)
+            CopyButton(text)
+        }
     }
 }

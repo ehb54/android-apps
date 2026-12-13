@@ -49,6 +49,7 @@ import io.github.ehb54.quiz.model.Progress
 import io.github.ehb54.quiz.model.QuizMode
 import io.github.ehb54.quiz.model.isSound
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import java.io.File
 import io.github.ehb54.core.ui.R as CoreR
@@ -261,7 +262,42 @@ fun Prompt(card: Card, direction: Direction, mediaDir: File, pictureHeight: Dp, 
         )
     }
     val prompt = card.prompt(direction)
-    if (media == null && prompt.isNotBlank()) Text(prompt, style = MaterialTheme.typography.headlineMedium)
+    if (media == null && prompt.isNotBlank()) {
+        // A text prompt can be copied, to look it up elsewhere; a file's own text waits for the answer.
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(prompt, Modifier.weight(1f, fill = false), style = MaterialTheme.typography.headlineMedium)
+            CopyButton(prompt)
+        }
+    }
+}
+
+/** How long the copy button shows its check mark. */
+private const val COPIED_MILLIS = 1500L
+
+/**
+ * Puts [text] on the clipboard (eb's reports of 2026-12-12, from Latin prompts:
+ * "Copy to clipboard", "Perhaps a copy icon?"). For a moment the icon turns into
+ * a check, since Android 9 itself says nothing when something is copied.
+ */
+@Composable
+fun CopyButton(text: String) {
+    val copy = rememberCopyText()
+    var copied by remember(text) { mutableStateOf(false) }
+    LaunchedEffect(copied) {
+        if (copied) {
+            delay(COPIED_MILLIS)
+            copied = false
+        }
+    }
+    IconButton(onClick = {
+        copy(text)
+        copied = true
+    }) {
+        Icon(
+            painterResource(if (copied) R.drawable.ic_done else R.drawable.ic_copy),
+            stringResource(if (copied) R.string.copied else R.string.copy_text),
+        )
+    }
 }
 
 /** Peek and the hint it shows take the same height, so nothing moves when it is tapped (unless the hint is long). */
