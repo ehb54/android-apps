@@ -105,18 +105,21 @@ fun AskingScreen(
 
     Scaffold(
         topBar = {
-            TopAppBar(
-                title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
-                actions = {
-                    if (!paused) {
-                        LookBackButton(seen) { lookingBack = true }
-                        ReportButton { reporting = true }
-                    }
-                    RoundCounter(session.round, session.remaining, vm::abandonSession)
-                    if (session.timed && !paused) PauseButton(vm::pause)
-                    OverflowMenu(onAbout = { about = it })
-                },
-            )
+            Column {
+                TopAppBar(
+                    title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    actions = {
+                        if (!paused) {
+                            LookBackButton(seen) { lookingBack = true }
+                            ReportButton { reporting = true }
+                        }
+                        RoundCounter(session.round, session.remaining, vm::abandonSession)
+                        if (session.timed && !paused) PauseButton(vm::pause)
+                        OverflowMenu(onAbout = { about = it })
+                    },
+                )
+                SessionProgress(session.cleared, session.total)
+            }
         },
         snackbarHost = { SnackbarHost(snackbar) },
     ) { insets ->

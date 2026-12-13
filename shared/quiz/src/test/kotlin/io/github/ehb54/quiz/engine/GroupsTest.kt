@@ -111,6 +111,19 @@ class GroupsTest {
     }
 
     @Test
+    fun favoritesAndRecentlyPlayed() {
+        val never = quiz("never")
+        val hearted = quiz("hearted").copy(favorite = true)
+        val older = quiz("older").copy(lastPlayed = 1_000)
+        val newer = quiz("newer").copy(lastPlayed = 2_000, favorite = true)
+        val all = listOf(never, hearted, older, newer)
+        assertEquals(listOf(hearted, newer), all.filter { it.passes(Filter.Favorites) })
+        assertEquals(listOf(older, newer), all.filter { it.passes(Filter.Recent) })
+        assertEquals("the last played first", listOf(newer, older), inListOrder(listOf(older, newer), setOf(Filter.Recent)))
+        assertEquals("by name otherwise", listOf(older, newer), inListOrder(listOf(older, newer), setOf(Filter.Favorites)))
+    }
+
+    @Test
     fun filtersLookAtTheCards() {
         val text = quiz("text").addCard("a", "b")
         val picture = quiz("picture").addCard("", "b", mediaA = "a.webp")

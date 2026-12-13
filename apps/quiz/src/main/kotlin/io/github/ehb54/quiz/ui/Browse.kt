@@ -133,6 +133,8 @@ private fun filterLabel(filter: Filter) = when (filter) {
     Filter.Sounds -> R.string.filter_sounds
     Filter.Due -> R.string.filter_due
     Filter.Started -> R.string.filter_started
+    Filter.Favorites -> R.string.filter_favorites
+    Filter.Recent -> R.string.filter_recent
     Filter.NotAdded -> R.string.filter_not_added
     Filter.Update -> R.string.filter_update
 }

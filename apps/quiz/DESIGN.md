@@ -120,6 +120,13 @@ is dropped, as the original import did.
 - **Editing.** Cards are added, edited (statistics kept) and deleted on the
   phone; quizzes are created, renamed, reset and deleted, and so are whole
   groups (see Groups).
+- **A session's progress.** Added 2026-12-13 (eb: "a progress percentage or bar
+  when working thru a quiz"; the session's, chosen over the whole quiz's). Under the
+  top bar of Type, Pick, Speed and Match, a bar and its percentage: the session's
+  cards cleared, answered right and not asked again (`Session.cleared`,
+  `MatchSession.cleared`), out of all of them. A card right after a miss comes back
+  next round, so it does not count yet, and the bar never goes back. The percentage
+  rounds down, so 100% means done; the round counter still says what is left.
 - **Searching a quiz's cards.** Added 2026-12-06 (eb's report from a quiz's
   page: "Nice to have search here e.g. to search both sides if text"). A field
   above the card list shows only the cards with every word typed, in either
@@ -171,10 +178,19 @@ when the samples had grown to some 250 quizzes. Decisions made with eb:
 - **The flat view.** Above the list are a search field and filters. Either lists
   every quiz that matches, from all groups inside the one open (at the top:
   everything), each with the group it is in. A search finds every word typed, in
-  any order, in the quiz's name or its groups. The filters, which add up: Pictures,
-  Sounds, Due now (in the mode the quiz is set to) and Started; in the sample
-  library Pictures, Sounds, Not added and Update available. Filters in use stay in
-  sight; the cross in the field, or Back, leaves the flat view.
+  any order, in the quiz's name or its groups. The filters, which add up: Favorites,
+  Recently played, Pictures, Sounds, Due now (in the mode the quiz is set to) and
+  Started; in the sample library Pictures, Sounds, Not added and Update available.
+  Filters in use stay in sight; the cross in the field, or Back, leaves the flat view.
+- **Favorites and recently played.** Added 2026-12-13 (eb: "a quiz-by-date view,
+  e.g. find the ones i most recently played", and "a 'heart' mechanism - and thus a
+  list favorites"). A heart in a quiz's top bar marks it a favorite (`Quiz.favorite`),
+  and the list shows a heart beside it. A quiz remembers when a session of it last
+  started (`Quiz.lastPlayed`; quizzes played before this came are not known until
+  played again). *Favorites* and *Recently played* are filters like the others, so
+  they add up with them and with a search; *Recently played* lists the last played
+  first, each with when ("Played today", "Played 3 days ago", by calendar day). A
+  sample's update keeps both.
 - **Deleting a group.** Added 2026-12-06 (eb's report: "Should be able to delete a
   quiz tree node from every level somehow"). A group open in the quiz list, at
   any depth, has *Delete group* in its menu. It asks first, naming the group and
@@ -714,6 +730,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `apps/quiz`: `ui/QuizViewModel.kt` | Screen state; every change is saved on one disk thread, in order |
 | `apps/quiz`: `ui/Language.kt`, `ui/LanguageDialog.kt` | The language chosen in the app, and its dialog (`desktop/quiz` has its own `ui/Language.kt`); the choice is saved by `shared/quiz`'s `data/Language.kt` |
 | `apps/quiz`: `ui/Browse.kt` | Groups on screen: search and filters, group rows, the Move to group dialog |
+| `apps/quiz`: `ui/SessionProgress.kt` | A session's progress bar and percentage, under its top bar |
 | `apps/quiz`: `ui/FitTiles.kt` | The text size and row heights that show Match tiles and Pick choices whole |
 | `apps/quiz`: `ui/*Screen.kt`, `ui/CardEditor.kt` | Compose screens (`ui/SpeedScreen.kt`: Speed mode's results between levels; `ui/ReadingScreen.kt`: a quiz's text) |
 | `desktop/quiz`: `Main.kt` | The desktop window; Escape is Back |

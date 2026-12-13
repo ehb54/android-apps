@@ -74,6 +74,9 @@ data class Session(
     val current: Long? get() = queue.firstOrNull()
     val finished: Boolean get() = queue.isEmpty()
     val remaining: Int get() = queue.size + retry.size
+
+    /** Cards answered right and not asked again this session, for its progress bar. */
+    val cleared: Int get() = total - remaining
     val picking: Boolean get() = choiceCount > 0
 
     /** The time limit for an answer, 0 for none: the timer, or in speed mode the level's limit. */

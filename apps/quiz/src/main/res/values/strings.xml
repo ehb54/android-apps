@@ -74,6 +74,19 @@
     <string name="filter_sounds">Sounds</string>
     <string name="filter_due">Due now</string>
     <string name="filter_started">Started</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="filter_recent">Recently played</string>
+    <string name="favorite">Favorite</string>
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+    <string name="played_today">Played today</string>
+    <string name="played_yesterday">Played yesterday</string>
+    <plurals name="played_days_ago">
+        <item quantity="one">Played %d day ago</item>
+        <item quantity="other">Played %d days ago</item>
+    </plurals>
+    <!-- A session's progress, beside its bar. -->
+    <string name="progress_percent">%1$d%%</string>
     <string name="filter_not_added">Not added</string>
     <string name="filter_update">Update available</string>
     <string name="nothing_found">Nothing matches.</string>

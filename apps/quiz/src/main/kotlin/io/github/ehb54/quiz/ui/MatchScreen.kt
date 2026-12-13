@@ -164,15 +164,18 @@ fun MatchScreen(
 
     Scaffold(
         topBar = {
-            TopAppBar(
-                title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
-                actions = {
-                    LookBackButton(seen) { lookingBack = true }
-                    ReportButton { reporting = true }
-                    RoundCounter(session.round, session.remaining, vm::abandonSession)
-                    OverflowMenu()
-                },
-            )
+            Column {
+                TopAppBar(
+                    title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    actions = {
+                        LookBackButton(seen) { lookingBack = true }
+                        ReportButton { reporting = true }
+                        RoundCounter(session.round, session.remaining, vm::abandonSession)
+                        OverflowMenu()
+                    },
+                )
+                SessionProgress(session.cleared, session.total)
+            }
         },
         snackbarHost = { SnackbarHost(snackbar) },
     ) { insets ->

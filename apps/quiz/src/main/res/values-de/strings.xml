@@ -48,6 +48,18 @@
     <string name="filter_sounds">Töne</string>
     <string name="filter_due">Jetzt fällig</string>
     <string name="filter_started">Begonnen</string>
+    <string name="filter_favorites">Favoriten</string>
+    <string name="filter_recent">Zuletzt gespielt</string>
+    <string name="favorite">Favorit</string>
+    <string name="favorite_add">Zu den Favoriten hinzufügen</string>
+    <string name="favorite_remove">Aus den Favoriten entfernen</string>
+    <string name="played_today">Heute gespielt</string>
+    <string name="played_yesterday">Gestern gespielt</string>
+    <plurals name="played_days_ago">
+        <item quantity="one">Vor %d Tag gespielt</item>
+        <item quantity="other">Vor %d Tagen gespielt</item>
+    </plurals>
+    <string name="progress_percent">%1$d\u00A0%%</string>
     <string name="filter_not_added">Nicht hinzugefügt</string>
     <string name="filter_update">Aktualisierung verfügbar</string>
     <string name="nothing_found">Keine Treffer.</string>

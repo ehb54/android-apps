@@ -52,6 +52,25 @@ class MatchTest {
     }
 
     @Test
+    fun aPairMadeAfterAMissIsNotClearedAndTheCountNeverGoesBack() {
+        var step = start(quiz(3, blockSize = 3))
+        assertEquals(0, step.session.cleared)
+        step = pairTiles(step.quiz, step.session, 1, 2, random) // wrong: 1 and 2 are missed
+        assertEquals(0, step.session.cleared)
+        step = pairTiles(step.quiz, step.session, 1, 1, random)
+        assertEquals("paired after a miss: back next round", 0, step.session.cleared)
+        step = pairTiles(step.quiz, step.session, 3, 3, random)
+        assertEquals(1, step.session.cleared)
+        var counts = listOf(step.session.cleared)
+        while (!step.session.finished) {
+            step = step.clearBlock()
+            counts = counts + step.session.cleared
+        }
+        assertEquals(counts.sorted(), counts)
+        assertEquals(3, step.session.cleared)
+    }
+
+    @Test
     fun aBlocksLastPairIsNotScoredAndComesFirstInTheNextBlock() {
         var step = start(quiz(12))
         step = step.clearBlock()
