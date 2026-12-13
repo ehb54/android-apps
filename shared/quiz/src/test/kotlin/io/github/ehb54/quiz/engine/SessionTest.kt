@@ -49,6 +49,23 @@ class SessionTest {
     }
 
     @Test
+    fun aCardCountsAsClearedOnlyOnceItIsNotAskedAgain() {
+        var step = start(quiz("cat" to "chat", "dog" to "chien", "cow" to "vache"))
+        assertEquals(0, step.session.cleared)
+        step = step.answer("chat")
+        assertEquals(1, step.session.cleared)
+        step = step.answer("vache") // wrong for dog: it stays
+        assertEquals(1, step.session.cleared)
+        step = step.answer("chien") // right after a miss: back next round
+        assertEquals(1, step.session.cleared)
+        step = step.answer("vache")
+        assertEquals(2, step.session.cleared)
+        step = step.answer("chien")
+        assertTrue(step.session.finished)
+        assertEquals(3, step.session.cleared)
+    }
+
+    @Test
     fun confusionPenalizesTheCardWhoseAnswerWasTyped() {
         val end = start(quiz("cat" to "chat", "dog" to "chien"))
             .answer("Chien")

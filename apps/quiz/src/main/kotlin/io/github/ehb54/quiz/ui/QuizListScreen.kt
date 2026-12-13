@@ -37,6 +37,7 @@ import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportProblem
 import io.github.ehb54.quiz.engine.Filter
 import io.github.ehb54.quiz.engine.existing
+import io.github.ehb54.quiz.engine.inListOrder
 import io.github.ehb54.quiz.engine.isIn
 import io.github.ehb54.quiz.engine.level
 import io.github.ehb54.quiz.engine.matchesQuery
@@ -45,9 +46,13 @@ import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.model.Direction
 import io.github.ehb54.quiz.model.Quiz
 import io.github.ehb54.quiz.model.QuizMode
+import java.time.Instant
+import java.time.LocalDate
+import java.time.ZoneId
+import java.time.temporal.ChronoUnit
 import io.github.ehb54.core.ui.R as CoreR
 
-private val quizFilters = listOf(Filter.Pictures, Filter.Sounds, Filter.Due, Filter.Started)
+private val quizFilters = listOf(Filter.Favorites, Filter.Recent, Filter.Pictures, Filter.Sounds, Filter.Due, Filter.Started)
 
 /**
  * The quizzes, in their groups; searching or filtering lists them flat instead.
@@ -118,11 +123,13 @@ fun QuizListScreen(
                 // The group's groups and quizzes; or, flat, every quiz below it that matches.
                 val here = remember(quizzes, path) { level(quizzes, path) { it.path } }
                 val found = remember(quizzes, path, browse) {
-                    quizzes.filter { quiz ->
+                    val matching = quizzes.filter { quiz ->
                         quiz.path.isIn(path) && matchesQuery(browse.query, quiz.name, quiz.path) &&
                             browse.filters.all { quiz.passes(it) }
                     }
+                    inListOrder(matching, browse.filters)
                 }
+                val recent = Filter.Recent in browse.filters
                 LazyColumn {
                     if (browse.flat) {
                         item { FoundLine(found.size) }
@@ -133,14 +140,30 @@ fun QuizListScreen(
                         }
                     }
                     items(if (browse.flat) found else here.items, key = { it.id }) { quiz ->
+                        // Flat, where the quiz is; with Recently played, also when it was played.
+                        val where = if (browse.flat && quiz.path.isNotEmpty()) pathText(quiz.path) else null
+                        val played = if (recent) quiz.lastPlayed?.let { playedText(it) } else null
+                        val overline = listOfNotNull(played, where).takeIf { it.isNotEmpty() }
+                            ?.reduce { first, second -> stringResource(R.string.two_parts, first, second) }
                         ListItem(
-                            overlineContent = if (browse.flat && quiz.path.isNotEmpty()) {
-                                { Text(pathText(quiz.path)) }
+                            overlineContent = if (overline != null) {
+                                { Text(overline) }
                             } else {
                                 null
                             },
                             headlineContent = { Text(quiz.name) },
                             supportingContent = { Text(cardsAndDue(quiz)) },
+                            trailingContent = if (quiz.favorite) {
+                                {
+                                    Icon(
+                                        painterResource(R.drawable.ic_heart),
+                                        stringResource(R.string.favorite),
+                                        tint = MaterialTheme.colorScheme.primary,
+                                    )
+                                }
+                            } else {
+                                null
+                            },
                             modifier = Modifier.clickable { onOpen(quiz.id) },
                         )
                         HorizontalDivider()
@@ -171,6 +194,19 @@ fun QuizListScreen(
             deleting = false
             onDeleteGroup(path)
         }
+    }
+}
+
+/** When a quiz was last played, by days on the calendar: "Played today", "Played yesterday", "Played 3 days ago". */
+@Composable
+private fun playedText(millis: Long): String {
+    val zone = ZoneId.systemDefault()
+    val day = Instant.ofEpochMilli(millis).atZone(zone).toLocalDate()
+    val days = ChronoUnit.DAYS.between(day, LocalDate.now(zone)).toInt().coerceAtLeast(0)
+    return when (days) {
+        0 -> stringResource(R.string.played_today)
+        1 -> stringResource(R.string.played_yesterday)
+        else -> pluralStringResource(R.plurals.played_days_ago, days, days)
     }
 }
 

@@ -310,6 +310,12 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
 
     fun deleteCard(quizId: String, cardId: Long) = changeQuiz(quizId) { it.removeCard(cardId) }
 
+    /** Hearts the quiz, or takes its heart away. */
+    fun toggleFavorite(id: String) = changeQuiz(id) { it.copy(favorite = !it.favorite) }
+
+    /** Notes that a session of the quiz starts now, for the Recently played filter. */
+    private fun markPlayed(id: String) = changeQuiz(id) { it.copy(lastPlayed = System.currentTimeMillis()) }
+
     fun deleteQuiz(id: String, showList: Boolean = true) {
         val quiz = _state.value.quiz(id) ?: return
         _state.update { s ->
@@ -391,6 +397,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
             )
         }
         persist { store.saveSession(session) }
+        markPlayed(id)
     }
 
     fun submit(typed: String, elapsedMillis: Long) = answer { quiz, session ->
@@ -543,6 +550,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         }
         _state.update { it.copy(match = match, mismatch = null, paired = null, screen = Screen.Matching, seen = emptyList()) }
         persist { store.saveMatch(match) }
+        markPlayed(quiz.id)
     }
 
     /**

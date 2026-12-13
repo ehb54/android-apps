@@ -140,19 +140,22 @@ fun PickScreen(
 
     Scaffold(
         topBar = {
-            TopAppBar(
-                title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
-                actions = {
-                    if (!paused) {
-                        LookBackButton(seen) { lookingBack = true }
-                        ReportButton { reporting = true }
-                    }
-                    RoundCounter(session.round, session.remaining, vm::abandonSession, level = speed?.level)
-                    if (session.timed && !paused) PauseButton(vm::pause)
-                    if (speed != null) TextButton(onClick = vm::stopSpeed) { Text(stringResource(R.string.stop)) }
-                    OverflowMenu(onAbout = { about = it })
-                },
-            )
+            Column {
+                TopAppBar(
+                    title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    actions = {
+                        if (!paused) {
+                            LookBackButton(seen) { lookingBack = true }
+                            ReportButton { reporting = true }
+                        }
+                        RoundCounter(session.round, session.remaining, vm::abandonSession, level = speed?.level)
+                        if (session.timed && !paused) PauseButton(vm::pause)
+                        if (speed != null) TextButton(onClick = vm::stopSpeed) { Text(stringResource(R.string.stop)) }
+                        OverflowMenu(onAbout = { about = it })
+                    },
+                )
+                SessionProgress(session.cleared, session.total)
+            }
         },
         snackbarHost = { SnackbarHost(snackbar) },
     ) { insets ->

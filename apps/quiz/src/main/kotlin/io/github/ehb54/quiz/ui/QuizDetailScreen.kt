@@ -110,6 +110,17 @@ fun QuizDetailScreen(quiz: Quiz, groups: List<List<String>>, vm: QuizViewModel, 
                     }
                 },
                 actions = {
+                    IconButton(onClick = { vm.toggleFavorite(quiz.id) }) {
+                        if (quiz.favorite) {
+                            Icon(
+                                painterResource(R.drawable.ic_heart),
+                                stringResource(R.string.favorite_remove),
+                                tint = MaterialTheme.colorScheme.primary,
+                            )
+                        } else {
+                            Icon(painterResource(R.drawable.ic_heart_outline), stringResource(R.string.favorite_add))
+                        }
+                    }
                     ScreenReportButton { problem, note -> vm.reportScreen(ReportScreen.QuizPage, quiz.id, problem, note) }
                     OverflowMenu(
                         listOf(

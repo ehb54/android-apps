@@ -253,6 +253,10 @@ data class Quiz(
     val text: List<String> = emptyList(),
     /** Where reading [text] stopped: the paragraph at the top, from 0. */
     val readAt: Int = 0,
+    /** Hearted, to find among the favorites. */
+    val favorite: Boolean = false,
+    /** When a session of it last started, in milliseconds since 1970; null before the first. */
+    val lastPlayed: Long? = null,
 ) {
     fun card(id: Long) = cards.find { it.id == id }
 

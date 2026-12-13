@@ -91,8 +91,12 @@ fun <T> existing(all: List<T>, path: List<String>, groupOf: (T) -> List<String>)
 fun allGroups(paths: Collection<List<String>>): List<List<String>> =
     paths.flatMap { path -> (1..path.size).map(path::take) }.distinct().sortedBy { formatGroup(it).lowercase() }
 
-/** What narrows the flat view of quizzes or samples. The last two are for samples. */
-enum class Filter { Pictures, Sounds, Due, Started, NotAdded, Update }
+/**
+ * What narrows the flat view of quizzes or samples. Favorites and Recent are for
+ * quizzes only (Recent also lists them by when they were last played), NotAdded
+ * and Update for samples only.
+ */
+enum class Filter { Pictures, Sounds, Due, Started, Favorites, Recent, NotAdded, Update }
 
 /** Whether every word of [query] is in [name] or its group's path, whatever the case, accents or order. */
 fun matchesQuery(query: String, name: String, path: List<String>): Boolean {
@@ -120,8 +124,14 @@ fun Quiz.passes(filter: Filter): Boolean = when (filter) {
     Filter.Sounds -> cards.any { card -> card.files().any { mediaKind(it) == MediaKind.Sound } }
     Filter.Due -> due().isNotEmpty()
     Filter.Started -> cards.any { card -> card.allStats().any { it.asked > 0 } }
+    Filter.Favorites -> favorite
+    Filter.Recent -> lastPlayed != null
     Filter.NotAdded, Filter.Update -> true
 }
+
+/** [quizzes] as the flat view lists them: by name, or with [Filter.Recent] the last played first. */
+fun inListOrder(quizzes: List<Quiz>, filters: Set<Filter>): List<Quiz> =
+    if (Filter.Recent in filters) quizzes.sortedByDescending { it.lastPlayed ?: 0 } else quizzes
 
 /** Whether this sample, added as [added] or not at all, passes [filter]. The filters for quizzes let every sample pass. */
 fun SampleEntry.passes(filter: Filter, added: Quiz?): Boolean = when (filter) {
@@ -129,7 +139,7 @@ fun SampleEntry.passes(filter: Filter, added: Quiz?): Boolean = when (filter) {
     Filter.Sounds -> sounds > 0
     Filter.NotAdded -> sampleStatus(this, added) == SampleStatus.NotAdded
     Filter.Update -> sampleStatus(this, added) == SampleStatus.UpdateAvailable
-    Filter.Due, Filter.Started -> true
+    Filter.Due, Filter.Started, Filter.Favorites, Filter.Recent -> true
 }
 
 private fun Card.files(): List<String> = listOfNotNull(mediaA, mediaB, soundA, soundB)

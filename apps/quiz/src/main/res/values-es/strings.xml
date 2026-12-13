@@ -52,6 +52,19 @@
     <string name="filter_sounds">Sonidos</string>
     <string name="filter_due">Pendientes</string>
     <string name="filter_started">Empezados</string>
+    <string name="filter_favorites">Favoritos</string>
+    <string name="filter_recent">Jugados hace poco</string>
+    <string name="favorite">Favorito</string>
+    <string name="favorite_add">Añadir a favoritos</string>
+    <string name="favorite_remove">Quitar de favoritos</string>
+    <string name="played_today">Jugado hoy</string>
+    <string name="played_yesterday">Jugado ayer</string>
+    <plurals name="played_days_ago">
+        <item quantity="one">Jugado hace %d día</item>
+        <item quantity="many">Jugado hace %d días</item>
+        <item quantity="other">Jugado hace %d días</item>
+    </plurals>
+    <string name="progress_percent">%1$d\u00A0%%</string>
     <string name="filter_not_added">No añadidos</string>
     <string name="filter_update">Actualización disponible</string>
     <string name="nothing_found">No hay coincidencias.</string>

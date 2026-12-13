@@ -53,6 +53,13 @@ data class MatchSession(
 
     /** Cards still to clear: the block's unpaired scored cards, the rest of the round, and the misses. */
     val remaining: Int get() = scored.count { it !in matchedLeft } + pending.size + retry.size
+
+    /**
+     * Cards paired and not asked again this session, for its progress bar. A card
+     * of the block on screen paired after a miss comes back next round, so it is
+     * not counted, and the bar never goes back.
+     */
+    val cleared: Int get() = total - remaining - scored.count { it in matchedLeft && it in missed }
 }
 
 enum class PairOutcome { Paired, Wrong, BlockCleared, Finished, Ignored }
