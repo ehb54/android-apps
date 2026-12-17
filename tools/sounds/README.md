@@ -39,9 +39,15 @@ tools/sounds/run.sh collect de all    # (make ends with it) de/raw/sounds/ + sou
   the online ones (`DECKS`). `QUIZ_SIDES` in `sounds.py` gives the language
   of each side of each quiz by its name: a noun quiz is German then English,
   an articles quiz is German on both sides ("Hund" = "der"), a picture quiz
-  is a picture then German. A quiz no rule matches stops the step, so a new
-  quiz is never left out unnoticed. Each text is written once into
-  `de/texts.tsv` (committed), with its key and the quizzes it is on.
+  is a picture then German. `FILE_SIDES` does the same by the sample file's
+  name, for workbooks whose tabs have names of their own (a GA volume's
+  lectures: English; the German reading quizzes, not spoken yet). A quiz no
+  rule matches stops the step, so a new quiz is never left out unnoticed.
+  Each text is written once into `de/texts.tsv` (committed), with its key
+  and the quizzes it is on.
+- **Word quizzes:** `tools/verses` builds its own zips and puts the card
+  sounds on them itself (`cards` for its words, then `card_files`): every
+  German word spoken after the answer. After `make`, run its `build`.
 - **Keys.** A text's file name is its key: the text made safe for a file name,
   plus 8 characters of its SHA-1 (`der_Hund-1a2b3c4d`). The key comes from
   the text alone, so it never changes, and a file system that ignores case
