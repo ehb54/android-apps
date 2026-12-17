@@ -4832,6 +4832,150 @@
                     "tab": "Scythianus"
                 }
             ]
+        },
+        {
+            "file": "Steiner verses 1 Basic words.zip",
+            "bytes": 262845,
+            "sha256": "7fcb46aa50d95779b5206b59206f70b9413ea3b55c79ff4bdda11ba2dca55ff8",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 1 Basic words",
+                    "source": "Steiner verses 1 Basic words.zip",
+                    "version": "7fcb46aa50d95779b5206b59206f70b9413ea3b55c79ff4bdda11ba2dca55ff8",
+                    "cards": 79,
+                    "sounds": 79
+                }
+            ]
+        },
+        {
+            "file": "Steiner verses 2 Common words.zip",
+            "bytes": 339600,
+            "sha256": "954b329eb63558ad19bf9eb1bfda6a9ccfbd13f308542f11440a8fd690b2dfb4",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 2 Common words",
+                    "source": "Steiner verses 2 Common words.zip",
+                    "version": "954b329eb63558ad19bf9eb1bfda6a9ccfbd13f308542f11440a8fd690b2dfb4",
+                    "cards": 87,
+                    "sounds": 87
+                }
+            ]
+        },
+        {
+            "file": "Steiner verses 3 Less common words.zip",
+            "bytes": 349546,
+            "sha256": "8cb16b232f42799766109051743fef85b72e2de7c797a5461cc48af4ca121669",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 3 Less common words",
+                    "source": "Steiner verses 3 Less common words.zip",
+                    "version": "8cb16b232f42799766109051743fef85b72e2de7c797a5461cc48af4ca121669",
+                    "cards": 86,
+                    "sounds": 86
+                }
+            ]
+        },
+        {
+            "file": "Steiner verses 4 Uncommon words.zip",
+            "bytes": 288113,
+            "sha256": "ecef4f94cec537e0c7ca455bf2d80f445d574d4d449726a4e38319f0b35e149e",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 4 Uncommon words",
+                    "source": "Steiner verses 4 Uncommon words.zip",
+                    "version": "ecef4f94cec537e0c7ca455bf2d80f445d574d4d449726a4e38319f0b35e149e",
+                    "cards": 66,
+                    "sounds": 66
+                }
+            ]
+        },
+        {
+            "file": "Steiner verses 5 Rare words.zip",
+            "bytes": 251203,
+            "sha256": "9a8017fbc6941205bb5b3009a99f0360612d8cdccac9c73c68934cf0e0fe8d35",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 5 Rare words",
+                    "source": "Steiner verses 5 Rare words.zip",
+                    "version": "9a8017fbc6941205bb5b3009a99f0360612d8cdccac9c73c68934cf0e0fe8d35",
+                    "cards": 55,
+                    "sounds": 55
+                }
+            ]
+        },
+        {
+            "file": "Steiner verses 6 World compounds.zip",
+            "bytes": 311211,
+            "sha256": "c1b229298e352f5d8325f1a5a4dc2ec611bbdddf3abb63622724e31882098772",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 6 World compounds",
+                    "source": "Steiner verses 6 World compounds.zip",
+                    "version": "c1b229298e352f5d8325f1a5a4dc2ec611bbdddf3abb63622724e31882098772",
+                    "cards": 46,
+                    "sounds": 46
+                }
+            ]
+        },
+        {
+            "file": "Steiner verses 7 Soul compounds.zip",
+            "bytes": 453240,
+            "sha256": "ae490004678d282abd08277224239f0621f1a9b638a2b8623360bcdde33d06e7",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 7 Soul compounds",
+                    "source": "Steiner verses 7 Soul compounds.zip",
+                    "version": "ae490004678d282abd08277224239f0621f1a9b638a2b8623360bcdde33d06e7",
+                    "cards": 64,
+                    "sounds": 64
+                }
+            ]
+        },
+        {
+            "file": "Steiner verses 8 Other compounds.zip",
+            "bytes": 486407,
+            "sha256": "d74c8e8ef9c9ae6d639fe2c2f924069a48da0e9b3e7b6ce8155f6d0221213be8",
+            "group": [
+                "German",
+                "Steiner verses"
+            ],
+            "quizzes": [
+                {
+                    "name": "Steiner verses 8 Other compounds",
+                    "source": "Steiner verses 8 Other compounds.zip",
+                    "version": "d74c8e8ef9c9ae6d639fe2c2f924069a48da0e9b3e7b6ce8155f6d0221213be8",
+                    "cards": 72,
+                    "sounds": 72
+                }
+            ]
         }
     ]
 }

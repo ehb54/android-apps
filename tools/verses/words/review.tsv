@@ -1,0 +1,761 @@
+form	decision	part	german	english	level	note
+Wenn	keep	small	wenn	when	1	
+aus	keep	small	aus	out of	1	
+den	drop					function word: article
+Weltenweiten	keep	noun	die Weltenweiten	world expanses	6	
+Die	drop					function word: article
+Sonne	keep	noun	die Sonne	sun	2	
+spricht	keep	verb	sprechen	to speak	1	
+zum	keep	small	zu	to	1	
+Menschensinn	keep	noun	der Menschensinn	human sense	7	
+Und	keep	small	und	and	1	
+Freude	keep	noun	die Freude	joy	2	
+Seelentiefen	keep	noun	die Seelentiefen	soul depths	7	
+Dem	drop					function word: article
+Licht	keep	noun	das Licht	light	1	
+sich	drop					function word: pronoun
+eint	keep	verb	sich einen	to become one	5	
+im	keep	small	in	in	1	
+Schauen	keep	noun	das Schauen	beholding	2	
+Dann	keep	adv	dann	then	1	
+ziehen	keep	verb	ziehen	to move	1	
+der	drop					function word: article
+Selbstheit	keep	noun	die Selbstheit	selfhood	5	
+Hülle	keep	noun	die Hülle	sheath	4	
+Gedanken	keep	noun	der Gedanke	thought	1	
+in	keep	small	in	in	1	
+die	drop					function word: article
+Raumesfernen	keep	noun	die Raumesfernen	distances of space	6	
+binden	keep	verb	binden	to bind	3	
+dumpf	keep	adj	dumpf	dull	3	
+Des	drop					function word: article
+Menschen	keep	noun	der Mensch	human being	1	
+Wesen	keep	noun	das Wesen	essence	2	
+an	keep	small	an	at	1	
+des	drop					function word: article
+Geistes	keep	noun	der Geist	spirit	2	
+Sein	keep	noun	das Sein	being	2	
+Ins	keep	small	in	in	1	
+Äußre	keep	noun	das Äußere	exterior	4	
+Sinnesalls	keep	noun	das Sinnesall	universe of the senses	7	
+Verliert	keep	verb	verlieren	to lose	2	
+Gedankenmacht	keep	noun	die Gedankenmacht	power of thought	8	
+ihr	drop					function word: pronoun
+Eigensein	keep	noun	das Eigensein	own being	7	
+Es	drop					function word: pronoun
+finden	keep	verb	finden	to find	1	
+Geisteswelten	keep	noun	die Geisteswelten	spirit worlds	7	
+Den	drop					function word: article
+Menschensprossen	keep	noun	der Menschenspross	human shoot	7	lemma: den Menschensprossen
+wieder	drop					particle of wiederfinden (finden … wieder)
+Der	drop					function word: article
+seinen	drop					function word: pronoun
+Keim	keep	noun	der Keim	seed	4	
+ihnen	drop					function word: pronoun
+Doch	keep	adv	doch	yet	1	
+seine	drop					function word: pronoun
+Seelenfrucht	keep	noun	die Seelenfrucht	soul fruit	7	
+In	keep	small	in	in	1	
+muss	keep	verb	müssen	must	1	
+Weltenall	keep	noun	das Weltenall	universe	6	
+Sich	drop					function word: pronoun
+selbst	drop					function word: pronoun (sich selbst)
+vergessend	keep	verb	vergessen	to forget	2	
+seines	drop					function word: pronoun
+Urstands	keep	noun	der Urstand	primal origin	5	
+eingedenk	keep	adj	eingedenk	mindful	5	
+wachsend	keep	verb	wachsen	to grow	2	
+Ich	keep	noun	das Ich	ego	2	the noun (des Menschen Ich); also the pronoun at a line's start
+dir	drop					function word: pronoun
+befreiend	keep	verb	befreien	to free	3	
+mich	drop					function word: pronoun
+Aus	keep	small	aus	out of	1	
+meiner	drop					function word: pronoun
+Eigenheiten	keep	noun	die Eigenheit	peculiarity	5	
+Fessel	keep	noun	die Fessel	fetter	4	
+Ergründe	keep	verb	ergründen	to fathom	4	
+ich	drop					function word: pronoun
+mein	drop					function word: pronoun
+echtes	keep	adj	echt	genuine	2	
+fühle	keep	verb	fühlen	to feel	1	
+meines	drop					function word: pronoun
+Wesens	keep	noun	das Wesen	essence	2	
+So	keep	adv	so	thus	1	
+Empfindung	keep	noun	die Empfindung	sensation	3	
+sonnerhellten	keep	adj	sonnerhellt	sunlit	8	
+Welt	keep	noun	die Welt	world	1	
+Mit	keep	small	mit	with	1	
+Lichtesfluten	keep	noun	die Lichtesfluten	floods of light	8	
+vereint	keep	verb	vereinen	to unite	4	
+Sie	drop					function word: pronoun
+will	keep	verb	wollen	to want	1	
+dem	drop					function word: article
+Denken	keep	noun	das Denken	thinking	1	
+Zur	keep	small	zu	to	1	
+Klarheit	keep	noun	die Klarheit	clarity	3	
+Wärme	keep	noun	die Wärme	warmth	3	
+schenken	keep	verb	schenken	to give as a gift	2	
+Mensch	keep	noun	der Mensch	human being	1	
+und	keep	small	und	and	1	
+Einheit	keep	noun	die Einheit	unity	3	
+fest	keep	adj	fest	firm	2	
+verbinden	keep	verb	verbinden	to connect	3	
+Im	keep	small	in	in	1	
+Lichte	keep	noun	das Licht	light	1	
+das	drop					function word: article
+Geistestiefen	keep	noun	die Geistestiefen	spirit depths	7	
+Raume	keep	noun	der Raum	space	2	
+fruchtbar	keep	adj	fruchtbar	fruitful	3	
+webend	keep	verb	weben	to weave	4	
+Götter	keep	noun	der Gott	god	1	
+Schaffen	keep	noun	das Schaffen	creating	2	
+offenbart	keep	verb	offenbaren	to reveal	4	
+ihm	drop					function word: pronoun
+erscheint	keep	verb	erscheinen	to appear	1	
+Seele	keep	noun	die Seele	soul	1	
+Geweitet	keep	verb	weiten	to widen	4	
+zu	keep	small	zu	to	1	
+Weltensein	keep	noun	das Weltensein	world being	6	
+auferstanden	keep	verb	auferstehen	to rise again	5	
+enger	keep	adj	eng	narrow	2	
+Innenmacht	keep	noun	die Innenmacht	inner power	8	
+ist	keep	verb	sein	to be	1	
+erstanden	keep	verb	erstehen	to arise	4	
+Eigenheit	keep	noun	die Eigenheit	peculiarity	5	
+Mein	drop					function word: pronoun
+Selbst	keep	noun	das Selbst	self	3	
+findet	keep	verb	finden	to find	1	
+Als	keep	small	als	as	1	
+Weltenoffenbarung	keep	noun	die Weltenoffenbarung	world revelation	6	
+Zeit-	keep	noun	die Zeitkräfte	forces of time	6	Zeit- und Raumeskräften: Zeitkräften
+Raumeskräften	keep	noun	die Raumeskräfte	forces of space	6	
+sie	drop					function word: pronoun
+zeigt	keep	verb	zeigen	to show	1	
+mir	drop					function word: pronoun
+überall	keep	adv	überall	everywhere	2	
+göttlich	keep	adj	göttlich	divine	2	
+Urbild	keep	noun	das Urbild	archetype	5	
+eignen	keep	adj	eigen	own	1	
+Abbilds	keep	noun	das Abbild	likeness	5	
+Wahrheit	keep	noun	die Wahrheit	truth	2	
+es	drop					function word: pronoun
+drohet	keep	verb	drohen	to threaten	3	
+entfliehen	keep	verb	entfliehen	to flee	4	
+Vom	keep	small	von	from	1	
+Weltenlichte	keep	noun	das Weltenlicht	world light	6	
+mächtig	keep	adj	mächtig	mighty	2	
+angezogen	keep	verb	anziehen	to attract	3	
+Nun	keep	adv	nun	now then	1	
+trete	keep	verb	eintreten	to step in	2	trete … ein (SK 7); trete … auf (SK 46) is +auftreten
+du	drop					function word: pronoun
+Ahnen	keep	noun	das Ahnen	intimation	4	
+deine	drop					function word: pronoun
+Rechte	keep	noun	das Recht	right	1	
+kräftig	keep	adj	kräftig	vigorous	2	
+ein	drop					function word: article; also the particle of eintreten (trete … ein)
+Ersetze	keep	verb	ersetzen	to replace	3	
+Denkens	keep	noun	das Denken	thinking	1	
+Macht	keep	noun	die Macht	power	2	
+Das	drop					function word: article
+Sinne	keep	noun	der Sinn	sense	2	
+Schein	keep	noun	der Schein	semblance	2	
+verlieren	keep	verb	verlieren	to lose	2	
+wächst	keep	verb	wachsen	to grow	2	
+Bunde	keep	noun	der Bund	alliance	3	
+mit	keep	small	mit	with	1	also the particle of mitnehmen (nimmt … mit)
+drückt	keep	verb	herabdrücken	to weigh down	5	drückt … herab
+Kraft	keep	noun	die Kraft	force	2	
+Traumes	keep	noun	der Traum	dream	2	
+Dumpfheit	keep	noun	die Dumpfheit	dullness	5	
+herab	drop					particle of herabdrücken (drückt … herab)
+einen	keep	verb	sich einen	to become one	5	
+Muss	keep	verb	müssen	must	1	
+menschlich	keep	adj	menschlich	human	2	
+Traumessein	keep	noun	das Traumessein	dream state	8	
+still	keep	adj	still	quiet	2	
+bescheiden	keep	adj	bescheiden	modest	3	bescheiden einzuleben (SK 35); sich still bescheiden (SK 8) is +sich bescheiden
+Vergessend	keep	verb	vergessen	to forget	2	
+meine	drop					function word: pronoun
+Willenseigenheit	keep	noun	die Willenseigenheit	individual will	8	
+Erfüllet	keep	verb	erfüllen	to fill	2	
+Weltenwärme	keep	noun	die Weltenwärme	world warmth	6	
+sommerkündend	keep	adj	sommerkündend	heralding summer	8	
+Mir	drop					function word: pronoun
+Geist	keep	noun	der Geist	spirit	2	
+Seelenwesen	keep	noun	das Seelenwesen	soul essence	7	
+Gebietet	keep	verb	gebieten	to command	4	
+Geistesschauen	keep	noun	das Geistesschauen	spiritual beholding	7	
+kraftvoll	keep	adj	kraftvoll	forceful	3	
+kündet	keep	verb	künden	to proclaim	4	
+Ahnung	keep	noun	die Ahnung	presentiment	3	
+Verliere	keep	verb	verlieren	to lose	2	
+dich	drop					function word: pronoun
+um	keep	small	um	in order to	1	um … zu
+Zu	keep	small	zu	to	1	
+sommerlichen	keep	adj	sommerlich	summery	3	
+Höhen	keep	noun	die Höhe	height	2	
+Erhebt	keep	verb	sich erheben	to ascend	2	
+leuchtend	keep	verb	leuchten	to shine	2	
+nimmt	keep	verb	mitnehmen	to take along	2	nimmt … mit
+Fühlen	keep	noun	das Fühlen	feeling	1	
+Raumesweiten	keep	noun	die Raumesweiten	expanses of space	6	
+Erahnend	keep	verb	erahnen	to intuit	5	
+regt	keep	verb	sich regen	to stir	3	
+Innern	keep	noun	das Innere	inner being	4	
+kündend	keep	verb	künden	to proclaim	4	
+Erkennen	keep	verb	erkennen	to recognize	2	
+wirst	keep	verb	werden	to become	1	
+einst	keep	adv	einst	one day	3	
+Dich	drop					function word: pronoun
+fühlte	keep	verb	fühlen	to feel	1	
+jetzt	keep	adv	jetzt	now	1	
+Gotteswesen	keep	noun	das Gotteswesen	divine being	8	
+dieser	drop					function word: pronoun
+Sonnenstunde	keep	noun	die Sonnenstunde	hour of the sun	8	
+An	keep	small	an	at	1	
+weise	keep	adj	weise	wise	3	
+Kunde	keep	noun	die Kunde	tidings	5	
+erkennen	keep	verb	erkennen	to recognize	2	
+Weltenschönheit	keep	noun	die Weltenschönheit	beauty of the world	6	
+hingegeben	keep	verb	sich hingeben	to surrender oneself	3	
+fühlend	keep	verb	fühlen	to feel	1	
+durchleben	keep	verb	durchleben	to live through	4	
+Verlieren	keep	verb	verlieren	to lose	2	
+kann	keep	verb	können	can	1	
+Menschen-Ich	keep	noun	das Menschen-Ich	human ego	7	
+Welten-Ich	keep	noun	das Welten-Ich	world ego	6	
+Welten	keep	noun	die Welt	world	1	
+Schönheitsglanz	keep	noun	der Schönheitsglanz	radiance of beauty	8	
+Er	drop					function word: pronoun
+zwinget	keep	verb	zwingen	to compel	2	
+Eigenlebens	keep	noun	das Eigenleben	own life	7	
+Götterkräfte	keep	noun	die Götterkräfte	forces of the gods	8	
+Zum	keep	small	zu	to	1	
+Weltenfluge	keep	noun	der Weltenflug	cosmic flight	6	
+entbinden	keep	verb	entbinden	to release	5	
+Mich	drop					function word: pronoun
+selber	drop					function word: pronoun (mich selber)
+verlassen	keep	verb	verlassen	to leave	2	
+Vertrauend	keep	verb	vertrauen	to trust	2	
+nur	keep	adv	nur	only	1	
+suchend	keep	verb	suchen	to seek	1	
+Weltenlicht	keep	noun	das Weltenlicht	world light	6	
+bin	keep	verb	sein	to be	1	
+Sinneshöhen	keep	noun	die Sinneshöhen	heights of the senses	7	
+flammt	keep	verb	flammen	to flame	4	
+meinen	drop					function word: pronoun
+Feuerwelten	keep	noun	die Feuerwelten	worlds of fire	8	
+Wahrheitswort	keep	noun	das Wahrheitswort	word of truth	8	
+Geistesgründen	keep	noun	die Geistesgründe	spirit grounds	7	
+suche	keep	verb	suchen	to seek	1	
+ahnend	keep	verb	ahnen	to sense dimly	2	
+geistverwandt	keep	adj	geistverwandt	akin in spirit	7	
+Sinnesoffenbarung	keep	noun	die Sinnesoffenbarung	revelation of the senses	7	
+Verlor	keep	verb	verlieren	to lose	2	
+Eigenwesens	keep	noun	das Eigenwesen	own essence	7	
+Trieb	keep	noun	der Trieb	urge	3	
+Gedankentraum	keep	noun	der Gedankentraum	dream of thought	8	
+er	drop					function word: pronoun
+schien	keep	verb	scheinen	to seem	1	
+Betäubend	keep	verb	betäuben	to stun	3	
+rauben	keep	verb	rauben	to rob	3	
+weckend	keep	verb	wecken	to rouse	3	
+nahet	keep	verb	nahen	to draw near	4	
+schon	keep	adv	schon	already	1	
+Sinnenschein	keep	noun	der Sinnenschein	semblance of the senses	7	
+Weltendenken	keep	noun	das Weltendenken	world thinking	6	
+wie	keep	small	wie	like	1	
+verzaubert	keep	verb	verzaubern	to enchant	4	
+Weltenschein	keep	noun	der Weltenschein	world semblance	6	
+Weben	keep	noun	das Weben	weaving	4	
+hat	keep	verb	haben	to have	1	
+Sinnesdumpfheit	keep	noun	die Sinnesdumpfheit	dullness of the senses	7	
+Gehüllt	keep	verb	hüllen	to wrap	3	
+Eigenwesen	keep	noun	das Eigenwesen	own essence	7	
+ohnmächtig	keep	adj	ohnmächtig	powerless	4	
+geben	keep	verb	geben	to give	1	
+Schranken	keep	noun	die Schranke	limit	4	
+bergen	keep	verb	bergen	to shelter	3	
+Geistgeschenk	keep	noun	das Geistgeschenk	gift of the spirit	7	
+strenge	keep	adj	streng	stern	2	
+Dass	keep	small	dass	that	1	
+reifend	keep	verb	reifen	to ripen	4	
+Gottesgaben	keep	noun	die Gottesgaben	gifts of God	8	
+Seelengründen	keep	noun	die Seelengründe	soul grounds	7	
+fruchtend	keep	verb	fruchten	to bear fruit	5	
+Früchte	keep	noun	die Frucht	fruit	3	
+bringen	keep	verb	bringen	to bring	1	
+Weltenwort	keep	noun	das Weltenwort	cosmic word	6	
+durch	keep	small	durch	through	1	
+Sinnestore	keep	noun	die Sinnestore	gates of the senses	7	
+Seelengründe	keep	noun	die Seelengründe	soul grounds	7	
+durfte	keep	verb	dürfen	to be allowed	1	
+führen	keep	verb	führen	to lead	1	
+Erfülle	keep	verb	erfüllen	to fill	2	
+einstens	keep	adv	einstens	in days to come	5	
+Kann	keep	verb	können	can	1	
+weiten	keep	verb	weiten	to widen	4	
+verbindet	keep	verb	verbinden	to connect	3	
+Empfangnem	keep	verb	empfangen	to receive	2	
+Welten-Keimesworte	keep	noun	das Welten-Keimeswort	cosmic seed word	6	
+ahne	keep	verb	ahnen	to sense dimly	2	
+dass	keep	small	dass	that	1	
+würdig	keep	adj	würdig	worthy	3	
+gestalten	keep	verb	gestalten	to shape	3	
+Geistes-Kleide	keep	noun	das Geistes-Kleid	garment of the spirit	7	
+bilden	keep	verb	bilden	to form	2	
+Geheimnisvoll	keep	adj	geheimnisvoll	mysterious	3	
+Neu-Empfang'ne	keep	noun	das Neu-Empfangene	what is newly received	8	
+Erinnerung	keep	noun	die Erinnerung	memory	2	
+umschließen	keep	verb	umschließen	to enclose	5	
+Sei	keep	verb	sein	to be	1	
+Strebens	keep	noun	das Streben	striving	4	
+weitrer	keep	adj	weiter	further	1	weitrer (weiterer) Sinn
+Sinn	keep	noun	der Sinn	sense	2	
+soll	keep	verb	sollen	shall	1	
+erstarkend	keep	verb	erstarken	to grow strong	5	
+Eigenkräfte	keep	noun	die Eigenkräfte	own forces	7	
+meinem	drop					function word: pronoun
+wecken	keep	verb	wecken	to rouse	3	
+werdend	keep	verb	werden	to become	1	
+fühl	keep	verb	fühlen	to feel	1	
+erst	keep	adv	erst	only then	1	
+fern	keep	adj	fern	distant	2	
+vom	keep	small	von	from	1	
+Welten-Dasein	keep	noun	das Weltendasein	world existence	6	written Welten-Dasein here, Weltendasein in week 50
+erlöschen	keep	verb	erlöschen	to be extinguished	3	
+bauend	keep	verb	bauen	to build	2	
+auf	keep	small	auf	on	1	also the particle of aufhellen and auftreten
+eignem	keep	adj	eigen	own	1	
+Grunde	keep	noun	der Grund	ground	2	
+ertöten	keep	verb	ertöten	to deaden	5	
+müsste	keep	verb	müssen	must	1	
+fremde	keep	adj	fremd	foreign	2	
+stärkend	keep	verb	stärken	to strengthen	4	
+verleihn	keep	verb	verleihen	to bestow	3	
+empfind	keep	verb	empfinden	to sense	2	
+lichtvoll	keep	adj	lichtvoll	full of light	5	
+weben	keep	verb	weben	to weave	4	
+lebt	keep	verb	leben	to live	1	lebt (SK 27); lebt … fort (SK 22) is +fortleben
+fort	drop					particle of fortleben and fortstreben
+wird	keep	verb	werden	to become	1	
+Seelenlichte	keep	noun	das Seelenlicht	soul light	7	
+leuchtet	keep	verb	leuchten	to shine	2	
+Um	keep	small	um	in order to	1	
+Menschenselbst	keep	noun	das Menschenselbst	human self	7	
+Weltenselbst	keep	noun	das Weltenselbst	world self	6	
+Zeitenlaufe	keep	noun	der Zeitenlauf	course of time	6	
+reifen	keep	verb	reifen	to ripen	4	
+lassen	keep	verb	lassen	to let	1	
+dämpfet	keep	verb	sich dämpfen	to grow muted	3	
+herbstlich	keep	adj	herbstlich	autumnal	3	
+Reizesstreben	keep	noun	das Reizesstreben	craving for stimulus	8	
+Lichtesoffenbarung	keep	noun	die Lichtesoffenbarung	revelation of light	8	
+mischen	keep	verb	sich mischen	to mingle	3	
+Nebel	keep	noun	der Nebel	mist	2	
+dumpfe	keep	adj	dumpf	dull	3	
+Schleier	keep	noun	der Schleier	veil	3	
+schau	keep	verb	schauen	to behold	2	
+Herbstes	keep	noun	der Herbst	autumn	3	
+Weltenschlaf	keep	noun	der Weltenschlaf	world sleep	6	
+Sommer	keep	noun	der Sommer	summer	2	
+erschaffend	keep	verb	erschaffen	to bring into being	4	
+stets	keep	adv	stets	always	3	
+Wird	keep	verb	werden	to become	1	
+Seelensein	keep	noun	das Seelensein	soul being	7	
+gewahr	keep	adj	gewahr	aware	5	
+Weltengeist	keep	noun	der Weltengeist	world spirit	6	
+strebet	keep	verb	streben	to strive	4	strebet (SK 41); strebet fort (SK 24) is +fortstreben
+Selbsterkenntnis	keep	noun	die Selbsterkenntnis	self-knowledge	5	
+neu	keep	adj	neu	new	1	
+belebt	keep	verb	beleben	to enliven	3	
+schafft	keep	verb	schaffen	to create	2	
+Seelenfinsternis	keep	noun	die Seelenfinsternis	darkness of soul	7	
+Selbstsinns	keep	noun	der Selbstsinn	sense of self	7	
+Willensfrucht	keep	noun	die Willensfrucht	fruit of will	8	
+darf	keep	verb	dürfen	to be allowed	1	
+nun	keep	adv	nun	now then	1	
+gehören	keep	verb	gehören	to belong	1	
+breiten	keep	verb	breiten	to spread	3	
+Innenlicht	keep	noun	das Innenlicht	inner light	8	
+Raumes-	keep	noun	die Raumesfinsternis	darkness of space	6	Raumes- und in Zeitenfinsternis: Raumesfinsternis
+Zeitenfinsternis	keep	noun	die Zeitenfinsternis	darkness of time	6	
+Schlafe	keep	noun	der Schlaf	sleep	2	
+drängt	keep	verb	drängen	to press	2	
+natürlich	keep	adj	natürlich	natural	2	
+Tiefen	keep	noun	die Tiefe	depth	2	
+sollen	keep	verb	sollen	shall	1	
+wachen	keep	verb	wachen	to stay awake	3	
+wachend	keep	verb	wachen	to stay awake	3	
+tragen	keep	verb	tragen	to carry	1	
+Sonnengluten	keep	noun	die Sonnengluten	blazing heat of the sun	8	
+kalte	keep	adj	kalt	cold	1	
+Winterfluten	keep	noun	die Winterfluten	winter floods	8	
+Natur	keep	noun	die Natur	nature	2	
+dein	drop					function word: pronoun
+mütterliches	keep	adj	mütterlich	motherly	3	
+trage	keep	verb	tragen	to carry	1	
+Willenswesen	keep	noun	das Willenswesen	essence of will	8	
+Willens	keep	noun	der Wille	will	2	
+Feuermacht	keep	noun	die Feuermacht	fiery power	8	
+stählet	keep	verb	stählen	to steel	5	
+Triebe	keep	noun	der Trieb	urge	3	
+gebären	keep	verb	gebären	to give birth	3	
+Selbstgefühl	keep	noun	das Selbstgefühl	feeling of self	5	
+dringen	keep	verb	dringen	to penetrate	3	
+Erregt	keep	verb	erregen	to arouse	2	
+ahnungsvolles	keep	adj	ahnungsvoll	full of presentiment	5	
+Sehnen	keep	noun	das Sehnen	longing	3	
+selbstbetrachtend	keep	adj	selbstbetrachtend	self-contemplating	7	
+finde	keep	verb	finden	to find	1	
+Sommersonnengabe	keep	noun	die Sommersonnengabe	gift of the summer sun	8	
+als	keep	small	als	as	1	
+Herbstesstimmung	keep	noun	die Herbstesstimmung	autumn mood	8	
+wärmend	keep	verb	wärmen	to warm	4	
+Kräftetrieb	keep	noun	der Kräftetrieb	urge of forces	8	
+Erfühlen	keep	verb	erfühlen	to grasp by feeling	5	
+Weiten	keep	noun	die Weite	expanse	3	
+krafterfüllt	keep	adj	krafterfüllt	filled with force	8	
+Gedankenstrahlen	keep	noun	die Gedankenstrahlen	rays of thought	8	
+Seelensonnenmacht	keep	noun	die Seelensonnenmacht	power of the soul's sun	7	
+Lebensrätseln	keep	noun	die Lebensrätsel	riddles of life	8	
+lösend	keep	verb	lösen	to resolve	2	
+spenden	keep	verb	spenden	to dispense	3	
+Erfüllung	keep	noun	die Erfüllung	fulfillment	3	
+manchem	drop					function word: pronoun (manch)
+Wunsche	keep	noun	der Wunsch	wish	2	
+leihen	keep	verb	leihen	to lend	3	
+Hoffnung	keep	noun	die Hoffnung	hope	2	
+Schwingen	keep	noun	die Schwinge	wing	5	
+lähmte	keep	verb	lähmen	to paralyze	4	
+Leuchten	keep	noun	das Leuchten	shining	2	
+entfachen	keep	verb	entfachen	to kindle	4	
+Erlebtes	keep	noun	das Erlebte	experience	4	
+sinnvoll	keep	adj	sinnvoll	meaningful	3	
+deutend	keep	verb	deuten	to interpret	3	
+Weltengeistes	keep	noun	der Weltengeist	world spirit	6	
+Kräftequell	keep	noun	der Kräftequell	wellspring of forces	8	
+Ist	keep	verb	sein	to be	1	
+Sommererbe	keep	noun	das Sommererbe	summer's legacy	8	
+Herbstesruhe	keep	noun	die Herbstesruhe	autumn's calm	8	
+auch	keep	adv	auch	also	1	
+Winterhoffnung	keep	noun	die Winterhoffnung	winter's hope	8	
+sprießen	keep	verb	sprießen	to sprout	4	
+Seelensonnenlicht	keep	noun	das Seelensonnenlicht	light of the soul's sun	7	
+reife	keep	adj	reif	ripe	3	
+Selbstbewusstseins	keep	noun	das Selbstbewusstsein	self-awareness	4	
+Sicherheit	keep	noun	die Sicherheit	certainty	3	
+Verwandelt	keep	verb	sich verwandeln	to be transformed	3	
+alles	drop					function word: pronoun (all)
+Empfinden	keep	verb	empfinden	to sense	2	
+freudevoll	keep	adj	freudevoll	joyful	4	
+Geisterwachen	keep	noun	das Geisterwachen	awakening of spirit	7	
+Winter	keep	noun	der Winter	winter	2	
+Seelensommer	keep	noun	der Seelensommer	summer of the soul	7	
+Nach	keep	small	nach	toward	1	
+außen	keep	adv	außen	outside	2	
+strebt	keep	verb	streben	to strive	4	
+sonnenhaft	keep	adj	sonnenhaft	sunlike	5	
+zur	keep	small	zu	to	1	
+Lebenswillenskraft	keep	noun	die Lebenswillenskraft	force of life's will	8	
+Kräfte	keep	noun	die Kraft	force	2	
+Schaffensmächte	keep	noun	die Schaffensmacht	creative power	8	
+Seelentrieben	keep	noun	die Seelentriebe	urges of the soul	7	
+Menschenwerke	keep	noun	das Menschenwerk	human work	5	
+eigne	keep	adj	eigen	own	1	
+kraftend	keep	verb	kraften	to work with force	5	Steiner's own verb
+wenden	keep	verb	sich wenden	to turn	2	
+Lebensschicksalsweben	keep	noun	das Lebensschicksalsweben	weaving of life's destiny	8	
+außer	keep	small	außer	apart from	2	
+Miterleben	keep	noun	das Miterleben	shared experience	5	
+frostig	keep	adj	frostig	frosty	3	
+leeres	keep	adj	leer	empty	2	
+Leben	keep	noun	das Leben	life	1	
+ohne	keep	small	ohne	without	1	
+offenbarend	keep	verb	offenbaren	to reveal	4	
+Seelen	keep	noun	die Seele	soul	1	
+von	keep	small	von	from	1	
+neuem	keep	adv	von neuem	anew	3	
+schaffend	keep	verb	schaffen	to create	2	
+Tod	keep	noun	der Tod	death	2	
+könnte	keep	verb	können	can	1	
+Alt-Bewahrte	keep	noun	das Alt-Bewahrte	what was long preserved	8	
+neuerstandnem	keep	adj	neuerstanden	newly risen	5	
+belebend	keep	verb	beleben	to enliven	3	
+fühlen	keep	verb	fühlen	to feel	1	
+erweckend	keep	verb	erwecken	to awaken	3	
+Weltenkräfte	keep	noun	die Weltenkräfte	world forces	6	
+Lebens	keep	noun	das Leben	life	1	
+Außenwerk	keep	noun	das Außenwerk	outer work	8	
+ergießen	keep	verb	ergießen	to pour forth	4	
+ins	keep	small	in	in	1	
+Dasein	keep	noun	das Dasein	existence	3	
+prägen	keep	verb	prägen	to imprint	3	
+wiederfindet	keep	verb	wiederfinden	to find again	3	also finden … wieder (SK 2)
+Seelenschaffensdrange	keep	noun	der Seelenschaffensdrang	creative urge of the soul	7	
+verlieh'n	keep	verb	verleihen	to bestow	3	
+Glied	keep	noun	das Glied	limb	2	
+einzuleben	keep	verb	einleben	to live into	5	
+Offenbarung	keep	noun	die Offenbarung	revelation	4	
+drängend	keep	verb	drängen	to press	2	
+deiner	drop					function word: pronoun
+Arbeit	keep	noun	die Arbeit	work	1	
+Ziele	keep	noun	das Ziel	goal	2	
+Geisteslichte	keep	noun	das Geisteslicht	spirit light	7	
+opfern	keep	verb	opfern	to sacrifice	3	
+Weltenwinternacht	keep	noun	die Weltenwinternacht	cosmic winter night	6	
+Erstrebet	keep	verb	erstreben	to strive for	5	
+selig	keep	adj	selig	blissful	3	
+Herzens	keep	noun	das Herz	heart	1	
+Seelenkeime	keep	noun	die Seelenkeime	soul seeds	7	
+Weltengründen	keep	noun	die Weltengründe	world grounds	6	
+wurzeln	keep	verb	wurzeln	to take root	5	
+Gotteswort	keep	noun	das Gotteswort	word of God	8	
+Sinnesdunkel	keep	noun	das Sinnesdunkel	darkness of the senses	7	
+Verklärend	keep	verb	verklären	to transfigure	4	
+durchtönt	keep	verb	durchtönen	to resound through	5	
+entzaubert	keep	verb	entzaubern	to free from a spell	5	
+Geisteskind	keep	noun	das Geisteskind	spirit child	7	
+Seelenschoß	keep	noun	der Seelenschoß	womb of the soul	7	
+Herzenshelligkeit	keep	noun	die Herzenshelligkeit	brightness of heart	8	
+Gezeugt	keep	verb	zeugen	to beget	4	
+Heilige	keep	adj	heilig	holy	2	
+Himmelsfrucht	keep	noun	die Himmelsfrucht	fruit of heaven	6	
+jubelnd	keep	verb	jubeln	to rejoice	4	
+Weltenfernen	keep	noun	die Weltenfernen	world distances	6	
+Gottesgrund	keep	noun	der Gottesgrund	divine ground	8	
+Geistesoffenbarung	keep	noun	die Geistesoffenbarung	revelation of spirit	7	
+Gewinne	keep	verb	gewinnen	to gain	2	
+Weltenwesens	keep	noun	das Weltenwesen	world essence	6	
+Gedankenkraft	keep	noun	die Gedankenkraft	force of thought	8	
+klärend	keep	verb	sich klären	to become clear	4	
+löst	keep	verb	lösen	to resolve	2	
+Denkermacht	keep	noun	die Denkermacht	thinker's power	8	
+Erfüllt	keep	verb	erfüllen	to fill	2	
+Liebewelten	keep	noun	die Liebewelten	worlds of love	8	
+leerer	keep	adj	leer	empty	2	
+Wahn	keep	noun	der Wahn	delusion	4	
+Weltenwortes	keep	noun	das Weltenwort	cosmic word	6	
+Feuerkraft	keep	noun	die Feuerkraft	fiery force	8	
+Schaffensmacht	keep	noun	die Schaffensmacht	creative power	8	
+Herzensgrunde	keep	noun	der Herzensgrund	bottom of the heart	5	
+Menschenleben	keep	noun	das Menschenleben	human life	4	
+rechtem	keep	adj	recht	proper	2	
+Wirken	keep	noun	das Wirken	activity	2	
+entflammen	keep	verb	entflammen	to set aflame	4	
+Menschenliebe	keep	noun	die Menschenliebe	love of humankind	4	
+diesem	drop					function word: pronoun
+Winterdunkel	keep	noun	das Winterdunkel	winter darkness	8	
+eigner	keep	adj	eigen	own	1	
+starker	keep	adj	stark	strong	1	
+Finsternisse	keep	noun	die Finsternis	darkness	3	
+lenken	keep	verb	lenken	to steer	3	
+vorzufühlen	keep	verb	vorfühlen	to feel in advance	5	
+Durch	keep	small	durch	through	1	
+Herzenswärme	keep	noun	die Herzenswärme	warmth of heart	5	
+winterlichen	keep	adj	winterlich	wintry	3	
+Erwarmt	keep	verb	erwarmen	to grow warm	5	
+wahres	keep	adj	wahr	true	1	
+gibt	keep	verb	geben	to give	1	
+Weltenscheine	keep	noun	der Weltenschein	world semblance	6	
+Herzenskräfte	keep	noun	die Herzenskräfte	forces of the heart	8	
+Daseinsmächte	keep	noun	die Daseinsmächte	powers of existence	8	
+Weltenkälte	keep	noun	die Weltenkälte	cold of the world	6	
+trotzt	keep	verb	trotzen	to defy	4	
+Seelenfeuer	keep	noun	das Seelenfeuer	soul fire	7	
+Menscheninnern	keep	noun	das Menscheninnere	human inner being	7	
+Ergreifend	keep	verb	ergreifen	to seize	2	
+neue	keep	adj	neu	new	1	
+Sinnesreize	keep	noun	die Sinnesreize	stimuli of the senses	7	
+Seelenklarheit	keep	noun	die Seelenklarheit	clarity of soul	7	
+Eingedenk	keep	adj	eingedenk	mindful	5	
+vollzogener	keep	verb	vollziehen	to accomplish	3	
+Geistgeburt	keep	noun	die Geistgeburt	birth of the spirit	7	
+Verwirrend	keep	verb	verwirren	to confuse	4	
+sprossend	keep	verb	sprossen	to shoot forth	5	
+Weltenwerden	keep	noun	das Weltenwerden	world becoming	6	
+Schöpferwillen	keep	noun	der Schöpferwille	creator's will	8	
+festigt	keep	verb	sich festigen	to grow firm	4	
+hellt	keep	verb	aufhellen	to brighten	5	hellt … auf
+Reize	keep	noun	der Reiz	stimulus	3	
+vollen	keep	adj	voll	full	1	
+Seelenfülle	keep	noun	die Seelenfülle	fullness of soul	7	
+empfangen	keep	verb	empfangen	to receive	2	
+betäuben	keep	verb	betäuben	to stun	3	
+eingeborene	keep	adj	eingeboren	innate	4	
+stärke	keep	verb	stärken	to strengthen	4	
+Willenskräfte	keep	noun	die Willenskräfte	forces of will	8	
+erhalten	keep	verb	erhalten	to sustain	2	
+erstehen	keep	verb	erstehen	to arise	4	
+Weltenschoße	keep	noun	der Weltenschoß	womb of the world	6	
+erquickend	keep	verb	erquicken	to refresh	5	
+Werdelust	keep	noun	die Werdelust	joy of becoming	8	
+Gerüstet	keep	verb	rüsten	to equip	4	
+Gotteskräfte	keep	noun	die Gotteskräfte	forces of God	8	
+leben	keep	verb	leben	to live	1	
+Weltenhöhen	keep	noun	die Weltenhöhen	world heights	6	
+machtvoll	keep	adj	machtvoll	full of power	4	
+fließen	keep	verb	fließen	to flow	2	
+Erscheine	keep	verb	erscheinen	to appear	1	
+Seelenrätsel	keep	noun	das Seelenrätsel	riddle of the soul	7	
+Weltendenkens	keep	noun	das Weltendenken	world thinking	6	
+Versammelnd	keep	verb	versammeln	to gather	3	
+seiner	drop					function word: pronoun
+Strahlen	keep	noun	der Strahl	ray	3	
+Menschenherzen	keep	noun	das Menschenherz	human heart	4	
+Liebe	keep	noun	die Liebe	love	1	
+Weltenseins	keep	noun	das Weltensein	world being	6	
+Gedankenklarheit	keep	noun	die Gedankenklarheit	clarity of thought	8	
+Gedenkend	keep	verb	gedenken	to remember	3	
+Wachsen	keep	noun	das Wachsen	growth	2	
+finstern	keep	adj	finster	dark	3	
+Weltennächten	keep	noun	die Weltennächte	world nights	6	
+neigt	keep	verb	neigen	to incline	2	
+nahen	keep	adj	nah	near	1	dem nahen Weltentage
+Weltentage	keep	noun	der Weltentag	world day	6	
+Hoffnungsstrahlen	keep	noun	die Hoffnungsstrahlen	rays of hope	8	
+Weltendaseins	keep	noun	das Weltendasein	world existence	6	
+tragend	keep	verb	tragen	to carry	1	
+seinem	drop					function word: pronoun
+Zauberbanne	keep	noun	der Zauberbann	spell	5	
+Erreiche	keep	verb	erreichen	to reach	2	
+Ziel	keep	noun	das Ziel	goal	2	
+Innre	keep	noun	das Innere	inner being	4	
+Menschenwesens	keep	noun	das Menschenwesen	human essence	7	
+Ergießt	keep	verb	ergießen	to pour forth	4	
+Reichtum	keep	noun	der Reichtum	wealth	3	
+Spiegelbild	keep	noun	das Spiegelbild	mirror image	4	
+Menschenauges	keep	noun	das Menschenauge	human eye	7	
+erschaffen	keep	verb	erschaffen	to bring into being	4	
+wendet	keep	verb	sich wenden	to turn	2	
+Schönheit	keep	noun	die Schönheit	beauty	2	
+quillt	keep	verb	quellen	to well up	4	
+zieht	keep	verb	ziehen	to move	1	
+Himmelsfernen	keep	noun	die Himmelsfernen	distances of heaven	6	
+Menschenleiber	keep	noun	die Menschenleiber	human bodies	7	
+einet	keep	verb	sich einen	to become one	5	
+wirkend	keep	verb	wirken	to work	2	
+Menschensein	keep	noun	das Menschensein	being of man	7	
+Menschenseele	keep	noun	die Menschenseele	human soul	4	
+Du	drop					function word: pronoun
+lebest	keep	verb	leben	to live	1	
+Gliedern	keep	noun	das Glied	limb	2	
+Raumeswelt	keep	noun	die Raumeswelt	world of space	6	
+Geistesmeereswesen	keep	noun	das Geistesmeereswesen	essence of the spirit sea	7	
+Übe	keep	verb	üben	to practice	3	
+Geist-Erinnern	keep	noun	das Geist-Erinnern	spirit recollection	7	
+Wo	keep	adv	wo	where	1	
+waltendem	keep	verb	walten	to hold sway	4	
+Weltenschöpfer-Sein	keep	noun	das Weltenschöpfer-Sein	being of the world creator	6	Weltschöpfer-Sein in the Nachrichtenblatt
+Gottes-Ich	keep	noun	das Gottes-Ich	divine ego	8	
+Erweset	keep	verb	erwesen	to come into being	5	
+wahrhaft	keep	adv	wahrhaft	truly	4	
+Menschen-Welten-Wesen	keep	noun	das Menschen-Welten-Wesen	essence of man and world	7	
+Denn	keep	small	denn	for	1	
+waltet	keep	verb	walten	to hold sway	4	
+Vater-Geist	keep	noun	der Vater-Geist	Father Spirit	8	
+Weltentiefen	keep	noun	die Weltentiefen	world depths	6	
+Sein-erzeugend	keep	adj	Sein-erzeugend	being-begetting	8	
+Lasset	keep	verb	lassen	to let	1	
+erklingen	keep	verb	erklingen	to ring out	4	
+Was	drop					function word: pronoun
+Echo	keep	noun	das Echo	echo	3	
+Dieses	drop					function word: pronoun
+hören	keep	verb	hören	to hear	1	
+Elementargeister	keep	noun	die Elementargeister	elemental spirits	8	
+Osten	keep	noun	der Osten	east	3	
+Westen	keep	noun	der Westen	west	3	
+Norden	keep	noun	der Norden	north	3	
+Süden	keep	noun	der Süden	south	3	
+mögen	keep	verb	mögen	may	1	
+Herzens-Lungen-Schlage	keep	noun	der Herzens-Lungen-Schlag	beat of heart and lung	8	
+Zeitenrhythmus	keep	noun	der Zeitenrhythmus	rhythm of time	6	
+Seelenwesensfühlen	keep	noun	das Seelenwesensfühlen	feeling of the soul's essence	7	
+leitet	keep	verb	leiten	to guide	3	
+Geist-Besinnen	keep	noun	das Geist-Besinnen	spirit mindfulness	7	
+Seelengleichgewichte	keep	noun	das Seelengleichgewicht	balance of soul	7	
+wogenden	keep	verb	wogen	to surge	4	
+Welten-Werde-Taten	keep	noun	die Welten-Werde-Taten	deeds of world becoming	6	
+Vereinen	keep	verb	vereinen	to unite	4	
+Menschen-Seelen-Wirken	keep	noun	das Menschen-Seelen-Wirken	working of the human soul	7	
+Christus-Wille	keep	noun	der Christus-Wille	Christ Will	8	
+Umkreis	keep	noun	der Umkreis	periphery	4	
+Weltenrhythmen	keep	noun	die Weltenrhythmen	world rhythms	6	
+Seelen-begnadend	keep	adj	Seelen-begnadend	gracing souls	7	
+befeuern	keep	verb	befeuern	to fire up	5	
+gestaltet	keep	verb	gestalten	to shape	3	
+ruhenden	keep	verb	ruhen	to rest	2	
+Haupte	keep	noun	das Haupt	head	2	
+Ewigkeitsgründen	keep	noun	die Ewigkeitsgründe	grounds of eternity	8	
+Weltgedanken	keep	noun	die Weltgedanken	world thoughts	6	
+erschließet	keep	verb	erschließen	to unlock	4	
+Geist-Erschauen	keep	noun	das Geist-Erschauen	spirit vision	7	
+Gedanken-Ruhe	keep	noun	die Gedanken-Ruhe	calm of thought	8	
+ew'gen	keep	adj	ewig	eternal	2	
+Götterziele	keep	noun	die Götterziele	aims of the gods	8	
+Welten-Wesens-Licht	keep	noun	das Welten-Wesens-Licht	light of world essence	6	
+freiem	keep	adj	frei	free	1	
+Wollen	keep	noun	das Wollen	volition	3	also the verb at a line's start (GS IV)
+Schenken	keep	verb	schenken	to give as a gift	2	
+denken	keep	verb	denken	to think	1	
+Menschen-Geistes-Gründen	keep	noun	die Menschen-Geistes-Gründe	grounds of the human spirit	7	
+walten	keep	verb	walten	to hold sway	4	
+Weltenwesen	keep	noun	das Weltenwesen	world essence	6	
+Licht-erflehend	keep	adj	Licht-erflehend	imploring light	8	
+O	drop					function word: interjection
+lasset	keep	verb	lassen	to let	1	
+erbitten	keep	verb	erbitten	to ask for	4	
+erhöret	keep	verb	erhören	to grant a prayer	5	
+Zeiten	keep	noun	die Zeit	time	1	
+Wende	keep	noun	die Wende	turning point	4	
+Trat	keep	verb	treten	to step	1	
+Welten-Geistes-Licht	keep	noun	das Welten-Geistes-Licht	light of the world spirit	6	
+irdischen	keep	adj	irdisch	earthly	3	
+Wesensstrom	keep	noun	der Wesensstrom	stream of being	8	
+Nacht-Dunkel	keep	noun	das Nacht-Dunkel	darkness of night	8	
+Hatte	keep	verb	haben	to have	1	
+ausgewaltet	keep	verb	auswalten	to end its sway	5	
+Taghelles	keep	adj	taghell	bright as day	5	
+Erstrahlte	keep	verb	erstrahlen	to burst into light	5	
+Menschenseelen	keep	noun	die Menschenseele	human soul	4	
+erwärmet	keep	verb	erwärmen	to warm through	4	
+armen	keep	adj	arm	poor	1	
+Hirtenherzen	keep	noun	die Hirtenherzen	shepherds' hearts	8	
+erleuchtet	keep	verb	erleuchten	to enlighten	4	
+weisen	keep	adj	weise	wise	3	
+Königshäupter	keep	noun	die Königshäupter	heads of kings	8	
+Göttliches	keep	adj	göttlich	divine	2	
+Christus-Sonne	keep	noun	die Christus-Sonne	Christ Sun	8	
+Erwärme	keep	verb	erwärmen	to warm through	4	
+Unsere	drop					function word: pronoun
+Herzen	keep	noun	das Herz	heart	1	
+Erleuchte	keep	verb	erleuchten	to enlighten	4	
+Häupter	keep	noun	das Haupt	head	2	
+gut	keep	adj	gut	good	1	
+werde	keep	verb	werden	to become	1	
+wir	drop					function word: pronoun
+Gründen	keep	verb	gründen	to found	3	
+Häuptern	keep	noun	das Haupt	head	2	
+Zielvoll	keep	adj	zielvoll	purposeful	5	
+wollen	keep	verb	wollen	to want	1	
+Weltschöpfer-Sein	keep	noun	das Weltenschöpfer-Sein	being of the world creator	6	the Nachrichtenblatt's spelling of Weltenschöpfer-Sein
+Ihr	drop					function word: pronoun
+Kräfte-Geister	keep	noun	die Kräfte-Geister	spirits of force	8	
+Göttlichen	keep	noun	das Göttliche	divinity	5	
+weset	keep	verb	wesen	to have its being	5	
+Menschheit	keep	noun	die Menschheit	humanity	3	
+Geister	keep	noun	der Geist	spirit	2	
+Ost	keep	noun	der Osten	east	3	Ost, the short form of Osten
+West	keep	noun	der Westen	west	3	West, the short form of Westen
+Nord	keep	noun	der Norden	north	3	Nord, the short form of Norden
+Süd	keep	noun	der Süden	south	3	Süd, the short form of Süden
+Lichtes-Geister	keep	noun	die Lichtes-Geister	spirits of light	8	
+formet	keep	verb	formen	to mold	4	
+Christus	drop					name
+Seelen-Geister	keep	noun	die Seelen-Geister	spirits of soul	7	
+erwachet	keep	verb	erwachen	to wake up	2	
+gründen	keep	verb	gründen	to found	3	
++auftreten	keep	verb	auftreten	to step forth	3	SK 46: trete … auf
++fortleben	keep	verb	fortleben	to live on	5	SK 22: lebt … fort
++fortstreben	keep	verb	fortstreben	to strive onward	5	SK 24: strebet fort
++sich bescheiden	keep	verb	sich bescheiden	to be content	4	SK 8: sich still bescheiden

@@ -33,6 +33,9 @@ fun sampleGroup(file: String): List<String> {
         // German, Reading, 1 Short tales, and so are the words to learn first, "German reading
         // 1 Short tales words" (listed before it, since files go by name).
         readingLevel.matches(name) -> listOf("German", "Reading", readingLevel.matchEntire(name)!!.groupValues[1])
+        // The words of Rudolf Steiner's Seelenkalender and Grundsteinspruch, a quiz a level,
+        // commonest first: "Steiner verses 1 Basic words" is in German, Steiner verses.
+        Regex("Steiner verses \\d .+").matches(name) -> listOf("German", "Steiner verses")
         name == "French words" -> listOf("French")
         name == "Amino acids" || name == "Chemical symbols" -> listOf("Chemistry")
         // A volume of Rudolf Steiner's complete edition: "GA 013 Occult Science".

@@ -171,7 +171,24 @@ QUIZ_SIDES = [
     (r"^(Amino acids|Chemical symbols)$", ("en", "")),
     (r"^Morse code$", ("", "")),
     (r"^Shapes$", ("", "en")),
+    (r"^Steiner verses \d", ("de", "en")),  # tools/verses: the German words of Steiner's verses
 ]
+# The same, by the sample file's name, for workbooks whose tabs have names of
+# their own (a chapter, a lecture, a tale); tried before QUIZ_SIDES.
+FILE_SIDES = [
+    # Questions in English on books (tools/steiner, bible, rosicrucian, blavatsky).
+    (r"^(GA \d{3}[a-z]? |Bible \d{2} |Rosicrucian \d{4} |Blavatsky \d{4} |Steiner topics\.)", ("en", "en")),
+    # The German reading quizzes and their words (tools/reading) are German, but not spoken
+    # yet: nobody has asked for it, and some 4,000 texts would join every `make de all`.
+    # To speak them, give them their languages here: ("de", "de"), and ("de", "en") for the words.
+    (r"^German reading \d", ("", "")),
+]
+
+
+def quiz_sides(file, name):
+    """The languages of a quiz's two sides (FILE_SIDES, then QUIZ_SIDES), or None."""
+    return next((langs for pattern, langs in FILE_SIDES if re.search(pattern, file)),
+                next((langs for pattern, langs in QUIZ_SIDES if re.search(pattern, name)), None))
 
 
 def read_tsv(path):
@@ -255,9 +272,9 @@ def texts(args):
     kept, so only new texts are made."""
     found = {}
     for file, name, cards in quizzes():
-        sides = next((langs for pattern, langs in QUIZ_SIDES if re.search(pattern, name)), None)
+        sides = quiz_sides(file, name)
         if sides is None:
-            sys.exit(f"{file}: no QUIZ_SIDES rule for the quiz {name!r}; add one")
+            sys.exit(f"{file}: no QUIZ_SIDES or FILE_SIDES rule for the quiz {name!r}; add one")
         for side, lang in enumerate(sides):
             if lang != args.lang:
                 continue
