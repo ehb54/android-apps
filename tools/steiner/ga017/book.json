@@ -1,0 +1,12 @@
+{
+  "file": "GA 017 Threshold of the Spiritual World.xlsx",
+  "base": "https://rsarchive.org/Books/GA017/English/GPP1922/",
+  "tabs": [
+    {"id": "01", "name": "GA 017 Intro, chapters 1-2", "page": "GA017_intro.html GA017_c01.html GA017_c02.html"},
+    {"id": "02", "name": "GA 017 Chapters 3-5", "page": "GA017_c03.html GA017_c04.html GA017_c05.html"},
+    {"id": "03", "name": "GA 017 Chapters 6-8", "page": "GA017_c06.html GA017_c07.html GA017_c08.html"},
+    {"id": "04", "name": "GA 017 Chapters 9-10", "page": "GA017_c09.html GA017_c10.html"},
+    {"id": "05", "name": "GA 017 Chapters 11-12", "page": "GA017_c11.html GA017_c12.html"},
+    {"id": "06", "name": "GA 017 Chapters 13-16", "page": "GA017_c13.html GA017_c14.html GA017_c15.html GA017_c16.html"}
+  ]
+}
