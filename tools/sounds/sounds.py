@@ -176,8 +176,8 @@ QUIZ_SIDES = [
 # The same, by the sample file's name, for workbooks whose tabs have names of
 # their own (a chapter, a lecture, a tale); tried before QUIZ_SIDES.
 FILE_SIDES = [
-    # Questions in English on books (tools/steiner, bible, rosicrucian, blavatsky).
-    (r"^(GA \d{3}[a-z]? |Bible \d{2} |Rosicrucian \d{4} |Blavatsky \d{4} |Steiner topics\.)", ("en", "en")),
+    # Questions in English on books (tools/steiner, bible, rosicrucian, blavatsky, medieval).
+    (r"^(GA \d{3}[a-z]? |Bible \d{2} |Rosicrucian \d{4} |Blavatsky \d{4} |Medieval \d{4} |Steiner topics\.)", ("en", "en")),
     # The German reading quizzes and their words (tools/reading) are German, but not spoken
     # yet: nobody has asked for it, and some 4,000 texts would join every `make de all`.
     # To speak them, give them their languages here: ("de", "de"), and ("de", "en") for the words.
