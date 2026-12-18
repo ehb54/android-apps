@@ -1,0 +1,15 @@
+{
+  "file": "GA 104a Pictures of the Apocalypse.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA104a/English/AP1993/",
+  "tabs": [
+    {"id": "01", "name": "GA 104a Munich 1-2", "page": "19070422p01.html 19070501p01.html"},
+    {"id": "02", "name": "GA 104a Munich 3", "page": "19070508p01.html"},
+    {"id": "03", "name": "GA 104a Munich 4", "page": "19070515p01.html"},
+    {"id": "04", "name": "GA 104a Oslo 1-2", "page": "19090509p01.html 19090510p01.html"},
+    {"id": "05", "name": "GA 104a Oslo 3-4", "page": "19090511p01.html 19090513p01.html"},
+    {"id": "06", "name": "GA 104a Oslo 5-6", "page": "19090514p01.html 19090515p01.html"},
+    {"id": "07", "name": "GA 104a Oslo 7-8", "page": "19090516p01.html 19090517p01.html"},
+    {"id": "08", "name": "GA 104a Oslo 9-11", "page": "19090518p01.html 19090519p01.html 19090520p01.html"},
+    {"id": "09", "name": "GA 104a Oslo 12", "page": "19090521p01.html"}
+  ]
+}

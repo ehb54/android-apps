@@ -1,0 +1,26 @@
+{
+  "file": "GA 100 Rosicrucianism and St. John.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA100/English/ANS1942/",
+  "tabs": [
+    {"id": "01", "name": "GA 100 Kassel 01", "page": "19070616p01.html"},
+    {"id": "02", "name": "GA 100 Kassel 02", "page": "19070617p01.html"},
+    {"id": "03", "name": "GA 100 Kassel 03", "page": "19070618p01.html"},
+    {"id": "04", "name": "GA 100 Kassel 04", "page": "19070619p01.html"},
+    {"id": "05", "name": "GA 100 Kassel 05", "page": "19070620p01.html"},
+    {"id": "06", "name": "GA 100 Kassel 06", "page": "19070621p01.html"},
+    {"id": "07", "name": "GA 100 Kassel 07", "page": "19070622p01.html"},
+    {"id": "08", "name": "GA 100 Kassel 08", "page": "19070623p01.html"},
+    {"id": "09", "name": "GA 100 Kassel 09", "page": "19070624p02.html"},
+    {"id": "10", "name": "GA 100 Kassel 10", "page": "19070625p01.html"},
+    {"id": "11", "name": "GA 100 Kassel 11", "page": "19070626p01.html"},
+    {"id": "12", "name": "GA 100 Kassel 12", "page": "19070627p01.html"},
+    {"id": "13", "name": "GA 100 Kassel 13", "page": "19070628p01.html"},
+    {"id": "14", "name": "GA 100 Kassel 14", "page": "19070629p01.html"},
+    {"id": "15", "name": "GA 100 Basel 1-2", "page": "../LR1942/19071116p01.html ../LR1942/19071117p01.html"},
+    {"id": "16", "name": "GA 100 Basel 3-4", "page": "../LR1942/19071118p01.html ../LR1942/19071119p01.html"},
+    {"id": "17", "name": "GA 100 Basel 5", "page": "../LR1942/19071120p01.html"},
+    {"id": "18", "name": "GA 100 Basel 6", "page": "../LR1942/19071121p01.html"},
+    {"id": "19", "name": "GA 100 Basel 7", "page": "../LR1942/19071122p01.html"},
+    {"id": "20", "name": "GA 100 Basel 8", "page": "../LR1942/19071125p01.html"}
+  ]
+}

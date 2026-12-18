@@ -1,0 +1,20 @@
+{
+  "file": "GA 099 Theosophy of the Rosicrucian.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA099/English/RSP1966/",
+  "tabs": [
+    {"id": "01", "name": "GA 099 Lecture 01", "page": "19070522p01.html"},
+    {"id": "02", "name": "GA 099 Lecture 02", "page": "19070525p01.html"},
+    {"id": "03", "name": "GA 099 Lecture 03", "page": "19070526p01.html"},
+    {"id": "04", "name": "GA 099 Lecture 04", "page": "19070528p01.html"},
+    {"id": "05", "name": "GA 099 Lecture 05", "page": "19070529p01.html"},
+    {"id": "06", "name": "GA 099 Lecture 06", "page": "19070530p01.html"},
+    {"id": "07", "name": "GA 099 Lecture 07", "page": "19070531p01.html"},
+    {"id": "08", "name": "GA 099 Lecture 08", "page": "19070601p01.html"},
+    {"id": "09", "name": "GA 099 Lecture 09", "page": "19070602p01.html"},
+    {"id": "10", "name": "GA 099 Lecture 10", "page": "19070603p01.html"},
+    {"id": "11", "name": "GA 099 Lecture 11", "page": "19070604a01.html"},
+    {"id": "12", "name": "GA 099 Lecture 12", "page": "19070604p01.html"},
+    {"id": "13", "name": "GA 099 Lecture 13", "page": "19070605p01.html"},
+    {"id": "14", "name": "GA 099 Lecture 14", "page": "19070606p01.html"}
+  ]
+}
