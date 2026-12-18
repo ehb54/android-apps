@@ -1,0 +1,12 @@
+{
+  "file": "GA 016 Road to Self-Knowledge.xlsx",
+  "base": "https://rsarchive.org/Books/GA016/English/AP1956/",
+  "tabs": [
+    {"id": "01", "name": "GA 016 Intro, meditation 1", "page": "GA016_intro.html GA016_c01.html"},
+    {"id": "02", "name": "GA 016 Meditation 2", "page": "GA016_c02.html"},
+    {"id": "03", "name": "GA 016 Meditation 3", "page": "GA016_c03.html"},
+    {"id": "04", "name": "GA 016 Meditation 4", "page": "GA016_c04.html"},
+    {"id": "05", "name": "GA 016 Meditations 5 and 6", "page": "GA016_c05.html GA016_c06.html"},
+    {"id": "06", "name": "GA 016 Meditations 7 and 8", "page": "GA016_c07.html GA016_c08.html"}
+  ]
+}
