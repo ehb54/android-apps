@@ -1,0 +1,10 @@
+{
+  "file": "GA 015 Spiritual Guidance.xlsx",
+  "base": "https://rsarchive.org/Books/GA015/English/AP1992/",
+  "tabs": [
+    {"id": "01", "name": "GA 015 Preface, lecture 1", "page": "GA015_preface.html GA015_c01.html"},
+    {"id": "02", "name": "GA 015 Lecture 2", "page": "GA015_c02.html"},
+    {"id": "03", "name": "GA 015 Lecture 3", "page": "GA015_c03.html"},
+    {"id": "04", "name": "GA 015 Appendix, 5 June 1911", "page": "GA015_appendix.html"}
+  ]
+}

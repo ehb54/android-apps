@@ -2431,6 +2431,341 @@
             ]
         },
         {
+            "file": "GA 014 Four Mystery Dramas.xlsx",
+            "bytes": 56309,
+            "sha256": "5a9494732c5f1be440defa23dbb7164631e1ad039ed2e63f53aa55347ec4c831",
+            "group": [
+                "GA",
+                "GA 014 Four Mystery Dramas"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 014 Portal prelude, scene 1a",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Portal prelude, scene 1a",
+                    "version": "67b4e85eaedaaa8fb41b47f975921d7ae41b28d7a06e8f0c40f6b16da705ac3d",
+                    "cards": 49,
+                    "tab": "GA 014 Portal prelude, scene 1a"
+                },
+                {
+                    "name": "GA 014 Portal scenes 1b-3",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Portal scenes 1b-3",
+                    "version": "40e8e1a8c7e11da10f142ec97128943b9f7094425ee0d3f074f7bffa92e3d8d8",
+                    "cards": 51,
+                    "tab": "GA 014 Portal scenes 1b-3"
+                },
+                {
+                    "name": "GA 014 Portal scenes 4-7",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Portal scenes 4-7",
+                    "version": "bd9ce0341d8c4c2dc5ee5944602165382d548351c9ac33d828167cd724b081a0",
+                    "cards": 55,
+                    "tab": "GA 014 Portal scenes 4-7"
+                },
+                {
+                    "name": "GA 014 Portal interlude, 8-11",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Portal interlude, 8-11",
+                    "version": "15c0552b1fefe67ccf377d8fccf68eaa69f3e6e956137c42418d033ab041baf8",
+                    "cards": 44,
+                    "tab": "GA 014 Portal interlude, 8-11"
+                },
+                {
+                    "name": "GA 014 Probation scenes 1-3",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Probation scenes 1-3",
+                    "version": "782633cc5363163105e03ad56917e46b168039be5bc4ee37d879d829f6d1c8fd",
+                    "cards": 52,
+                    "tab": "GA 014 Probation scenes 1-3"
+                },
+                {
+                    "name": "GA 014 Probation scenes 4-6",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Probation scenes 4-6",
+                    "version": "f89653f6966d26be8ee492878051c0d26c489632594af3b803ba1761cd7ca871",
+                    "cards": 52,
+                    "tab": "GA 014 Probation scenes 4-6"
+                },
+                {
+                    "name": "GA 014 Probation scenes 7-8",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Probation scenes 7-8",
+                    "version": "03864d7f6cc6f652e30f0cd0d8bcd1727cb82ae68395476bc4c6367625fae4f7",
+                    "cards": 42,
+                    "tab": "GA 014 Probation scenes 7-8"
+                },
+                {
+                    "name": "GA 014 Probation scenes 9-13",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Probation scenes 9-13",
+                    "version": "0872259b9af8418da2cadb01ed90a9a756c935877534f95ca8a85de794eb0fd7",
+                    "cards": 52,
+                    "tab": "GA 014 Probation scenes 9-13"
+                },
+                {
+                    "name": "GA 014 Guardian scene 1",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Guardian scene 1",
+                    "version": "f3cca41f90257332cee6a01bf713fee5a96a081a4c6c0495895c87b8f5892ed2",
+                    "cards": 49,
+                    "tab": "GA 014 Guardian scene 1"
+                },
+                {
+                    "name": "GA 014 Guardian scenes 2-4",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Guardian scenes 2-4",
+                    "version": "1f75e107ba10a24b12509213543329ad70a823190b4d06b1bc3e2afb1a1bf4fe",
+                    "cards": 48,
+                    "tab": "GA 014 Guardian scenes 2-4"
+                },
+                {
+                    "name": "GA 014 Guardian scenes 5-7",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Guardian scenes 5-7",
+                    "version": "28aebd919f0d8e3d06c2ed0d8458b18994b928ce6b8aaed85d5790c8219e333a",
+                    "cards": 49,
+                    "tab": "GA 014 Guardian scenes 5-7"
+                },
+                {
+                    "name": "GA 014 Guardian scenes 8-10",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Guardian scenes 8-10",
+                    "version": "473882821b7f9d951a0d048754c3efcd51f210bf73e8a49d80928cf248470567",
+                    "cards": 47,
+                    "tab": "GA 014 Guardian scenes 8-10"
+                },
+                {
+                    "name": "GA 014 Awakening scenes 1-2",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Awakening scenes 1-2",
+                    "version": "0183054455bd8edcf0886a651af88a899e1a2d339a4a93689d0e61a7c3ae3b71",
+                    "cards": 55,
+                    "tab": "GA 014 Awakening scenes 1-2"
+                },
+                {
+                    "name": "GA 014 Awakening scenes 3-4",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Awakening scenes 3-4",
+                    "version": "216b81d865676f6a7fe91bf4006b26ff2ec2c620935db8bef6dedc36c1df7ba1",
+                    "cards": 43,
+                    "tab": "GA 014 Awakening scenes 3-4"
+                },
+                {
+                    "name": "GA 014 Awakening scenes 5-7",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Awakening scenes 5-7",
+                    "version": "7ae6802d6d1ff271284ce080108f44fb8b547f966368f8be41ecbac813da3e07",
+                    "cards": 38,
+                    "tab": "GA 014 Awakening scenes 5-7"
+                },
+                {
+                    "name": "GA 014 Awakening scenes 8-10",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Awakening scenes 8-10",
+                    "version": "51ee0a2a627b110426c2f17c8a177efd80b6ea45fa3b8cde04fa88cc7946d1b5",
+                    "cards": 37,
+                    "tab": "GA 014 Awakening scenes 8-10"
+                },
+                {
+                    "name": "GA 014 Awakening scenes 11-15",
+                    "source": "GA 014 Four Mystery Dramas.xlsx#GA 014 Awakening scenes 11-15",
+                    "version": "c92fda449a725c8b83d74a9622186947285d3376d4c0618454ad66e4f3fab613",
+                    "cards": 38,
+                    "tab": "GA 014 Awakening scenes 11-15"
+                }
+            ]
+        },
+        {
+            "file": "GA 015 Spiritual Guidance.xlsx",
+            "bytes": 16071,
+            "sha256": "28aa63ff51e6348c0166a27070b088143c995ebd77e4edd7253c8ec5df7fafe6",
+            "group": [
+                "GA",
+                "GA 015 Spiritual Guidance"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 015 Preface, lecture 1",
+                    "source": "GA 015 Spiritual Guidance.xlsx#GA 015 Preface, lecture 1",
+                    "version": "5376b122fb611c3b4a8aefca3c42b5b99ef86890c06436fff1edbf73a718d386",
+                    "cards": 57,
+                    "tab": "GA 015 Preface, lecture 1"
+                },
+                {
+                    "name": "GA 015 Lecture 2",
+                    "source": "GA 015 Spiritual Guidance.xlsx#GA 015 Lecture 2",
+                    "version": "40fc30916502cd97321727ad576e31a1995000cafda777c3c11bc5313975bc02",
+                    "cards": 60,
+                    "tab": "GA 015 Lecture 2"
+                },
+                {
+                    "name": "GA 015 Lecture 3",
+                    "source": "GA 015 Spiritual Guidance.xlsx#GA 015 Lecture 3",
+                    "version": "958782b7c4c48591431fcb1830b0565f8f94acc19599ea1e9d420030950c190a",
+                    "cards": 60,
+                    "tab": "GA 015 Lecture 3"
+                },
+                {
+                    "name": "GA 015 Appendix, 5 June 1911",
+                    "source": "GA 015 Spiritual Guidance.xlsx#GA 015 Appendix, 5 June 1911",
+                    "version": "c8c306d477f40dd39bf7f9b68ef5e221500406423dc4cd23fe0e6eaecb5ae84e",
+                    "cards": 34,
+                    "tab": "GA 015 Appendix, 5 June 1911"
+                }
+            ]
+        },
+        {
+            "file": "GA 016 Road to Self-Knowledge.xlsx",
+            "bytes": 17230,
+            "sha256": "594faa759b66afdf5a41869f3e012ee898ee51a1ef9cb74ff270816ff149892a",
+            "group": [
+                "GA",
+                "GA 016 Road to Self-Knowledge"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 016 Intro, meditation 1",
+                    "source": "GA 016 Road to Self-Knowledge.xlsx#GA 016 Intro, meditation 1",
+                    "version": "2946ff9add3e297e8c37c3524d9b83cac7de3a5af3ed720ba466541c9743ac1b",
+                    "cards": 34,
+                    "tab": "GA 016 Intro, meditation 1"
+                },
+                {
+                    "name": "GA 016 Meditation 2",
+                    "source": "GA 016 Road to Self-Knowledge.xlsx#GA 016 Meditation 2",
+                    "version": "aaeecab2eab461582aa7419ecec7289bf1b07e5123a12bde9c6ea54b66c82dac",
+                    "cards": 24,
+                    "tab": "GA 016 Meditation 2"
+                },
+                {
+                    "name": "GA 016 Meditation 3",
+                    "source": "GA 016 Road to Self-Knowledge.xlsx#GA 016 Meditation 3",
+                    "version": "a62051d40ac79f85a164a0676907adf8e00ac94ed85288c495e1dbfc8bbd3c40",
+                    "cards": 28,
+                    "tab": "GA 016 Meditation 3"
+                },
+                {
+                    "name": "GA 016 Meditation 4",
+                    "source": "GA 016 Road to Self-Knowledge.xlsx#GA 016 Meditation 4",
+                    "version": "d97a149cfe7cf107048dd0e202422f19311846aacbe2b195d8e33488e1f059d8",
+                    "cards": 27,
+                    "tab": "GA 016 Meditation 4"
+                },
+                {
+                    "name": "GA 016 Meditations 5 and 6",
+                    "source": "GA 016 Road to Self-Knowledge.xlsx#GA 016 Meditations 5 and 6",
+                    "version": "f56c591aec8f7e760998ed38ee2a974b666428c17df28fca33441241bf525b15",
+                    "cards": 46,
+                    "tab": "GA 016 Meditations 5 and 6"
+                },
+                {
+                    "name": "GA 016 Meditations 7 and 8",
+                    "source": "GA 016 Road to Self-Knowledge.xlsx#GA 016 Meditations 7 and 8",
+                    "version": "07742528b648d9579b31da0511ebfe8d679672ec70f1f0d4926ffe6c38d7fa92",
+                    "cards": 49,
+                    "tab": "GA 016 Meditations 7 and 8"
+                }
+            ]
+        },
+        {
+            "file": "GA 017 Threshold of the Spiritual World.xlsx",
+            "bytes": 16940,
+            "sha256": "a2ec459163215824b9bf06e1c8a34c17e511b610489a0cd8507d0183bf7fb474",
+            "group": [
+                "GA",
+                "GA 017 Threshold of the Spiritual World"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 017 Intro, chapters 1-2",
+                    "source": "GA 017 Threshold of the Spiritual World.xlsx#GA 017 Intro, chapters 1-2",
+                    "version": "5fa1c452a1d61af1ce39f9d56a8ed01c234c17dcf96a64b328786090e6a5ff51",
+                    "cards": 37,
+                    "tab": "GA 017 Intro, chapters 1-2"
+                },
+                {
+                    "name": "GA 017 Chapters 3-5",
+                    "source": "GA 017 Threshold of the Spiritual World.xlsx#GA 017 Chapters 3-5",
+                    "version": "df52db12dd07a1f3a30e7dae707e72e9574fb70dcfd27999022de8eeabea2b70",
+                    "cards": 37,
+                    "tab": "GA 017 Chapters 3-5"
+                },
+                {
+                    "name": "GA 017 Chapters 6-8",
+                    "source": "GA 017 Threshold of the Spiritual World.xlsx#GA 017 Chapters 6-8",
+                    "version": "180b7b1ab7ed15f12552faa7d2d4c5ff689f10d42e3adef1d2dbae4a2edb5ce6",
+                    "cards": 36,
+                    "tab": "GA 017 Chapters 6-8"
+                },
+                {
+                    "name": "GA 017 Chapters 9-10",
+                    "source": "GA 017 Threshold of the Spiritual World.xlsx#GA 017 Chapters 9-10",
+                    "version": "1020b02276a184c1bc391b29f2154b676320665f701ade1faf82e4f802d036e7",
+                    "cards": 34,
+                    "tab": "GA 017 Chapters 9-10"
+                },
+                {
+                    "name": "GA 017 Chapters 11-12",
+                    "source": "GA 017 Threshold of the Spiritual World.xlsx#GA 017 Chapters 11-12",
+                    "version": "4a65ba304ad50ba616c85349fd269bf7daa8bd1df6718ad9021c54bd49772f83",
+                    "cards": 31,
+                    "tab": "GA 017 Chapters 11-12"
+                },
+                {
+                    "name": "GA 017 Chapters 13-16",
+                    "source": "GA 017 Threshold of the Spiritual World.xlsx#GA 017 Chapters 13-16",
+                    "version": "3bfb1d2d483a43f900382f67d23a5f214d644382674f599bfb5f542e19fc15a5",
+                    "cards": 37,
+                    "tab": "GA 017 Chapters 13-16"
+                }
+            ]
+        },
+        {
+            "file": "GA 019 World War I Documents.xlsx",
+            "bytes": 27796,
+            "sha256": "86d086f62b5a3c42cf451c34abc1a6b9a206fa2fd7c9f4b325c09db4d15beecc",
+            "group": [
+                "GA",
+                "GA 019 World War I Documents"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 019 Thoughts During War 1",
+                    "source": "GA 019 World War I Documents.xlsx#GA 019 Thoughts During War 1",
+                    "version": "22df443759f6804eb52650afca6e8a60da696681e0c79f91ff82565de6eee27f",
+                    "cards": 54,
+                    "tab": "GA 019 Thoughts During War 1"
+                },
+                {
+                    "name": "GA 019 Thoughts During War 2",
+                    "source": "GA 019 World War I Documents.xlsx#GA 019 Thoughts During War 2",
+                    "version": "ddbb0a051c49155e341685804d31df8940931069e806b12e24784e8ba49ef1a9",
+                    "cards": 50,
+                    "tab": "GA 019 Thoughts During War 2"
+                },
+                {
+                    "name": "GA 019 Thoughts During War 3",
+                    "source": "GA 019 World War I Documents.xlsx#GA 019 Thoughts During War 3",
+                    "version": "796c0cd391c11c055dd4b86659c8c96cfe733afe8294b4c7826eb68adf8c2c68",
+                    "cards": 46,
+                    "tab": "GA 019 Thoughts During War 3"
+                },
+                {
+                    "name": "GA 019 Review, memoranda 1917",
+                    "source": "GA 019 World War I Documents.xlsx#GA 019 Review, memoranda 1917",
+                    "version": "8f25ccedb04f4cb429588ff9faf0d81472159af10e349ee9b21938281aa4c9eb",
+                    "cards": 59,
+                    "tab": "GA 019 Review, memoranda 1917"
+                },
+                {
+                    "name": "GA 019 Second memorandum 1917",
+                    "source": "GA 019 World War I Documents.xlsx#GA 019 Second memorandum 1917",
+                    "version": "88cf75278d30b8c7889ca2a6c50630e9d5f3cc4b3d6e05ec34e89255a0e01ea6",
+                    "cards": 59,
+                    "tab": "GA 019 Second memorandum 1917"
+                },
+                {
+                    "name": "GA 019 Guilt of the War, appeal",
+                    "source": "GA 019 World War I Documents.xlsx#GA 019 Guilt of the War, appeal",
+                    "version": "43edc18df64236b896530fe60080c2743ce19a77d6c1f30a9d3c93483daf890b",
+                    "cards": 35,
+                    "tab": "GA 019 Guilt of the War, appeal"
+                },
+                {
+                    "name": "GA 019 The Matin interview",
+                    "source": "GA 019 World War I Documents.xlsx#GA 019 The Matin interview",
+                    "version": "dbfdfeec291cf7d2470d50ebd0ca2c03141a9a8f593120ad51c896132cd8ca25",
+                    "cards": 60,
+                    "tab": "GA 019 The Matin interview"
+                }
+            ]
+        },
+        {
             "file": "GA 103 Gospel of St. John.xlsx",
             "bytes": 41094,
             "sha256": "95dc31c6d163b30685c202c62325cde73a264270cd6271e9ad94b6ff59ee8e24",

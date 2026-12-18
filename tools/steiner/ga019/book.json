@@ -1,0 +1,13 @@
+{
+  "file": "GA 019 World War I Documents.xlsx",
+  "base": "https://rsarchive.org/Books/GA019/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 019 Thoughts During War 1", "page": "19_01.html", "from": 1, "to": 15},
+    {"id": "02", "name": "GA 019 Thoughts During War 2", "page": "19_01.html", "from": 16, "to": 28},
+    {"id": "03", "name": "GA 019 Thoughts During War 3", "page": "19_01.html", "from": 29, "to": 51},
+    {"id": "04", "name": "GA 019 Review, memoranda 1917", "page": "19_02.html 19_03.html"},
+    {"id": "05", "name": "GA 019 Second memorandum 1917", "page": "19_05.html"},
+    {"id": "06", "name": "GA 019 Guilt of the War, appeal", "page": "19_06.html 19_07.html"},
+    {"id": "07", "name": "GA 019 The Matin interview", "page": "19_08.html 19_09.html 19_10.html 19_11.html"}
+  ]
+}
