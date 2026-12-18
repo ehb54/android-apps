@@ -1,0 +1,32 @@
+{
+  "file": "GA 028 The Story of My Life.xlsx",
+  "base": "https://rsarchive.org/Books/GA028/English/APC1928/",
+  "tabs": [
+    {"id": "01", "name": "GA 028 Letter, Chapter 01", "page": "GA028_letter.html GA028_c01.html"},
+    {"id": "02", "name": "GA 028 Chapter 02", "page": "GA028_c02.html"},
+    {"id": "03", "name": "GA 028 Chapter 03", "page": "GA028_c03.html"},
+    {"id": "04", "name": "GA 028 Chapter 04", "page": "GA028_c04.html"},
+    {"id": "05", "name": "GA 028 Chapter 05", "page": "GA028_c05.html"},
+    {"id": "06", "name": "GA 028 Chapter 06", "page": "GA028_c06.html"},
+    {"id": "07", "name": "GA 028 Chapter 07", "page": "GA028_c07.html"},
+    {"id": "08", "name": "GA 028 Chapter 08", "page": "GA028_c08.html"},
+    {"id": "09", "name": "GA 028 Chapter 09", "page": "GA028_c09.html"},
+    {"id": "10", "name": "GA 028 Chapters 10-12", "page": "GA028_c10.html GA028_c11.html GA028_c12.html"},
+    {"id": "11", "name": "GA 028 Chapter 13", "page": "GA028_c13.html"},
+    {"id": "12", "name": "GA 028 Chapter 14", "page": "GA028_c14.html"},
+    {"id": "13", "name": "GA 028 Chapter 15", "page": "GA028_c15.html"},
+    {"id": "14", "name": "GA 028 Chapters 16-17", "page": "GA028_c16.html GA028_c17.html"},
+    {"id": "15", "name": "GA 028 Chapter 18", "page": "GA028_c18.html"},
+    {"id": "16", "name": "GA 028 Chapter 19", "page": "GA028_c19.html"},
+    {"id": "17", "name": "GA 028 Chapter 20", "page": "GA028_c20.html"},
+    {"id": "18", "name": "GA 028 Chapter 21", "page": "GA028_c21.html"},
+    {"id": "19", "name": "GA 028 Chapter 22", "page": "GA028_c22.html"},
+    {"id": "20", "name": "GA 028 Chapters 23-24", "page": "GA028_c23.html GA028_c24.html"},
+    {"id": "21", "name": "GA 028 Chapters 25-26", "page": "GA028_c25.html GA028_c26.html"},
+    {"id": "22", "name": "GA 028 Chapters 27-29", "page": "GA028_c27.html GA028_c28.html GA028_c29.html"},
+    {"id": "23", "name": "GA 028 Chapter 30", "page": "GA028_c30.html"},
+    {"id": "24", "name": "GA 028 Chapters 31-32", "page": "GA028_c31.html GA028_c32.html"},
+    {"id": "25", "name": "GA 028 Chapters 33-35", "page": "GA028_c33.html GA028_c34.html GA028_c35.html"},
+    {"id": "26", "name": "GA 028 Chapters 36-38", "page": "GA028_c36.html GA028_c37.html GA028_c38.html"}
+  ]
+}

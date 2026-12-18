@@ -1,0 +1,10 @@
+{
+  "file": "GA 022 Goethe's Standard of the Soul.xlsx",
+  "base": "https://rsarchive.org/Books/GA022/English/APC1925/",
+  "tabs": [
+    {"id": "01a", "name": "GA 022 01a Faust, esoteric 1", "page": "GA022_c01.html", "from": 1, "to": 37},
+    {"id": "01b", "name": "GA 022 01b Faust, esoteric 2", "page": "GA022_c01.html", "from": 38, "to": 87},
+    {"id": "02", "name": "GA 022 02 The soul in Faust", "page": "GA022_c02.html"},
+    {"id": "03", "name": "GA 022 03 Soul in Fairy Tale", "page": "GA022_c03.html"}
+  ]
+}
