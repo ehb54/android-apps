@@ -1,0 +1,12 @@
+{
+  "file": "GA 003 Truth and Science.xlsx",
+  "base": "https://rsarchive.org/Books/GA003/English/MP1993/",
+  "tabs": [
+    {"id": "00", "name": "GA 003 00 Preface, introduction", "page": "GA003_pref.html GA003_intro.html#1 GA003_c01.html"},
+    {"id": "01", "name": "GA 003 01 Kant's question", "page": "GA003_c02.html"},
+    {"id": "02", "name": "GA 003 02 Since Kant", "page": "GA003_c03.html"},
+    {"id": "03", "name": "GA 003 03 Starting point", "page": "GA003_c04.html"},
+    {"id": "04", "name": "GA 003 04 Knowing and reality", "page": "GA003_c05.html"},
+    {"id": "05", "name": "GA 003 05 Fichte; conclusions", "page": "GA003_c06.html GA003_c07.html GA003_c08.html"}
+  ]
+}
