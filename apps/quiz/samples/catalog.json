@@ -4272,6 +4272,568 @@
             ]
         },
         {
+            "file": "GA 097 The Christian Mystery.xlsx",
+            "bytes": 70500,
+            "sha256": "7e7068bcee84be862290e6f2b71d6a92dcb7161d745c9a352a2443034066b6b7",
+            "group": [
+                "GA",
+                "GA 097 The Christian Mystery"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 097 01 Christian Mystery",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 01 Christian Mystery",
+                    "version": "2fb4fcade2522a6d788e74b21e588f59c04b6ce7a6cdad5c5cbb4b22112a618e",
+                    "cards": 28,
+                    "tab": "GA 097 01 Christian Mystery"
+                },
+                {
+                    "name": "GA 097 02 Dante's Comedy",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 02 Dante's Comedy",
+                    "version": "9d679a176b04702c09ead29140899f5ab660422dbd1f8bcddccbb19e68bb43ee",
+                    "cards": 39,
+                    "tab": "GA 097 02 Dante's Comedy"
+                },
+                {
+                    "name": "GA 097 03-04 John, Initiation",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 03-04 John, Initiation",
+                    "version": "4b93ad86afca19ee0869af4c8adc83a3bb7cce80a0ba7d22e3828222a2bcb421",
+                    "cards": 41,
+                    "tab": "GA 097 03-04 John, Initiation"
+                },
+                {
+                    "name": "GA 097 05 Gospel of John",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 05 Gospel of John",
+                    "version": "1addd06d98285b7747b4fe4774edd355f80f1e9fad4a69a0bea86b8533fa8177",
+                    "cards": 51,
+                    "tab": "GA 097 05 Gospel of John"
+                },
+                {
+                    "name": "GA 097 06 Mystery of Golgotha",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 06 Mystery of Golgotha",
+                    "version": "75aea32ecb3a80b583b4c5be7a0b97783444fe3e0b90a2852359a115dd5046bc",
+                    "cards": 41,
+                    "tab": "GA 097 06 Mystery of Golgotha"
+                },
+                {
+                    "name": "GA 097 07 Christmas",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 07 Christmas",
+                    "version": "49ec7a29ad75cbdd8630a1bf8630f116befdbecc98a43994f3685b4183a91c4f",
+                    "cards": 33,
+                    "tab": "GA 097 07 Christmas"
+                },
+                {
+                    "name": "GA 097 08 Creeds and Prayers",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 08 Creeds and Prayers",
+                    "version": "85d86818ab09a9928f7bed13b679c13a7d2c4826baab70b3bd8c6327c78af363",
+                    "cards": 26,
+                    "tab": "GA 097 08 Creeds and Prayers"
+                },
+                {
+                    "name": "GA 097 09 Sermon on the Mount",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 09 Sermon on the Mount",
+                    "version": "4b9e6ea23d0a1eca529cea0f4daf1e099a2939e88ee96fc1e4a8b54e02e26e31",
+                    "cards": 30,
+                    "tab": "GA 097 09 Sermon on the Mount"
+                },
+                {
+                    "name": "GA 097 10 Lord's Prayer I",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 10 Lord's Prayer I",
+                    "version": "b86e23aafff45192ddde4e0c7fd456cca47d4b5a5bfb4cb44bc98f64aa3ab131",
+                    "cards": 52,
+                    "tab": "GA 097 10 Lord's Prayer I"
+                },
+                {
+                    "name": "GA 097 11 Lord's Prayer II",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 11 Lord's Prayer II",
+                    "version": "e1e804ddcb7089ad558b9971d61190f4f6fa5c86d521c7b66985f260b6998f43",
+                    "cards": 26,
+                    "tab": "GA 097 11 Lord's Prayer II"
+                },
+                {
+                    "name": "GA 097 12 Adept Schools",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 12 Adept Schools",
+                    "version": "d67ab62e829e0ce56f78393f8770d917b8d7fbd3d21daf40b4602457ac1d9a40",
+                    "cards": 28,
+                    "tab": "GA 097 12 Adept Schools"
+                },
+                {
+                    "name": "GA 097 13 Spirit of Truth",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 13 Spirit of Truth",
+                    "version": "51f3a2ce278bc970ad16b5b5100a84bbdb61f5370b7c20bd43bfe6c0eec4f3ae",
+                    "cards": 28,
+                    "tab": "GA 097 13 Spirit of Truth"
+                },
+                {
+                    "name": "GA 097 14 Early Initiation",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 14 Early Initiation",
+                    "version": "9c362d202a97949d45964d398fe814b4b6f70829c37a54ced73b47cc1b6c6f6f",
+                    "cards": 39,
+                    "tab": "GA 097 14 Early Initiation"
+                },
+                {
+                    "name": "GA 097 15 Lucifer and Christ",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 15 Lucifer and Christ",
+                    "version": "9ef948bb37be6acb8e19db901d2849736b8fc93de2ffe2dc93a68368f7484254",
+                    "cards": 25,
+                    "tab": "GA 097 15 Lucifer and Christ"
+                },
+                {
+                    "name": "GA 097 16-17 Lucifer's Children",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 16-17 Lucifer's Children",
+                    "version": "310a4368d731a4b06f934e33760a68c30d8172f4ac336d056685e2e5714837ad",
+                    "cards": 36,
+                    "tab": "GA 097 16-17 Lucifer's Children"
+                },
+                {
+                    "name": "GA 097 18 Three Ways",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 18 Three Ways",
+                    "version": "cc717cd2994a452c3114e0e78f2ceb2855844fc60bc707af55cdc34b9ed663e8",
+                    "cards": 47,
+                    "tab": "GA 097 18 Three Ways"
+                },
+                {
+                    "name": "GA 097 19 Yoga and Rosicrucians",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 19 Yoga and Rosicrucians",
+                    "version": "bdfccef52c3c47a9805b8da2947ff3c734c36c9888a00c5e304d7efd9ecdac73",
+                    "cards": 44,
+                    "tab": "GA 097 19 Yoga and Rosicrucians"
+                },
+                {
+                    "name": "GA 097 20 Rosicrucian Insight",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 20 Rosicrucian Insight",
+                    "version": "739aff85ac85a013a0adad298638bd913111e5cc28a2a8569b48d01f7cb1b413",
+                    "cards": 30,
+                    "tab": "GA 097 20 Rosicrucian Insight"
+                },
+                {
+                    "name": "GA 097 21 Who Are Rosicrucians",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 21 Who Are Rosicrucians",
+                    "version": "8d48c5b7d01104c439f9efb0e388c368ca459e9806369baa84e7c9eb087f78f7",
+                    "cards": 38,
+                    "tab": "GA 097 21 Who Are Rosicrucians"
+                },
+                {
+                    "name": "GA 097 22 Rosicrucian Training",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 22 Rosicrucian Training",
+                    "version": "6a3ef865f1a41d420713e19c498b13a6d3fdd6419b798c88ecf5cfbd2e74bba4",
+                    "cards": 58,
+                    "tab": "GA 097 22 Rosicrucian Training"
+                },
+                {
+                    "name": "GA 097 23 Karma and Sickness",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 23 Karma and Sickness",
+                    "version": "dfb25e9d50fb747989eccb9802ff628b9b703a96a6a26edb795a1c91c314c1c4",
+                    "cards": 31,
+                    "tab": "GA 097 23 Karma and Sickness"
+                },
+                {
+                    "name": "GA 097 24-25 Grail and Parsifal",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 24-25 Grail and Parsifal",
+                    "version": "ef2e2db5d765a35375b0cd43373cae4024dae8e2567bc386e0e99f52f66908fd",
+                    "cards": 58,
+                    "tab": "GA 097 24-25 Grail and Parsifal"
+                },
+                {
+                    "name": "GA 097 26-27 World, Inner Earth",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 26-27 World, Inner Earth",
+                    "version": "e596809295c987bc935619fd26ca631649e306c45e1bf0bf99e9169dd4300df2",
+                    "cards": 32,
+                    "tab": "GA 097 26-27 World, Inner Earth"
+                },
+                {
+                    "name": "GA 097 28 Theosophical Movement",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 28 Theosophical Movement",
+                    "version": "8d8b967abe3204519e17ce2c1c437b49f10349abb96634b234877000c7c3cbae",
+                    "cards": 24,
+                    "tab": "GA 097 28 Theosophical Movement"
+                },
+                {
+                    "name": "GA 097 29 Stones and Metals",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 29 Stones and Metals",
+                    "version": "f89403423bde4798f56ce2fd36fd887fd2161a3f8c02241f38fc78df8f2a4806",
+                    "cards": 24,
+                    "tab": "GA 097 29 Stones and Metals"
+                },
+                {
+                    "name": "GA 097 30 Education",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 30 Education",
+                    "version": "cfc9d7d8a659c2ab3ac29201796323cf57ac9d4fd40d41e814b2858b73c9fd9e",
+                    "cards": 26,
+                    "tab": "GA 097 30 Education"
+                },
+                {
+                    "name": "GA 097 31 Animal Soul",
+                    "source": "GA 097 The Christian Mystery.xlsx#GA 097 31 Animal Soul",
+                    "version": "91ebc1c3e24d42dd35c5f38f5e4ddc878e5b2baf24695955d42cbca4e32af40b",
+                    "cards": 25,
+                    "tab": "GA 097 31 Animal Soul"
+                }
+            ]
+        },
+        {
+            "file": "GA 099 Theosophy of the Rosicrucian.xlsx",
+            "bytes": 38775,
+            "sha256": "25dfb9140072b49eba8f459bc7f1cf94ddbb5d39e6f478ea6c9ff3ceaa4c1f8c",
+            "group": [
+                "GA",
+                "GA 099 Theosophy of the Rosicrucian"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 099 Lecture 01",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 01",
+                    "version": "563048f6744cd224d6e862d6bbde0412297a70eedeb89ea08e19da7baa50c369",
+                    "cards": 35,
+                    "tab": "GA 099 Lecture 01"
+                },
+                {
+                    "name": "GA 099 Lecture 02",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 02",
+                    "version": "dbab38ab5d8eeadb24082dc79ffa778724cfe9a3a2cca415531f58d38d095647",
+                    "cards": 35,
+                    "tab": "GA 099 Lecture 02"
+                },
+                {
+                    "name": "GA 099 Lecture 03",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 03",
+                    "version": "1bdb5ad1420737c68267e36e0d785069bbeb27cda551f80a4280df52037b4515",
+                    "cards": 30,
+                    "tab": "GA 099 Lecture 03"
+                },
+                {
+                    "name": "GA 099 Lecture 04",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 04",
+                    "version": "9910ef2807713092f508e7e67373ef12bbee37808950b615a507e6cecd6e8c39",
+                    "cards": 32,
+                    "tab": "GA 099 Lecture 04"
+                },
+                {
+                    "name": "GA 099 Lecture 05",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 05",
+                    "version": "15b56fedbf33993dc48180d2370b43ec2beca07073895ab8c97bf0410fd6295e",
+                    "cards": 34,
+                    "tab": "GA 099 Lecture 05"
+                },
+                {
+                    "name": "GA 099 Lecture 06",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 06",
+                    "version": "cf37e28607428814c25e60f257457486c49c301851ce35c79aafaddccadea9c3",
+                    "cards": 39,
+                    "tab": "GA 099 Lecture 06"
+                },
+                {
+                    "name": "GA 099 Lecture 07",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 07",
+                    "version": "477241751e383bf5bd53ed594e80707b2810a62875dd3d7541995d7bc819f05a",
+                    "cards": 35,
+                    "tab": "GA 099 Lecture 07"
+                },
+                {
+                    "name": "GA 099 Lecture 08",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 08",
+                    "version": "88d5d5db119924882f584749599d849badd39ceeed475bd5b6e21abff11f2ba3",
+                    "cards": 32,
+                    "tab": "GA 099 Lecture 08"
+                },
+                {
+                    "name": "GA 099 Lecture 09",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 09",
+                    "version": "b19142ab45a96982e12f7daf650ad76248c44fae0c628dde00a0ff83808e45db",
+                    "cards": 36,
+                    "tab": "GA 099 Lecture 09"
+                },
+                {
+                    "name": "GA 099 Lecture 10",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 10",
+                    "version": "9d6b269b069d5057d6971f9aa6f12a53ad8c524f6205a15a50c3d98ac7d434b4",
+                    "cards": 36,
+                    "tab": "GA 099 Lecture 10"
+                },
+                {
+                    "name": "GA 099 Lecture 11",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 11",
+                    "version": "f78a02ebebaa6c33d50033466fdad920e7e03679fc4dd2538ff0862662c48878",
+                    "cards": 39,
+                    "tab": "GA 099 Lecture 11"
+                },
+                {
+                    "name": "GA 099 Lecture 12",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 12",
+                    "version": "d2850a2726b73aad01e2bfa2b38bfce13366125674050ac193cccccd3585e9df",
+                    "cards": 42,
+                    "tab": "GA 099 Lecture 12"
+                },
+                {
+                    "name": "GA 099 Lecture 13",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 13",
+                    "version": "db0da3649d4e75ab0ba9325e5f35eff66e3d3b2aa51412fdc18a48a0a23e0110",
+                    "cards": 46,
+                    "tab": "GA 099 Lecture 13"
+                },
+                {
+                    "name": "GA 099 Lecture 14",
+                    "source": "GA 099 Theosophy of the Rosicrucian.xlsx#GA 099 Lecture 14",
+                    "version": "8eaf298aea4f70f4e175093ede711aa43c37551826c74bf7eeab48c452d792d7",
+                    "cards": 54,
+                    "tab": "GA 099 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 100 Rosicrucianism and St. John.xlsx",
+            "bytes": 60925,
+            "sha256": "1fe178b0140abc88109a8443cd54268f3a53ef483b25e2337c3c0b7f56171938",
+            "group": [
+                "GA",
+                "GA 100 Rosicrucianism and St. John"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 100 Kassel 01",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 01",
+                    "version": "caf8d569f3a0c4ec2471674fbdb384a74ad326a590995bab9312efe461d9cfda",
+                    "cards": 40,
+                    "tab": "GA 100 Kassel 01"
+                },
+                {
+                    "name": "GA 100 Kassel 02",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 02",
+                    "version": "64d2bd7ddd3cedec58e1280242336ce6185baf158d4570922cabb444a467a6f5",
+                    "cards": 42,
+                    "tab": "GA 100 Kassel 02"
+                },
+                {
+                    "name": "GA 100 Kassel 03",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 03",
+                    "version": "4adec31acefb79663af9737393b494bd6975ccfa37030a065e168188df1f7789",
+                    "cards": 30,
+                    "tab": "GA 100 Kassel 03"
+                },
+                {
+                    "name": "GA 100 Kassel 04",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 04",
+                    "version": "282e4df6fcf2b32783743671c671a6a7ff45c51ac57a661110083236035fd710",
+                    "cards": 28,
+                    "tab": "GA 100 Kassel 04"
+                },
+                {
+                    "name": "GA 100 Kassel 05",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 05",
+                    "version": "e6e2eb3a68b64608e6d3b10df6534437caf9296a4655a9bf30e0f9897bc49d04",
+                    "cards": 42,
+                    "tab": "GA 100 Kassel 05"
+                },
+                {
+                    "name": "GA 100 Kassel 06",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 06",
+                    "version": "37199e0cb81a9a669796419f422821b83d5ba124393a1ed987595858b4dce81a",
+                    "cards": 41,
+                    "tab": "GA 100 Kassel 06"
+                },
+                {
+                    "name": "GA 100 Kassel 07",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 07",
+                    "version": "2ad8ca8d3f8b9f1eaf5a55d5edff78e871c6293845cfba29362645570646ccba",
+                    "cards": 43,
+                    "tab": "GA 100 Kassel 07"
+                },
+                {
+                    "name": "GA 100 Kassel 08",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 08",
+                    "version": "26e9fa9c9a1254879c2b1355d7590e0c227a4ab3cbce9778afc14ab49de05347",
+                    "cards": 49,
+                    "tab": "GA 100 Kassel 08"
+                },
+                {
+                    "name": "GA 100 Kassel 09",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 09",
+                    "version": "a410aeca7039e2fed4b4d93acd509cec5bc1119b32605298b9eab1417440e312",
+                    "cards": 45,
+                    "tab": "GA 100 Kassel 09"
+                },
+                {
+                    "name": "GA 100 Kassel 10",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 10",
+                    "version": "d439ac7acfb3572ce62e79eee6e706b918d939da405098ef065341dde217a911",
+                    "cards": 39,
+                    "tab": "GA 100 Kassel 10"
+                },
+                {
+                    "name": "GA 100 Kassel 11",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 11",
+                    "version": "8a06d4154c6208703e1c25180573521380161f8e8689ffe149c1168be939dcf7",
+                    "cards": 59,
+                    "tab": "GA 100 Kassel 11"
+                },
+                {
+                    "name": "GA 100 Kassel 12",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 12",
+                    "version": "3c2a23c54aeb6afc9a5ec84ec7e3d37567052b228e7244aee1c224aaf9658fb2",
+                    "cards": 58,
+                    "tab": "GA 100 Kassel 12"
+                },
+                {
+                    "name": "GA 100 Kassel 13",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 13",
+                    "version": "fdf0f4c3af310a73e782e452fd43584e58e33de9409de52f18158401edda6f46",
+                    "cards": 52,
+                    "tab": "GA 100 Kassel 13"
+                },
+                {
+                    "name": "GA 100 Kassel 14",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Kassel 14",
+                    "version": "03f0be245d3963dde7444ee48dd27296081ce8ac57b4028c43c45279522f2026",
+                    "cards": 55,
+                    "tab": "GA 100 Kassel 14"
+                },
+                {
+                    "name": "GA 100 Basel 1-2",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Basel 1-2",
+                    "version": "b5700c42249aee144bc1cdf3e7c01ac700c22ad9c0bb14ac70c56560a1bc8718",
+                    "cards": 43,
+                    "tab": "GA 100 Basel 1-2"
+                },
+                {
+                    "name": "GA 100 Basel 3-4",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Basel 3-4",
+                    "version": "e9d99fbe80d4432724d7c18339bbe712d7a8f43c224a0a6ca9539609e64b260c",
+                    "cards": 49,
+                    "tab": "GA 100 Basel 3-4"
+                },
+                {
+                    "name": "GA 100 Basel 5",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Basel 5",
+                    "version": "300c50e78a682b7f6663e8852a5bc8226b4b53085cec5f8610ca87972aab08b8",
+                    "cards": 41,
+                    "tab": "GA 100 Basel 5"
+                },
+                {
+                    "name": "GA 100 Basel 6",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Basel 6",
+                    "version": "61dec00df8ab45432a1a0a0ff5a237edda0cd7cfa00074810a2fdd41fc244cca",
+                    "cards": 41,
+                    "tab": "GA 100 Basel 6"
+                },
+                {
+                    "name": "GA 100 Basel 7",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Basel 7",
+                    "version": "ef0245ea3f6a15d7b872829567e50d51823de3885b3169012c2292da3dc63a2c",
+                    "cards": 42,
+                    "tab": "GA 100 Basel 7"
+                },
+                {
+                    "name": "GA 100 Basel 8",
+                    "source": "GA 100 Rosicrucianism and St. John.xlsx#GA 100 Basel 8",
+                    "version": "2b58918a8d4933ca3864e3b8000044887846d43c824750b94cdfa104d1a1809f",
+                    "cards": 42,
+                    "tab": "GA 100 Basel 8"
+                }
+            ]
+        },
+        {
+            "file": "GA 102 Influence of Spiritual Beings.xlsx",
+            "bytes": 43717,
+            "sha256": "e1698abe55f9b6002eb1336b085938e2f1382a229042579ef9bb59d917fb28ed",
+            "group": [
+                "GA",
+                "GA 102 Influence of Spiritual Beings"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 102 Lecture 01",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 01",
+                    "version": "1693aef1e9dd1ba136b3af792b7938743b4839a0a61183b397a1bf8c48e9a7de",
+                    "cards": 54,
+                    "tab": "GA 102 Lecture 01"
+                },
+                {
+                    "name": "GA 102 Lecture 02",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 02",
+                    "version": "3ab1b112a7f12e96f5b97dd9fdf6e66b54108ba2dd4329420fd72680b0a54ed3",
+                    "cards": 41,
+                    "tab": "GA 102 Lecture 02"
+                },
+                {
+                    "name": "GA 102 Lecture 03",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 03",
+                    "version": "79cc65eada15f56f866cb1260ff874f53719a7f597f5dc84fbeff3e57173b924",
+                    "cards": 50,
+                    "tab": "GA 102 Lecture 03"
+                },
+                {
+                    "name": "GA 102 Lecture 04",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 04",
+                    "version": "afc300651c6765cad0d038b5eccc9b4a9909e04da516374e0cf6854e4f6823ea",
+                    "cards": 51,
+                    "tab": "GA 102 Lecture 04"
+                },
+                {
+                    "name": "GA 102 Lecture 05",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 05",
+                    "version": "c38af1da3d768768a30ab08369117f931f95680cdf634bf95cb6eabd9af6c9e6",
+                    "cards": 47,
+                    "tab": "GA 102 Lecture 05"
+                },
+                {
+                    "name": "GA 102 Lecture 06",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 06",
+                    "version": "035001402e5dc9b5b30a4df548c025152ef9f46053f9ed7b7ab388a02855b499",
+                    "cards": 59,
+                    "tab": "GA 102 Lecture 06"
+                },
+                {
+                    "name": "GA 102 Lecture 07",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 07",
+                    "version": "1131907d3f6862c93d3ce3a7ac59cd5344a747fbbc7bfab8518c70b5a0597c4c",
+                    "cards": 44,
+                    "tab": "GA 102 Lecture 07"
+                },
+                {
+                    "name": "GA 102 Lecture 08",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 08",
+                    "version": "daf276d84a3ac82a27bc3ba8b41b3678b977f99e044983ec02002f0444f42784",
+                    "cards": 56,
+                    "tab": "GA 102 Lecture 08"
+                },
+                {
+                    "name": "GA 102 Lecture 09",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 09",
+                    "version": "66ec425730c0cc1f86d9b1a9e57977cc9c82c6ec05ff7881170be24e7ba11cb5",
+                    "cards": 49,
+                    "tab": "GA 102 Lecture 09"
+                },
+                {
+                    "name": "GA 102 Lecture 10",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 10",
+                    "version": "13c80e9a0e9b5ddee3b8602c79c8138adc4971b2ffea888ff0ccef5585bfa5ef",
+                    "cards": 44,
+                    "tab": "GA 102 Lecture 10"
+                },
+                {
+                    "name": "GA 102 Lecture 11",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 Lecture 11",
+                    "version": "59492e5783c803e815ff3c15a1c9f7f78ce013ca1c68c7789d58375c9e137ca6",
+                    "cards": 53,
+                    "tab": "GA 102 Lecture 11"
+                },
+                {
+                    "name": "GA 102 13 April 1908",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 13 April 1908",
+                    "version": "e3f1a9bb7ad16f87993eab6c28e6085e62f30f0091ff3e925f8bc69805ff2b67",
+                    "cards": 59,
+                    "tab": "GA 102 13 April 1908"
+                },
+                {
+                    "name": "GA 102 13 May 1908",
+                    "source": "GA 102 Influence of Spiritual Beings.xlsx#GA 102 13 May 1908",
+                    "version": "c2170151f7ea18bd3807489d20af2322283b5a4c01fb71fac6bec65551500211",
+                    "cards": 36,
+                    "tab": "GA 102 13 May 1908"
+                }
+            ]
+        },
+        {
             "file": "GA 103 Gospel of St. John.xlsx",
             "bytes": 41094,
             "sha256": "95dc31c6d163b30685c202c62325cde73a264270cd6271e9ad94b6ff59ee8e24",
@@ -4465,6 +5027,80 @@
                     "version": "eaef7bd49253a420cb35a7fd699516f89a3051d1dc8f86cf7679afe8457e4b74",
                     "cards": 55,
                     "tab": "GA 104 12 First, second death"
+                }
+            ]
+        },
+        {
+            "file": "GA 104a Pictures of the Apocalypse.xlsx",
+            "bytes": 29116,
+            "sha256": "17517a0e497d6ca4304c0050f89c9c09a855cfd27187290b5613d53a1a8b475b",
+            "group": [
+                "GA",
+                "GA 104a Pictures of the Apocalypse"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 104a Munich 1-2",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Munich 1-2",
+                    "version": "d283e13c0fd15f5060c4d379d9ff8b7155af47a92eef1d185e286aa5109ff627",
+                    "cards": 58,
+                    "tab": "GA 104a Munich 1-2"
+                },
+                {
+                    "name": "GA 104a Munich 3",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Munich 3",
+                    "version": "aa69f1192b558da2640254d495502109a8a1d35864853caba21dcd122f2b2aa0",
+                    "cards": 43,
+                    "tab": "GA 104a Munich 3"
+                },
+                {
+                    "name": "GA 104a Munich 4",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Munich 4",
+                    "version": "c83e4a91cdb2258120e0a1c5e305e687cb47a8676ae9b2769e70ddb47b19a9d1",
+                    "cards": 57,
+                    "tab": "GA 104a Munich 4"
+                },
+                {
+                    "name": "GA 104a Oslo 1-2",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Oslo 1-2",
+                    "version": "5d1a05f7a32fe950008d372040e2ad9a57b84f47581bd5645c56433eabd045a5",
+                    "cards": 46,
+                    "tab": "GA 104a Oslo 1-2"
+                },
+                {
+                    "name": "GA 104a Oslo 3-4",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Oslo 3-4",
+                    "version": "f70106ae009b0ddc7e6190b6e4510b20b1dd1c60713dbf38386577f67eda1a06",
+                    "cards": 47,
+                    "tab": "GA 104a Oslo 3-4"
+                },
+                {
+                    "name": "GA 104a Oslo 5-6",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Oslo 5-6",
+                    "version": "fab4184539763a38ec9f28d74f1b57ad2687299d1bff088fe59dfe97d3cdcbfa",
+                    "cards": 46,
+                    "tab": "GA 104a Oslo 5-6"
+                },
+                {
+                    "name": "GA 104a Oslo 7-8",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Oslo 7-8",
+                    "version": "c8e4c612b1390e37bafed380c2ea9f2c37d5e0ad558c9be7c6605498a640795d",
+                    "cards": 32,
+                    "tab": "GA 104a Oslo 7-8"
+                },
+                {
+                    "name": "GA 104a Oslo 9-11",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Oslo 9-11",
+                    "version": "8085ab78a917b373a45d5b4c3334345717f25d579f692073e1d80f0ae344b828",
+                    "cards": 44,
+                    "tab": "GA 104a Oslo 9-11"
+                },
+                {
+                    "name": "GA 104a Oslo 12",
+                    "source": "GA 104a Pictures of the Apocalypse.xlsx#GA 104a Oslo 12",
+                    "version": "749bacdce8d444406bac154643a4b1f1bb8abf2a6bac35cb793dbf23dc915391",
+                    "cards": 23,
+                    "tab": "GA 104a Oslo 12"
                 }
             ]
         },

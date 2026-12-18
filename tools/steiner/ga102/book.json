@@ -1,0 +1,19 @@
+{
+  "file": "GA 102 Influence of Spiritual Beings.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA102/English/AP1961/",
+  "tabs": [
+    {"id": "01", "name": "GA 102 Lecture 01", "page": "19080106p01.html"},
+    {"id": "02", "name": "GA 102 Lecture 02", "page": "19080127p01.html"},
+    {"id": "03", "name": "GA 102 Lecture 03", "page": "19080215p01.html"},
+    {"id": "04", "name": "GA 102 Lecture 04", "page": "19080229p01.html"},
+    {"id": "05", "name": "GA 102 Lecture 05", "page": "19080316p01.html"},
+    {"id": "06", "name": "GA 102 Lecture 06", "page": "19080324p01.html"},
+    {"id": "07", "name": "GA 102 Lecture 07", "page": "19080420p01.html"},
+    {"id": "08", "name": "GA 102 Lecture 08", "page": "19080516p01.html"},
+    {"id": "09", "name": "GA 102 Lecture 09", "page": "19080601p01.html"},
+    {"id": "10", "name": "GA 102 Lecture 10", "page": "19080604p01.html"},
+    {"id": "11", "name": "GA 102 Lecture 11", "page": "19080611p01.html"},
+    {"id": "12", "name": "GA 102 13 April 1908", "page": "../SOL/19080413p01.html"},
+    {"id": "13", "name": "GA 102 13 May 1908", "page": "../SOL/19080513p01.html"}
+  ]
+}

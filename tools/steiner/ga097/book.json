@@ -1,0 +1,33 @@
+{
+  "file": "GA 097 The Christian Mystery.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA097/English/CMP2000/",
+  "tabs": [
+    {"id": "01", "name": "GA 097 01 Christian Mystery", "page": "19060209p02.html"},
+    {"id": "02", "name": "GA 097 02 Dante's Comedy", "page": "19060211p02.html"},
+    {"id": "03", "name": "GA 097 03-04 John, Initiation", "page": "19060212p02.html 19060213p02.html"},
+    {"id": "04", "name": "GA 097 05 Gospel of John", "page": "19070203p02.html"},
+    {"id": "05", "name": "GA 097 06 Mystery of Golgotha", "page": "19061202p02.html"},
+    {"id": "06", "name": "GA 097 07 Christmas", "page": "19061215p02.html"},
+    {"id": "07", "name": "GA 097 08 Creeds and Prayers", "page": "19070217p02.html"},
+    {"id": "08", "name": "GA 097 09 Sermon on the Mount", "page": "19070119p02.html"},
+    {"id": "09", "name": "GA 097 10 Lord's Prayer I", "page": "19070204p02.html"},
+    {"id": "10", "name": "GA 097 11 Lord's Prayer II", "page": "19070306p02.html"},
+    {"id": "11", "name": "GA 097 12 Adept Schools", "page": "19070307p02.html"},
+    {"id": "12", "name": "GA 097 13 Spirit of Truth", "page": "19070308p02.html"},
+    {"id": "13", "name": "GA 097 14 Early Initiation", "page": "19070317p02.html"},
+    {"id": "14", "name": "GA 097 15 Lucifer and Christ", "page": "19060330p02.html"},
+    {"id": "15", "name": "GA 097 16-17 Lucifer's Children", "page": "19060404p02.html 19060429p02.html"},
+    {"id": "16", "name": "GA 097 18 Three Ways", "page": "19060919p02.html"},
+    {"id": "17", "name": "GA 097 19 Yoga and Rosicrucians", "page": "19061130p02.html"},
+    {"id": "18", "name": "GA 097 20 Rosicrucian Insight", "page": "19061211p02.html"},
+    {"id": "19", "name": "GA 097 21 Who Are Rosicrucians", "page": "19070216p02.html"},
+    {"id": "20", "name": "GA 097 22 Rosicrucian Training", "page": "19070222p02.html"},
+    {"id": "21", "name": "GA 097 23 Karma and Sickness", "page": "19060314p02.html"},
+    {"id": "22", "name": "GA 097 24-25 Grail and Parsifal", "page": "19060729p02.html 19070116p02.html"},
+    {"id": "23", "name": "GA 097 26-27 World, Inner Earth", "page": "19061204p02.html 19060421p02.html"},
+    {"id": "24", "name": "GA 097 28 Theosophical Movement", "page": "19060425p02.html"},
+    {"id": "25", "name": "GA 097 29 Stones and Metals", "page": "19061013p02.html"},
+    {"id": "26", "name": "GA 097 30 Education", "page": "19070112p02.html"},
+    {"id": "27", "name": "GA 097 31 Animal Soul", "page": "19070316p02.html"}
+  ]
+}
