@@ -1,0 +1,18 @@
+{
+  "file": "GA 006 Goethe's World View.xlsx",
+  "base": "https://rsarchive.org/Books/GA006/English/MP1985/",
+  "tabs": [
+    {"id": "00", "name": "GA 006 00 Prefaces & intro", "page": "GA006_pre1918.html GA006_preface.html GA006_intro.html"},
+    {"id": "01", "name": "GA 006 01 Schiller, Plato", "page": "GA006_c01_1.html GA006_c01_2.html"},
+    {"id": "02", "name": "GA 006 02 Platonic consequences", "page": "GA006_c01_3.html"},
+    {"id": "03", "name": "GA 006 03 Goethe and Platonism", "page": "GA006_c01_4.html"},
+    {"id": "04", "name": "GA 006 04 Personality", "page": "GA006_c01_5.html"},
+    {"id": "05", "name": "GA 006 05 World phenomena", "page": "GA006_c01_6.html"},
+    {"id": "06", "name": "GA 006 06 Metamorphosis 1", "page": "GA006_c02.html", "from": 1, "to": 17},
+    {"id": "07", "name": "GA 006 07 Metamorphosis 2", "page": "GA006_c02.html", "from": 18, "to": 33},
+    {"id": "08", "name": "GA 006 08 Metamorphosis 3", "page": "GA006_c02.html", "from": 34, "to": 49},
+    {"id": "09", "name": "GA 006 09 Colors 1", "page": "GA006_c03.html", "from": 1, "to": 11},
+    {"id": "10", "name": "GA 006 10 Colors 2", "page": "GA006_c03.html", "from": 12, "to": 27},
+    {"id": "11", "name": "GA 006 11 Earth to epilogue", "page": "GA006_c04_1.html GA006_c04_2.html GA006_c05.html GA006_epilogue.html"}
+  ]
+}

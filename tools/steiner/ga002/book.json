@@ -1,0 +1,16 @@
+{
+  "file": "GA 002 Science of Knowing.xlsx",
+  "base": "https://rsarchive.org/Books/GA002/English/MP1988/",
+  "tabs": [
+    {"id": "00", "name": "GA 002 00 Prefaces", "page": "GA002_pre1924.html GA002_foreword.html"},
+    {"id": "01", "name": "GA 002 01 Point of departure", "page": "GA002_c01.html GA002_c02.html GA002_c03.html"},
+    {"id": "02", "name": "GA 002 02 Experience", "page": "GA002_c04.html GA002_c05.html GA002_c06.html GA002_c07.html"},
+    {"id": "03", "name": "GA 002 03 Thinking", "page": "GA002_c08.html GA002_c09.html GA002_c10.html"},
+    {"id": "04", "name": "GA 002 04 Intellect and reason", "page": "GA002_c11.html GA002_c12.html"},
+    {"id": "05", "name": "GA 002 05 Activity of knowing", "page": "GA002_c13.html GA002_c14.html"},
+    {"id": "06", "name": "GA 002 06 Inorganic nature", "page": "GA002_c15.html"},
+    {"id": "07", "name": "GA 002 07 Organic nature", "page": "GA002_c16.html"},
+    {"id": "08", "name": "GA 002 08 Spirit and nature", "page": "GA002_c17.html GA002_c18.html"},
+    {"id": "09", "name": "GA 002 09 Freedom and art", "page": "GA002_c19.html GA002_c20.html GA002_c21.html"}
+  ]
+}

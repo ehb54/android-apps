@@ -1535,6 +1535,263 @@
             ]
         },
         {
+            "file": "GA 001 Goethean Science.xlsx",
+            "bytes": 57397,
+            "sha256": "39597eb7558a29ce1e941c3e2392f02154462e344000e4ce79b73e0e358fdcdf",
+            "group": [
+                "GA",
+                "GA 001 Goethean Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 001 01 Plant metamorphosis 1",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 01 Plant metamorphosis 1",
+                    "version": "02d6ab568930ee9218880b86f57fd3b92527957fcbc17319e613bbee0cdd62e4",
+                    "cards": 38,
+                    "tab": "GA 001 01 Plant metamorphosis 1"
+                },
+                {
+                    "name": "GA 001 02 Plant metamorphosis 2",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 02 Plant metamorphosis 2",
+                    "version": "fb6a2ee36bf8a63506de6a657b862fb4903409ff5c1651652ce3fdb2f19f6f2f",
+                    "cards": 40,
+                    "tab": "GA 001 02 Plant metamorphosis 2"
+                },
+                {
+                    "name": "GA 001 03 Animal development",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 03 Animal development",
+                    "version": "06633e83791704ce6c7f2b46b2fcb27f240f0f2033d4cf33bcdeeed9c1887377",
+                    "cards": 59,
+                    "tab": "GA 001 03 Animal development"
+                },
+                {
+                    "name": "GA 001 04a Organic writings 1",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 04a Organic writings 1",
+                    "version": "3a0557343106f47df4f28644a01db1b8335ac9be47002849794bc566e8e5a0fb",
+                    "cards": 58,
+                    "tab": "GA 001 04a Organic writings 1"
+                },
+                {
+                    "name": "GA 001 04b Organic writings 2",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 04b Organic writings 2",
+                    "version": "032fca308cdcee56407ab87590a0b9085195e9aa8aec7dd4f4fbbce27c6cad43",
+                    "cards": 58,
+                    "tab": "GA 001 04b Organic writings 2"
+                },
+                {
+                    "name": "GA 001 05 Way of knowledge",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 05 Way of knowledge",
+                    "version": "50814ec34a11f68564ef3f7417f75e313cdcf2b0e29abb06d9ac622d33868e08",
+                    "cards": 38,
+                    "tab": "GA 001 05 Way of knowledge"
+                },
+                {
+                    "name": "GA 001 06 From art to science",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 06 From art to science",
+                    "version": "b320ef57b67531dbeb8fb4ee82ae6e768af26527c01c34b18a97eb415c28203e",
+                    "cards": 28,
+                    "tab": "GA 001 06 From art to science"
+                },
+                {
+                    "name": "GA 001 07 Epistemology",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 07 Epistemology",
+                    "version": "d4d52b4a868c31f450c475b78bbde8d0210bc9150679d3faad9a4a86214424d0",
+                    "cards": 60,
+                    "tab": "GA 001 07 Epistemology"
+                },
+                {
+                    "name": "GA 001 08a Knowing & action 1",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 08a Knowing & action 1",
+                    "version": "905884e8372bbbda86237b6af8900bbf5a590d7e26b6fe381d51fb1bbdc067d7",
+                    "cards": 59,
+                    "tab": "GA 001 08a Knowing & action 1"
+                },
+                {
+                    "name": "GA 001 08b Knowing & action 2",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 08b Knowing & action 2",
+                    "version": "7f42ad24be086850604a6ed292e651f4eeda7ee0c943882556dc3d5714d5e75f",
+                    "cards": 56,
+                    "tab": "GA 001 08b Knowing & action 2"
+                },
+                {
+                    "name": "GA 001 09 Other views",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 09 Other views",
+                    "version": "35604bd8bb058dbdf57653a7f5f0d023d8a43903676e5e4b32b4d41b81d0178a",
+                    "cards": 60,
+                    "tab": "GA 001 09 Other views"
+                },
+                {
+                    "name": "GA 001 10 Mathematics, geology",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 10 Mathematics, geology",
+                    "version": "8a601b966c9beccef30a3cec5dfca806e8eb801b8c3d8dfbb97a8e44233d7fb0",
+                    "cards": 50,
+                    "tab": "GA 001 10 Mathematics, geology"
+                },
+                {
+                    "name": "GA 001 11a Goethe as thinker 1",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 11a Goethe as thinker 1",
+                    "version": "0304f7fc9e0de8a7b6641c66e64c9759608646dd2e060a4e0baaa2084c495ed8",
+                    "cards": 54,
+                    "tab": "GA 001 11a Goethe as thinker 1"
+                },
+                {
+                    "name": "GA 001 11b Goethe as thinker 2",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 11b Goethe as thinker 2",
+                    "version": "b18ca78da8203f7dd5c8e64413288eb6664fe5db602492fe66e3873516a8a932",
+                    "cards": 55,
+                    "tab": "GA 001 11b Goethe as thinker 2"
+                },
+                {
+                    "name": "GA 001 12 Against atomism",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 12 Against atomism",
+                    "version": "8920f4028d20f755e717ba33c718cdaefcd695b182b56b3b8a335d29d8d3cc7b",
+                    "cards": 58,
+                    "tab": "GA 001 12 Against atomism"
+                },
+                {
+                    "name": "GA 001 13 Aphorisms in prose",
+                    "source": "GA 001 Goethean Science.xlsx#GA 001 13 Aphorisms in prose",
+                    "version": "a8cd5f8af1a9f7ff496929ac6a7cf9cf556b51fc18edb7e77253f82f92a7dc53",
+                    "cards": 45,
+                    "tab": "GA 001 13 Aphorisms in prose"
+                }
+            ]
+        },
+        {
+            "file": "GA 002 Science of Knowing.xlsx",
+            "bytes": 28607,
+            "sha256": "a699f08686aa085d4af305636f8bffcb17bc0a861890aff6a2a067b29bc39175",
+            "group": [
+                "GA",
+                "GA 002 Science of Knowing"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 002 00 Prefaces",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 00 Prefaces",
+                    "version": "343ca5e1bf39a1d0d54c8bb5fd9b7a285825a49f0e82eda15d0097213088cfc9",
+                    "cards": 25,
+                    "tab": "GA 002 00 Prefaces"
+                },
+                {
+                    "name": "GA 002 01 Point of departure",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 01 Point of departure",
+                    "version": "b74896a6162c45b02239389f542bc49c2fe11b2152e84a674fa6714ea299a0a7",
+                    "cards": 42,
+                    "tab": "GA 002 01 Point of departure"
+                },
+                {
+                    "name": "GA 002 02 Experience",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 02 Experience",
+                    "version": "0fa58762c7d67ec5a908a5aa518ed1b2a1096253dab9169d63cb941aa92c28bc",
+                    "cards": 48,
+                    "tab": "GA 002 02 Experience"
+                },
+                {
+                    "name": "GA 002 03 Thinking",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 03 Thinking",
+                    "version": "bba7fa2326cf4463441a7bd47ddfe52a16ff8d225e0b9a9c6cc26115a5c90591",
+                    "cards": 52,
+                    "tab": "GA 002 03 Thinking"
+                },
+                {
+                    "name": "GA 002 04 Intellect and reason",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 04 Intellect and reason",
+                    "version": "b7f22746fe95775e5f077b86f620092d7c4f20c33f305e3f2530d6458268615f",
+                    "cards": 43,
+                    "tab": "GA 002 04 Intellect and reason"
+                },
+                {
+                    "name": "GA 002 05 Activity of knowing",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 05 Activity of knowing",
+                    "version": "041353fb132acdad69f02cf1317448a3ad113217f20203318cf28af31e625170",
+                    "cards": 28,
+                    "tab": "GA 002 05 Activity of knowing"
+                },
+                {
+                    "name": "GA 002 06 Inorganic nature",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 06 Inorganic nature",
+                    "version": "a761ad0e119d5c9f1ce0f87ca35c1f8271c6e78bae72a0c38530444a7b2bb610",
+                    "cards": 25,
+                    "tab": "GA 002 06 Inorganic nature"
+                },
+                {
+                    "name": "GA 002 07 Organic nature",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 07 Organic nature",
+                    "version": "1121295a30cdb596ee16a1c23b0b8130204b36119c993554562d689c9d811421",
+                    "cards": 51,
+                    "tab": "GA 002 07 Organic nature"
+                },
+                {
+                    "name": "GA 002 08 Spirit and nature",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 08 Spirit and nature",
+                    "version": "f85a63a93914def668df570f87b3a358af57ee819fabc7ecc0177fd108650f05",
+                    "cards": 30,
+                    "tab": "GA 002 08 Spirit and nature"
+                },
+                {
+                    "name": "GA 002 09 Freedom and art",
+                    "source": "GA 002 Science of Knowing.xlsx#GA 002 09 Freedom and art",
+                    "version": "4c5dccd8722e120a36d78e0167a896914bbcd60be4977f7eb6816cabbd5f7ee8",
+                    "cards": 31,
+                    "tab": "GA 002 09 Freedom and art"
+                }
+            ]
+        },
+        {
+            "file": "GA 003 Truth and Science.xlsx",
+            "bytes": 16236,
+            "sha256": "0e7adb0c84c2cfb42bb6afbdff8b21baabcae496ec146d06da8666cca92e18a2",
+            "group": [
+                "GA",
+                "GA 003 Truth and Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 003 00 Preface, introduction",
+                    "source": "GA 003 Truth and Science.xlsx#GA 003 00 Preface, introduction",
+                    "version": "a85f70b3c60fd68c99d016647e266425edca1e73df84089d1d726f650089ad8f",
+                    "cards": 28,
+                    "tab": "GA 003 00 Preface, introduction"
+                },
+                {
+                    "name": "GA 003 01 Kant's question",
+                    "source": "GA 003 Truth and Science.xlsx#GA 003 01 Kant's question",
+                    "version": "eeccc355ebca338aa73b1ca9460362cb95880c7f47cc793610534274c0516fa8",
+                    "cards": 24,
+                    "tab": "GA 003 01 Kant's question"
+                },
+                {
+                    "name": "GA 003 02 Since Kant",
+                    "source": "GA 003 Truth and Science.xlsx#GA 003 02 Since Kant",
+                    "version": "668373e5e441c41d2ba8361e14bf9f3b349f5bee4370fdaecec336bda793e13b",
+                    "cards": 29,
+                    "tab": "GA 003 02 Since Kant"
+                },
+                {
+                    "name": "GA 003 03 Starting point",
+                    "source": "GA 003 Truth and Science.xlsx#GA 003 03 Starting point",
+                    "version": "239a3a7176f18a04890f039f01a8fc0295aa3748d631ef5f0fbe8c686328672e",
+                    "cards": 32,
+                    "tab": "GA 003 03 Starting point"
+                },
+                {
+                    "name": "GA 003 04 Knowing and reality",
+                    "source": "GA 003 Truth and Science.xlsx#GA 003 04 Knowing and reality",
+                    "version": "a8a4546c1f076edb7ef4f8373a8331d29da0ef2fa576cb3a31fc196c028b5bf8",
+                    "cards": 27,
+                    "tab": "GA 003 04 Knowing and reality"
+                },
+                {
+                    "name": "GA 003 05 Fichte; conclusions",
+                    "source": "GA 003 Truth and Science.xlsx#GA 003 05 Fichte; conclusions",
+                    "version": "c8449d71cfda87d322b8345819c7ed2c9893ee4281a7b83af0b4c61d5091deae",
+                    "cards": 56,
+                    "tab": "GA 003 05 Fichte; conclusions"
+                }
+            ]
+        },
+        {
             "file": "GA 004 Philosophy of Freedom.xlsx",
             "bytes": 51450,
             "sha256": "ccfccfaec3d79bf4014e7126155824ae591469f639ddc8f204eb1957c0163174",
@@ -1675,6 +1932,235 @@
                     "version": "d1d55c9b720ba788a8b90cdcba0189f59da8f5380466b449be99102eefacbdf9",
                     "cards": 33,
                     "tab": "GA 004 16 Appendix 1918"
+                }
+            ]
+        },
+        {
+            "file": "GA 005 Nietzsche, Fighter for Freedom.xlsx",
+            "bytes": 28977,
+            "sha256": "cfc97b073e9769dc0532ba6011ac15590de427601336c5c8c27322e399fd6b27",
+            "group": [
+                "GA",
+                "GA 005 Nietzsche, Fighter for Freedom"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 005 01 Preface, character",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 01 Preface, character",
+                    "version": "a674d36cbe4da095bdca385bb36b629457a3b410cb4c037ef457a7d311fda60f",
+                    "cards": 59,
+                    "tab": "GA 005 01 Preface, character"
+                },
+                {
+                    "name": "GA 005 02 Superman 1",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 02 Superman 1",
+                    "version": "0f7f137f3b11a383bac91ba91f1881c77970fda06104291d8c607fd3c2e0d8a2",
+                    "cards": 48,
+                    "tab": "GA 005 02 Superman 1"
+                },
+                {
+                    "name": "GA 005 03 Superman 2",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 03 Superman 2",
+                    "version": "0325f26e73ee13c02635267ec12ef7b3e8ddf0a0e277aaeaa53fe92ee9a61806",
+                    "cards": 55,
+                    "tab": "GA 005 03 Superman 2"
+                },
+                {
+                    "name": "GA 005 04 Superman 3",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 04 Superman 3",
+                    "version": "d0c20c66f1d05374c497046b76b39ab224f0e0e63e975959d4dc4462c536a0b8",
+                    "cards": 53,
+                    "tab": "GA 005 04 Superman 3"
+                },
+                {
+                    "name": "GA 005 05 Path of development",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 05 Path of development",
+                    "version": "2251179dfbd03ccf3dbf8014308407bb0bffaada1f2e3740e10e859d97d8ad4c",
+                    "cards": 60,
+                    "tab": "GA 005 05 Path of development"
+                },
+                {
+                    "name": "GA 005 06 Psychopathology",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 06 Psychopathology",
+                    "version": "ebd6091932fc155450cde4f5ceda72c54af872511bd1549a28d60cf738c86212",
+                    "cards": 60,
+                    "tab": "GA 005 06 Psychopathology"
+                },
+                {
+                    "name": "GA 005 07 Personality",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 07 Personality",
+                    "version": "e2d57213af32d11df84011a2892b7cb943522fac73e89fa31f925dd408a6b7a9",
+                    "cards": 43,
+                    "tab": "GA 005 07 Personality"
+                },
+                {
+                    "name": "GA 005 08 Memorial address",
+                    "source": "GA 005 Nietzsche, Fighter for Freedom.xlsx#GA 005 08 Memorial address",
+                    "version": "c701c63b713bf26f63d587334201af7a9a8e45e7719e25620c94a009b55751f9",
+                    "cards": 32,
+                    "tab": "GA 005 08 Memorial address"
+                }
+            ]
+        },
+        {
+            "file": "GA 006 Goethe's World View.xlsx",
+            "bytes": 40537,
+            "sha256": "8e0975dc5ca7a4f606c46e33c6facdc2b0436daebe7182c02a7ddfd3da271f61",
+            "group": [
+                "GA",
+                "GA 006 Goethe's World View"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 006 00 Prefaces & intro",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 00 Prefaces & intro",
+                    "version": "7bb506c3ce27160074f2ff4f8e080cf78d32974dc13fa82328a91e12cf752863",
+                    "cards": 28,
+                    "tab": "GA 006 00 Prefaces & intro"
+                },
+                {
+                    "name": "GA 006 01 Schiller, Plato",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 01 Schiller, Plato",
+                    "version": "6472f0a127cbf9e0534d4eeeebd166de32743355bf5ed5884142470c146a873e",
+                    "cards": 34,
+                    "tab": "GA 006 01 Schiller, Plato"
+                },
+                {
+                    "name": "GA 006 02 Platonic consequences",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 02 Platonic consequences",
+                    "version": "739abbdb4ac2600153ea6631d55b0537d9853d220386be9436ca3b91b927bf9f",
+                    "cards": 32,
+                    "tab": "GA 006 02 Platonic consequences"
+                },
+                {
+                    "name": "GA 006 03 Goethe and Platonism",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 03 Goethe and Platonism",
+                    "version": "470aeb5be698819a8adf0fe0d2614a64dd22015628756278dc3f1a4910a00315",
+                    "cards": 46,
+                    "tab": "GA 006 03 Goethe and Platonism"
+                },
+                {
+                    "name": "GA 006 04 Personality",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 04 Personality",
+                    "version": "6a819bdae077b8e4faed5470461d177bab6b879493ca666dd45d15f5fa9c3625",
+                    "cards": 41,
+                    "tab": "GA 006 04 Personality"
+                },
+                {
+                    "name": "GA 006 05 World phenomena",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 05 World phenomena",
+                    "version": "37746643508579a9c4faa531b53329c631858aa59ba8bf7cd4037ae6141682cd",
+                    "cards": 57,
+                    "tab": "GA 006 05 World phenomena"
+                },
+                {
+                    "name": "GA 006 06 Metamorphosis 1",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 06 Metamorphosis 1",
+                    "version": "7f2b5a86af216b6a2719b65774a50d361485a18f994ae038b1fbd8f8107b57ee",
+                    "cards": 54,
+                    "tab": "GA 006 06 Metamorphosis 1"
+                },
+                {
+                    "name": "GA 006 07 Metamorphosis 2",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 07 Metamorphosis 2",
+                    "version": "03243fdb0a06fe7c421d95c532f18a21088e8560c95b4208485496f0d94da029",
+                    "cards": 44,
+                    "tab": "GA 006 07 Metamorphosis 2"
+                },
+                {
+                    "name": "GA 006 08 Metamorphosis 3",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 08 Metamorphosis 3",
+                    "version": "2760d284dc7d488b4c69e6f16f6b4fbfb3f84e95213c3139c013d7143772768e",
+                    "cards": 52,
+                    "tab": "GA 006 08 Metamorphosis 3"
+                },
+                {
+                    "name": "GA 006 09 Colors 1",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 09 Colors 1",
+                    "version": "3871da7eb038a636cce29e9951c1d54678fbee30eed380467b51e6b8096377a7",
+                    "cards": 51,
+                    "tab": "GA 006 09 Colors 1"
+                },
+                {
+                    "name": "GA 006 10 Colors 2",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 10 Colors 2",
+                    "version": "5f2313435c02981d7bf93cb66db91a63deccaae5694ef6c0374ba798e6b1faea",
+                    "cards": 47,
+                    "tab": "GA 006 10 Colors 2"
+                },
+                {
+                    "name": "GA 006 11 Earth to epilogue",
+                    "source": "GA 006 Goethe's World View.xlsx#GA 006 11 Earth to epilogue",
+                    "version": "26de2be107069d59a3336ed2e6ce74df846510984b1cc7bb83330d1114e2fe23",
+                    "cards": 54,
+                    "tab": "GA 006 11 Earth to epilogue"
+                }
+            ]
+        },
+        {
+            "file": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx",
+            "bytes": 28686,
+            "sha256": "7b8b96f5dc53e5742001d5f4f6a4daea740403462584f7f1040472354a4eafd0",
+            "group": [
+                "GA",
+                "GA 007 Mysticism at the Dawn of the Modern Age"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 007 00 Prefaces, intro 1",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 00 Prefaces, intro 1",
+                    "version": "b97749d23366b5623444a9861b5ab8aed89a1433f0d111a4707251f5b100933d",
+                    "cards": 54,
+                    "tab": "GA 007 00 Prefaces, intro 1"
+                },
+                {
+                    "name": "GA 007 01 Introduction 2",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 01 Introduction 2",
+                    "version": "b83a07fce3832ef1ea22b659f5ab74ecba0874f0c359fcc4207bbcaf036a3f0f",
+                    "cards": 39,
+                    "tab": "GA 007 01 Introduction 2"
+                },
+                {
+                    "name": "GA 007 02 Meister Eckhart",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 02 Meister Eckhart",
+                    "version": "661286cb1f3c6ca5a3e2193a56b8fa7b79db46e20fb896401674dd63a1e5c080",
+                    "cards": 41,
+                    "tab": "GA 007 02 Meister Eckhart"
+                },
+                {
+                    "name": "GA 007 03 Friendship with God",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 03 Friendship with God",
+                    "version": "a8fadfc9668573b9b5d918ad2414e49d0d27ad881a35c5f06b45c226a02e3da6",
+                    "cards": 60,
+                    "tab": "GA 007 03 Friendship with God"
+                },
+                {
+                    "name": "GA 007 04 Nicolas of Cusa",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 04 Nicolas of Cusa",
+                    "version": "bd8e767db6bc52cccfb7a926c527917df351c03107c5f2adb018c1bb9e3e589a",
+                    "cards": 57,
+                    "tab": "GA 007 04 Nicolas of Cusa"
+                },
+                {
+                    "name": "GA 007 05 Agrippa, Paracelsus",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 05 Agrippa, Paracelsus",
+                    "version": "e9d473e08d7ff7523373f03c57cb8c672e1f7fdf8f8d24dc61949f3426b04cf0",
+                    "cards": 53,
+                    "tab": "GA 007 05 Agrippa, Paracelsus"
+                },
+                {
+                    "name": "GA 007 06 Weigel and Boehme",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 06 Weigel and Boehme",
+                    "version": "78fbdb99eb5f70698a5e42faabe487debef87e4506c757fbb2279caa240050e7",
+                    "cards": 36,
+                    "tab": "GA 007 06 Weigel and Boehme"
+                },
+                {
+                    "name": "GA 007 07 Bruno to epilogue",
+                    "source": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx#GA 007 07 Bruno to epilogue",
+                    "version": "d23df98cb88e9ff113da7ba618833a45b83734022abb2cc6eab269903b23236a",
+                    "cards": 45,
+                    "tab": "GA 007 07 Bruno to epilogue"
                 }
             ]
         },

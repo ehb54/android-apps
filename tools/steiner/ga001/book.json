@@ -1,0 +1,22 @@
+{
+  "file": "GA 001 Goethean Science.xlsx",
+  "base": "https://rsarchive.org/Books/GA001/English/MP1988/",
+  "tabs": [
+    {"id": "01", "name": "GA 001 01 Plant metamorphosis 1", "page": "GA001_c01.html GA001_c02.html", "from": 1, "to": 23},
+    {"id": "02", "name": "GA 001 02 Plant metamorphosis 2", "page": "GA001_c01.html GA001_c02.html", "from": 24, "to": 29},
+    {"id": "03", "name": "GA 001 03 Animal development", "page": "GA001_c03.html"},
+    {"id": "04a", "name": "GA 001 04a Organic writings 1", "page": "GA001_c04.html", "from": 1, "to": 12},
+    {"id": "04b", "name": "GA 001 04b Organic writings 2", "page": "GA001_c04.html", "from": 13, "to": 42},
+    {"id": "05", "name": "GA 001 05 Way of knowledge", "page": "GA001_c05.html GA001_c06.html"},
+    {"id": "06", "name": "GA 001 06 From art to science", "page": "GA001_c07.html GA001_c08.html"},
+    {"id": "07", "name": "GA 001 07 Epistemology", "page": "GA001_c09.html"},
+    {"id": "08a", "name": "GA 001 08a Knowing & action 1", "page": "GA001_c10.html", "from": 1, "to": 15},
+    {"id": "08b", "name": "GA 001 08b Knowing & action 2", "page": "GA001_c10.html", "from": 16, "to": 33},
+    {"id": "09", "name": "GA 001 09 Other views", "page": "GA001_c11.html"},
+    {"id": "10", "name": "GA 001 10 Mathematics, geology", "page": "GA001_c12.html GA001_c13.html GA001_c14.html GA001_c15.html"},
+    {"id": "11a", "name": "GA 001 11a Goethe as thinker 1", "page": "GA001_c16.html", "from": 1, "to": 35},
+    {"id": "11b", "name": "GA 001 11b Goethe as thinker 2", "page": "GA001_c16.html", "from": 36, "to": 88},
+    {"id": "12", "name": "GA 001 12 Against atomism", "page": "GA001_c17.html"},
+    {"id": "13", "name": "GA 001 13 Aphorisms in prose", "page": "GA001_c18.html"}
+  ]
+}
