@@ -2706,6 +2706,357 @@
             ]
         },
         {
+            "file": "GA 018 Riddles of Philosophy.xlsx",
+            "bytes": 107716,
+            "sha256": "b70f9e5a06ff245d1c55a9c3ff28f67e4566bc9ce47e814b656077f782ba57c2",
+            "group": [
+                "GA",
+                "GA 018 Riddles of Philosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 018 Prefaces",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Prefaces",
+                    "version": "821f764a19a6771675dd5115bc703b2b4f7ab01e3778ce48a07684d964fedfde",
+                    "cards": 38,
+                    "tab": "GA 018 Prefaces"
+                },
+                {
+                    "name": "GA 018 Guiding Thoughts",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Guiding Thoughts",
+                    "version": "d39971e0bede3d82fa70f9b401d547b7e00ac863166b757d91f10c9e69074796",
+                    "cards": 32,
+                    "tab": "GA 018 Guiding Thoughts"
+                },
+                {
+                    "name": "GA 018 Greek Thinkers 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Greek Thinkers 1",
+                    "version": "d368e30624dfe4eab0c5c4330e26bc330c74d1712a0427092d689c0f408ba3f3",
+                    "cards": 59,
+                    "tab": "GA 018 Greek Thinkers 1"
+                },
+                {
+                    "name": "GA 018 Greek Thinkers 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Greek Thinkers 2",
+                    "version": "c0de70f2b7515f267dc20a85071574563541771d2ab81cc44968b6cb8b5518f5",
+                    "cards": 58,
+                    "tab": "GA 018 Greek Thinkers 2"
+                },
+                {
+                    "name": "GA 018 Erigena and Middle Ages",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Erigena and Middle Ages",
+                    "version": "252714aa39e32923a8a4c954e99fa99f3ca5d8bc5cf6452e5a83af5c4acf22ca",
+                    "cards": 39,
+                    "tab": "GA 018 Erigena and Middle Ages"
+                },
+                {
+                    "name": "GA 018 Modern Age 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Modern Age 1",
+                    "version": "9fec409103889192281e1b621f02c0e35c594b8a2df4c2a8764c93fe891b428a",
+                    "cards": 50,
+                    "tab": "GA 018 Modern Age 1"
+                },
+                {
+                    "name": "GA 018 Modern Age 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Modern Age 2",
+                    "version": "c84ec2bc08f9115db54d842052d2484c984b4c66883083b3575f66b6f5e548c5",
+                    "cards": 47,
+                    "tab": "GA 018 Modern Age 2"
+                },
+                {
+                    "name": "GA 018 Kant and Goethe 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Kant and Goethe 1",
+                    "version": "38905eece8fd1c32c259450ec3e468141a4f1099f7128bf0f17c58049bacc673",
+                    "cards": 58,
+                    "tab": "GA 018 Kant and Goethe 1"
+                },
+                {
+                    "name": "GA 018 Kant and Goethe 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Kant and Goethe 2",
+                    "version": "c85381d2f1a6df7ea32380879e1a0edf225ccdeed4a0284feea4c1329405dcc2",
+                    "cards": 57,
+                    "tab": "GA 018 Kant and Goethe 2"
+                },
+                {
+                    "name": "GA 018 Kant and Goethe 3",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Kant and Goethe 3",
+                    "version": "1f2890cf629a6acf32a1c7d247ae484b1e51365886e5b96967a49819029c3ab0",
+                    "cards": 52,
+                    "tab": "GA 018 Kant and Goethe 3"
+                },
+                {
+                    "name": "GA 018 Kant and Goethe 4",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Kant and Goethe 4",
+                    "version": "b26863d783416dc550015ac28aef9bb82afc03ebd592cc44e6578f9dab4535c8",
+                    "cards": 53,
+                    "tab": "GA 018 Kant and Goethe 4"
+                },
+                {
+                    "name": "GA 018 The Classics 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 The Classics 1",
+                    "version": "37ff3b905c4c77b7e97acbd2ede98be9738a808bc99e71b087aee8f621c6ed5c",
+                    "cards": 58,
+                    "tab": "GA 018 The Classics 1"
+                },
+                {
+                    "name": "GA 018 The Classics 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 The Classics 2",
+                    "version": "ed0180a49aef8824ebcdaf7d876f010999291fa3d816ce58a25f1152e5c8a0e3",
+                    "cards": 59,
+                    "tab": "GA 018 The Classics 2"
+                },
+                {
+                    "name": "GA 018 Reactionary Views",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Reactionary Views",
+                    "version": "047aff994fecb44d0d61fdc67571d5701c28bf55216d7834609bbd59829e16b1",
+                    "cards": 59,
+                    "tab": "GA 018 Reactionary Views"
+                },
+                {
+                    "name": "GA 018 Radical Views",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Radical Views",
+                    "version": "3eb3d40d2bcdae53210dcedc756d4d31f362a838225d77c56b09c170388908f6",
+                    "cards": 60,
+                    "tab": "GA 018 Radical Views"
+                },
+                {
+                    "name": "GA 018 Struggle over Spirit 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Struggle over Spirit 1",
+                    "version": "da5981e00108b7eae122f007265599a04db0b92aadcc6b844055ec7f9e477421",
+                    "cards": 56,
+                    "tab": "GA 018 Struggle over Spirit 1"
+                },
+                {
+                    "name": "GA 018 Struggle over Spirit 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Struggle over Spirit 2",
+                    "version": "bc2badfb87f4dc21ff14cdefeaab1dff6c3146f7d29b45856769ed9b74ea5b2d",
+                    "cards": 53,
+                    "tab": "GA 018 Struggle over Spirit 2"
+                },
+                {
+                    "name": "GA 018 Struggle over Spirit 3",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Struggle over Spirit 3",
+                    "version": "93ec2c2793e84b140b0da76c1b7892e08b1dee0581aeed7520fd8ce5c5323eba",
+                    "cards": 48,
+                    "tab": "GA 018 Struggle over Spirit 3"
+                },
+                {
+                    "name": "GA 018 Darwinism 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Darwinism 1",
+                    "version": "9ed013e6405853601eb1272d5fa700560cef4b1533bdfa97cf946cc71696f1ac",
+                    "cards": 49,
+                    "tab": "GA 018 Darwinism 1"
+                },
+                {
+                    "name": "GA 018 Darwinism 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Darwinism 2",
+                    "version": "ba63e05c0a75c3c4912808d471189f54f49b9e8e0180f2f2962f184ac8c52bcb",
+                    "cards": 55,
+                    "tab": "GA 018 Darwinism 2"
+                },
+                {
+                    "name": "GA 018 World as Illusion 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 World as Illusion 1",
+                    "version": "2e26caa460056e7f6e3d0d6b58842cfb46889ec737f05b7aecce95e392091526",
+                    "cards": 57,
+                    "tab": "GA 018 World as Illusion 1"
+                },
+                {
+                    "name": "GA 018 World as Illusion 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 World as Illusion 2",
+                    "version": "9aeb347d073ec4706399f243efc3c0654c6074af79986ea18a4464f20211af7d",
+                    "cards": 56,
+                    "tab": "GA 018 World as Illusion 2"
+                },
+                {
+                    "name": "GA 018 Kant Echoes, Factuality",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Kant Echoes, Factuality",
+                    "version": "4b1ffb6dcc1a2bdb7c0941be58461218ada3f1368bbeea5687192633f0ff93ce",
+                    "cards": 59,
+                    "tab": "GA 018 Kant Echoes, Factuality"
+                },
+                {
+                    "name": "GA 018 Modern Idealism 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Modern Idealism 1",
+                    "version": "474414192feed7310ea5eb2056ba327bf435376597e5a53387394e3aa3fb179b",
+                    "cards": 29,
+                    "tab": "GA 018 Modern Idealism 1"
+                },
+                {
+                    "name": "GA 018 Modern Idealism 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Modern Idealism 2",
+                    "version": "ce89a78159ea880675c2d1b381112e32bc973ccfe6cabc0073516d08bae3a725",
+                    "cards": 51,
+                    "tab": "GA 018 Modern Idealism 2"
+                },
+                {
+                    "name": "GA 018 Modern Man 1",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Modern Man 1",
+                    "version": "c2f02c563300a98690aa07b64d9a68838f1475ac3caee4f0db2455c28d4fd58e",
+                    "cards": 49,
+                    "tab": "GA 018 Modern Man 1"
+                },
+                {
+                    "name": "GA 018 Modern Man 2",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Modern Man 2",
+                    "version": "e6984019e00346e70a5bee4c4f4c41ea2c1b40248bea60e807594b84d29b3a38",
+                    "cards": 50,
+                    "tab": "GA 018 Modern Man 2"
+                },
+                {
+                    "name": "GA 018 Modern Man 3",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Modern Man 3",
+                    "version": "688dfca2aaa9338ca7ae03c5e0aab309a53fba47ef798e5a9d61c0d45d90539a",
+                    "cards": 46,
+                    "tab": "GA 018 Modern Man 3"
+                },
+                {
+                    "name": "GA 018 Outline of Anthroposophy",
+                    "source": "GA 018 Riddles of Philosophy.xlsx#GA 018 Outline of Anthroposophy",
+                    "version": "379494676af5be36b52401e4db5ce37c0f3a73b0c603186f366d39ae9095e1a5",
+                    "cards": 62,
+                    "tab": "GA 018 Outline of Anthroposophy"
+                }
+            ]
+        },
+        {
+            "file": "GA 018a Worldviews 19th Century.xlsx",
+            "bytes": 66939,
+            "sha256": "a322724566692eb16a3c4979378380e54e0b715b3fd2f1794cd0f9858d6c4d2a",
+            "group": [
+                "GA",
+                "GA 018a Worldviews 19th Century"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 018a Preface, Introduction",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Preface, Introduction",
+                    "version": "101b42534b48a51e68ba9452e89ef08b68d3ade97cfa77edf43233feb15fd7ea",
+                    "cards": 51,
+                    "tab": "GA 018a Preface, Introduction"
+                },
+                {
+                    "name": "GA 018a Kant and Goethe 1",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Kant and Goethe 1",
+                    "version": "184a8d11eba28a78e2e8d7f7c9a6b80810bd5afcb16bc8d3c7903d2549e95eea",
+                    "cards": 53,
+                    "tab": "GA 018a Kant and Goethe 1"
+                },
+                {
+                    "name": "GA 018a Kant and Goethe 2",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Kant and Goethe 2",
+                    "version": "d1445958cee101d8561f2da0478f6dc630dbfea0758b909845fcd6d324103327",
+                    "cards": 58,
+                    "tab": "GA 018a Kant and Goethe 2"
+                },
+                {
+                    "name": "GA 018a Kant and Goethe 3",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Kant and Goethe 3",
+                    "version": "eebde68165ecebc5d7db93f74a0561cb55e64c023152e29b89d76a628425e2b8",
+                    "cards": 50,
+                    "tab": "GA 018a Kant and Goethe 3"
+                },
+                {
+                    "name": "GA 018a The Classics 1",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a The Classics 1",
+                    "version": "7da5f6caaaae51052e5b980f266691bf48e07a16084e0f029090fa51ebd0515e",
+                    "cards": 47,
+                    "tab": "GA 018a The Classics 1"
+                },
+                {
+                    "name": "GA 018a The Classics 2",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a The Classics 2",
+                    "version": "bab06c2928d1a35f4b4c77ec3170522797570ba1acfd142156c831d0a42d8609",
+                    "cards": 57,
+                    "tab": "GA 018a The Classics 2"
+                },
+                {
+                    "name": "GA 018a Reactionary Views",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Reactionary Views",
+                    "version": "05585c946edab55596704453e0beefd665a63c133533e692ab12053cfa765c02",
+                    "cards": 60,
+                    "tab": "GA 018a Reactionary Views"
+                },
+                {
+                    "name": "GA 018a Radical Views",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Radical Views",
+                    "version": "02e8bb3d6efbdc24500b0330be9d503b355231f94e772bd770f881fa41f004c5",
+                    "cards": 61,
+                    "tab": "GA 018a Radical Views"
+                },
+                {
+                    "name": "GA 018a Battle for the Mind 1",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Battle for the Mind 1",
+                    "version": "09b77fbd4267fd5584e5db8b8b20e250ecbdf64b64eadce77e8cd3f5d8caabc1",
+                    "cards": 53,
+                    "tab": "GA 018a Battle for the Mind 1"
+                },
+                {
+                    "name": "GA 018a Battle for the Mind 2",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Battle for the Mind 2",
+                    "version": "baf5afd825b98bd0ce20bd97c93ac93fed5e13b6bca8982c7e8a96706101b886",
+                    "cards": 50,
+                    "tab": "GA 018a Battle for the Mind 2"
+                },
+                {
+                    "name": "GA 018a Darwinism 1",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Darwinism 1",
+                    "version": "eff5a3eb65286c80d6d52adf7770cba8133e69fceaa8407b30a163529004c84d",
+                    "cards": 46,
+                    "tab": "GA 018a Darwinism 1"
+                },
+                {
+                    "name": "GA 018a Darwinism 2",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Darwinism 2",
+                    "version": "5a3b3ae8afcaf4a4f4036c9de4550ee4fb38f068c65562164330a5e81925c53a",
+                    "cards": 46,
+                    "tab": "GA 018a Darwinism 2"
+                },
+                {
+                    "name": "GA 018a World as Illusion 1",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a World as Illusion 1",
+                    "version": "23e4ebb0385fd12e22216b92f2801bbb19b6d62d3469834b114d56710c2b1817",
+                    "cards": 56,
+                    "tab": "GA 018a World as Illusion 1"
+                },
+                {
+                    "name": "GA 018a World as Illusion 2",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a World as Illusion 2",
+                    "version": "1a3e98d5daa5219e9b82e0abfd5e550db59e6d5b34345e1ad816b6f10dce3975",
+                    "cards": 58,
+                    "tab": "GA 018a World as Illusion 2"
+                },
+                {
+                    "name": "GA 018a Factual Fanaticism 1",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Factual Fanaticism 1",
+                    "version": "529b196c8ffcaea47ae67dab6fcb90c4c440f4769f714f9a9a0e2c9f26b7ba04",
+                    "cards": 44,
+                    "tab": "GA 018a Factual Fanaticism 1"
+                },
+                {
+                    "name": "GA 018a Factual Fanaticism 2",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Factual Fanaticism 2",
+                    "version": "18edfea2c3eb6f9307fd24ebca75de66e32cf5bb1db4e05d15121e49875be891",
+                    "cards": 49,
+                    "tab": "GA 018a Factual Fanaticism 2"
+                },
+                {
+                    "name": "GA 018a Modern Idealism",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Modern Idealism",
+                    "version": "6a8117d6cfc5eb1abd4fc809a8ba4bff8280e09d4652aff8304d75f7c5aa8886",
+                    "cards": 55,
+                    "tab": "GA 018a Modern Idealism"
+                },
+                {
+                    "name": "GA 018a Modern Man, Outlook",
+                    "source": "GA 018a Worldviews 19th Century.xlsx#GA 018a Modern Man, Outlook",
+                    "version": "9c2566183d7dfc3a1ab4c8370146e3f0b0ac0ebdf8b31e7bb64c7944399e05f4",
+                    "cards": 39,
+                    "tab": "GA 018a Modern Man, Outlook"
+                }
+            ]
+        },
+        {
             "file": "GA 019 World War I Documents.xlsx",
             "bytes": 27796,
             "sha256": "86d086f62b5a3c42cf451c34abc1a6b9a206fa2fd7c9f4b325c09db4d15beecc",
@@ -2762,6 +3113,140 @@
                     "version": "dbfdfeec291cf7d2470d50ebd0ca2c03141a9a8f593120ad51c896132cd8ca25",
                     "cards": 60,
                     "tab": "GA 019 The Matin interview"
+                }
+            ]
+        },
+        {
+            "file": "GA 020 Riddle of Man.xlsx",
+            "bytes": 31852,
+            "sha256": "878889eda00c717ead714b8fc1817c5568a0ec45b249913fee8243f4eb15df39",
+            "group": [
+                "GA",
+                "GA 020 Riddle of Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 020 Foreword, Introduction",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 Foreword, Introduction",
+                    "version": "2dae54057fe539fb40097a5e3ff7f6a3e3d957e61599efd2a0c0241c77d42a32",
+                    "cards": 41,
+                    "tab": "GA 020 Foreword, Introduction"
+                },
+                {
+                    "name": "GA 020 Fichte",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 Fichte",
+                    "version": "9722b3519c74295e7df86f003ee86cf8fc4c835b33142efa0d7992e9032d63fa",
+                    "cards": 34,
+                    "tab": "GA 020 Fichte"
+                },
+                {
+                    "name": "GA 020 Schelling and Hegel",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 Schelling and Hegel",
+                    "version": "82482a44fd338f5a8991c5222abd5abf54508cc626ccd39fae71158fbed5b1fd",
+                    "cards": 56,
+                    "tab": "GA 020 Schelling and Hegel"
+                },
+                {
+                    "name": "GA 020 A Forgotten Stream",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 A Forgotten Stream",
+                    "version": "f69319279b56126047945a46d047c75746e7eda6448270af1bb6de48098f6d70",
+                    "cards": 60,
+                    "tab": "GA 020 A Forgotten Stream"
+                },
+                {
+                    "name": "GA 020 Austria 1",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 Austria 1",
+                    "version": "bf1aa64a12deab4364e592a5902c4ee05bd599c10b7104020a20f7e2d34fe1af",
+                    "cards": 42,
+                    "tab": "GA 020 Austria 1"
+                },
+                {
+                    "name": "GA 020 Austria 2",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 Austria 2",
+                    "version": "608bc06e729ea51027605e9096bbbe7b02728e3067f8b668d0a63d674f1de9ed",
+                    "cards": 42,
+                    "tab": "GA 020 Austria 2"
+                },
+                {
+                    "name": "GA 020 Austria 3",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 Austria 3",
+                    "version": "e275ab97fe16a39fd1246b12cdfa63ab9eb87756e97e09ec3d293c183acc4759",
+                    "cards": 41,
+                    "tab": "GA 020 Austria 3"
+                },
+                {
+                    "name": "GA 020 New Perspectives 1",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 New Perspectives 1",
+                    "version": "def52a10c136dcfd7f5bf452cff610928246a02f3dd6601e9b15449bcb70a5d6",
+                    "cards": 47,
+                    "tab": "GA 020 New Perspectives 1"
+                },
+                {
+                    "name": "GA 020 New Perspectives 2",
+                    "source": "GA 020 Riddle of Man.xlsx#GA 020 New Perspectives 2",
+                    "version": "850b450d6e55f9068311666b3d09f5d9e0ab7d314b20cb83e3ec1719fd8938fc",
+                    "cards": 51,
+                    "tab": "GA 020 New Perspectives 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 021 Riddles of the Soul.xlsx",
+            "bytes": 28601,
+            "sha256": "6f33c3575736b92653fd5a2803ab53bea86a21678b49a1dbb23fc2927303c6c3",
+            "group": [
+                "GA",
+                "GA 021 Riddles of the Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 021 Anthropology",
+                    "source": "GA 021 Riddles of the Soul.xlsx#GA 021 Anthropology",
+                    "version": "32cd05c1e6d66f72232d7d0eb7ec9122d13963ab4eea15e5000bc6dbc11eeb18",
+                    "cards": 57,
+                    "tab": "GA 021 Anthropology"
+                },
+                {
+                    "name": "GA 021 Max Dessoir 1",
+                    "source": "GA 021 Riddles of the Soul.xlsx#GA 021 Max Dessoir 1",
+                    "version": "2497f5154a14390753f98ca4429e431707962ee67ca331238b3b179f562226d4",
+                    "cards": 51,
+                    "tab": "GA 021 Max Dessoir 1"
+                },
+                {
+                    "name": "GA 021 Max Dessoir 2",
+                    "source": "GA 021 Riddles of the Soul.xlsx#GA 021 Max Dessoir 2",
+                    "version": "834b448c4aeaa0489b8cc7e80afd735f869d722c69b35c6f581d117a544540d4",
+                    "cards": 53,
+                    "tab": "GA 021 Max Dessoir 2"
+                },
+                {
+                    "name": "GA 021 Franz Brentano 1",
+                    "source": "GA 021 Riddles of the Soul.xlsx#GA 021 Franz Brentano 1",
+                    "version": "b570b81740575466451f8718b4ac4476e0d29a9212c958ba9839a1017204a095",
+                    "cards": 57,
+                    "tab": "GA 021 Franz Brentano 1"
+                },
+                {
+                    "name": "GA 021 Franz Brentano 2",
+                    "source": "GA 021 Riddles of the Soul.xlsx#GA 021 Franz Brentano 2",
+                    "version": "7a43c894c0529e09a43eae22b73ec24ddac4db80bc75a0887c7aa368e8cf6bac",
+                    "cards": 59,
+                    "tab": "GA 021 Franz Brentano 2"
+                },
+                {
+                    "name": "GA 021 Sketches 1",
+                    "source": "GA 021 Riddles of the Soul.xlsx#GA 021 Sketches 1",
+                    "version": "95819b9e90266287bad0ca18120171bca087e1b9ddf1c340c3906667bc58c9fe",
+                    "cards": 56,
+                    "tab": "GA 021 Sketches 1"
+                },
+                {
+                    "name": "GA 021 Sketches 2",
+                    "source": "GA 021 Riddles of the Soul.xlsx#GA 021 Sketches 2",
+                    "version": "61663e83d30e09d5b4b755be706c41a2669449300fc366611c0fdb77f561f5f4",
+                    "cards": 56,
+                    "tab": "GA 021 Sketches 2"
                 }
             ]
         },

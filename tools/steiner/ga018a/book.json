@@ -1,0 +1,24 @@
+{
+  "file": "GA 018a Worldviews 19th Century.xlsx",
+  "base": "https://rsarchive.org/Books/GA018a/English/SOL2024/",
+  "tabs": [
+    {"id": "01", "name": "GA 018a Preface, Introduction", "page": "GA018a0101.html GA018a0102.html"},
+    {"id": "02", "name": "GA 018a Kant and Goethe 1", "page": "GA018a0103.html", "to": 13},
+    {"id": "03", "name": "GA 018a Kant and Goethe 2", "page": "GA018a0103.html", "from": 14, "to": 37},
+    {"id": "04", "name": "GA 018a Kant and Goethe 3", "page": "GA018a0103.html", "from": 38},
+    {"id": "05", "name": "GA 018a The Classics 1", "page": "GA018a0104.html", "to": 14},
+    {"id": "06", "name": "GA 018a The Classics 2", "page": "GA018a0104.html", "from": 15},
+    {"id": "07", "name": "GA 018a Reactionary Views", "page": "GA018a0105.html"},
+    {"id": "08", "name": "GA 018a Radical Views", "page": "GA018a0106.html"},
+    {"id": "09", "name": "GA 018a Battle for the Mind 1", "page": "GA018a0201.html GA018a0202.html", "to": 23},
+    {"id": "10", "name": "GA 018a Battle for the Mind 2", "page": "GA018a0202.html", "from": 23},
+    {"id": "11", "name": "GA 018a Darwinism 1", "page": "GA018a0203.html", "to": 21},
+    {"id": "12", "name": "GA 018a Darwinism 2", "page": "GA018a0203.html", "from": 22},
+    {"id": "13", "name": "GA 018a World as Illusion 1", "page": "GA018a0204.html", "to": 22},
+    {"id": "14", "name": "GA 018a World as Illusion 2", "page": "GA018a0204.html", "from": 23},
+    {"id": "15", "name": "GA 018a Factual Fanaticism 1", "page": "GA018a0205.html", "to": 15},
+    {"id": "16", "name": "GA 018a Factual Fanaticism 2", "page": "GA018a0205.html", "from": 16},
+    {"id": "17", "name": "GA 018a Modern Idealism", "page": "GA018a0206.html"},
+    {"id": "18", "name": "GA 018a Modern Man, Outlook", "page": "GA018a0207.html GA018a0208.html"}
+  ]
+}
