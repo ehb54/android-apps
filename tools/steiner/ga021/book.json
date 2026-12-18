@@ -1,0 +1,13 @@
+{
+  "file": "GA 021 Riddles of the Soul.xlsx",
+  "base": "https://rsarchive.org/Books/GA021/English/MP1996/",
+  "tabs": [
+    {"id": "01", "name": "GA 021 Anthropology", "page": "GA021_preface.html GA021_c01.html"},
+    {"id": "02", "name": "GA 021 Max Dessoir 1", "page": "GA021_c02.html", "to": 19},
+    {"id": "03", "name": "GA 021 Max Dessoir 2", "page": "GA021_c02.html", "from": 20},
+    {"id": "04", "name": "GA 021 Franz Brentano 1", "page": "GA021_c03.html", "to": 19},
+    {"id": "05", "name": "GA 021 Franz Brentano 2", "page": "GA021_c03.html", "from": 20},
+    {"id": "06", "name": "GA 021 Sketches 1", "page": "GA021_c04-1.html GA021_c04-2.html GA021_c04-3.html GA021_c04-4.html GA021_c04-5.html"},
+    {"id": "07", "name": "GA 021 Sketches 2", "page": "GA021_c04-6.html GA021_c04-7.html GA021_c04-8.html GA021_c04-9.html"}
+  ]
+}

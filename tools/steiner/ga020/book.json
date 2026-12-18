@@ -1,0 +1,15 @@
+{
+  "file": "GA 020 Riddle of Man.xlsx",
+  "base": "https://rsarchive.org/Books/GA020/English/MP1990/",
+  "tabs": [
+    {"id": "01", "name": "GA 020 Foreword, Introduction", "page": "GA020_c01.html"},
+    {"id": "02", "name": "GA 020 Fichte", "page": "GA020_c02-01.html"},
+    {"id": "03", "name": "GA 020 Schelling and Hegel", "page": "GA020_c02-02.html GA020_c02-03.html"},
+    {"id": "04", "name": "GA 020 A Forgotten Stream", "page": "GA020_c03.html"},
+    {"id": "05", "name": "GA 020 Austria 1", "page": "GA020_c04.html", "to": 22},
+    {"id": "06", "name": "GA 020 Austria 2", "page": "GA020_c04.html", "from": 23, "to": 30},
+    {"id": "07", "name": "GA 020 Austria 3", "page": "GA020_c04.html", "from": 31},
+    {"id": "08", "name": "GA 020 New Perspectives 1", "page": "GA020_c05.html", "to": 11},
+    {"id": "09", "name": "GA 020 New Perspectives 2", "page": "GA020_c05.html", "from": 12}
+  ]
+}
