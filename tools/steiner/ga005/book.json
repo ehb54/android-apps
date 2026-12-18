@@ -1,0 +1,14 @@
+{
+  "file": "GA 005 Nietzsche, Fighter for Freedom.xlsx",
+  "base": "https://rsarchive.org/Books/GA005/English/RSPI1960/",
+  "tabs": [
+    {"id": "01", "name": "GA 005 01 Preface, character", "page": "GA005_preface.html GA005_c01_1.html"},
+    {"id": "02", "name": "GA 005 02 Superman 1", "page": "GA005_c01_2.html", "from": 1, "to": 47},
+    {"id": "03", "name": "GA 005 03 Superman 2", "page": "GA005_c01_2.html", "from": 48, "to": 74},
+    {"id": "04", "name": "GA 005 04 Superman 3", "page": "GA005_c01_2.html", "from": 75, "to": 113},
+    {"id": "05", "name": "GA 005 05 Path of development", "page": "GA005_c01_3.html"},
+    {"id": "06", "name": "GA 005 06 Psychopathology", "page": "GA005_c02.html"},
+    {"id": "07", "name": "GA 005 07 Personality", "page": "GA005_c03.html"},
+    {"id": "08", "name": "GA 005 08 Memorial address", "page": "GA005_c04.html"}
+  ]
+}

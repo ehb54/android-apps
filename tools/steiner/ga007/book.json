@@ -1,0 +1,14 @@
+{
+  "file": "GA 007 Mysticism at the Dawn of the Modern Age.xlsx",
+  "base": "https://rsarchive.org/Books/GA007/English/RSP1960/",
+  "tabs": [
+    {"id": "00", "name": "GA 007 00 Prefaces, intro 1", "page": "GA007_pre1923.html GA007_pre1901.html GA007_intro.html", "from": 1, "to": 24},
+    {"id": "01", "name": "GA 007 01 Introduction 2", "page": "GA007_pre1923.html GA007_pre1901.html GA007_intro.html", "from": 25, "to": 39},
+    {"id": "02", "name": "GA 007 02 Meister Eckhart", "page": "GA007_meister.html"},
+    {"id": "03", "name": "GA 007 03 Friendship with God", "page": "GA007_friendship.html"},
+    {"id": "04", "name": "GA 007 04 Nicolas of Cusa", "page": "GA007_cardinal.html"},
+    {"id": "05", "name": "GA 007 05 Agrippa, Paracelsus", "page": "GA007_agrippa.html"},
+    {"id": "06", "name": "GA 007 06 Weigel and Boehme", "page": "GA007_valentin.html"},
+    {"id": "07", "name": "GA 007 07 Bruno to epilogue", "page": "GA007_giordano.html GA007_epilog.html"}
+  ]
+}
