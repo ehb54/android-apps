@@ -1,0 +1,24 @@
+{
+  "file": "GA 026 Anthroposophical Leading Thoughts.xlsx",
+  "base": "https://rsarchive.org/Books/GA026/English/RSP1973/",
+  "tabs": [
+    {"id": "01", "name": "GA 026 01 Leading Thoughts", "page": "GA026_a01.html"},
+    {"id": "02", "name": "GA 026 02 Picture nature", "page": "GA026_a02.html"},
+    {"id": "03", "name": "GA 026 03 Destiny; kingdoms", "page": "GA026_a03.html GA026_a04.html"},
+    {"id": "04", "name": "GA 026 04 Use; Michael Age", "page": "GA026_a05.html GA026_c01.html"},
+    {"id": "05", "name": "GA 026 05 Before Michael", "page": "GA026_c02.html GA026_c02a.html GA026_c03.html"},
+    {"id": "06", "name": "GA 026 06 Michael and Ahriman", "page": "GA026_c04.html GA026_c05.html"},
+    {"id": "07", "name": "GA 026 07 Michael and Christ", "page": "GA026_c06.html GA026_c07.html"},
+    {"id": "08", "name": "GA 026 08 World-thoughts", "page": "GA026_c08.html GA026_c09.html"},
+    {"id": "09", "name": "GA 026 09 First Study", "page": "GA026_c10.html"},
+    {"id": "10", "name": "GA 026 10 Second Study", "page": "GA026_c11.html GA026_c12.html"},
+    {"id": "11", "name": "GA 026 11 Third Study; Logos", "page": "GA026_c13.html GA026_c14.html"},
+    {"id": "12", "name": "GA 026 12 Heavenly history", "page": "GA026_c15.html"},
+    {"id": "13", "name": "GA 026 13 Looking back", "page": "GA026_c16.html GA026_c17.html GA026_c18.html"},
+    {"id": "14", "name": "GA 026 14 Earth; sleep", "page": "GA026_c19.html GA026_c20.html"},
+    {"id": "15", "name": "GA 026 15 Gnosis; freedom", "page": "GA026_c21.html GA026_c22.html"},
+    {"id": "16", "name": "GA 026 16 Macrocosmic man", "page": "GA026_c23.html GA026_c24.html"},
+    {"id": "17", "name": "GA 026 17 Senses; conscience", "page": "GA026_c25.html GA026_c26.html"},
+    {"id": "18", "name": "GA 026 18 Toward sub-nature", "page": "GA026_c27.html GA026_c28.html GA026_c29.html"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "file": "GA 025 Cosmology, Religion and Philosophy.xlsx",
+  "base": "https://rsarchive.org/Books/GA025/English/RPC1943/",
+  "tabs": [
+    {"id": "01", "name": "GA 025 Chapters 01-02", "page": "GA025_c01.html GA025_c02.html"},
+    {"id": "02", "name": "GA 025 Chapters 03-04", "page": "GA025_c03.html GA025_c04.html"},
+    {"id": "03", "name": "GA 025 Chapters 05-06", "page": "GA025_c05.html GA025_c06.html"},
+    {"id": "04", "name": "GA 025 Chapters 07-08", "page": "GA025_c07.html GA025_c08.html"},
+    {"id": "05", "name": "GA 025 Chapters 09-10", "page": "GA025_c09.html GA025_c10.html"}
+  ]
+}

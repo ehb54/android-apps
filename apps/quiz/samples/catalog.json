@@ -3737,6 +3737,541 @@
             ]
         },
         {
+            "file": "GA 022 Goethe's Standard of the Soul.xlsx",
+            "bytes": 14863,
+            "sha256": "23f27fe79ebc73fdcd8315f75441764198e57ee4f1b3088c8b7f6122f377d5ee",
+            "group": [
+                "GA",
+                "GA 022 Goethe's Standard of the Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 022 01a Faust, esoteric 1",
+                    "source": "GA 022 Goethe's Standard of the Soul.xlsx#GA 022 01a Faust, esoteric 1",
+                    "version": "6180de9ff99c07fafc4a8cca7f649b7fb0368b07ded3b08f346a1c7ee86ba16e",
+                    "cards": 44,
+                    "tab": "GA 022 01a Faust, esoteric 1"
+                },
+                {
+                    "name": "GA 022 01b Faust, esoteric 2",
+                    "source": "GA 022 Goethe's Standard of the Soul.xlsx#GA 022 01b Faust, esoteric 2",
+                    "version": "4179983c443ad97a918fe52f15d3dd0b556f030a3e0a2e642fe6ccf408d9f054",
+                    "cards": 48,
+                    "tab": "GA 022 01b Faust, esoteric 2"
+                },
+                {
+                    "name": "GA 022 02 The soul in Faust",
+                    "source": "GA 022 Goethe's Standard of the Soul.xlsx#GA 022 02 The soul in Faust",
+                    "version": "a84172d3b8c64aac071f73be1480b54056986b5f344b6cfc844517e0aae615a2",
+                    "cards": 46,
+                    "tab": "GA 022 02 The soul in Faust"
+                },
+                {
+                    "name": "GA 022 03 Soul in Fairy Tale",
+                    "source": "GA 022 Goethe's Standard of the Soul.xlsx#GA 022 03 Soul in Fairy Tale",
+                    "version": "4177b3b96a17e4534f2561109b7a52398c03bf60f5fe7a830ce6a1ef44be9ec9",
+                    "cards": 54,
+                    "tab": "GA 022 03 Soul in Fairy Tale"
+                }
+            ]
+        },
+        {
+            "file": "GA 023 Basic Issues of the Social Question.xlsx",
+            "bytes": 24188,
+            "sha256": "2c5e79404d0ca2f27cf5f1c512d974b8b7a074ca1330acc31f8ac05d38e20c5b",
+            "group": [
+                "GA",
+                "GA 023 Basic Issues of the Social Question"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 023 00 Prefaces",
+                    "source": "GA 023 Basic Issues of the Social Question.xlsx#GA 023 00 Prefaces",
+                    "version": "f5d7cbe62f9464184f47065e2e4d3276b62caf35ff0018caebc2372184d340d0",
+                    "cards": 45,
+                    "tab": "GA 023 00 Prefaces"
+                },
+                {
+                    "name": "GA 023 01 The social question",
+                    "source": "GA 023 Basic Issues of the Social Question.xlsx#GA 023 01 The social question",
+                    "version": "7ed2f5949cf6f572851175f60b87554eeeffc1cc63a212e07d6385a01c483141",
+                    "cards": 50,
+                    "tab": "GA 023 01 The social question"
+                },
+                {
+                    "name": "GA 023 02 Real solutions",
+                    "source": "GA 023 Basic Issues of the Social Question.xlsx#GA 023 02 Real solutions",
+                    "version": "12b8f7f2c93f87e4151192ebbe216936a9c0239c1e6ca535101c81f431d2fbed",
+                    "cards": 60,
+                    "tab": "GA 023 02 Real solutions"
+                },
+                {
+                    "name": "GA 023 03a Capitalism 1",
+                    "source": "GA 023 Basic Issues of the Social Question.xlsx#GA 023 03a Capitalism 1",
+                    "version": "2039e70c6307a148fa09ead6667207d06e807d405abc5a7cfe6f899f61fc8fad",
+                    "cards": 48,
+                    "tab": "GA 023 03a Capitalism 1"
+                },
+                {
+                    "name": "GA 023 03b Capitalism 2",
+                    "source": "GA 023 Basic Issues of the Social Question.xlsx#GA 023 03b Capitalism 2",
+                    "version": "0c138be0ad0fcad4a2d9ebe63af8f907ae264b57742ea01923b1a8bc42b393cc",
+                    "cards": 60,
+                    "tab": "GA 023 03b Capitalism 2"
+                },
+                {
+                    "name": "GA 023 04 Nations; Appendix",
+                    "source": "GA 023 Basic Issues of the Social Question.xlsx#GA 023 04 Nations; Appendix",
+                    "version": "5ad05feeea583d582573be82d72a4243a5c75e68eb0ec8ed765e5bbc514b8068",
+                    "cards": 57,
+                    "tab": "GA 023 04 Nations; Appendix"
+                }
+            ]
+        },
+        {
+            "file": "GA 025 Cosmology, Religion and Philosophy.xlsx",
+            "bytes": 15025,
+            "sha256": "ad2db89da9bf6511d2681ed774e5892afe43fe681e06ec8c668122bc44093c0a",
+            "group": [
+                "GA",
+                "GA 025 Cosmology, Religion and Philosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 025 Chapters 01-02",
+                    "source": "GA 025 Cosmology, Religion and Philosophy.xlsx#GA 025 Chapters 01-02",
+                    "version": "e24c06c391dbe529af278b7e2aa9d0c1ddc6b1f899540da4035a98668405dbd6",
+                    "cards": 40,
+                    "tab": "GA 025 Chapters 01-02"
+                },
+                {
+                    "name": "GA 025 Chapters 03-04",
+                    "source": "GA 025 Cosmology, Religion and Philosophy.xlsx#GA 025 Chapters 03-04",
+                    "version": "744b9633ed264158d6877d5513f5540f124aa72896f9c2f159b7576c23dc78db",
+                    "cards": 38,
+                    "tab": "GA 025 Chapters 03-04"
+                },
+                {
+                    "name": "GA 025 Chapters 05-06",
+                    "source": "GA 025 Cosmology, Religion and Philosophy.xlsx#GA 025 Chapters 05-06",
+                    "version": "4d67628966e3b74922f61c6fb7d3a9d00fa15b622c116cd7e97c9ea22abae567",
+                    "cards": 35,
+                    "tab": "GA 025 Chapters 05-06"
+                },
+                {
+                    "name": "GA 025 Chapters 07-08",
+                    "source": "GA 025 Cosmology, Religion and Philosophy.xlsx#GA 025 Chapters 07-08",
+                    "version": "6fe22acee6f2e9482f498be26cac5a6924705e026bd7d15490eaad3c94d972c3",
+                    "cards": 37,
+                    "tab": "GA 025 Chapters 07-08"
+                },
+                {
+                    "name": "GA 025 Chapters 09-10",
+                    "source": "GA 025 Cosmology, Religion and Philosophy.xlsx#GA 025 Chapters 09-10",
+                    "version": "592f2f47f1f999cdcac4ff379685912dc81cd72a134da93bd47b5411680613a2",
+                    "cards": 43,
+                    "tab": "GA 025 Chapters 09-10"
+                }
+            ]
+        },
+        {
+            "file": "GA 026 Anthroposophical Leading Thoughts.xlsx",
+            "bytes": 50881,
+            "sha256": "d72dd59f6645e5d95587441be919444b09244dfbe0be9f3e0955d4dc24d44515",
+            "group": [
+                "GA",
+                "GA 026 Anthroposophical Leading Thoughts"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 026 01 Leading Thoughts",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 01 Leading Thoughts",
+                    "version": "69b65b2189fdeef6e32ac930f05fa51d415e0cbfcc3a47f08a332d69925e5e2e",
+                    "cards": 51,
+                    "tab": "GA 026 01 Leading Thoughts"
+                },
+                {
+                    "name": "GA 026 02 Picture nature",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 02 Picture nature",
+                    "version": "ee4c2395e8a00ea5327be8cb41cb101a49357c2a815e811b282d9a858edd4848",
+                    "cards": 31,
+                    "tab": "GA 026 02 Picture nature"
+                },
+                {
+                    "name": "GA 026 03 Destiny; kingdoms",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 03 Destiny; kingdoms",
+                    "version": "1d78a9abbc9fd2e34125b888618ecf92b08a812522099babd291835df868fff5",
+                    "cards": 29,
+                    "tab": "GA 026 03 Destiny; kingdoms"
+                },
+                {
+                    "name": "GA 026 04 Use; Michael Age",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 04 Use; Michael Age",
+                    "version": "84dbf1b51e8884dd31f760f8aa4475b37b558b5fa953d0cc3b6593dcbb4202ae",
+                    "cards": 29,
+                    "tab": "GA 026 04 Use; Michael Age"
+                },
+                {
+                    "name": "GA 026 05 Before Michael",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 05 Before Michael",
+                    "version": "7c4204fea17aaa693d2de1a87c6103ed9273ab1b19710952f981b76eb09fe5d5",
+                    "cards": 40,
+                    "tab": "GA 026 05 Before Michael"
+                },
+                {
+                    "name": "GA 026 06 Michael and Ahriman",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 06 Michael and Ahriman",
+                    "version": "e8238a7b08f7a3f0a36ed0452eb12a3664f222a08d09d07bfc3864ffaac90d8e",
+                    "cards": 30,
+                    "tab": "GA 026 06 Michael and Ahriman"
+                },
+                {
+                    "name": "GA 026 07 Michael and Christ",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 07 Michael and Christ",
+                    "version": "6bcba6eb0e5a4d3c56d21440e7dc60488059f346b39a0d1c02222fc61bb45762",
+                    "cards": 34,
+                    "tab": "GA 026 07 Michael and Christ"
+                },
+                {
+                    "name": "GA 026 08 World-thoughts",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 08 World-thoughts",
+                    "version": "62499b47ea5189d4f4aaec1dd974daa26c38a68fd4c28c08a7be4b69e20088e0",
+                    "cards": 35,
+                    "tab": "GA 026 08 World-thoughts"
+                },
+                {
+                    "name": "GA 026 09 First Study",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 09 First Study",
+                    "version": "ab03ffcb01cc1ad00d9915f44781cefe34c30e5f13f291b46f24d8b5207a9d53",
+                    "cards": 29,
+                    "tab": "GA 026 09 First Study"
+                },
+                {
+                    "name": "GA 026 10 Second Study",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 10 Second Study",
+                    "version": "1a525022e3f895ea205492057924bedd6d9a2c2b7273847e429fba33ea24c785",
+                    "cards": 41,
+                    "tab": "GA 026 10 Second Study"
+                },
+                {
+                    "name": "GA 026 11 Third Study; Logos",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 11 Third Study; Logos",
+                    "version": "0651a0b208e1dcbd11f1ac6c33e098eb6588cfb144039cf5deb1fc56693b261a",
+                    "cards": 48,
+                    "tab": "GA 026 11 Third Study; Logos"
+                },
+                {
+                    "name": "GA 026 12 Heavenly history",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 12 Heavenly history",
+                    "version": "69f9c64d30a1c7df3be77ce91ce16e1f026ab2b5d409d37086540ef6a75a9944",
+                    "cards": 29,
+                    "tab": "GA 026 12 Heavenly history"
+                },
+                {
+                    "name": "GA 026 13 Looking back",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 13 Looking back",
+                    "version": "d87173233ee99a1be79bcd06d7e093ce0e798e8113657c382e8f127216b251cb",
+                    "cards": 51,
+                    "tab": "GA 026 13 Looking back"
+                },
+                {
+                    "name": "GA 026 14 Earth; sleep",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 14 Earth; sleep",
+                    "version": "530a8c958454a51c0424026a80c34d16a6dd0ba67192c5468c447c841b3a94cf",
+                    "cards": 31,
+                    "tab": "GA 026 14 Earth; sleep"
+                },
+                {
+                    "name": "GA 026 15 Gnosis; freedom",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 15 Gnosis; freedom",
+                    "version": "e2927a805c34c663f688457d4f32d581c44cbfa111d39623052fa3f66d103c87",
+                    "cards": 36,
+                    "tab": "GA 026 15 Gnosis; freedom"
+                },
+                {
+                    "name": "GA 026 16 Macrocosmic man",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 16 Macrocosmic man",
+                    "version": "f59e97dac826374de075850e3604a75ce213023a1603fd520687a9fb3a89279e",
+                    "cards": 32,
+                    "tab": "GA 026 16 Macrocosmic man"
+                },
+                {
+                    "name": "GA 026 17 Senses; conscience",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 17 Senses; conscience",
+                    "version": "3839f0291a7bb0bb75fd6d736bcbf0fa70163d3273c841833e3a73a0909fb35e",
+                    "cards": 34,
+                    "tab": "GA 026 17 Senses; conscience"
+                },
+                {
+                    "name": "GA 026 18 Toward sub-nature",
+                    "source": "GA 026 Anthroposophical Leading Thoughts.xlsx#GA 026 18 Toward sub-nature",
+                    "version": "7f67f5dbb1c19bb4a4942a19e10644b33c32dfb61b99557a5c7417fe8cbff61b",
+                    "cards": 43,
+                    "tab": "GA 026 18 Toward sub-nature"
+                }
+            ]
+        },
+        {
+            "file": "GA 027 Fundamentals of Therapy.xlsx",
+            "bytes": 23664,
+            "sha256": "f550e8a227b7fe819b485bd6176e5014a13196ff68157fa49d25add578b0c8d0",
+            "group": [
+                "GA",
+                "GA 027 Fundamentals of Therapy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 027 Preface, Chapter 01",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Preface, Chapter 01",
+                    "version": "021e9a85c8b6b266da0d5477b7e57aefefbca00be290968cf8f8ff56a265bbe5",
+                    "cards": 43,
+                    "tab": "GA 027 Preface, Chapter 01"
+                },
+                {
+                    "name": "GA 027 Chapters 02-04",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Chapters 02-04",
+                    "version": "70edb25ca0cbb6c8282444e607be8641294d49696bf7c9a0452e95fad7887744",
+                    "cards": 40,
+                    "tab": "GA 027 Chapters 02-04"
+                },
+                {
+                    "name": "GA 027 Chapters 05-07",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Chapters 05-07",
+                    "version": "c64341bf74c0813516b6abe68b17fd1eae9b6a63519ba0b231eb24d63bb7f319",
+                    "cards": 38,
+                    "tab": "GA 027 Chapters 05-07"
+                },
+                {
+                    "name": "GA 027 Chapters 08-11",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Chapters 08-11",
+                    "version": "f2e9f88dacef4557319e1a63c19f1b40e4b2018ba83e198d3de6f410f4fe4efe",
+                    "cards": 44,
+                    "tab": "GA 027 Chapters 08-11"
+                },
+                {
+                    "name": "GA 027 Chapters 12-14",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Chapters 12-14",
+                    "version": "f6d0ce7dc9e88e9b40495b45764fc9cc9d2a65ff15f195b7b1ab84608707444f",
+                    "cards": 40,
+                    "tab": "GA 027 Chapters 12-14"
+                },
+                {
+                    "name": "GA 027 Chapters 15-18",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Chapters 15-18",
+                    "version": "e68913d4fc3dd3650d94e61b48f2b132c6ef69177730bd0f9f4587fa0a1a8126",
+                    "cards": 42,
+                    "tab": "GA 027 Chapters 15-18"
+                },
+                {
+                    "name": "GA 027 Chapter 19",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Chapter 19",
+                    "version": "74da48b383ca0bbfa567bc93bc564371156d289ad6da778d6ebcf2cd2a99a64f",
+                    "cards": 60,
+                    "tab": "GA 027 Chapter 19"
+                },
+                {
+                    "name": "GA 027 Chapter 20, Postscript",
+                    "source": "GA 027 Fundamentals of Therapy.xlsx#GA 027 Chapter 20, Postscript",
+                    "version": "2516b6fc52c2a9f0ef54b3f254d4ea8eb2c467294cc08c9e9450f1377a2d7e39",
+                    "cards": 25,
+                    "tab": "GA 027 Chapter 20, Postscript"
+                }
+            ]
+        },
+        {
+            "file": "GA 028 The Story of My Life.xlsx",
+            "bytes": 91197,
+            "sha256": "9c970846d9b608a113ac51f1acad6beda595ba44f8faa058ae5bda8693155e41",
+            "group": [
+                "GA",
+                "GA 028 The Story of My Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 028 Letter, Chapter 01",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Letter, Chapter 01",
+                    "version": "b50116e6864d1b024268eecda3136ba303ce25e8629486df7e3598a7d5bbda6b",
+                    "cards": 57,
+                    "tab": "GA 028 Letter, Chapter 01"
+                },
+                {
+                    "name": "GA 028 Chapter 02",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 02",
+                    "version": "be159025b4e85526fef6bea92ea520cb9f0d95b1dae31ead59afcb42799c986d",
+                    "cards": 50,
+                    "tab": "GA 028 Chapter 02"
+                },
+                {
+                    "name": "GA 028 Chapter 03",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 03",
+                    "version": "ca41f67046690c480c893ff4fe978fa312038bfa5f1964282696a80bfab27d4e",
+                    "cards": 57,
+                    "tab": "GA 028 Chapter 03"
+                },
+                {
+                    "name": "GA 028 Chapter 04",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 04",
+                    "version": "ebc207472832512ae9e98d9b81b83ab6db53dbf9bc534e101dd6a84245cf7550",
+                    "cards": 40,
+                    "tab": "GA 028 Chapter 04"
+                },
+                {
+                    "name": "GA 028 Chapter 05",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 05",
+                    "version": "f402e0ba186f2532e5c17ea08e58c6563a425ec43e7c8e354834aafb3ba5a395",
+                    "cards": 37,
+                    "tab": "GA 028 Chapter 05"
+                },
+                {
+                    "name": "GA 028 Chapter 06",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 06",
+                    "version": "a0b6e7f9baac4216db31ee8562036d0e80fb462297f1a18c9acbf4a7c2091e6e",
+                    "cards": 36,
+                    "tab": "GA 028 Chapter 06"
+                },
+                {
+                    "name": "GA 028 Chapter 07",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 07",
+                    "version": "62315edde91539db8e9a789fa7c437cdc2a4f2016c6d261f2be4041c96f2945d",
+                    "cards": 51,
+                    "tab": "GA 028 Chapter 07"
+                },
+                {
+                    "name": "GA 028 Chapter 08",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 08",
+                    "version": "85dfb094aed1e372c032f40e0d6cb36fc6d3ed37dfe30066b455ea066866b2a2",
+                    "cards": 29,
+                    "tab": "GA 028 Chapter 08"
+                },
+                {
+                    "name": "GA 028 Chapter 09",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 09",
+                    "version": "a8d7995beb34b25c226a559d835f68853bf377ca0ac428b489ba783814d60583",
+                    "cards": 30,
+                    "tab": "GA 028 Chapter 09"
+                },
+                {
+                    "name": "GA 028 Chapters 10-12",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 10-12",
+                    "version": "e982cb417b636f12464a58605ba02079955bd6e0a59b62397b85a800a90948d9",
+                    "cards": 56,
+                    "tab": "GA 028 Chapters 10-12"
+                },
+                {
+                    "name": "GA 028 Chapter 13",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 13",
+                    "version": "291ccfb11d28253364415154bdc4eeca8117bee8ed5244546b4908f5de97e114",
+                    "cards": 42,
+                    "tab": "GA 028 Chapter 13"
+                },
+                {
+                    "name": "GA 028 Chapter 14",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 14",
+                    "version": "1590870f4074f4d09d79e50829834e319ec598e78a11c6ed09d7f3d8b4ba507d",
+                    "cards": 45,
+                    "tab": "GA 028 Chapter 14"
+                },
+                {
+                    "name": "GA 028 Chapter 15",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 15",
+                    "version": "d0545c0cf745a48af05c3023acf23c772dc774c5bda7a5acd240df503874ea6e",
+                    "cards": 45,
+                    "tab": "GA 028 Chapter 15"
+                },
+                {
+                    "name": "GA 028 Chapters 16-17",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 16-17",
+                    "version": "d9560fbf31397b8b8a53690a4fcfa7d0b552a61c86b4c85ba021a95baa4ff992",
+                    "cards": 48,
+                    "tab": "GA 028 Chapters 16-17"
+                },
+                {
+                    "name": "GA 028 Chapter 18",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 18",
+                    "version": "171db4220310195d49d1513576639682d4c22269d7b3495a7a1eca2921aace9e",
+                    "cards": 42,
+                    "tab": "GA 028 Chapter 18"
+                },
+                {
+                    "name": "GA 028 Chapter 19",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 19",
+                    "version": "82c14d08cc2bb3ad6b0259e58f38b72515eef936cc148a12699b8a1133407dfb",
+                    "cards": 41,
+                    "tab": "GA 028 Chapter 19"
+                },
+                {
+                    "name": "GA 028 Chapter 20",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 20",
+                    "version": "5721736da10eec52dc2e5dede0c8ca8429db53c0dfd5b26ebadbc689230bebc0",
+                    "cards": 53,
+                    "tab": "GA 028 Chapter 20"
+                },
+                {
+                    "name": "GA 028 Chapter 21",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 21",
+                    "version": "bbd3d40013a6573fc3648198ce2d45194794e7c82e9165ae6b095ab10beee516",
+                    "cards": 38,
+                    "tab": "GA 028 Chapter 21"
+                },
+                {
+                    "name": "GA 028 Chapter 22",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 22",
+                    "version": "11d890caec3faef002a9da616526a6ea32a6d62379f4a6c335a0665f4140a62d",
+                    "cards": 42,
+                    "tab": "GA 028 Chapter 22"
+                },
+                {
+                    "name": "GA 028 Chapters 23-24",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 23-24",
+                    "version": "cbff342a9fcb62c879f04cce4c51c9b139dc1c2dc4496d9222712d6d4604d0d5",
+                    "cards": 57,
+                    "tab": "GA 028 Chapters 23-24"
+                },
+                {
+                    "name": "GA 028 Chapters 25-26",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 25-26",
+                    "version": "ef4494410276b1770fce77b44f976cc18ebe515892e5e6dc06d87f296319648a",
+                    "cards": 36,
+                    "tab": "GA 028 Chapters 25-26"
+                },
+                {
+                    "name": "GA 028 Chapters 27-29",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 27-29",
+                    "version": "8b2249137cfaef6b847d261e7e9078f1af5c102d40d3c7918d9e0b0e6c493ecf",
+                    "cards": 59,
+                    "tab": "GA 028 Chapters 27-29"
+                },
+                {
+                    "name": "GA 028 Chapter 30",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapter 30",
+                    "version": "4fca5ac730a7cd951d958064ad2379de35b34112d31834609a0433a6251a9e98",
+                    "cards": 43,
+                    "tab": "GA 028 Chapter 30"
+                },
+                {
+                    "name": "GA 028 Chapters 31-32",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 31-32",
+                    "version": "8c082f25bb0e8db11bed238be13d47faf95de74e555aadb70be701a3017fed0f",
+                    "cards": 60,
+                    "tab": "GA 028 Chapters 31-32"
+                },
+                {
+                    "name": "GA 028 Chapters 33-35",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 33-35",
+                    "version": "ec7f31954fc366c33c5fca7104342f11176c02b701ef8d35a7f4e32a878f891e",
+                    "cards": 39,
+                    "tab": "GA 028 Chapters 33-35"
+                },
+                {
+                    "name": "GA 028 Chapters 36-38",
+                    "source": "GA 028 The Story of My Life.xlsx#GA 028 Chapters 36-38",
+                    "version": "064b97fbfddb55b0fc96f33725037910376a6dba92e8d3730a08ce18875b1104",
+                    "cards": 54,
+                    "tab": "GA 028 Chapters 36-38"
+                }
+            ]
+        },
+        {
             "file": "GA 103 Gospel of St. John.xlsx",
             "bytes": 41094,
             "sha256": "95dc31c6d163b30685c202c62325cde73a264270cd6271e9ad94b6ff59ee8e24",

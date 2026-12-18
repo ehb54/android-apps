@@ -1,0 +1,12 @@
+{
+  "file": "GA 023 Basic Issues of the Social Question.xlsx",
+  "base": "https://rsarchive.org/Books/GA023/English/SCR2001/",
+  "tabs": [
+    {"id": "00", "name": "GA 023 00 Prefaces", "page": "GA023_pref4.html GA023_prelim.html"},
+    {"id": "01", "name": "GA 023 01 The social question", "page": "GA023_c01.html"},
+    {"id": "02", "name": "GA 023 02 Real solutions", "page": "GA023_c02.html"},
+    {"id": "03a", "name": "GA 023 03a Capitalism 1", "page": "GA023_c03.html", "from": 1, "to": 30},
+    {"id": "03b", "name": "GA 023 03b Capitalism 2", "page": "GA023_c03.html", "from": 31, "to": 55},
+    {"id": "04", "name": "GA 023 04 Nations; Appendix", "page": "GA023_c04.html GA023_appendix.html"}
+  ]
+}

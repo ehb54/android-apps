@@ -1,0 +1,14 @@
+{
+  "file": "GA 027 Fundamentals of Therapy.xlsx",
+  "base": "https://rsarchive.org/Books/GA027/English/RSP1983/",
+  "tabs": [
+    {"id": "01", "name": "GA 027 Preface, Chapter 01", "page": "GA027_pre1.html GA027_c01.html"},
+    {"id": "02", "name": "GA 027 Chapters 02-04", "page": "GA027_c02.html GA027_c03.html GA027_c04.html"},
+    {"id": "03", "name": "GA 027 Chapters 05-07", "page": "GA027_c05.html GA027_c06.html GA027_c07.html"},
+    {"id": "04", "name": "GA 027 Chapters 08-11", "page": "GA027_c08.html GA027_c09.html GA027_c10.html GA027_c11.html"},
+    {"id": "05", "name": "GA 027 Chapters 12-14", "page": "GA027_c12.html GA027_c13.html GA027_c14.html"},
+    {"id": "06", "name": "GA 027 Chapters 15-18", "page": "GA027_c15.html GA027_c16.html GA027_c17.html GA027_c18.html"},
+    {"id": "07", "name": "GA 027 Chapter 19", "page": "GA027_c19.html"},
+    {"id": "08", "name": "GA 027 Chapter 20, Postscript", "page": "GA027_c20.html GA027_ps.html"}
+  ]
+}
