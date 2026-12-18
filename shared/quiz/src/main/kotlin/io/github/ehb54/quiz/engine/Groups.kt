@@ -51,6 +51,9 @@ fun sampleGroup(file: String): List<String> {
         // H. P. Blavatsky's works, by the year of their first print: "Blavatsky 1888 Secret
         // Doctrine" is in Blavatsky, 1888 Secret Doctrine.
         Regex("Blavatsky \\d{4} .+").matches(name) -> listOf("Blavatsky", name.removePrefix("Blavatsky "))
+        // Medieval Latin texts, quizzed in English, by the year they were written: "Medieval
+        // 1182 Anticlaudianus" is in Medieval, 1182 Anticlaudianus.
+        Regex("Medieval \\d{4} .+").matches(name) -> listOf("Medieval", name.removePrefix("Medieval "))
         else -> emptyList()
     }
 }

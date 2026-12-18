@@ -1,0 +1,17 @@
+{
+  "file": "Medieval 1182 Anticlaudianus.xlsx",
+  "public": true,
+  "language": "la",
+  "source": {"intratext": "LAT0842"},
+  "tabs": [
+    {"id": "01", "name": "Prologues, 1 Nature's council", "parts": ["Prose prologue", "Verse prologue", "Book 1"]},
+    {"id": "02", "name": "2 Reason, Concord, the arts", "parts": ["Book 2"]},
+    {"id": "03", "name": "3 Logic, Rhetoric, the wheels", "parts": ["Book 3"]},
+    {"id": "04", "name": "4 The chariot through the air", "parts": ["Book 4"]},
+    {"id": "05", "name": "5 Theology, beyond the stars", "parts": ["Book 5"]},
+    {"id": "06", "name": "6 Faith, God and Noys", "parts": ["Book 6"]},
+    {"id": "07", "name": "7 Body, soul and the gifts", "parts": ["Book 7"]},
+    {"id": "08", "name": "8 Fortune and Allecto's war", "parts": ["Book 8"]},
+    {"id": "09", "name": "9 The battle, the golden age", "parts": ["Book 9"]}
+  ]
+}

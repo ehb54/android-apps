@@ -7151,6 +7151,80 @@
             ]
         },
         {
+            "file": "Medieval 1182 Anticlaudianus.xlsx",
+            "bytes": 28764,
+            "sha256": "048bb6d047b114c71091050f8d60905cafe0e0a732ab0925ae04eae39afe8332",
+            "group": [
+                "Medieval",
+                "1182 Anticlaudianus"
+            ],
+            "quizzes": [
+                {
+                    "name": "Prologues, 1 Nature's council",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#Prologues, 1 Nature's council",
+                    "version": "85aaf34097883e2e98d39b857a50affd5ba9694ed579492fbbd1b950b26664b8",
+                    "cards": 55,
+                    "tab": "Prologues, 1 Nature's council"
+                },
+                {
+                    "name": "2 Reason, Concord, the arts",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#2 Reason, Concord, the arts",
+                    "version": "0768b22f57f268096fa3be1c7812f52d71ecd95eced92489837e3031e30daa66",
+                    "cards": 42,
+                    "tab": "2 Reason, Concord, the arts"
+                },
+                {
+                    "name": "3 Logic, Rhetoric, the wheels",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#3 Logic, Rhetoric, the wheels",
+                    "version": "d49c33aeea5cab850456268039eef0929a6d443a8dd05804165333e313d17715",
+                    "cards": 44,
+                    "tab": "3 Logic, Rhetoric, the wheels"
+                },
+                {
+                    "name": "4 The chariot through the air",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#4 The chariot through the air",
+                    "version": "5ec70b0717ddcc681671e6f6a99fc77591beaa950a6ee7f9e35d3e9608f619be",
+                    "cards": 50,
+                    "tab": "4 The chariot through the air"
+                },
+                {
+                    "name": "5 Theology, beyond the stars",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#5 Theology, beyond the stars",
+                    "version": "3dd10e84fbaa969d7f290e9aeab05ec5272518690b356119c98eca6251ec7e3f",
+                    "cards": 50,
+                    "tab": "5 Theology, beyond the stars"
+                },
+                {
+                    "name": "6 Faith, God and Noys",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#6 Faith, God and Noys",
+                    "version": "475c4018888c025af29729163d567f000d11116b077aa5113eac990711bb682b",
+                    "cards": 44,
+                    "tab": "6 Faith, God and Noys"
+                },
+                {
+                    "name": "7 Body, soul and the gifts",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#7 Body, soul and the gifts",
+                    "version": "92d1dff838e6c13b954ec833fe4a815441c0eaf397c6f95edefadfc97e0d7bbd",
+                    "cards": 48,
+                    "tab": "7 Body, soul and the gifts"
+                },
+                {
+                    "name": "8 Fortune and Allecto's war",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#8 Fortune and Allecto's war",
+                    "version": "e568484acd7aeeb4743ef9c8cfa6af57ff587b05604144c0dd61ebee6dc7156a",
+                    "cards": 33,
+                    "tab": "8 Fortune and Allecto's war"
+                },
+                {
+                    "name": "9 The battle, the golden age",
+                    "source": "Medieval 1182 Anticlaudianus.xlsx#9 The battle, the golden age",
+                    "version": "dda1b704065b86f4836b3a1bcf1743e0c5ad71899ed08fc78c0192c38f8a406d",
+                    "cards": 36,
+                    "tab": "9 The battle, the golden age"
+                }
+            ]
+        },
+        {
             "file": "Morse code.zip",
             "bytes": 13493,
             "sha256": "29f60634a8fd7dae4ba28f566b263b572bdc15b1374731423a50499442b478c4",

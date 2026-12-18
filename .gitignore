@@ -32,6 +32,9 @@ __pycache__/
 # Rosicrucian quizzes: the texts from Wikisource and archive.org (tools/rosicrucian)
 /tools/rosicrucian/cache/
 
+# Medieval Latin quizzes: IntraText's pages of the Latin texts (tools/medieval)
+/tools/medieval/cache/
+
 # Picture pipeline (tools/pictures): venv, generated images, scratch
 /tools/pictures/.venv/
 /tools/pictures/*/raw/

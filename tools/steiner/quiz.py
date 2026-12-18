@@ -314,7 +314,8 @@ def check(data, tab):
         stems = {w[:5] for p in paragraphs(row) for w in re.findall(r"[^\W\d_]{4,}", text[p - 1].lower().replace("æ", "ae"))}
         words = [w for w in re.findall(r"[^\W\d_]{4,}", row[1].lower()) if w not in SMALL]
         missing = [w for w in words if w[:5] not in stems]
-        if words and len(missing) * 2 >= len(words):
+        # An English card on a text in another language (tools/medieval's Latin) cannot match its words.
+        if words and len(missing) * 2 >= len(words) and data.get("language", "en") == "en":
             print(f"  look: not in paragraph {row[2]}: {missing}: {row[0]} -> {row[1]}")
         # An answer a question spells out needs no knowledge.
         content = [w for w in words if len(w) > 4]
