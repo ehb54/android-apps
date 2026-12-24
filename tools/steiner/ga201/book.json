@@ -1,0 +1,22 @@
+{
+  "file": "GA 201 Man Hieroglyph of the Universe.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA201/English/RSP1972/",
+  "tabs": [
+    {"id": "01", "name": "GA 201 Lecture 01", "page": "19200409a01.html"},
+    {"id": "02", "name": "GA 201 Lecture 02", "page": "19200410p01.html"},
+    {"id": "03", "name": "GA 201 Lecture 03", "page": "19200411p01.html"},
+    {"id": "04", "name": "GA 201 Lecture 04", "page": "19200416p01.html"},
+    {"id": "05", "name": "GA 201 Lecture 05", "page": "19200417p01.html"},
+    {"id": "06", "name": "GA 201 Lecture 06", "page": "19200418p01.html"},
+    {"id": "07", "name": "GA 201 Lecture 07", "page": "19200423p01.html"},
+    {"id": "08", "name": "GA 201 Lecture 08", "page": "19200424p01.html"},
+    {"id": "09", "name": "GA 201 Lecture 09", "page": "19200425p01.html"},
+    {"id": "10", "name": "GA 201 Lecture 10", "page": "19200501p01.html"},
+    {"id": "11", "name": "GA 201 Lecture 11", "page": "19200502p01.html"},
+    {"id": "12", "name": "GA 201 Lecture 12", "page": "19200508p01.html"},
+    {"id": "13", "name": "GA 201 Lecture 13", "page": "19200509p01.html"},
+    {"id": "14", "name": "GA 201 Lecture 14", "page": "19200514p01.html"},
+    {"id": "15", "name": "GA 201 Lecture 15", "page": "19200515p01.html"},
+    {"id": "16", "name": "GA 201 Lecture 16", "page": "19200516p01.html"}
+  ]
+}
