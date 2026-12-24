@@ -1,0 +1,19 @@
+{
+  "file": "GA 095 At the Gates of Spiritual Science.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA095/English/RSPAP1986/",
+  "tabs": [
+    {"id": "01", "name": "GA 095 Lecture 01", "page": "19060822p01.html"},
+    {"id": "02", "name": "GA 095 Lecture 02", "page": "19060823p01.html"},
+    {"id": "03", "name": "GA 095 Lecture 03", "page": "19060824p01.html"},
+    {"id": "04", "name": "GA 095 Lectures 04-05", "page": "19060825p01.html 19060826p01.html"},
+    {"id": "05", "name": "GA 095 Lecture 06", "page": "19060827p01.html"},
+    {"id": "06", "name": "GA 095 Lecture 07", "page": "19060828p01.html"},
+    {"id": "07", "name": "GA 095 Lecture 08", "page": "19060829p01.html"},
+    {"id": "08", "name": "GA 095 Lecture 09", "page": "19060830p01.html"},
+    {"id": "09", "name": "GA 095 Lecture 10", "page": "19060831p01.html"},
+    {"id": "10", "name": "GA 095 Lecture 11", "page": "19060901p01.html"},
+    {"id": "11", "name": "GA 095 Lecture 12", "page": "19060902p01.html"},
+    {"id": "12", "name": "GA 095 Lecture 13", "page": "19060903p01.html"},
+    {"id": "13", "name": "GA 095 Lecture 14", "page": "19060904p01.html"}
+  ]
+}
