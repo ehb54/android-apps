@@ -1,0 +1,17 @@
+{
+  "file": "GA 105 Universe, Earth and Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA105/English/HC1931/",
+  "tabs": [
+    {"id": "01", "name": "GA 105 Lecture 01", "page": "19080804p01.html"},
+    {"id": "02", "name": "GA 105 Lecture 02", "page": "19080805p01.html"},
+    {"id": "03", "name": "GA 105 Lecture 03", "page": "19080806p01.html"},
+    {"id": "04", "name": "GA 105 Lecture 04", "page": "19080807p01.html"},
+    {"id": "05", "name": "GA 105 Lecture 05", "page": "19080808p01.html"},
+    {"id": "06", "name": "GA 105 Lecture 06", "page": "19080810p01.html"},
+    {"id": "07", "name": "GA 105 Lecture 07", "page": "19080811p01.html"},
+    {"id": "08", "name": "GA 105 Lecture 08", "page": "19080812p01.html"},
+    {"id": "09", "name": "GA 105 Lecture 09", "page": "19080813p01.html"},
+    {"id": "10", "name": "GA 105 Lecture 10", "page": "19080814p01.html"},
+    {"id": "11", "name": "GA 105 Lecture 11", "page": "19080816p01.html"}
+  ]
+}

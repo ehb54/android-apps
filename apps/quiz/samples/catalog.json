@@ -5105,6 +5105,277 @@
             ]
         },
         {
+            "file": "GA 105 Universe, Earth and Man.xlsx",
+            "bytes": 38239,
+            "sha256": "719b0ae59a57dfdddc07b72883f9bb9def3a26b4cca5403bb0c0f31c71acea38",
+            "group": [
+                "GA",
+                "GA 105 Universe, Earth and Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 105 Lecture 01",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 01",
+                    "version": "7ba081a3097832220a11dbb2e77439a5e4b24d564dd61672f3841ea10ee94862",
+                    "cards": 53,
+                    "tab": "GA 105 Lecture 01"
+                },
+                {
+                    "name": "GA 105 Lecture 02",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 02",
+                    "version": "6eb29d4cb916e4fdddc04989adfcb782e86689c554807927c78126dceec143a8",
+                    "cards": 54,
+                    "tab": "GA 105 Lecture 02"
+                },
+                {
+                    "name": "GA 105 Lecture 03",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 03",
+                    "version": "60718c8e064249884e6bc7ebd4f1d0b1a37806388954ce4c9a12f174666da0c3",
+                    "cards": 46,
+                    "tab": "GA 105 Lecture 03"
+                },
+                {
+                    "name": "GA 105 Lecture 04",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 04",
+                    "version": "78aef5c55aecb5428bc38969d3daf4d8c0a387cc0c8e1c8ba80edf44902a4ead",
+                    "cards": 43,
+                    "tab": "GA 105 Lecture 04"
+                },
+                {
+                    "name": "GA 105 Lecture 05",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 05",
+                    "version": "f15467146906d78f0d1fbf773bb69b62a30293955be4fe3951e2966996a7dec7",
+                    "cards": 53,
+                    "tab": "GA 105 Lecture 05"
+                },
+                {
+                    "name": "GA 105 Lecture 06",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 06",
+                    "version": "a8588bc71df11c792f46efb97428f568da770822b6607533de951e532d228e96",
+                    "cards": 50,
+                    "tab": "GA 105 Lecture 06"
+                },
+                {
+                    "name": "GA 105 Lecture 07",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 07",
+                    "version": "6a788412cd6335216951aa35dc249de82df26a33f99ab14e6ca27c5ca4b5bcf5",
+                    "cards": 46,
+                    "tab": "GA 105 Lecture 07"
+                },
+                {
+                    "name": "GA 105 Lecture 08",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 08",
+                    "version": "9c7b1fc8278cecaf0fec6028f543318d6ac9c4604b3e1f31dc261915ff4721fd",
+                    "cards": 52,
+                    "tab": "GA 105 Lecture 08"
+                },
+                {
+                    "name": "GA 105 Lecture 09",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 09",
+                    "version": "1107c32359402559336e22ff91cf6ba4b5bdb1a7647e9c47bb1c71802b2d2e3e",
+                    "cards": 56,
+                    "tab": "GA 105 Lecture 09"
+                },
+                {
+                    "name": "GA 105 Lecture 10",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 10",
+                    "version": "fe5a903c79c9d495af799fc5a361c092cd917b93128f52a650f7f73bf5fd05b2",
+                    "cards": 53,
+                    "tab": "GA 105 Lecture 10"
+                },
+                {
+                    "name": "GA 105 Lecture 11",
+                    "source": "GA 105 Universe, Earth and Man.xlsx#GA 105 Lecture 11",
+                    "version": "f628c3a7e5e10727f0233078afed01a970e77c81113fac7271a4d81926ca2610",
+                    "cards": 56,
+                    "tab": "GA 105 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 106 Egyptian Myths and Mysteries.xlsx",
+            "bytes": 37764,
+            "sha256": "81757c677c5f8f897bd742f88b12ce1d56cad85a681ac38a0762442ae4ab9ac1",
+            "group": [
+                "GA",
+                "GA 106 Egyptian Myths and Mysteries"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 106 Lecture 01",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 01",
+                    "version": "8479f600355a1c0e36dbeafb93941210d7f1e042782a287f0db4e43f61860518",
+                    "cards": 39,
+                    "tab": "GA 106 Lecture 01"
+                },
+                {
+                    "name": "GA 106 Lecture 02",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 02",
+                    "version": "680f42f67e7491cac56c71cd2abe108623100d604ebdd6c3a022f6713aebe5c8",
+                    "cards": 50,
+                    "tab": "GA 106 Lecture 02"
+                },
+                {
+                    "name": "GA 106 Lecture 03",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 03",
+                    "version": "6482432117c3ffa2d2e8d5b93563b8ba4895bd70fcb96ae6dbd3a6ba761f6690",
+                    "cards": 40,
+                    "tab": "GA 106 Lecture 03"
+                },
+                {
+                    "name": "GA 106 Lecture 04",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 04",
+                    "version": "2922b3eafb18790a719bbeead7ec1c3e2d5c0a923a5a577954c9cab5237bef98",
+                    "cards": 45,
+                    "tab": "GA 106 Lecture 04"
+                },
+                {
+                    "name": "GA 106 Lecture 05",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 05",
+                    "version": "4f448000a8cad6ac6b95e4c4aeb4d253faef7087076ad41e19627e9762e19c8b",
+                    "cards": 42,
+                    "tab": "GA 106 Lecture 05"
+                },
+                {
+                    "name": "GA 106 Lecture 06",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 06",
+                    "version": "fa79a9e61b9ed256677bf426bc78557475842d9e75a13c97ddaa15f126f4ff62",
+                    "cards": 32,
+                    "tab": "GA 106 Lecture 06"
+                },
+                {
+                    "name": "GA 106 Lecture 07",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 07",
+                    "version": "7c33e196024ecb7a915d89382cbd8417355458e04fa64052388d3e3ae6538a5a",
+                    "cards": 38,
+                    "tab": "GA 106 Lecture 07"
+                },
+                {
+                    "name": "GA 106 Lecture 08",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 08",
+                    "version": "dcb639d8914e02f8dc7da2d7dd5bed9bd0a79bfd296d61222529ed796be066b6",
+                    "cards": 43,
+                    "tab": "GA 106 Lecture 08"
+                },
+                {
+                    "name": "GA 106 Lecture 09",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 09",
+                    "version": "e53ebf5cebd7abee03b3862464c840c0824e66fa64800002188a4978da24f574",
+                    "cards": 46,
+                    "tab": "GA 106 Lecture 09"
+                },
+                {
+                    "name": "GA 106 Lecture 10",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 10",
+                    "version": "e7f97fc6756ebe817a77f4f281534c1e5f969f68b081819cdda6af9b7530f5f7",
+                    "cards": 57,
+                    "tab": "GA 106 Lecture 10"
+                },
+                {
+                    "name": "GA 106 Lecture 11",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 11",
+                    "version": "ead98242ded7145af1c75f6ad0f0eae0a727e2f5a163540d04dfee4741f7ecc1",
+                    "cards": 56,
+                    "tab": "GA 106 Lecture 11"
+                },
+                {
+                    "name": "GA 106 Lecture 12",
+                    "source": "GA 106 Egyptian Myths and Mysteries.xlsx#GA 106 Lecture 12",
+                    "version": "d58ec7fef5720f35b6c0aa7b318314c4ad0e315b0cd64c657dfa0306cb64b8ad",
+                    "cards": 54,
+                    "tab": "GA 106 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 110 Spiritual Hierarchies.xlsx",
+            "bytes": 36065,
+            "sha256": "6e2adaaa994fecc31ad4febd48649b64f76932f9000a1d92202f749c15effcd3",
+            "group": [
+                "GA",
+                "GA 110 Spiritual Hierarchies"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 110 Lecture 01",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 01",
+                    "version": "e291bdb718b99f66390b5e13dc8e2cde1c81926a88ae5ccc811f8df20d64281c",
+                    "cards": 50,
+                    "tab": "GA 110 Lecture 01"
+                },
+                {
+                    "name": "GA 110 Lecture 02",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 02",
+                    "version": "2c41efa226d1506beacae05704d3fb0dc84138cb4fc9d5c6eb5c194f71651cab",
+                    "cards": 51,
+                    "tab": "GA 110 Lecture 02"
+                },
+                {
+                    "name": "GA 110 Lecture 03",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 03",
+                    "version": "20798946497fd42d3e09f608872510f3c2a2df7ff1bf2822d76b3ce545884afe",
+                    "cards": 46,
+                    "tab": "GA 110 Lecture 03"
+                },
+                {
+                    "name": "GA 110 Lecture 04",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 04",
+                    "version": "3879272878c9a4f0cc101857e3358dfbee68c571dfa34b1ca1552d3ff42cade2",
+                    "cards": 42,
+                    "tab": "GA 110 Lecture 04"
+                },
+                {
+                    "name": "GA 110 Lecture 05",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 05",
+                    "version": "88fc869a60efce94f263093cfc698de124a602ed84700fd220fd22e06fa59344",
+                    "cards": 47,
+                    "tab": "GA 110 Lecture 05"
+                },
+                {
+                    "name": "GA 110 Lecture 06",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 06",
+                    "version": "5a3f3cf2255f747785b06d3f9c238573698aa28f6af2c2179797f66bc48a1e46",
+                    "cards": 48,
+                    "tab": "GA 110 Lecture 06"
+                },
+                {
+                    "name": "GA 110 Lecture 07",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 07",
+                    "version": "c35e126f2bff681543f7553eaa9b4cdce25feeb9c410f3e555c011563b23fc50",
+                    "cards": 47,
+                    "tab": "GA 110 Lecture 07"
+                },
+                {
+                    "name": "GA 110 Lecture 08",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 08",
+                    "version": "c23ad75ef4b01cc33e62780b4cb8c277a63aaf3a71923c585960cf75da5acacd",
+                    "cards": 44,
+                    "tab": "GA 110 Lecture 08"
+                },
+                {
+                    "name": "GA 110 Lecture 09",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 09",
+                    "version": "8fc011b4c97643dd8400edf8fc35c0e0f9e686bd88fd41a752dc4a1a03b615bb",
+                    "cards": 49,
+                    "tab": "GA 110 Lecture 09"
+                },
+                {
+                    "name": "GA 110 Lecture 10",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Lecture 10",
+                    "version": "60d20051d12818448ef6ae1fcf864a45054df5aa2489edb0d9997e45c1e54375",
+                    "cards": 59,
+                    "tab": "GA 110 Lecture 10"
+                },
+                {
+                    "name": "GA 110 Questions and Answers",
+                    "source": "GA 110 Spiritual Hierarchies.xlsx#GA 110 Questions and Answers",
+                    "version": "bf6c64270f5df8c2a0eb303cd9666ba86ef5e7fd2e05c589580a4eb31b97da7b",
+                    "cards": 45,
+                    "tab": "GA 110 Questions and Answers"
+                }
+            ]
+        },
+        {
             "file": "GA 112 John and the Other Gospels.xlsx",
             "bytes": 48837,
             "sha256": "29b6dbb2b60e65e64637b00f3877b055ea32be15a3843f9792e7876500687c10",
@@ -5214,6 +5485,330 @@
             ]
         },
         {
+            "file": "GA 114 Gospel of St. Luke.xlsx",
+            "bytes": 39867,
+            "sha256": "eddc7eca6ac1052a337a8b0c386c204e1897d1a07fe2da401516adfa99e92942",
+            "group": [
+                "GA",
+                "GA 114 Gospel of St. Luke"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 114 Lecture 01",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 01",
+                    "version": "33896f4891fafae09f069e11b98659d96f175dc96b699d5d520cae09388a6082",
+                    "cards": 57,
+                    "tab": "GA 114 Lecture 01"
+                },
+                {
+                    "name": "GA 114 Lecture 02",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 02",
+                    "version": "55bcd46404cf38514e14447e37d1dddc656a11197eb3f4d2df38098ad084141c",
+                    "cards": 55,
+                    "tab": "GA 114 Lecture 02"
+                },
+                {
+                    "name": "GA 114 Lecture 03",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 03",
+                    "version": "b0fcfa278aa8a458a94ebccf64becf5567056d85fe98f345da4a3a3d071c2b3d",
+                    "cards": 58,
+                    "tab": "GA 114 Lecture 03"
+                },
+                {
+                    "name": "GA 114 Lecture 04",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 04",
+                    "version": "0189b288235ce3dae1371e17de1c0267c14d0218a4aeb5006f118962a768fc21",
+                    "cards": 55,
+                    "tab": "GA 114 Lecture 04"
+                },
+                {
+                    "name": "GA 114 Lecture 05",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 05",
+                    "version": "f5dd44806b389211c0590c5b664da9604eba79a8f315f4b3c15e37706c0c48c8",
+                    "cards": 57,
+                    "tab": "GA 114 Lecture 05"
+                },
+                {
+                    "name": "GA 114 Lecture 06",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 06",
+                    "version": "794496229f96523e411391f92f84c6991a6a515d603cbd94428510da38761621",
+                    "cards": 53,
+                    "tab": "GA 114 Lecture 06"
+                },
+                {
+                    "name": "GA 114 Lecture 07",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 07",
+                    "version": "7512edbcabd6114a8cb2bf3c6951a080ec97a00426d4f5fd62a7187927331a21",
+                    "cards": 57,
+                    "tab": "GA 114 Lecture 07"
+                },
+                {
+                    "name": "GA 114 Lecture 08",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 08",
+                    "version": "3cbb9a01f54330989eaacff086b7cbf120a4b4c285f3658501abcab87f851d0f",
+                    "cards": 58,
+                    "tab": "GA 114 Lecture 08"
+                },
+                {
+                    "name": "GA 114 Lecture 09",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 09",
+                    "version": "d2940f13b7f606e4b7b57662dd9dd6b6b1021d10355b830d42b25e4ed4fbf31f",
+                    "cards": 53,
+                    "tab": "GA 114 Lecture 09"
+                },
+                {
+                    "name": "GA 114 Lecture 10",
+                    "source": "GA 114 Gospel of St. Luke.xlsx#GA 114 Lecture 10",
+                    "version": "c6f395952d5226f4b09f7996639c80a5230b5aff5bc82b9eaebbed1cdc015bff",
+                    "cards": 57,
+                    "tab": "GA 114 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 116 The Christ Impulse.xlsx",
+            "bytes": 28698,
+            "sha256": "7d5a4a7fa8abf83563eb79fcf0092a6c21aad77291c703660df1fd3cf4865765",
+            "group": [
+                "GA",
+                "GA 116 The Christ Impulse"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 116 Lecture 01",
+                    "source": "GA 116 The Christ Impulse.xlsx#GA 116 Lecture 01",
+                    "version": "b4f0e26713f35b5d5e080e1e96f8ff213cbf98e97c71e020b020f8a7d1d912c3",
+                    "cards": 60,
+                    "tab": "GA 116 Lecture 01"
+                },
+                {
+                    "name": "GA 116 Lecture 02",
+                    "source": "GA 116 The Christ Impulse.xlsx#GA 116 Lecture 02",
+                    "version": "7279af476e8141994d579fbb59e20ac9b824f34a3fdca2f2435fbbdf43819f7d",
+                    "cards": 55,
+                    "tab": "GA 116 Lecture 02"
+                },
+                {
+                    "name": "GA 116 Lecture 03",
+                    "source": "GA 116 The Christ Impulse.xlsx#GA 116 Lecture 03",
+                    "version": "528292551b1a5370084421753d0786700f9ef8120ea0ee2ab47ecd112b30f9aa",
+                    "cards": 60,
+                    "tab": "GA 116 Lecture 03"
+                },
+                {
+                    "name": "GA 116 Lecture 04",
+                    "source": "GA 116 The Christ Impulse.xlsx#GA 116 Lecture 04",
+                    "version": "9192118b39d94f60d9605a357aa54059f123dcf28903ea92e9935cc8395486fa",
+                    "cards": 60,
+                    "tab": "GA 116 Lecture 04"
+                },
+                {
+                    "name": "GA 116 Lecture 05",
+                    "source": "GA 116 The Christ Impulse.xlsx#GA 116 Lecture 05",
+                    "version": "73e15a067de059b99ca0b574a77544ccb0815fc7770cf0dcd1c9b0b971532051",
+                    "cards": 58,
+                    "tab": "GA 116 Lecture 05"
+                },
+                {
+                    "name": "GA 116 Lecture 06",
+                    "source": "GA 116 The Christ Impulse.xlsx#GA 116 Lecture 06",
+                    "version": "284203bb6071fb47f4285d0e993765102775a8583a82cfb96d11703dfc86f4be",
+                    "cards": 58,
+                    "tab": "GA 116 Lecture 06"
+                },
+                {
+                    "name": "GA 116 Lecture 07",
+                    "source": "GA 116 The Christ Impulse.xlsx#GA 116 Lecture 07",
+                    "version": "49490810b1f246558f988e21f5613d306c49cd48b90fd112552db98467de8d58",
+                    "cards": 58,
+                    "tab": "GA 116 Lecture 07"
+                }
+            ]
+        },
+        {
+            "file": "GA 119 Macrocosm and Microcosm.xlsx",
+            "bytes": 46402,
+            "sha256": "b43dd9369d54edf974154bab5f6ed44c44e7bdb2a296644d08a242fbe4a49424",
+            "group": [
+                "GA",
+                "GA 119 Macrocosm and Microcosm"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 119 Lecture 01",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 01",
+                    "version": "aee6f3e77372ffa9904105254b8d94237c3636768e6553a236b0af016c9b3e48",
+                    "cards": 54,
+                    "tab": "GA 119 Lecture 01"
+                },
+                {
+                    "name": "GA 119 Lecture 02",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 02",
+                    "version": "5f5aaa7938680c6bb891f6a3113c1f7ffd7d2ea63f65eec338b78f3213fe5bc5",
+                    "cards": 44,
+                    "tab": "GA 119 Lecture 02"
+                },
+                {
+                    "name": "GA 119 Lecture 03",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 03",
+                    "version": "f9a3897e6a39e99d96bd57fb0cc406220816d47b24130c33e02699cbab5b2531",
+                    "cards": 53,
+                    "tab": "GA 119 Lecture 03"
+                },
+                {
+                    "name": "GA 119 Lecture 04",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 04",
+                    "version": "d0cab579aed9515484cc4511c675fe0225e7a01e80a6d450792d319eed59a576",
+                    "cards": 56,
+                    "tab": "GA 119 Lecture 04"
+                },
+                {
+                    "name": "GA 119 Lecture 05",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 05",
+                    "version": "30861111fe6eeed80a12e6d87de4cdbc1d34d5244b268b8dc23b800ad9f79a66",
+                    "cards": 53,
+                    "tab": "GA 119 Lecture 05"
+                },
+                {
+                    "name": "GA 119 Lecture 06",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 06",
+                    "version": "484bbe8d8a9cfc1bc509e9ee6500a59da2e34e29af788dcb232f7e974c861c61",
+                    "cards": 57,
+                    "tab": "GA 119 Lecture 06"
+                },
+                {
+                    "name": "GA 119 Lecture 07",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 07",
+                    "version": "21bd535b2007b730e3ae11fe3c604e2a5d838ebb988ade440e2469418b3b3321",
+                    "cards": 59,
+                    "tab": "GA 119 Lecture 07"
+                },
+                {
+                    "name": "GA 119 Lecture 08",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 08",
+                    "version": "a59163b944767701138e1bd13c587ad9e2eaad1ab6686e0f3c718ea7545f74ee",
+                    "cards": 56,
+                    "tab": "GA 119 Lecture 08"
+                },
+                {
+                    "name": "GA 119 Lecture 09",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 09",
+                    "version": "d489d769ad15448ac46f714340feca6a1c1a460c7f8b1cca0dcd23f60b650bac",
+                    "cards": 56,
+                    "tab": "GA 119 Lecture 09"
+                },
+                {
+                    "name": "GA 119 Lecture 10",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 10",
+                    "version": "fcc4dc4035d77d1244beac4501e485e0d17c395766b2b5e8769f879411099194",
+                    "cards": 55,
+                    "tab": "GA 119 Lecture 10"
+                },
+                {
+                    "name": "GA 119 Lecture 11",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 Lecture 11",
+                    "version": "760f250755bd0dadb8a3c287077a5da8a59ff6aeeee9309b4b011381c8966771",
+                    "cards": 55,
+                    "tab": "GA 119 Lecture 11"
+                },
+                {
+                    "name": "GA 119 The Human Cycle",
+                    "source": "GA 119 Macrocosm and Microcosm.xlsx#GA 119 The Human Cycle",
+                    "version": "007bc5c5987f08adb1c8c237c170a850608b7d96abf516bf9c3af1ae61cfeb2c",
+                    "cards": 55,
+                    "tab": "GA 119 The Human Cycle"
+                }
+            ]
+        },
+        {
+            "file": "GA 120 Manifestations of Karma.xlsx",
+            "bytes": 42695,
+            "sha256": "8b205f1605d9ca76a61363f0590379298a7441cadd5c0930e4766412c20cfbf1",
+            "group": [
+                "GA",
+                "GA 120 Manifestations of Karma"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 120 Lecture 01",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 01",
+                    "version": "425ce893dc8e1569792ecaa044b34a7eb124e079a4c1610521959d07a86b8297",
+                    "cards": 58,
+                    "tab": "GA 120 Lecture 01"
+                },
+                {
+                    "name": "GA 120 Lecture 02",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 02",
+                    "version": "95a8f822209c789ec675f83be5b46f7b0076cb65c4b62f6e76424be86c3b25c2",
+                    "cards": 58,
+                    "tab": "GA 120 Lecture 02"
+                },
+                {
+                    "name": "GA 120 Lecture 03",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 03",
+                    "version": "0914c01fa8e1dd4a676d683ac9db52d1f5186b738d71ec0f40e5f7313a7abfd9",
+                    "cards": 53,
+                    "tab": "GA 120 Lecture 03"
+                },
+                {
+                    "name": "GA 120 Lecture 04",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 04",
+                    "version": "45c4854dfe3b93de16477fac0f27d664a392eb7a23b7cc7825df9cafbd8e3347",
+                    "cards": 52,
+                    "tab": "GA 120 Lecture 04"
+                },
+                {
+                    "name": "GA 120 Lecture 05",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 05",
+                    "version": "ed00dcfb51eb55ac3b2d8e04a9bf5212f15764f86bb729b4dc900579c2184a73",
+                    "cards": 55,
+                    "tab": "GA 120 Lecture 05"
+                },
+                {
+                    "name": "GA 120 Lecture 06",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 06",
+                    "version": "2d24903fc7a406c0ade1fb95291af501af353628bdf20edd350d3ced66b1ae97",
+                    "cards": 53,
+                    "tab": "GA 120 Lecture 06"
+                },
+                {
+                    "name": "GA 120 Lecture 07",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 07",
+                    "version": "be14579dcfbd100c8dc7d5006ea877ee0b881dca5279198b1b5528db8533ed4c",
+                    "cards": 58,
+                    "tab": "GA 120 Lecture 07"
+                },
+                {
+                    "name": "GA 120 Lecture 08",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 08",
+                    "version": "fe71dc22ca7f23922d4c639357871b082c7d0e45cadd7da7bd8f45b596dd3fba",
+                    "cards": 56,
+                    "tab": "GA 120 Lecture 08"
+                },
+                {
+                    "name": "GA 120 Lecture 09",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 09",
+                    "version": "c8a10c7400abaebea5020bbc78a504ffc3cc749d2ccb962d89288479fc73d4e0",
+                    "cards": 44,
+                    "tab": "GA 120 Lecture 09"
+                },
+                {
+                    "name": "GA 120 Lecture 10",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 10",
+                    "version": "c216e50ebde959c0b5ea9d5a64702b5e539240d60bffbf272fd4c8cee78722fe",
+                    "cards": 55,
+                    "tab": "GA 120 Lecture 10"
+                },
+                {
+                    "name": "GA 120 Lecture 11",
+                    "source": "GA 120 Manifestations of Karma.xlsx#GA 120 Lecture 11",
+                    "version": "d24904d1b3b2c8c1299079e2a9c3f0cfbb282c5b67d54b79f935ecdaf995c0fa",
+                    "cards": 56,
+                    "tab": "GA 120 Lecture 11"
+                }
+            ]
+        },
+        {
             "file": "GA 121 Mission of the Folk Souls.xlsx",
             "bytes": 36595,
             "sha256": "1aaf654398f2cc52e344d95c96137c7b054a16679c9324845b179e85a2f9c21e",
@@ -5298,6 +5893,196 @@
                     "version": "59c28249c820e236d0df3504c13f3a75989ab8ad4438edc885982e073afcb11c",
                     "cards": 61,
                     "tab": "GA 121 11 Vidar"
+                }
+            ]
+        },
+        {
+            "file": "GA 122 Genesis.xlsx",
+            "bytes": 36614,
+            "sha256": "c2c68dde4c4972e6f76637922df8010bded29b5369f81aada1f66e20021c10f2",
+            "group": [
+                "GA",
+                "GA 122 Genesis"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 122 Lecture 01",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 01",
+                    "version": "689ce36db6fc7c19001e2c615414be8eeb863cedf75783aa7f310e343ac26eb4",
+                    "cards": 36,
+                    "tab": "GA 122 Lecture 01"
+                },
+                {
+                    "name": "GA 122 Lecture 02",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 02",
+                    "version": "03b15d106987ebca4c26cd4e716a1e1cac679e9530adc912e880689c58bb3b05",
+                    "cards": 44,
+                    "tab": "GA 122 Lecture 02"
+                },
+                {
+                    "name": "GA 122 Lecture 03",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 03",
+                    "version": "adf3e13778b4dc2967417b6a83b2a6f43b200a573ab7686e4d9a9e3b63680927",
+                    "cards": 45,
+                    "tab": "GA 122 Lecture 03"
+                },
+                {
+                    "name": "GA 122 Lecture 04",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 04",
+                    "version": "d0c6f6ed0f73ff1d4f259575d12df4e38f69fc27a00ad0f9edbc796d72437218",
+                    "cards": 43,
+                    "tab": "GA 122 Lecture 04"
+                },
+                {
+                    "name": "GA 122 Lecture 05",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 05",
+                    "version": "c2e3b88230e8dcd1a0ab84759ec0912ee1ea4c3ea6f556475bfbc7ec71c0cf43",
+                    "cards": 44,
+                    "tab": "GA 122 Lecture 05"
+                },
+                {
+                    "name": "GA 122 Lecture 06",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 06",
+                    "version": "38b4f3ee3375feb5847e6c4a48b8cb30bac76cf9761e953ff6409b744d2c1c9a",
+                    "cards": 52,
+                    "tab": "GA 122 Lecture 06"
+                },
+                {
+                    "name": "GA 122 Lecture 07",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 07",
+                    "version": "9e6df74b6f8afa93badfa6e5a78d183e1cbaa42507c83632dc205fdc1032cd73",
+                    "cards": 43,
+                    "tab": "GA 122 Lecture 07"
+                },
+                {
+                    "name": "GA 122 Lecture 08",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 08",
+                    "version": "453202f28fc5fac1172397a2d68eff100d7ba2c0ff83ecc20f00545ba4c63c8d",
+                    "cards": 52,
+                    "tab": "GA 122 Lecture 08"
+                },
+                {
+                    "name": "GA 122 Lecture 09",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 09",
+                    "version": "0362865ce4968890421c519a2193a80db2a933fb12de2f778df5821180f9843d",
+                    "cards": 44,
+                    "tab": "GA 122 Lecture 09"
+                },
+                {
+                    "name": "GA 122 Lecture 10",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Lecture 10",
+                    "version": "45e186dd205e086c300b55413a2d50396c0b551509007f73e78ba47095ba92a2",
+                    "cards": 46,
+                    "tab": "GA 122 Lecture 10"
+                },
+                {
+                    "name": "GA 122 Opening Lecture",
+                    "source": "GA 122 Genesis.xlsx#GA 122 Opening Lecture",
+                    "version": "c5fa184c1c46a1496f38601a17b0a60f256110529e0a8d41fc5a7533f3ec3cd2",
+                    "cards": 55,
+                    "tab": "GA 122 Opening Lecture"
+                }
+            ]
+        },
+        {
+            "file": "GA 123 Gospel of St. Matthew.xlsx",
+            "bytes": 50199,
+            "sha256": "cfdd4fa6e6e025c7cdafdd722c41f90f5137affb7392274dd54e0e3463adabf7",
+            "group": [
+                "GA",
+                "GA 123 Gospel of St. Matthew"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 123 Lecture 01",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 01",
+                    "version": "56a9c5e7afef645ccd9f9a49f697699ae2a1c7854c4723b7d23722c3f7c62a5d",
+                    "cards": 56,
+                    "tab": "GA 123 Lecture 01"
+                },
+                {
+                    "name": "GA 123 Lecture 02",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 02",
+                    "version": "97aa61105f9fd5a24b96cd020e10b01139cc008673b5fb4c6e03b798188224ea",
+                    "cards": 55,
+                    "tab": "GA 123 Lecture 02"
+                },
+                {
+                    "name": "GA 123 Lecture 03",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 03",
+                    "version": "cf760d63ac74ca5554a0c7b1059647caedfdd5ea6e11509a6627a1e3b5102d0d",
+                    "cards": 58,
+                    "tab": "GA 123 Lecture 03"
+                },
+                {
+                    "name": "GA 123 Lecture 04",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 04",
+                    "version": "20f11a84bacd2c29da095bb41ce5d9a178efee3458f3a5a7fb5ce6c1c375dcc3",
+                    "cards": 56,
+                    "tab": "GA 123 Lecture 04"
+                },
+                {
+                    "name": "GA 123 Lecture 05",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 05",
+                    "version": "f5d5afbf05d69d83a177fd59877c8965a0c4bf4154da0ab54f5c7460e4b97f36",
+                    "cards": 51,
+                    "tab": "GA 123 Lecture 05"
+                },
+                {
+                    "name": "GA 123 Lecture 06",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 06",
+                    "version": "dc393f7032a547d342945fba89a1bb083602dcb15042dbd7010a380b5ed2f566",
+                    "cards": 55,
+                    "tab": "GA 123 Lecture 06"
+                },
+                {
+                    "name": "GA 123 Lecture 07",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 07",
+                    "version": "f55bc74237cab474c84a4113904eb3bbfcd031afe71a972941bf40c1f6d1f816",
+                    "cards": 51,
+                    "tab": "GA 123 Lecture 07"
+                },
+                {
+                    "name": "GA 123 Lecture 08",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 08",
+                    "version": "491267b6848d18b69781ded002f9f6eee73de85f77bd82bac920ea162832fab9",
+                    "cards": 56,
+                    "tab": "GA 123 Lecture 08"
+                },
+                {
+                    "name": "GA 123 Lecture 09",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 09",
+                    "version": "a9e9dab9e4703cf73c1bbd66828fa13cb818c7b747b91814d60a99f8b287c59b",
+                    "cards": 58,
+                    "tab": "GA 123 Lecture 09"
+                },
+                {
+                    "name": "GA 123 Lecture 10",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 10",
+                    "version": "845158be2f9c4f0b222cffcab30cceab32c011fcbcef5b64a1e3220b3de45551",
+                    "cards": 60,
+                    "tab": "GA 123 Lecture 10"
+                },
+                {
+                    "name": "GA 123 Lecture 11",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 11",
+                    "version": "d69855260618a4aa6bae95b07846a815de1f1077d41973007a03400445b8b884",
+                    "cards": 59,
+                    "tab": "GA 123 Lecture 11"
+                },
+                {
+                    "name": "GA 123 Lecture 12a",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 12a",
+                    "version": "0586cb9c1c9b4ab7a69ced05636da6da34ed1358412122250b35163f02a7e458",
+                    "cards": 50,
+                    "tab": "GA 123 Lecture 12a"
+                },
+                {
+                    "name": "GA 123 Lecture 12b",
+                    "source": "GA 123 Gospel of St. Matthew.xlsx#GA 123 Lecture 12b",
+                    "version": "43f12c24e084acfa18c8bb25ebcc71b1f7591c39bcb5ad6537b6af0d4b61e960",
+                    "cards": 54,
+                    "tab": "GA 123 Lecture 12b"
                 }
             ]
         },

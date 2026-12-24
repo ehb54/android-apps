@@ -1,0 +1,17 @@
+{
+  "file": "GA 110 Spiritual Hierarchies.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA110/English/APC1928/",
+  "tabs": [
+    {"id": "01", "name": "GA 110 Lecture 01", "page": "19090412a01.html"},
+    {"id": "02", "name": "GA 110 Lecture 02", "page": "19090412p01.html"},
+    {"id": "03", "name": "GA 110 Lecture 03", "page": "19090413a01.html"},
+    {"id": "04", "name": "GA 110 Lecture 04", "page": "19090413p01.html"},
+    {"id": "05", "name": "GA 110 Lecture 05", "page": "19090414p01.html"},
+    {"id": "06", "name": "GA 110 Lecture 06", "page": "19090415p01.html"},
+    {"id": "07", "name": "GA 110 Lecture 07", "page": "19090416p01.html"},
+    {"id": "08", "name": "GA 110 Lecture 08", "page": "19090417p01.html"},
+    {"id": "09", "name": "GA 110 Lecture 09", "page": "19090418a01.html"},
+    {"id": "10", "name": "GA 110 Lecture 10", "page": "19090418p01.html"},
+    {"id": "11", "name": "GA 110 Questions and Answers", "page": "../SOL/19090421p01.html ../SOL/19090422a01.html"}
+  ]
+}
