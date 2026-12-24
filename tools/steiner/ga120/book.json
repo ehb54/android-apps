@@ -1,0 +1,17 @@
+{
+  "file": "GA 120 Manifestations of Karma.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA120/English/RSP1984/",
+  "tabs": [
+    {"id": "01", "name": "GA 120 Lecture 01", "page": "19100516p01.html"},
+    {"id": "02", "name": "GA 120 Lecture 02", "page": "19100517p01.html"},
+    {"id": "03", "name": "GA 120 Lecture 03", "page": "19100518p01.html"},
+    {"id": "04", "name": "GA 120 Lecture 04", "page": "19100519p01.html"},
+    {"id": "05", "name": "GA 120 Lecture 05", "page": "19100520p01.html"},
+    {"id": "06", "name": "GA 120 Lecture 06", "page": "19100521p01.html"},
+    {"id": "07", "name": "GA 120 Lecture 07", "page": "19100522p01.html"},
+    {"id": "08", "name": "GA 120 Lecture 08", "page": "19100525p01.html"},
+    {"id": "09", "name": "GA 120 Lecture 09", "page": "19100526p01.html"},
+    {"id": "10", "name": "GA 120 Lecture 10", "page": "19100527p01.html"},
+    {"id": "11", "name": "GA 120 Lecture 11", "page": "19100528p01.html"}
+  ]
+}

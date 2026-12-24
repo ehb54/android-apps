@@ -1,0 +1,18 @@
+{
+  "file": "GA 106 Egyptian Myths and Mysteries.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA106/English/AP1971/",
+  "tabs": [
+    {"id": "01", "name": "GA 106 Lecture 01", "page": "19080902p01.html"},
+    {"id": "02", "name": "GA 106 Lecture 02", "page": "19080903p01.html"},
+    {"id": "03", "name": "GA 106 Lecture 03", "page": "19080904p01.html"},
+    {"id": "04", "name": "GA 106 Lecture 04", "page": "19080905p01.html"},
+    {"id": "05", "name": "GA 106 Lecture 05", "page": "19080907p01.html"},
+    {"id": "06", "name": "GA 106 Lecture 06", "page": "19080908p01.html"},
+    {"id": "07", "name": "GA 106 Lecture 07", "page": "19080909p01.html"},
+    {"id": "08", "name": "GA 106 Lecture 08", "page": "19080910p01.html"},
+    {"id": "09", "name": "GA 106 Lecture 09", "page": "19080911p01.html"},
+    {"id": "10", "name": "GA 106 Lecture 10", "page": "19080912p01.html"},
+    {"id": "11", "name": "GA 106 Lecture 11", "page": "19080913p01.html"},
+    {"id": "12", "name": "GA 106 Lecture 12", "page": "19080914p01.html"}
+  ]
+}

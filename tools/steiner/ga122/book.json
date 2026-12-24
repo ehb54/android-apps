@@ -1,0 +1,17 @@
+{
+  "file": "GA 122 Genesis.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA122/English/RSP1982/",
+  "tabs": [
+    {"id": "01", "name": "GA 122 Lecture 01", "page": "19100817p01.html"},
+    {"id": "02", "name": "GA 122 Lecture 02", "page": "19100818p01.html"},
+    {"id": "03", "name": "GA 122 Lecture 03", "page": "19100819p01.html"},
+    {"id": "04", "name": "GA 122 Lecture 04", "page": "19100820p01.html"},
+    {"id": "05", "name": "GA 122 Lecture 05", "page": "19100821p01.html"},
+    {"id": "06", "name": "GA 122 Lecture 06", "page": "19100822p01.html"},
+    {"id": "07", "name": "GA 122 Lecture 07", "page": "19100823p01.html"},
+    {"id": "08", "name": "GA 122 Lecture 08", "page": "19100824p01.html"},
+    {"id": "09", "name": "GA 122 Lecture 09", "page": "19100825p01.html"},
+    {"id": "10", "name": "GA 122 Lecture 10", "page": "19100826p01.html"},
+    {"id": "11", "name": "GA 122 Opening Lecture", "page": "../SOL/19100816p01.html"}
+  ]
+}
