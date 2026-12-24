@@ -5640,6 +5640,277 @@
             ]
         },
         {
+            "file": "GA 140 Life Between Death and Rebirth.xlsx",
+            "bytes": 68708,
+            "sha256": "aa866fdabf2888b50a5900d61e24fbb721ce2c1317429971a67f1c5a10a41acb",
+            "group": [
+                "GA",
+                "GA 140 Life Between Death and Rebirth"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 140 Lecture 01",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 01",
+                    "version": "46622c574ed927ca506a3bd9970a37778a202b47d3749afd44f336231299a222",
+                    "cards": 44,
+                    "tab": "GA 140 Lecture 01"
+                },
+                {
+                    "name": "GA 140 Lecture 02",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 02",
+                    "version": "a3830fc4b2f0ffef228c3dc0addf6ccd5dd8bcac8eadfa4411dcbcd7f684ac11",
+                    "cards": 36,
+                    "tab": "GA 140 Lecture 02"
+                },
+                {
+                    "name": "GA 140 Lecture 03",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 03",
+                    "version": "0deccdcd38bd29117a8ed3dc2ff762625c7d67154d3a188cb798c1b4cfb832af",
+                    "cards": 54,
+                    "tab": "GA 140 Lecture 03"
+                },
+                {
+                    "name": "GA 140 Lecture 04",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 04",
+                    "version": "23dfce72881fdf2a8dd302337a9d78597059e7d4e731ea5d6d5934441eb6cf76",
+                    "cards": 54,
+                    "tab": "GA 140 Lecture 04"
+                },
+                {
+                    "name": "GA 140 Lecture 05",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 05",
+                    "version": "26668442f5ebacb20200af2c0b23e95227af78353b661550c5893ab567aba9a1",
+                    "cards": 60,
+                    "tab": "GA 140 Lecture 05"
+                },
+                {
+                    "name": "GA 140 Lecture 06",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 06",
+                    "version": "a0956c04bd36fcd3d5b1fb0299d85f685a102287060e877019caeb0ab706d068",
+                    "cards": 42,
+                    "tab": "GA 140 Lecture 06"
+                },
+                {
+                    "name": "GA 140 Lecture 07",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 07",
+                    "version": "80199810599033f57aac6c71e8524cd4fa91bd928af9a929923a87e9d9e4ea4d",
+                    "cards": 57,
+                    "tab": "GA 140 Lecture 07"
+                },
+                {
+                    "name": "GA 140 Lecture 08",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 08",
+                    "version": "bcd952f34797e48fa340b1f77d4e60cde9bdcf5d607bcfd98403569aab36d31e",
+                    "cards": 34,
+                    "tab": "GA 140 Lecture 08"
+                },
+                {
+                    "name": "GA 140 Lecture 09",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 09",
+                    "version": "c8d4cbe527c7f6d8e7a62b18465c71c5386f932efa5c6a005f080f9c030fc6ae",
+                    "cards": 49,
+                    "tab": "GA 140 Lecture 09"
+                },
+                {
+                    "name": "GA 140 Lecture 10",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 10",
+                    "version": "b8a9951b52f9eb0fbe289ab021a3d2b179f9aed676bb3d14f1fab795ac4aedba",
+                    "cards": 37,
+                    "tab": "GA 140 Lecture 10"
+                },
+                {
+                    "name": "GA 140 Lecture 11",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 11",
+                    "version": "db0ca05d9e48dc59a3896a95e3afd5d2fddcb402809d48f33b1b667a2e8cb033",
+                    "cards": 55,
+                    "tab": "GA 140 Lecture 11"
+                },
+                {
+                    "name": "GA 140 Lecture 12",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 12",
+                    "version": "3610fdb5c0810d4f1765423fe2ca895be8c7be03b29c47ecbd34b360282945ae",
+                    "cards": 58,
+                    "tab": "GA 140 Lecture 12"
+                },
+                {
+                    "name": "GA 140 Lecture 13",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 13",
+                    "version": "dac5b2d88004046304e43db5abaddd1b36170c4cefe3bc93d3e2e2ae549c46fc",
+                    "cards": 49,
+                    "tab": "GA 140 Lecture 13"
+                },
+                {
+                    "name": "GA 140 Lecture 14",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 14",
+                    "version": "a1329772ead7eeac65ca5747fdeb3765cd51988dc9378d2c5349290937eb7b88",
+                    "cards": 47,
+                    "tab": "GA 140 Lecture 14"
+                },
+                {
+                    "name": "GA 140 Lecture 15",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 15",
+                    "version": "367273c6661072f8859cf06e525d1bb2f1117694b39c2820305c555b162c23f0",
+                    "cards": 57,
+                    "tab": "GA 140 Lecture 15"
+                },
+                {
+                    "name": "GA 140 Lecture 16",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 16",
+                    "version": "b7ed9d5f08ce96300658fd2a97c423ec2ecad669e58a63f3c6aa3c800bf24e4d",
+                    "cards": 42,
+                    "tab": "GA 140 Lecture 16"
+                },
+                {
+                    "name": "GA 140 Lectures 17-18",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lectures 17-18",
+                    "version": "c4c9fe2baf7f2d1ab2134bc4d33ddc2b0d00ad2c92a6d2c96a967c8ab02db1e3",
+                    "cards": 61,
+                    "tab": "GA 140 Lectures 17-18"
+                },
+                {
+                    "name": "GA 140 Lecture 19",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 19",
+                    "version": "294e6020acd6040e4c2a339a4c2ea97d9703f87f923dcc0e5d4c9c49d452f50d",
+                    "cards": 54,
+                    "tab": "GA 140 Lecture 19"
+                },
+                {
+                    "name": "GA 140 Lecture 20",
+                    "source": "GA 140 Life Between Death and Rebirth.xlsx#GA 140 Lecture 20",
+                    "version": "d169f0e69fc381b4c77042deae56cf3bdf23da32019b693862a8bc0a448e1f50",
+                    "cards": 54,
+                    "tab": "GA 140 Lecture 20"
+                }
+            ]
+        },
+        {
+            "file": "GA 141 Between Death and Rebirth.xlsx",
+            "bytes": 36451,
+            "sha256": "cf00ac3c37bb3d17cc95ce0abf65a11cd32ccc2a164e21291f75e509714419a9",
+            "group": [
+                "GA",
+                "GA 141 Between Death and Rebirth"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 141 Lecture 01",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 01",
+                    "version": "af553771c4c39a335ad2bc3dabe92c42dbe75b1363f7c1b1e554ac388d0f2d0d",
+                    "cards": 58,
+                    "tab": "GA 141 Lecture 01"
+                },
+                {
+                    "name": "GA 141 Lecture 02",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 02",
+                    "version": "3ba1b60c330012417450e0f1770b8ab4d5eb61bf8cb01a259e4ab6f758353512",
+                    "cards": 60,
+                    "tab": "GA 141 Lecture 02"
+                },
+                {
+                    "name": "GA 141 Lecture 03",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 03",
+                    "version": "f4791eedaa956b0dbb7f12b65795c05c4e31078b17ba35b318f3759c7f336827",
+                    "cards": 51,
+                    "tab": "GA 141 Lecture 03"
+                },
+                {
+                    "name": "GA 141 Lecture 04",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 04",
+                    "version": "3d24742cded51fad0df6dbe6196c1b7ab5d0069e033104796050a5c234dce9bd",
+                    "cards": 52,
+                    "tab": "GA 141 Lecture 04"
+                },
+                {
+                    "name": "GA 141 Lecture 05",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 05",
+                    "version": "aaaae9b1941ce10e0169859d61ffda56428b7c8cb9b9e41e0e6dd747f918ee41",
+                    "cards": 42,
+                    "tab": "GA 141 Lecture 05"
+                },
+                {
+                    "name": "GA 141 Lecture 06",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 06",
+                    "version": "8ab5bda9278b310d6cf4a3eb047c0206a2ae00181f87b778e105edf11febc6ea",
+                    "cards": 33,
+                    "tab": "GA 141 Lecture 06"
+                },
+                {
+                    "name": "GA 141 Lecture 07",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 07",
+                    "version": "32d06b5e0cf6349f331462022432107250fce586c8a267172821cbccf9899c0b",
+                    "cards": 56,
+                    "tab": "GA 141 Lecture 07"
+                },
+                {
+                    "name": "GA 141 Lecture 08",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 08",
+                    "version": "828c8e01d69b5ea644daae87216acdcbad26d29bd05f02ed050a25bc70ebadb3",
+                    "cards": 52,
+                    "tab": "GA 141 Lecture 08"
+                },
+                {
+                    "name": "GA 141 Lecture 09",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 09",
+                    "version": "99b4ed89daf8faf311ce4819340ffff861f7e65ca1b59c3437c4aa80c4d6c327",
+                    "cards": 50,
+                    "tab": "GA 141 Lecture 09"
+                },
+                {
+                    "name": "GA 141 Lecture 10",
+                    "source": "GA 141 Between Death and Rebirth.xlsx#GA 141 Lecture 10",
+                    "version": "7e9fa05834676a6a13bba16ce3433277fb1ddbee3a19faa5b511585cb6e38cb0",
+                    "cards": 51,
+                    "tab": "GA 141 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 142 Bhagavad Gita and Epistles of Paul.xlsx",
+            "bytes": 20862,
+            "sha256": "0c574cd1db217c52ef788ff6c77535ed9d8cf903acdf998a7a3ad6851a228292",
+            "group": [
+                "GA",
+                "GA 142 Bhagavad Gita and Epistles of Paul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 142 Lecture 01",
+                    "source": "GA 142 Bhagavad Gita and Epistles of Paul.xlsx#GA 142 Lecture 01",
+                    "version": "3381f8e89f516c33731ec901576404def5b6efefdc2f7ba65f5710a5d06e1e7a",
+                    "cards": 58,
+                    "tab": "GA 142 Lecture 01"
+                },
+                {
+                    "name": "GA 142 Lecture 02",
+                    "source": "GA 142 Bhagavad Gita and Epistles of Paul.xlsx#GA 142 Lecture 02",
+                    "version": "9beb3e650ef7d39ba169b879c7a50bc1778b32d9a5e7737c1f846679639c930b",
+                    "cards": 60,
+                    "tab": "GA 142 Lecture 02"
+                },
+                {
+                    "name": "GA 142 Lecture 03",
+                    "source": "GA 142 Bhagavad Gita and Epistles of Paul.xlsx#GA 142 Lecture 03",
+                    "version": "ae2b256d17c1bab0c2d527e2ed6d2c3117d17c2a41cbb4dfaff39f9daeee2b24",
+                    "cards": 56,
+                    "tab": "GA 142 Lecture 03"
+                },
+                {
+                    "name": "GA 142 Lecture 04",
+                    "source": "GA 142 Bhagavad Gita and Epistles of Paul.xlsx#GA 142 Lecture 04",
+                    "version": "2a619da8fb075e388ba14bb3dde668a28d3c5407b320ebc9505b3df88d47c1ca",
+                    "cards": 62,
+                    "tab": "GA 142 Lecture 04"
+                },
+                {
+                    "name": "GA 142 Lecture 05",
+                    "source": "GA 142 Bhagavad Gita and Epistles of Paul.xlsx#GA 142 Lecture 05",
+                    "version": "0c0c79ef53332fdec28bbb45429a2f2a4f001c6d96feeaac398e0de196d7c8a8",
+                    "cards": 62,
+                    "tab": "GA 142 Lecture 05"
+                }
+            ]
+        },
+        {
             "file": "GA 144 Mysteries of the East.xlsx",
             "bytes": 14928,
             "sha256": "8d8a30107398730d2bec9287992ed7c4965b80a84305a622eb7cc3f623cbc2d0",
@@ -5675,6 +5946,235 @@
                     "version": "a17dfc76d8093c891062980dbf43c799224cf50c45e755bc61348f4653b040ac",
                     "cards": 56,
                     "tab": "GA 144 Lecture 04"
+                }
+            ]
+        },
+        {
+            "file": "GA 145 Effect of Occult Development.xlsx",
+            "bytes": 37895,
+            "sha256": "8ca697fe5054fce39008e650eda3a82034313356478f8057db8974389c04dc8e",
+            "group": [
+                "GA",
+                "GA 145 Effect of Occult Development"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 145 Lecture 01",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 01",
+                    "version": "236888eae222c9728454b5a7d3b10c4b549dbd341c6a9bfb3c2756e23bcceee9",
+                    "cards": 43,
+                    "tab": "GA 145 Lecture 01"
+                },
+                {
+                    "name": "GA 145 Lecture 02",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 02",
+                    "version": "579702ee2443eb7f07eee148c0ae219b92119187ac37fbab3542fa2c9c192c1a",
+                    "cards": 50,
+                    "tab": "GA 145 Lecture 02"
+                },
+                {
+                    "name": "GA 145 Lecture 03",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 03",
+                    "version": "88506c4de52be3e95e194288dad6796acc21767c23ab7923aba55f8f3c255dd1",
+                    "cards": 48,
+                    "tab": "GA 145 Lecture 03"
+                },
+                {
+                    "name": "GA 145 Lecture 04",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 04",
+                    "version": "e683ed95b5af0ae08caf040293bb53538edea767a244c389fe0f85d7613530df",
+                    "cards": 51,
+                    "tab": "GA 145 Lecture 04"
+                },
+                {
+                    "name": "GA 145 Lecture 05",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 05",
+                    "version": "0c84ab43d10c24c6e9e7d6a3448d747c7742dfa7ba3364ad99122989278990cf",
+                    "cards": 58,
+                    "tab": "GA 145 Lecture 05"
+                },
+                {
+                    "name": "GA 145 Lecture 06",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 06",
+                    "version": "d81a2cd7fc83f84cae4b3b19048eae462b5aadba639ee33053df7e34b2bbda53",
+                    "cards": 50,
+                    "tab": "GA 145 Lecture 06"
+                },
+                {
+                    "name": "GA 145 Lecture 07",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 07",
+                    "version": "a87e90c2837b91ca7c78d1cd162d6849a881e0331edfcda5248ee5cefb2b7006",
+                    "cards": 58,
+                    "tab": "GA 145 Lecture 07"
+                },
+                {
+                    "name": "GA 145 Lecture 08",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 08",
+                    "version": "c006026df51abd8239fd80af188bde24a14346ecd744e660b85ce5f2b3b9f6ec",
+                    "cards": 48,
+                    "tab": "GA 145 Lecture 08"
+                },
+                {
+                    "name": "GA 145 Lecture 09",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 09",
+                    "version": "fc88e5eea82e86987857bcb09e1742bbdf744c357c3d792670dc55eb3a43a32f",
+                    "cards": 48,
+                    "tab": "GA 145 Lecture 09"
+                },
+                {
+                    "name": "GA 145 Lecture 10",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Lecture 10",
+                    "version": "7adb0b7b2a14568b3416540b813fa4d95d082c1186669c5a99367a5557af617b",
+                    "cards": 48,
+                    "tab": "GA 145 Lecture 10"
+                },
+                {
+                    "name": "GA 145 Easter 1913",
+                    "source": "GA 145 Effect of Occult Development.xlsx#GA 145 Easter 1913",
+                    "version": "c8fdeda090f31f7c91387d9f8b3d07fb40a5dd2557d6c3868c08e11f7b120be2",
+                    "cards": 20,
+                    "tab": "GA 145 Easter 1913"
+                }
+            ]
+        },
+        {
+            "file": "GA 146 Occult Significance of the Bhagavad Gita.xlsx",
+            "bytes": 31206,
+            "sha256": "0d96402586146ae00376727f201d2ffdb5d6535ce3df7b9940948325b373ad69",
+            "group": [
+                "GA",
+                "GA 146 Occult Significance of the Bhagavad Gita"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 146 Lecture 01",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 01",
+                    "version": "539df38b804d573cf1cfc54ef01f1bd13210c0182728e90d2be00bf29b7fcc5d",
+                    "cards": 47,
+                    "tab": "GA 146 Lecture 01"
+                },
+                {
+                    "name": "GA 146 Lecture 02",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 02",
+                    "version": "b634bab39514b65df4ee11f16c61098a81400daa29809fc915f20edb69f9bb01",
+                    "cards": 53,
+                    "tab": "GA 146 Lecture 02"
+                },
+                {
+                    "name": "GA 146 Lecture 03",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 03",
+                    "version": "461adee4cf5c5df34850854adf0f672883a618c5c77bc4610abc136dbf4772c5",
+                    "cards": 39,
+                    "tab": "GA 146 Lecture 03"
+                },
+                {
+                    "name": "GA 146 Lecture 04",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 04",
+                    "version": "f13f3152f9ef247b5df1892a723e286b889df5d5aeaf7769d230364da17c045f",
+                    "cards": 53,
+                    "tab": "GA 146 Lecture 04"
+                },
+                {
+                    "name": "GA 146 Lecture 05",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 05",
+                    "version": "65575d34226c021446e1daee7a97188d648415bce1786b6159ac2542202a2c79",
+                    "cards": 37,
+                    "tab": "GA 146 Lecture 05"
+                },
+                {
+                    "name": "GA 146 Lecture 06",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 06",
+                    "version": "b6eb71b900d62adb511fb64a0323819db76d847625f660efc2a2e49e8847ca3e",
+                    "cards": 42,
+                    "tab": "GA 146 Lecture 06"
+                },
+                {
+                    "name": "GA 146 Lecture 07",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 07",
+                    "version": "bf8d07deb30e6a4561e89f2d8df51f2dd27d5863c0ff47fe9b5b4647874666fd",
+                    "cards": 38,
+                    "tab": "GA 146 Lecture 07"
+                },
+                {
+                    "name": "GA 146 Lecture 08",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 08",
+                    "version": "bb8eb865781eb698335a49036e730c92fd2958bd510001704a8f77ad9f2b8a8d",
+                    "cards": 52,
+                    "tab": "GA 146 Lecture 08"
+                },
+                {
+                    "name": "GA 146 Lecture 09",
+                    "source": "GA 146 Occult Significance of the Bhagavad Gita.xlsx#GA 146 Lecture 09",
+                    "version": "d061d5ce060c73e68f18d76fb2366fe8d1f457dd2335511ea401fa043b7cd357",
+                    "cards": 58,
+                    "tab": "GA 146 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 147 Secrets of the Threshold.xlsx",
+            "bytes": 30808,
+            "sha256": "200919dbc99c2557410ca75345f48bc9cd94e159750422ad16771b6fc214fdc5",
+            "group": [
+                "GA",
+                "GA 147 Secrets of the Threshold"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 147 Lecture 01",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 01",
+                    "version": "9db68346af305280475328cf0de7206a8d23c83cb25593fbacc24628a971d22c",
+                    "cards": 56,
+                    "tab": "GA 147 Lecture 01"
+                },
+                {
+                    "name": "GA 147 Lecture 02",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 02",
+                    "version": "cb38f59b3120c814393d65d81a39f90167c2159f1925ebd3bdf5f1e6fc40f8a8",
+                    "cards": 57,
+                    "tab": "GA 147 Lecture 02"
+                },
+                {
+                    "name": "GA 147 Lecture 03",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 03",
+                    "version": "5209ed024e1c0f2b39ae4dcdeeb81f06cc62b4e1cfab6bc6b8e613bf8d2fe24a",
+                    "cards": 49,
+                    "tab": "GA 147 Lecture 03"
+                },
+                {
+                    "name": "GA 147 Lecture 04",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 04",
+                    "version": "83ee9d6beabbe460a8b7e829a6f3598115285929f3c83e618dfe380542511fec",
+                    "cards": 49,
+                    "tab": "GA 147 Lecture 04"
+                },
+                {
+                    "name": "GA 147 Lecture 05",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 05",
+                    "version": "7e5732c53076e593e73dfb117ef2ac058989df08be8851e1bf573493932ee9b6",
+                    "cards": 55,
+                    "tab": "GA 147 Lecture 05"
+                },
+                {
+                    "name": "GA 147 Lecture 06",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 06",
+                    "version": "1d627b2d81c305f61c71fa3949a9af408d809b1692fbef994f5bdc748782251d",
+                    "cards": 48,
+                    "tab": "GA 147 Lecture 06"
+                },
+                {
+                    "name": "GA 147 Lecture 07",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 07",
+                    "version": "2a999aa0c1bf381ba74cafdef3b4a1de5411d2073eafee4ccd49611bacc98e76",
+                    "cards": 49,
+                    "tab": "GA 147 Lecture 07"
+                },
+                {
+                    "name": "GA 147 Lecture 08",
+                    "source": "GA 147 Secrets of the Threshold.xlsx#GA 147 Lecture 08",
+                    "version": "de534ce9b63414e821ed2404e2bb3a07da2bd25f067d2d84158f0b6562b03031",
+                    "cards": 60,
+                    "tab": "GA 147 Lecture 08"
                 }
             ]
         },
@@ -5816,6 +6316,239 @@
             ]
         },
         {
+            "file": "GA 149 Christ and the Spiritual World.xlsx",
+            "bytes": 23558,
+            "sha256": "a45921a55355aabfc18e2bd2f4b4a1cd4393251fe56be69dae1472edc426cfc8",
+            "group": [
+                "GA",
+                "GA 149 Christ and the Spiritual World"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 149 Lecture 01",
+                    "source": "GA 149 Christ and the Spiritual World.xlsx#GA 149 Lecture 01",
+                    "version": "e2e3937dcdb1250bb97e2c1960ea77d3aa54f9f027ea6b4a8a1b6aefafffd718",
+                    "cards": 48,
+                    "tab": "GA 149 Lecture 01"
+                },
+                {
+                    "name": "GA 149 Lecture 02",
+                    "source": "GA 149 Christ and the Spiritual World.xlsx#GA 149 Lecture 02",
+                    "version": "8b153feb83ca82a73cbc99ffe2f3a406f8c39692628b6fd678e10df11ebc490d",
+                    "cards": 55,
+                    "tab": "GA 149 Lecture 02"
+                },
+                {
+                    "name": "GA 149 Lecture 03",
+                    "source": "GA 149 Christ and the Spiritual World.xlsx#GA 149 Lecture 03",
+                    "version": "27596f0683dba0d35fb859b7775c6bdc44259cc3df0b9a6982b8458f71b7a737",
+                    "cards": 51,
+                    "tab": "GA 149 Lecture 03"
+                },
+                {
+                    "name": "GA 149 Lecture 04",
+                    "source": "GA 149 Christ and the Spiritual World.xlsx#GA 149 Lecture 04",
+                    "version": "8e95c131b861d43a9713f4c7756eec63399ebc00c909a8884bf9d0ba510ca49d",
+                    "cards": 53,
+                    "tab": "GA 149 Lecture 04"
+                },
+                {
+                    "name": "GA 149 Lecture 05",
+                    "source": "GA 149 Christ and the Spiritual World.xlsx#GA 149 Lecture 05",
+                    "version": "f400f61d6f8f74dbb4ced6629a85a126874c98b4940c6975e1884c981859fb08",
+                    "cards": 50,
+                    "tab": "GA 149 Lecture 05"
+                },
+                {
+                    "name": "GA 149 Lecture 06",
+                    "source": "GA 149 Christ and the Spiritual World.xlsx#GA 149 Lecture 06",
+                    "version": "db46ca04d2d301984f1ca8c11fdc3eeee389e3b2a74073844779c77fbf16d12a",
+                    "cards": 58,
+                    "tab": "GA 149 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 151 Human and Cosmic Thought.xlsx",
+            "bytes": 14828,
+            "sha256": "f611856566d0cc6b9f58fa0f4c7e89be588d5ee611d74c25a40bc0677aa265fb",
+            "group": [
+                "GA",
+                "GA 151 Human and Cosmic Thought"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 151 Lecture 01",
+                    "source": "GA 151 Human and Cosmic Thought.xlsx#GA 151 Lecture 01",
+                    "version": "78e37aa1ecb3240430f0e9af239464a7cb1212015d980d9602c06105036e562d",
+                    "cards": 50,
+                    "tab": "GA 151 Lecture 01"
+                },
+                {
+                    "name": "GA 151 Lecture 02",
+                    "source": "GA 151 Human and Cosmic Thought.xlsx#GA 151 Lecture 02",
+                    "version": "49f07295b3f5132b4a6ac9ccc9eb79bf9cb770bd552f1bfa07503f01101d29a2",
+                    "cards": 54,
+                    "tab": "GA 151 Lecture 02"
+                },
+                {
+                    "name": "GA 151 Lecture 03",
+                    "source": "GA 151 Human and Cosmic Thought.xlsx#GA 151 Lecture 03",
+                    "version": "4368498bc5e3433e5f20a2d651e697fe3e91f8bdc79b459308fafd3f2b8ab68e",
+                    "cards": 57,
+                    "tab": "GA 151 Lecture 03"
+                },
+                {
+                    "name": "GA 151 Lecture 04",
+                    "source": "GA 151 Human and Cosmic Thought.xlsx#GA 151 Lecture 04",
+                    "version": "c4f87899f80a09f6b330b3770b9fd757f035e789a6bca48fc9943e6f784fe8b4",
+                    "cards": 49,
+                    "tab": "GA 151 Lecture 04"
+                }
+            ]
+        },
+        {
+            "file": "GA 153 Inner Nature of Man.xlsx",
+            "bytes": 38118,
+            "sha256": "876e93696a4268c988fb31e3d7129f577bd0b05347ce4add40e552785d8549f8",
+            "group": [
+                "GA",
+                "GA 153 Inner Nature of Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 153 Lecture 01",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Lecture 01",
+                    "version": "470c782c1257ced6b9c21750562940d6f6c2952a8582b9265139089fb4906d31",
+                    "cards": 53,
+                    "tab": "GA 153 Lecture 01"
+                },
+                {
+                    "name": "GA 153 Lecture 02",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Lecture 02",
+                    "version": "58edf72eacd14ff0d80a50087e2f1eff9a27472eec048e9a26f98f072aeafbfc",
+                    "cards": 52,
+                    "tab": "GA 153 Lecture 02"
+                },
+                {
+                    "name": "GA 153 Lecture 03",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Lecture 03",
+                    "version": "e206edd76f604ea289346d72ac3c2c74344428090b1aeb8bdc3c173796c6f879",
+                    "cards": 54,
+                    "tab": "GA 153 Lecture 03"
+                },
+                {
+                    "name": "GA 153 Lecture 04",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Lecture 04",
+                    "version": "d0e7b1d7e863d2a0881300c872a208d095fafccefc5c20ab6a37377a3790ccce",
+                    "cards": 59,
+                    "tab": "GA 153 Lecture 04"
+                },
+                {
+                    "name": "GA 153 Lecture 05",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Lecture 05",
+                    "version": "6ff1dff3475829af608ff694a63c9f921baa93c75b5957ccd39c3b92ccfec1e7",
+                    "cards": 57,
+                    "tab": "GA 153 Lecture 05"
+                },
+                {
+                    "name": "GA 153 Lecture 06, Johannesbau",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Lecture 06, Johannesbau",
+                    "version": "583679a10f815867e24ea9beb8ed631d853d5721b727114b1da4c407bac883b6",
+                    "cards": 59,
+                    "tab": "GA 153 Lecture 06, Johannesbau"
+                },
+                {
+                    "name": "GA 153 Public lecture 1, I",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Public lecture 1, I",
+                    "version": "90a8055eaba7c6063750b0f50e32a162acac2dbf7e2f0f3d2965b2d887c0f155",
+                    "cards": 52,
+                    "tab": "GA 153 Public lecture 1, I"
+                },
+                {
+                    "name": "GA 153 Public lecture 1, II",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Public lecture 1, II",
+                    "version": "3e7e0767ed84132e2b616339c72225fb85d30b770b46db02acef2352461b223e",
+                    "cards": 52,
+                    "tab": "GA 153 Public lecture 1, II"
+                },
+                {
+                    "name": "GA 153 Public lecture 2, I",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Public lecture 2, I",
+                    "version": "0885948e58ae3d1a955189dd581eb532e443cd29aa39561af0b99cdec68ee305",
+                    "cards": 48,
+                    "tab": "GA 153 Public lecture 2, I"
+                },
+                {
+                    "name": "GA 153 Public lecture 2, II",
+                    "source": "GA 153 Inner Nature of Man.xlsx#GA 153 Public lecture 2, II",
+                    "version": "2d856d261bde8a6f6be267b07aea4654011c1881fff130b0c5f1dcf7f07482a7",
+                    "cards": 55,
+                    "tab": "GA 153 Public lecture 2, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 154 Presence of the Dead.xlsx",
+            "bytes": 25404,
+            "sha256": "3be3c492eb7cead3049dab59b9b94003f93a81db92a477a88f34a230c94b638a",
+            "group": [
+                "GA",
+                "GA 154 Presence of the Dead"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 154 01 Faith and knowledge",
+                    "source": "GA 154 Presence of the Dead.xlsx#GA 154 01 Faith and knowledge",
+                    "version": "27e3121a3e7d434f896cd1a8c9f9798e6161d69e7bf69deb9941264255ba8802",
+                    "cards": 36,
+                    "tab": "GA 154 01 Faith and knowledge"
+                },
+                {
+                    "name": "GA 154 02 Spiritual world I",
+                    "source": "GA 154 Presence of the Dead.xlsx#GA 154 02 Spiritual world I",
+                    "version": "08532a0f66a3bb5b77fd2c9a0e1bfde1b94f1aa704c8bd87066bea51b3f4f5b8",
+                    "cards": 54,
+                    "tab": "GA 154 02 Spiritual world I"
+                },
+                {
+                    "name": "GA 154 03 Robert Hamerling",
+                    "source": "GA 154 Presence of the Dead.xlsx#GA 154 03 Robert Hamerling",
+                    "version": "bc3953f54a9dcfec24ed4759d086c0e333b461b5439a1d23c67c64f07b695c80",
+                    "cards": 43,
+                    "tab": "GA 154 03 Robert Hamerling"
+                },
+                {
+                    "name": "GA 154 04 Spiritual thoughts",
+                    "source": "GA 154 Presence of the Dead.xlsx#GA 154 04 Spiritual thoughts",
+                    "version": "cbc5895422ac398fa6f42c2a3d01428ecc8c1da83fc0f2fea1358fa9ece92dbe",
+                    "cards": 58,
+                    "tab": "GA 154 04 Spiritual thoughts"
+                },
+                {
+                    "name": "GA 154 05 Spiritual world II",
+                    "source": "GA 154 Presence of the Dead.xlsx#GA 154 05 Spiritual world II",
+                    "version": "f1e7b3289e9716513df8faecee4afd7cdbd92dc4653a5b1d932256ce5872cb94",
+                    "cards": 48,
+                    "tab": "GA 154 05 Spiritual world II"
+                },
+                {
+                    "name": "GA 154 06 Presence of the dead",
+                    "source": "GA 154 Presence of the Dead.xlsx#GA 154 06 Presence of the dead",
+                    "version": "11e8f6fb802e0936edb5c167db1f4cbca8e0d800c6a7823cf808650dcffb1aa4",
+                    "cards": 60,
+                    "tab": "GA 154 06 Presence of the dead"
+                },
+                {
+                    "name": "GA 154 07 Blessing of the dead",
+                    "source": "GA 154 Presence of the Dead.xlsx#GA 154 07 Blessing of the dead",
+                    "version": "619e5948dde1416efbb1db8cd66e6d53920487433290bac83643c3136fd4f92e",
+                    "cards": 54,
+                    "tab": "GA 154 07 Blessing of the dead"
+                }
+            ]
+        },
+        {
             "file": "GA 157 Destinies of Nations.xlsx",
             "bytes": 48897,
             "sha256": "45e299e200872ad6fa8c16b52c3806754d00f4ca2201dbecf3cc30972046d600",
@@ -5921,6 +6654,66 @@
                     "version": "87e47774c261cd6383e64ec99569eb3ad208389e7f3ab473aaf400d826e54fb1",
                     "cards": 57,
                     "tab": "GA 157 14 Perception"
+                }
+            ]
+        },
+        {
+            "file": "GA 157a Forming of Destiny.xlsx",
+            "bytes": 28395,
+            "sha256": "c6e645cc4d28f9fb29d24a96a6cea0678001f5e47c5cd1a0954ee38e50185519",
+            "group": [
+                "GA",
+                "GA 157a Forming of Destiny"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 157a Lecture 01",
+                    "source": "GA 157a Forming of Destiny.xlsx#GA 157a Lecture 01",
+                    "version": "aa160b0ff5cab707b8f1ea73839f891a85aa1d0dcb2a89b7351b9b9a3b8a76ca",
+                    "cards": 58,
+                    "tab": "GA 157a Lecture 01"
+                },
+                {
+                    "name": "GA 157a Lecture 02",
+                    "source": "GA 157a Forming of Destiny.xlsx#GA 157a Lecture 02",
+                    "version": "9f1bd77a092e10fc79feca990c9be74895d141ff38618d92b37bc1ea76c7703a",
+                    "cards": 58,
+                    "tab": "GA 157a Lecture 02"
+                },
+                {
+                    "name": "GA 157a Lecture 03",
+                    "source": "GA 157a Forming of Destiny.xlsx#GA 157a Lecture 03",
+                    "version": "f86e4089f6a76fb12928ec6a33ea3f84d5dc64e5d8675c234b640542ab40e5ad",
+                    "cards": 58,
+                    "tab": "GA 157a Lecture 03"
+                },
+                {
+                    "name": "GA 157a Lecture 04",
+                    "source": "GA 157a Forming of Destiny.xlsx#GA 157a Lecture 04",
+                    "version": "980bcb87bc85e54094765188ca5a81decf2fe48bc9652f54452f24599e280b64",
+                    "cards": 59,
+                    "tab": "GA 157a Lecture 04"
+                },
+                {
+                    "name": "GA 157a Lecture 05",
+                    "source": "GA 157a Forming of Destiny.xlsx#GA 157a Lecture 05",
+                    "version": "0f892dc7204c15b2089035c4b60bc9639ea0c397b4bcf4c837d1b4b0433683b5",
+                    "cards": 60,
+                    "tab": "GA 157a Lecture 05"
+                },
+                {
+                    "name": "GA 157a Lecture 06",
+                    "source": "GA 157a Forming of Destiny.xlsx#GA 157a Lecture 06",
+                    "version": "4e6ddde12886dd8c713281da2469610aee9a175bc38c295e7631cd3f6de5a6e3",
+                    "cards": 60,
+                    "tab": "GA 157a Lecture 06"
+                },
+                {
+                    "name": "GA 157a Christmas and the Ego",
+                    "source": "GA 157a Forming of Destiny.xlsx#GA 157a Christmas and the Ego",
+                    "version": "1ce5568eac15f51f14e7e69ac6cef719c2f32bdc79c98262d807cae51a5e7d11",
+                    "cards": 60,
+                    "tab": "GA 157a Christmas and the Ego"
                 }
             ]
         },

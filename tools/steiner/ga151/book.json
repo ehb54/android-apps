@@ -1,0 +1,10 @@
+{
+  "file": "GA 151 Human and Cosmic Thought.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA151/English/RSP1991/",
+  "tabs": [
+    {"id": "01", "name": "GA 151 Lecture 01", "page": "19140120p02.html"},
+    {"id": "02", "name": "GA 151 Lecture 02", "page": "19140121p02.html"},
+    {"id": "03", "name": "GA 151 Lecture 03", "page": "19140122p02.html"},
+    {"id": "04", "name": "GA 151 Lecture 04", "page": "19140123p02.html"}
+  ]
+}

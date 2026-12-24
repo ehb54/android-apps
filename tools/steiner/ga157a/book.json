@@ -1,0 +1,13 @@
+{
+  "file": "GA 157a Forming of Destiny.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA157a/English/APC1927/",
+  "tabs": [
+    {"id": "01", "name": "GA 157a Lecture 01", "page": "19151116p01.html"},
+    {"id": "02", "name": "GA 157a Lecture 02", "page": "19151118p01.html"},
+    {"id": "03", "name": "GA 157a Lecture 03", "page": "19151120p01.html"},
+    {"id": "04", "name": "GA 157a Lecture 04", "page": "19151207p01.html"},
+    {"id": "05", "name": "GA 157a Lecture 05", "page": "19151214p01.html"},
+    {"id": "06", "name": "GA 157a Lecture 06", "page": "19151221p01.html"},
+    {"id": "07", "name": "GA 157a Christmas and the Ego", "page": "../SOL/19151219p01.html"}
+  ]
+}

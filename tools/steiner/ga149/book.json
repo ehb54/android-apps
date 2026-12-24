@@ -1,0 +1,12 @@
+{
+  "file": "GA 149 Christ and the Spiritual World.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA149/English/RSP1963/",
+  "tabs": [
+    {"id": "01", "name": "GA 149 Lecture 01", "page": "19131228p01.html"},
+    {"id": "02", "name": "GA 149 Lecture 02", "page": "19131229p01.html"},
+    {"id": "03", "name": "GA 149 Lecture 03", "page": "19131230p01.html"},
+    {"id": "04", "name": "GA 149 Lecture 04", "page": "19131231p01.html"},
+    {"id": "05", "name": "GA 149 Lecture 05", "page": "19140101p01.html"},
+    {"id": "06", "name": "GA 149 Lecture 06", "page": "19140102p01.html"}
+  ]
+}

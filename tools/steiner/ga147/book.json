@@ -1,0 +1,14 @@
+{
+  "file": "GA 147 Secrets of the Threshold.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA147/English/AP1987/",
+  "tabs": [
+    {"id": "01", "name": "GA 147 Lecture 01", "page": "19130824p01.html"},
+    {"id": "02", "name": "GA 147 Lecture 02", "page": "19130825p01.html"},
+    {"id": "03", "name": "GA 147 Lecture 03", "page": "19130826p02.html"},
+    {"id": "04", "name": "GA 147 Lecture 04", "page": "19130827p01.html"},
+    {"id": "05", "name": "GA 147 Lecture 05", "page": "19130828p01.html"},
+    {"id": "06", "name": "GA 147 Lecture 06", "page": "19130829p01.html"},
+    {"id": "07", "name": "GA 147 Lecture 07", "page": "19130830p01.html"},
+    {"id": "08", "name": "GA 147 Lecture 08", "page": "19130831p01.html"}
+  ]
+}
