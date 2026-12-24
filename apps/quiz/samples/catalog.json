@@ -4272,6 +4272,596 @@
             ]
         },
         {
+            "file": "GA 093 Temple Legend.xlsx",
+            "bytes": 72939,
+            "sha256": "8bb6c06c5e3f81303e4b79c232a8d2f6e90f4a8699f456458cf71f6e92f8ddfb",
+            "group": [
+                "GA",
+                "GA 093 Temple Legend"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 093 Lecture 01",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 01",
+                    "version": "2fc52c59cc2552dc2a6d9688991abe3546cca24104a37f4022d254f95fb27bd9",
+                    "cards": 53,
+                    "tab": "GA 093 Lecture 01"
+                },
+                {
+                    "name": "GA 093 Lecture 02",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 02",
+                    "version": "e7d6a42ec69ec12e11197110f7522eaa7154d7d7793d9121f3ff655a52d1ccc2",
+                    "cards": 46,
+                    "tab": "GA 093 Lecture 02"
+                },
+                {
+                    "name": "GA 093 Lectures 03-04",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lectures 03-04",
+                    "version": "c95bb411204dc9a119d774100506a7548dad169001c9e2a82e011d45cd5cb784",
+                    "cards": 58,
+                    "tab": "GA 093 Lectures 03-04"
+                },
+                {
+                    "name": "GA 093 Lecture 05",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 05",
+                    "version": "214915415dedf491e570761ca31bddb38bfed9a462ba796eb47d2a2f6c05fee9",
+                    "cards": 47,
+                    "tab": "GA 093 Lecture 05"
+                },
+                {
+                    "name": "GA 093 Lecture 06",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 06",
+                    "version": "0fbdc0ef59cd9bf1823e703b197c0dc7a6ad86e7a0be989e48093593960e108f",
+                    "cards": 52,
+                    "tab": "GA 093 Lecture 06"
+                },
+                {
+                    "name": "GA 093 Lecture 07",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 07",
+                    "version": "0edcd896a4cb6357368a7386fed507f29a7aecfbc66c8626c322a6c554e76122",
+                    "cards": 54,
+                    "tab": "GA 093 Lecture 07"
+                },
+                {
+                    "name": "GA 093 Lecture 08",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 08",
+                    "version": "dd1be2b5c17172e646f33895748a7985d657cdd6079c4e299990d8ad8b8ae0c7",
+                    "cards": 53,
+                    "tab": "GA 093 Lecture 08"
+                },
+                {
+                    "name": "GA 093 Lecture 09",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 09",
+                    "version": "ec847acc8035b59c038cf6813340e6cdf65c3954c1295d2e1c9d83565d19ce8a",
+                    "cards": 52,
+                    "tab": "GA 093 Lecture 09"
+                },
+                {
+                    "name": "GA 093 Lecture 10",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 10",
+                    "version": "66bcdd38991144d316b4611c66d6031b1c9636c9eadaf10d8da798047ef1170c",
+                    "cards": 42,
+                    "tab": "GA 093 Lecture 10"
+                },
+                {
+                    "name": "GA 093 Lecture 11",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 11",
+                    "version": "611570645d098ce5af1707693a03329b7a985c48f3972f881af82950349a9b9b",
+                    "cards": 56,
+                    "tab": "GA 093 Lecture 11"
+                },
+                {
+                    "name": "GA 093 Lecture 12",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 12",
+                    "version": "45a5edb296ff2748b768cf671a3cb4428a2963b39dce5e22750e02c35da511f7",
+                    "cards": 54,
+                    "tab": "GA 093 Lecture 12"
+                },
+                {
+                    "name": "GA 093 Lecture 13",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 13",
+                    "version": "30bc0887d5b04973a80e23ec4034c77b0409e6f499bf7d1856daeabad5d02a6e",
+                    "cards": 57,
+                    "tab": "GA 093 Lecture 13"
+                },
+                {
+                    "name": "GA 093 Lecture 14",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 14",
+                    "version": "6e1c25d4e7e96f24ca915f018393f8f7ed8fb69a1e686b2aa66ea7d95204a47c",
+                    "cards": 51,
+                    "tab": "GA 093 Lecture 14"
+                },
+                {
+                    "name": "GA 093 Lecture 15",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 15",
+                    "version": "32b20757cea53e08edd8d691df4a4de4df226c8eb9b48ee979505b3f4ac283be",
+                    "cards": 46,
+                    "tab": "GA 093 Lecture 15"
+                },
+                {
+                    "name": "GA 093 Lecture 16",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 16",
+                    "version": "2fa9a69a2398fcb205ceb615646c8d270533da44a27dbbdd53b633df56a3bd6f",
+                    "cards": 54,
+                    "tab": "GA 093 Lecture 16"
+                },
+                {
+                    "name": "GA 093 Lecture 17",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 17",
+                    "version": "21944b441807d385011708b86d9202b94db4b5062d45eaa9590a9482aa02a5c6",
+                    "cards": 53,
+                    "tab": "GA 093 Lecture 17"
+                },
+                {
+                    "name": "GA 093 Lecture 18",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 18",
+                    "version": "6a9dcdbb7758f9b7d6a78f1b0631cb51fc5a30e4f9741a15514998caf45dd2c9",
+                    "cards": 54,
+                    "tab": "GA 093 Lecture 18"
+                },
+                {
+                    "name": "GA 093 Lecture 19",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 19",
+                    "version": "45386553b44ae5b8a2a80a1599cb93c898b701a9ae6248e182ecaefba362d0c6",
+                    "cards": 57,
+                    "tab": "GA 093 Lecture 19"
+                },
+                {
+                    "name": "GA 093 Lecture 20 I",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 20 I",
+                    "version": "325ab73d0fa9485e39b7e4320423c1a9b9c220a08acc63e806e1fe1c4eca65c9",
+                    "cards": 58,
+                    "tab": "GA 093 Lecture 20 I"
+                },
+                {
+                    "name": "GA 093 Lecture 20 II, 21",
+                    "source": "GA 093 Temple Legend.xlsx#GA 093 Lecture 20 II, 21",
+                    "version": "eea9a424d05aabc1d8be84d3e3ba7778142fad30a76d78216ecdd51d0b9ac082",
+                    "cards": 60,
+                    "tab": "GA 093 Lecture 20 II, 21"
+                }
+            ]
+        },
+        {
+            "file": "GA 093a Foundations of Esotericism.xlsx",
+            "bytes": 73924,
+            "sha256": "8c0afd1415975227d43246ef6d6431277613fe86fe81a2c66c3b7c84d1e7052e",
+            "group": [
+                "GA",
+                "GA 093a Foundations of Esotericism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 093a Lectures 01-02",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lectures 01-02",
+                    "version": "4300786fc3823a236b4c33b70d1ec5d92dd9d237b229f9269e4c3d99c936c296",
+                    "cards": 54,
+                    "tab": "GA 093a Lectures 01-02"
+                },
+                {
+                    "name": "GA 093a Lecture 03",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 03",
+                    "version": "c30e6a3a993c4657a9d7a007417c8bc4d9d01efa15115d55b0714adc1bc348e6",
+                    "cards": 28,
+                    "tab": "GA 093a Lecture 03"
+                },
+                {
+                    "name": "GA 093a Lectures 04-05",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lectures 04-05",
+                    "version": "9dcb4863daef7b65c0776442818938fe177a709aad11b5beff86894843704990",
+                    "cards": 42,
+                    "tab": "GA 093a Lectures 04-05"
+                },
+                {
+                    "name": "GA 093a Lectures 06-07",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lectures 06-07",
+                    "version": "b9621081d2165ad4f73f2d87e168dd41b21305bc4729612f5a7c443bf35cfe70",
+                    "cards": 40,
+                    "tab": "GA 093a Lectures 06-07"
+                },
+                {
+                    "name": "GA 093a Lecture 08",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 08",
+                    "version": "26b362b07db2cf6347da9b1d2c9b831268918be1ea6272520980dffbc3d639d3",
+                    "cards": 26,
+                    "tab": "GA 093a Lecture 08"
+                },
+                {
+                    "name": "GA 093a Lecture 09",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 09",
+                    "version": "48e12a6db4a925c6286612d9348d3eef8d6d7d34ecbcd32624f5aaf0bfd108d4",
+                    "cards": 33,
+                    "tab": "GA 093a Lecture 09"
+                },
+                {
+                    "name": "GA 093a Lectures 10-11",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lectures 10-11",
+                    "version": "b9f4590bbd7a31eb4e79f6feb521acb71d4b86ef600dbb92ec99e436fb1cb9e9",
+                    "cards": 54,
+                    "tab": "GA 093a Lectures 10-11"
+                },
+                {
+                    "name": "GA 093a Lecture 12",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 12",
+                    "version": "de31fa0cb2766d4d47dbe83300b978a2e3c4bf00fb35139a1eae58c71e0da4d5",
+                    "cards": 37,
+                    "tab": "GA 093a Lecture 12"
+                },
+                {
+                    "name": "GA 093a Lecture 13",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 13",
+                    "version": "3109eb999418c0bc4bdb25637d50ae89db48725713d5624e3331fc5b85c905bc",
+                    "cards": 38,
+                    "tab": "GA 093a Lecture 13"
+                },
+                {
+                    "name": "GA 093a Lecture 14",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 14",
+                    "version": "cf33d7e612e269be9a3c3648e2068f6297a3764911aec5ed891d9312fdbffc67",
+                    "cards": 35,
+                    "tab": "GA 093a Lecture 14"
+                },
+                {
+                    "name": "GA 093a Lecture 15",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 15",
+                    "version": "ea4d579ade5411c94f1293ec029579cf10326ea28ed45de8e959e585bec05bff",
+                    "cards": 38,
+                    "tab": "GA 093a Lecture 15"
+                },
+                {
+                    "name": "GA 093a Lecture 16",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 16",
+                    "version": "2f8e8b93a729ed622f98230dea6ed1bb4ab1e9f09fca902dfdfa2ac5221c7f0d",
+                    "cards": 29,
+                    "tab": "GA 093a Lecture 16"
+                },
+                {
+                    "name": "GA 093a Lecture 17",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 17",
+                    "version": "4e71f57245e8464f0993318e8427ad3627bbaf1ba604ac0cb628d8e8e76c6667",
+                    "cards": 43,
+                    "tab": "GA 093a Lecture 17"
+                },
+                {
+                    "name": "GA 093a Lecture 18",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 18",
+                    "version": "d8b8be22fc617d3e813276e39d3b836417c30be2454e9cd4ae42b1cbab900c9e",
+                    "cards": 35,
+                    "tab": "GA 093a Lecture 18"
+                },
+                {
+                    "name": "GA 093a Lectures 19-20",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lectures 19-20",
+                    "version": "c2d12e14df9568baa97f674321b824e8837172c691a6f542d9aaeeb0066a86e7",
+                    "cards": 55,
+                    "tab": "GA 093a Lectures 19-20"
+                },
+                {
+                    "name": "GA 093a Lecture 21",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 21",
+                    "version": "8126f7bd2a7d9a0fa59cb3fe9140f39982bac7da5690b6d04d9926ebaaa1deb1",
+                    "cards": 40,
+                    "tab": "GA 093a Lecture 21"
+                },
+                {
+                    "name": "GA 093a Lecture 22",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 22",
+                    "version": "610995d42586589ecc22b9fe737bbce5a0b14f876998e867030b1a960493b29d",
+                    "cards": 43,
+                    "tab": "GA 093a Lecture 22"
+                },
+                {
+                    "name": "GA 093a Lecture 23",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 23",
+                    "version": "373645294118982154568a15552a218526716554870544498f45ed2b1428d83a",
+                    "cards": 51,
+                    "tab": "GA 093a Lecture 23"
+                },
+                {
+                    "name": "GA 093a Lectures 24-25",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lectures 24-25",
+                    "version": "3078952537a59d53e15964a63554fbcb8ef0e21e692ccfbe6af5f27f30234a5c",
+                    "cards": 53,
+                    "tab": "GA 093a Lectures 24-25"
+                },
+                {
+                    "name": "GA 093a Lecture 26",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 26",
+                    "version": "ae6e7b1fe5998475185d06ee1274ac8d2e959027871a2eb4585d7cf4cf0a4061",
+                    "cards": 41,
+                    "tab": "GA 093a Lecture 26"
+                },
+                {
+                    "name": "GA 093a Lecture 27",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 27",
+                    "version": "f013623e4a5429c24062d18f1963e4d6a70e29b2768fafebf13633b9999f153e",
+                    "cards": 42,
+                    "tab": "GA 093a Lecture 27"
+                },
+                {
+                    "name": "GA 093a Lecture 28",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 28",
+                    "version": "7254bad394a7aee9b815a9479b083d28409ea12db0a75be94d506a8c4ce3d02b",
+                    "cards": 44,
+                    "tab": "GA 093a Lecture 28"
+                },
+                {
+                    "name": "GA 093a Lecture 29",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 29",
+                    "version": "2d9ad3069ef41d1a7ff8b96013a5dbb6dc4cab84d18bfb0825bb691344ec5f49",
+                    "cards": 36,
+                    "tab": "GA 093a Lecture 29"
+                },
+                {
+                    "name": "GA 093a Lecture 30",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 30",
+                    "version": "ac55f205fa496f00678d2c8d06a81a9ce869fca2e127d1a1fbb80d6ae938e11a",
+                    "cards": 43,
+                    "tab": "GA 093a Lecture 30"
+                },
+                {
+                    "name": "GA 093a Lecture 31",
+                    "source": "GA 093a Foundations of Esotericism.xlsx#GA 093a Lecture 31",
+                    "version": "697ed59c503fe263801696852a6bf3332dabc12cb5c58c95d2d6a22677b27dbd",
+                    "cards": 48,
+                    "tab": "GA 093a Lecture 31"
+                }
+            ]
+        },
+        {
+            "file": "GA 095 At the Gates of Spiritual Science.xlsx",
+            "bytes": 38145,
+            "sha256": "8acbd1d7f4017aa34f716c61f215206aa6f4cda5b7292f4d15f4d6f97cbceb8a",
+            "group": [
+                "GA",
+                "GA 095 At the Gates of Spiritual Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 095 Lecture 01",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 01",
+                    "version": "6434e4b0c7ec93483178215fdaaca09eb56c4f7af3b96f9139bb920251568f9f",
+                    "cards": 32,
+                    "tab": "GA 095 Lecture 01"
+                },
+                {
+                    "name": "GA 095 Lecture 02",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 02",
+                    "version": "887f48c341be70087fae1c2f30f05509edec33f3df67c5838a471966ffe5f46c",
+                    "cards": 35,
+                    "tab": "GA 095 Lecture 02"
+                },
+                {
+                    "name": "GA 095 Lecture 03",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 03",
+                    "version": "ecf32fdb1966f2dee4de3577eb41e09d59c77150eaf6358bdbee9973f119dd70",
+                    "cards": 35,
+                    "tab": "GA 095 Lecture 03"
+                },
+                {
+                    "name": "GA 095 Lectures 04-05",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lectures 04-05",
+                    "version": "98af00231170819474a6e75590e50907d1585a2bf891a1b42b27238b364bc732",
+                    "cards": 54,
+                    "tab": "GA 095 Lectures 04-05"
+                },
+                {
+                    "name": "GA 095 Lecture 06",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 06",
+                    "version": "a7b9135754a89b34ad9e85a9179d0bd16d99d225aaf76ced968dbc9984850571",
+                    "cards": 37,
+                    "tab": "GA 095 Lecture 06"
+                },
+                {
+                    "name": "GA 095 Lecture 07",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 07",
+                    "version": "3aae1c356b9ea295ef6a9422b02c564c2907adfbb7866078ee736554f74fb893",
+                    "cards": 34,
+                    "tab": "GA 095 Lecture 07"
+                },
+                {
+                    "name": "GA 095 Lecture 08",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 08",
+                    "version": "e2d2552d89696a2f5578e009ed1fee78272af0e85da9a8455a4eeefee20882aa",
+                    "cards": 36,
+                    "tab": "GA 095 Lecture 08"
+                },
+                {
+                    "name": "GA 095 Lecture 09",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 09",
+                    "version": "57b9e807c7ef65bf4493e1dd950d3b718aaa2aa57877cd96c00ef6681c31fc11",
+                    "cards": 34,
+                    "tab": "GA 095 Lecture 09"
+                },
+                {
+                    "name": "GA 095 Lecture 10",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 10",
+                    "version": "002ceba941f72651fe00cfc65355356f81229ee0b9939f9704507d10a66a9e92",
+                    "cards": 37,
+                    "tab": "GA 095 Lecture 10"
+                },
+                {
+                    "name": "GA 095 Lecture 11",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 11",
+                    "version": "d920c75eaa1a5fa320e98f1f80f3ae0427286f704896180b06d078ebc625eddc",
+                    "cards": 34,
+                    "tab": "GA 095 Lecture 11"
+                },
+                {
+                    "name": "GA 095 Lecture 12",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 12",
+                    "version": "2454c8941742adf292a4390454c08259a64a3bd77bbb1cd4d8f1751a2e933534",
+                    "cards": 56,
+                    "tab": "GA 095 Lecture 12"
+                },
+                {
+                    "name": "GA 095 Lecture 13",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 13",
+                    "version": "0d400ae3d7e3b631e27c16afc66a38b7a34988d6a7f638d23498b42bd0129644",
+                    "cards": 48,
+                    "tab": "GA 095 Lecture 13"
+                },
+                {
+                    "name": "GA 095 Lecture 14",
+                    "source": "GA 095 At the Gates of Spiritual Science.xlsx#GA 095 Lecture 14",
+                    "version": "34e6eea91938dd6a20ad180e6750aeba966bfadc9126ba457c287d18a5c98c8d",
+                    "cards": 60,
+                    "tab": "GA 095 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 096 Original Impulses.xlsx",
+            "bytes": 67319,
+            "sha256": "a351761b06aedc26c6ad2a3cc5462fb28898f29f1814a10b478f790010e441a0",
+            "group": [
+                "GA",
+                "GA 096 Original Impulses"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 096 Lecture 01",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 01",
+                    "version": "f9e7372f2241af8855db7604a90766739f503e28daef99520d0e1b98a6be0af8",
+                    "cards": 54,
+                    "tab": "GA 096 Lecture 01"
+                },
+                {
+                    "name": "GA 096 Lecture 02",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 02",
+                    "version": "fb892dea5fdef0260ce32f14878661f511f473dc9dfc2d8869c8f2929afe67fa",
+                    "cards": 55,
+                    "tab": "GA 096 Lecture 02"
+                },
+                {
+                    "name": "GA 096 Lecture 03",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 03",
+                    "version": "55945aaf7feb00c0e327ad135c74a8064f4bd07972a724a03e88b705f61dd001",
+                    "cards": 37,
+                    "tab": "GA 096 Lecture 03"
+                },
+                {
+                    "name": "GA 096 Lecture 04",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 04",
+                    "version": "4cf0dc0869741d772d02226844f425b75961672d900451e377cef1ac506ec6c0",
+                    "cards": 36,
+                    "tab": "GA 096 Lecture 04"
+                },
+                {
+                    "name": "GA 096 Lecture 05",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 05",
+                    "version": "6ae2ac81a580adb12414ce346520de0449163de7ef24f425a7d7250a7d20ed28",
+                    "cards": 56,
+                    "tab": "GA 096 Lecture 05"
+                },
+                {
+                    "name": "GA 096 Lecture 06",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 06",
+                    "version": "1bff2b40aa480348ad57b8289620aa703c9f4980dfc2e6ddbf657196a9786474",
+                    "cards": 56,
+                    "tab": "GA 096 Lecture 06"
+                },
+                {
+                    "name": "GA 096 Lecture 07",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 07",
+                    "version": "d55f40c32cbc0c3b08ed44ef03e78c0b0ce4d64a559defebde39e05352fb8aee",
+                    "cards": 52,
+                    "tab": "GA 096 Lecture 07"
+                },
+                {
+                    "name": "GA 096 Lecture 08",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 08",
+                    "version": "61d7841f8a9af98acd90bf578687aa44aef167b31ce8d58889cba13498a727d9",
+                    "cards": 52,
+                    "tab": "GA 096 Lecture 08"
+                },
+                {
+                    "name": "GA 096 Lecture 09",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 09",
+                    "version": "731ccf6610b3fa7bdd84e9029d09475d096abcb281433c730dbffc13b233cc1d",
+                    "cards": 55,
+                    "tab": "GA 096 Lecture 09"
+                },
+                {
+                    "name": "GA 096 Lecture 10",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 10",
+                    "version": "0187568269f4e58ada819b7e38058a05b3c287fa01ed34ba3705183aa62a05bf",
+                    "cards": 30,
+                    "tab": "GA 096 Lecture 10"
+                },
+                {
+                    "name": "GA 096 Lecture 11",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 11",
+                    "version": "06cdf64eeaef8943edf3c679e8ca897ddbfa1c33ff5f3e8b2b07c1b10447afd2",
+                    "cards": 42,
+                    "tab": "GA 096 Lecture 11"
+                },
+                {
+                    "name": "GA 096 Lecture 12",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 12",
+                    "version": "05ea27a9de9f6ac22b46563a9fb581dcbbfb3b2eeafdfbda3720ec96ad395cfe",
+                    "cards": 40,
+                    "tab": "GA 096 Lecture 12"
+                },
+                {
+                    "name": "GA 096 Lecture 13",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 13",
+                    "version": "b75e00f6b5ea535a49445587301e0f6d7590315f291aa3b3f87e6b176586fa63",
+                    "cards": 57,
+                    "tab": "GA 096 Lecture 13"
+                },
+                {
+                    "name": "GA 096 Lecture 14",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 14",
+                    "version": "48bf7d33e2e883aefd851ce30124804fdcf0fbf25390cb45dc30c92a1baa0c4d",
+                    "cards": 54,
+                    "tab": "GA 096 Lecture 14"
+                },
+                {
+                    "name": "GA 096 Lecture 15",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 15",
+                    "version": "bc0f49ef10b262b575250d4ca57e367b8bc1dca288d51833c9fcdf600ca11c40",
+                    "cards": 51,
+                    "tab": "GA 096 Lecture 15"
+                },
+                {
+                    "name": "GA 096 Lecture 16",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 16",
+                    "version": "d856c49c4189e6256fb7e0d853640c1ddd42c41eac09801b7eef9adea475460d",
+                    "cards": 49,
+                    "tab": "GA 096 Lecture 16"
+                },
+                {
+                    "name": "GA 096 Lecture 17",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 17",
+                    "version": "49e60cf717a6da4822bcf68c44b1ff57efd28d316938e5123a51693354c5e22c",
+                    "cards": 61,
+                    "tab": "GA 096 Lecture 17"
+                },
+                {
+                    "name": "GA 096 Lecture 18",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 18",
+                    "version": "05e1915b929c6e254b6cde96241a096778eebd669a3df58857b89df4e3de74d3",
+                    "cards": 60,
+                    "tab": "GA 096 Lecture 18"
+                },
+                {
+                    "name": "GA 096 Lecture 19",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 19",
+                    "version": "d4c9d0c7f8a41cc29317aa859621ea0ec283170bf8d73727053bf9182211de49",
+                    "cards": 60,
+                    "tab": "GA 096 Lecture 19"
+                },
+                {
+                    "name": "GA 096 Lecture 20",
+                    "source": "GA 096 Original Impulses.xlsx#GA 096 Lecture 20",
+                    "version": "4cdeeec6b0b0ed7f48ce0f3b6572168d0014e02d6b411299b14098a6e2529576",
+                    "cards": 37,
+                    "tab": "GA 096 Lecture 20"
+                }
+            ]
+        },
+        {
             "file": "GA 097 The Christian Mystery.xlsx",
             "bytes": 70500,
             "sha256": "7e7068bcee84be862290e6f2b71d6a92dcb7161d745c9a352a2443034066b6b7",

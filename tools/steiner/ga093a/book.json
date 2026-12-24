@@ -1,0 +1,31 @@
+{
+  "file": "GA 093a Foundations of Esotericism.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA093a/English/RSP1982/",
+  "tabs": [
+    {"id": "01", "name": "GA 093a Lectures 01-02", "page": "19050926p01.html 19050927p01.html"},
+    {"id": "02", "name": "GA 093a Lecture 03", "page": "19050928p01.html"},
+    {"id": "03", "name": "GA 093a Lectures 04-05", "page": "19050929p01.html 19050930p01.html"},
+    {"id": "04", "name": "GA 093a Lectures 06-07", "page": "19051001p01.html 19051002p01.html"},
+    {"id": "05", "name": "GA 093a Lecture 08", "page": "19051003p01.html"},
+    {"id": "06", "name": "GA 093a Lecture 09", "page": "19051004p01.html"},
+    {"id": "07", "name": "GA 093a Lectures 10-11", "page": "19051005p01.html 19051006p01.html"},
+    {"id": "08", "name": "GA 093a Lecture 12", "page": "19051007p01.html"},
+    {"id": "09", "name": "GA 093a Lecture 13", "page": "19051008p01.html#1-28"},
+    {"id": "10", "name": "GA 093a Lecture 14", "page": "19051009p01.html"},
+    {"id": "11", "name": "GA 093a Lecture 15", "page": "19051010p01.html"},
+    {"id": "12", "name": "GA 093a Lecture 16", "page": "19051011p01.html"},
+    {"id": "13", "name": "GA 093a Lecture 17", "page": "19051012p01.html"},
+    {"id": "14", "name": "GA 093a Lecture 18", "page": "19051016p01.html"},
+    {"id": "15", "name": "GA 093a Lectures 19-20", "page": "19051017p01.html 19051018p01.html"},
+    {"id": "16", "name": "GA 093a Lecture 21", "page": "19051019p01.html"},
+    {"id": "17", "name": "GA 093a Lecture 22", "page": "19051024p01.html"},
+    {"id": "18", "name": "GA 093a Lecture 23", "page": "19051025p01.html"},
+    {"id": "19", "name": "GA 093a Lectures 24-25", "page": "19051026p01.html 19051027p01.html"},
+    {"id": "20", "name": "GA 093a Lecture 26", "page": "19051028p01.html"},
+    {"id": "21", "name": "GA 093a Lecture 27", "page": "19051030p01.html"},
+    {"id": "22", "name": "GA 093a Lecture 28", "page": "19051031p01.html"},
+    {"id": "23", "name": "GA 093a Lecture 29", "page": "19051103p01.html"},
+    {"id": "24", "name": "GA 093a Lecture 30", "page": "19051104p01.html"},
+    {"id": "25", "name": "GA 093a Lecture 31", "page": "19051105p01.html"}
+  ]
+}

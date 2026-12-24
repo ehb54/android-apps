@@ -1,0 +1,26 @@
+{
+  "file": "GA 096 Original Impulses.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA096/English/CMP2001/",
+  "tabs": [
+    {"id": "01", "name": "GA 096 Lecture 01", "page": "19060129p01.html"},
+    {"id": "02", "name": "GA 096 Lecture 02", "page": "19060416p01.html"},
+    {"id": "03", "name": "GA 096 Lecture 03", "page": "19060507p01.html"},
+    {"id": "04", "name": "GA 096 Lecture 04", "page": "19060514p01.html"},
+    {"id": "05", "name": "GA 096 Lecture 05", "page": "19061001p01.html"},
+    {"id": "06", "name": "GA 096 Lecture 06", "page": "19061008p01.html"},
+    {"id": "07", "name": "GA 096 Lecture 07", "page": "19061015p01.html"},
+    {"id": "08", "name": "GA 096 Lecture 08", "page": "19061019p01.html"},
+    {"id": "09", "name": "GA 096 Lecture 09", "page": "19061020p01.html"},
+    {"id": "10", "name": "GA 096 Lecture 10", "page": "19061021p01.html"},
+    {"id": "11", "name": "GA 096 Lecture 11", "page": "19061022p01.html"},
+    {"id": "12", "name": "GA 096 Lecture 12", "page": "19061022p02.html"},
+    {"id": "13", "name": "GA 096 Lecture 13", "page": "19061217p01.html"},
+    {"id": "14", "name": "GA 096 Lecture 14", "page": "19070128p01.html"},
+    {"id": "15", "name": "GA 096 Lecture 15", "page": "19070218p01.html"},
+    {"id": "16", "name": "GA 096 Lecture 16", "page": "19070304p01.html"},
+    {"id": "17", "name": "GA 096 Lecture 17", "page": "19070325p01.html"},
+    {"id": "18", "name": "GA 096 Lecture 18", "page": "19070401p01.html"},
+    {"id": "19", "name": "GA 096 Lecture 19", "page": "19070427p01.html"},
+    {"id": "20", "name": "GA 096 Lecture 20", "page": "19070612p01.html"}
+  ]
+}
