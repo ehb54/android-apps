@@ -1,0 +1,13 @@
+{
+  "file": "GA 154 Presence of the Dead.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA154/English/AP1990/",
+  "tabs": [
+    {"id": "01", "name": "GA 154 01 Faith and knowledge", "page": "19140417p01.html"},
+    {"id": "02", "name": "GA 154 02 Spiritual world I", "page": "19140418p01.html"},
+    {"id": "03", "name": "GA 154 03 Robert Hamerling", "page": "19140426p01.html"},
+    {"id": "04", "name": "GA 154 04 Spiritual thoughts", "page": "19140505p01.html"},
+    {"id": "05", "name": "GA 154 05 Spiritual world II", "page": "19140512p01.html"},
+    {"id": "06", "name": "GA 154 06 Presence of the dead", "page": "19140525p01.html"},
+    {"id": "07", "name": "GA 154 07 Blessing of the dead", "page": "19140526p01.html"}
+  ]
+}

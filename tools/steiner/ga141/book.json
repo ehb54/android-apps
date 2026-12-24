@@ -1,0 +1,16 @@
+{
+  "file": "GA 141 Between Death and Rebirth.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA141/English/RSP1975/",
+  "tabs": [
+    {"id": "01", "name": "GA 141 Lecture 01", "page": "19121105p01.html"},
+    {"id": "02", "name": "GA 141 Lecture 02", "page": "19121120p01.html"},
+    {"id": "03", "name": "GA 141 Lecture 03", "page": "19121203p01.html"},
+    {"id": "04", "name": "GA 141 Lecture 04", "page": "19121210p01.html"},
+    {"id": "05", "name": "GA 141 Lecture 05", "page": "19121222p01.html"},
+    {"id": "06", "name": "GA 141 Lecture 06", "page": "19130107p01.html"},
+    {"id": "07", "name": "GA 141 Lecture 07", "page": "19130114p01.html"},
+    {"id": "08", "name": "GA 141 Lecture 08", "page": "19130211p01.html"},
+    {"id": "09", "name": "GA 141 Lecture 09", "page": "19130304p01.html"},
+    {"id": "10", "name": "GA 141 Lecture 10", "page": "19130401p01.html"}
+  ]
+}

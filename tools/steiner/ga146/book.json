@@ -1,0 +1,15 @@
+{
+  "file": "GA 146 Occult Significance of the Bhagavad Gita.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA146/English/AP1968/",
+  "tabs": [
+    {"id": "01", "name": "GA 146 Lecture 01", "page": "19130528p01.html"},
+    {"id": "02", "name": "GA 146 Lecture 02", "page": "19130529p01.html"},
+    {"id": "03", "name": "GA 146 Lecture 03", "page": "19130530p01.html"},
+    {"id": "04", "name": "GA 146 Lecture 04", "page": "19130531p01.html"},
+    {"id": "05", "name": "GA 146 Lecture 05", "page": "19130601p01.html"},
+    {"id": "06", "name": "GA 146 Lecture 06", "page": "19130602p01.html"},
+    {"id": "07", "name": "GA 146 Lecture 07", "page": "19130603p01.html"},
+    {"id": "08", "name": "GA 146 Lecture 08", "page": "19130604p01.html"},
+    {"id": "09", "name": "GA 146 Lecture 09", "page": "19130605p01.html"}
+  ]
+}

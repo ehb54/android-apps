@@ -1,0 +1,16 @@
+{
+  "file": "GA 153 Inner Nature of Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA153/English/APC1928/",
+  "tabs": [
+    {"id": "01", "name": "GA 153 Lecture 01", "page": "19140409p01.html"},
+    {"id": "02", "name": "GA 153 Lecture 02", "page": "19140410p01.html"},
+    {"id": "03", "name": "GA 153 Lecture 03", "page": "19140411p01.html"},
+    {"id": "04", "name": "GA 153 Lecture 04", "page": "19140412p01.html"},
+    {"id": "05", "name": "GA 153 Lecture 05", "page": "19140413p01.html"},
+    {"id": "06", "name": "GA 153 Lecture 06, Johannesbau", "page": "19140414p01.html ../SOL/19140414q01.html"},
+    {"id": "07", "name": "GA 153 Public lecture 1, I", "page": "../SOL/19140406p01.html", "to": 23},
+    {"id": "08", "name": "GA 153 Public lecture 1, II", "page": "../SOL/19140406p01.html", "from": 24},
+    {"id": "09", "name": "GA 153 Public lecture 2, I", "page": "../SOL/19140408p01.html", "to": 15},
+    {"id": "10", "name": "GA 153 Public lecture 2, II", "page": "../SOL/19140408p01.html", "from": 16}
+  ]
+}

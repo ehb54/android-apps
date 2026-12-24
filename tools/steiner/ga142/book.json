@@ -1,0 +1,11 @@
+{
+  "file": "GA 142 Bhagavad Gita and Epistles of Paul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA142/English/AP1971/",
+  "tabs": [
+    {"id": "01", "name": "GA 142 Lecture 01", "page": "19121228p01.html"},
+    {"id": "02", "name": "GA 142 Lecture 02", "page": "19121229p01.html"},
+    {"id": "03", "name": "GA 142 Lecture 03", "page": "19121230p01.html"},
+    {"id": "04", "name": "GA 142 Lecture 04", "page": "19121231p01.html"},
+    {"id": "05", "name": "GA 142 Lecture 05", "page": "19130101p01.html"}
+  ]
+}
