@@ -1,0 +1,24 @@
+{
+  "file": "GA 175 Mystery of Golgotha.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA175/English/GC1989/",
+  "tabs": [
+    {"id": "01", "name": "GA 175 Lecture 01", "page": "19170206p01.html"},
+    {"id": "02", "name": "GA 175 Lecture 02", "page": "19170213p01.html"},
+    {"id": "03", "name": "GA 175 Lecture 03", "page": "19170220p01.html"},
+    {"id": "04", "name": "GA 175 Lecture 04", "page": "19170227p01.html"},
+    {"id": "05", "name": "GA 175 Lecture 05", "page": "19170306p01.html"},
+    {"id": "06", "name": "GA 175 Lecture 06", "page": "19170313p01.html"},
+    {"id": "07", "name": "GA 175 Lecture 07", "page": "19170320p01.html"},
+    {"id": "08", "name": "GA 175 Lecture 08", "page": "../RSP1972/19170327p01.html"},
+    {"id": "09", "name": "GA 175 Lecture 09", "page": "../RSP1972/19170403p01.html"},
+    {"id": "10", "name": "GA 175 Lecture 10", "page": "../RSP1972/19170410p01.html"},
+    {"id": "11", "name": "GA 175 Lecture 11", "page": "../RSP1972/19170412p01.html"},
+    {"id": "12", "name": "GA 175 Lecture 12", "page": "../RSP1972/19170414p01.html"},
+    {"id": "13", "name": "GA 175 Lecture 13", "page": "../RSP1972/19170417p01.html"},
+    {"id": "14", "name": "GA 175 Lecture 14", "page": "../RSP1972/19170419p01.html"},
+    {"id": "15", "name": "GA 175 Lecture 15", "page": "../RSP1972/19170424p01.html"},
+    {"id": "16a", "name": "GA 175 Lecture 16, part 1", "page": "../RSP1972/19170501p01.html", "from": 1, "to": 22},
+    {"id": "16b", "name": "GA 175 Lecture 16, part 2", "page": "../RSP1972/19170501p01.html", "from": 23},
+    {"id": "17", "name": "GA 175 Lecture 17", "page": "../RSP1972/19170508p01.html"}
+  ]
+}
