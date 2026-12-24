@@ -1,0 +1,11 @@
+{
+  "file": "GA 132 Inner Realities of Evolution.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA132/English/RSPC1953/",
+  "tabs": [
+    {"id": "01", "name": "GA 132 Lecture 01", "page": "19111031p01.html"},
+    {"id": "02", "name": "GA 132 Lecture 02", "page": "19111107p01.html"},
+    {"id": "03", "name": "GA 132 Lecture 03", "page": "19111114p01.html"},
+    {"id": "04", "name": "GA 132 Lecture 04", "page": "19111121p01.html"},
+    {"id": "05", "name": "GA 132 Lecture 05", "page": "19111205p01.html"}
+  ]
+}
