@@ -1,0 +1,26 @@
+{
+  "file": "GA 068d Nature of Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA068d/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 068d 01 Social question", "page": "19051026p01.html", "places": "Berlin, 26 October 1905"},
+    {"id": "02", "name": "GA 068d 02 Women's question", "page": "19051102p01.html", "places": "Berlin, 2 November 1905"},
+    {"id": "03", "name": "GA 068d 03 Brotherhood", "page": "19051204p01.html 19051216p01.html 19060205p01.html", "places": "Düsseldorf, 4 December 1905, with newspaper reports of the lecture in Munich (16 December 1905) and Bremen (5 February 1906)"},
+    {"id": "04", "name": "GA 068d 04 Upbringing", "page": "19060303p01.html", "places": "Hamburg, 3 March 1906"},
+    {"id": "05", "name": "GA 068d 05 Hypnotism, spiritism", "page": "19060407p01.html", "places": "Hamburg, 7 April 1906"},
+    {"id": "06", "name": "GA 068d 06 Child's education", "page": "19070110p01.html", "places": "Berlin, 10 January 1907"},
+    {"id": "07", "name": "GA 068d 07 Course of life 1907", "page": "19070215p01.html 19081105p01.html", "places": "Leipzig, 15 February 1907, with notes from Hanover, 5 November 1908"},
+    {"id": "08", "name": "GA 068d 08 Nature of man", "page": "19070702p01.html 19080129p01.html", "places": "Eisenach, 2 July 1907, and Wiesbaden, 29 January 1908"},
+    {"id": "09", "name": "GA 068d 09 Mania for illness", "page": "19071011p01.html 19080213p01.html", "places": "Leipzig, 11 October 1907, with notes from Berlin, 13 February 1908"},
+    {"id": "10", "name": "GA 068d 10 Health fever", "page": "19071012p01.html 19080227p01.html", "places": "Leipzig, 12 October 1907, and Munich, 27 February 1908"},
+    {"id": "11", "name": "GA 068d 11 Man and woman", "page": "19071114p01.html 19080110p01.html 19080203p01.html", "places": "Berlin, 14 November 1907, Leipzig, 10 January 1908, and Mannheim, 3 February 1908"},
+    {"id": "12", "name": "GA 068d 12 Man, woman, child 1", "page": "19071210p01.html 19081118p01.html", "places": "Stuttgart, 10 December 1907, and Prague, 18 November 1908"},
+    {"id": "13", "name": "GA 068d 13 Man, woman, child 2", "page": "19080111p01.html 19080319p01.html 19080521p01.html", "places": "Leipzig, 11 January 1908, Munich, 19 March 1908, and Hamburg, 21 May 1908"},
+    {"id": "14", "name": "GA 068d 14 Course of life 1908", "page": "19080206p01.html", "places": "Karlsruhe, 6 February 1908"},
+    {"id": "15a", "name": "GA 068d 15a Temperaments 1", "page": "https://rsarchive.org/Lectures/19090119p01.html", "from": 2, "to": 44, "places": "Karlsruhe, 19 January 1909, in Frances E. Dawson's printed translation"},
+    {"id": "15b", "name": "GA 068d 15b Temperaments 2", "page": "https://rsarchive.org/Lectures/19090119p01.html", "from": 45, "to": 88, "places": "Karlsruhe, 19 January 1909, continued"},
+    {"id": "16", "name": "GA 068d 16 Temperaments 3", "page": "19081215p01.html 19090109p01.html 19090423p01.html", "places": "Nuremberg, 15 December 1908, Munich, 9 January 1909, and Düsseldorf, 23 April 1909: what they add to Karlsruhe"},
+    {"id": "17", "name": "GA 068d 17 Nutrition", "page": "https://rsarchive.org/Lectures/19090108p01.html", "from": 8, "to": 44, "places": "Munich, 8 January 1909, in the printed translation"},
+    {"id": "18", "name": "GA 068d 18 Health questions 1", "page": "19090208p01.html", "places": "Stuttgart, 8 February 1909"},
+    {"id": "19", "name": "GA 068d 19 Health questions 2", "page": "19090306p01.html", "places": "Munich, 6 March 1909: what it adds to Stuttgart"}
+  ]
+}

@@ -7278,6 +7278,558 @@
             ]
         },
         {
+            "file": "GA 068d Nature of Man.xlsx",
+            "bytes": 64984,
+            "sha256": "d35db2dffaca9226b4c39df9a6f25160beb477a58534265ee4f01fe3d682b44f",
+            "group": [
+                "GA",
+                "GA 068d Nature of Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 068d 01 Social question",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 01 Social question",
+                    "version": "bb8c7f3cc5b73d04985b5c25866d12628ae6babad942cd4fcd7f34d24434f38e",
+                    "cards": 56,
+                    "tab": "GA 068d 01 Social question"
+                },
+                {
+                    "name": "GA 068d 02 Women's question",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 02 Women's question",
+                    "version": "5893bb30eb0a3d2a4698f386698285cce3d92c39d3888426225525d1ea9f7b76",
+                    "cards": 52,
+                    "tab": "GA 068d 02 Women's question"
+                },
+                {
+                    "name": "GA 068d 03 Brotherhood",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 03 Brotherhood",
+                    "version": "c28e0d7100a0f87ddc5d24aca7133d744c281732067782d912f297afc23124e7",
+                    "cards": 35,
+                    "tab": "GA 068d 03 Brotherhood"
+                },
+                {
+                    "name": "GA 068d 04 Upbringing",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 04 Upbringing",
+                    "version": "c21d53a8a5fc20c8e780bbc99738e304f39b86d527cf779834d701c3aab686e7",
+                    "cards": 39,
+                    "tab": "GA 068d 04 Upbringing"
+                },
+                {
+                    "name": "GA 068d 05 Hypnotism, spiritism",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 05 Hypnotism, spiritism",
+                    "version": "28ea95166afa9207c04158f626b952254195f1efa9fe190d6f1828b9c89d919a",
+                    "cards": 40,
+                    "tab": "GA 068d 05 Hypnotism, spiritism"
+                },
+                {
+                    "name": "GA 068d 06 Child's education",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 06 Child's education",
+                    "version": "bc1ba908354e85d80c356ab29c900161d56c8dc7922dd91a2c85e18d6d6d6ac6",
+                    "cards": 48,
+                    "tab": "GA 068d 06 Child's education"
+                },
+                {
+                    "name": "GA 068d 07 Course of life 1907",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 07 Course of life 1907",
+                    "version": "eba37b1e0e1ce86c85342901478bf2d51f9008fd298163f10b589ce31a6013c5",
+                    "cards": 40,
+                    "tab": "GA 068d 07 Course of life 1907"
+                },
+                {
+                    "name": "GA 068d 08 Nature of man",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 08 Nature of man",
+                    "version": "db48c8204b0908453042a3d260ef5d27ae1ce8734e3e9d86a23cfc928b84e501",
+                    "cards": 60,
+                    "tab": "GA 068d 08 Nature of man"
+                },
+                {
+                    "name": "GA 068d 09 Mania for illness",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 09 Mania for illness",
+                    "version": "02025e11aa96599ac5416611295bc13192388d6f979e832665c6c4c738ea7acd",
+                    "cards": 33,
+                    "tab": "GA 068d 09 Mania for illness"
+                },
+                {
+                    "name": "GA 068d 10 Health fever",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 10 Health fever",
+                    "version": "ed72ca8c8d7ee9fb37d9af7b38fedf40c8f942fd553405c83529ce21dc774a81",
+                    "cards": 44,
+                    "tab": "GA 068d 10 Health fever"
+                },
+                {
+                    "name": "GA 068d 11 Man and woman",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 11 Man and woman",
+                    "version": "0af479cb2f887f3d9110d266a4ea2fb49a641780b0695fa1f54864d56851be24",
+                    "cards": 56,
+                    "tab": "GA 068d 11 Man and woman"
+                },
+                {
+                    "name": "GA 068d 12 Man, woman, child 1",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 12 Man, woman, child 1",
+                    "version": "aa7bf8b268d52bddf99bc4bbf3060a640444c529f386a426abdb72658dd6e198",
+                    "cards": 56,
+                    "tab": "GA 068d 12 Man, woman, child 1"
+                },
+                {
+                    "name": "GA 068d 13 Man, woman, child 2",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 13 Man, woman, child 2",
+                    "version": "4b769b81fd160746c538f9878072977b0a5d31addd4215125e333dd325814c75",
+                    "cards": 50,
+                    "tab": "GA 068d 13 Man, woman, child 2"
+                },
+                {
+                    "name": "GA 068d 14 Course of life 1908",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 14 Course of life 1908",
+                    "version": "63ee639af8ec1862ef97007ff9f0e498707be278d9d11a2c201f160e77bc5897",
+                    "cards": 56,
+                    "tab": "GA 068d 14 Course of life 1908"
+                },
+                {
+                    "name": "GA 068d 15a Temperaments 1",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 15a Temperaments 1",
+                    "version": "a2fb6bc86afeb41fa9dc810406507088793328f93c6f5e8aae6a69aa24ec9515",
+                    "cards": 53,
+                    "tab": "GA 068d 15a Temperaments 1"
+                },
+                {
+                    "name": "GA 068d 15b Temperaments 2",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 15b Temperaments 2",
+                    "version": "1b64ed9859e7d83e2084260173e97a10e25c02a593d2627ec2260f4ff54e16ba",
+                    "cards": 54,
+                    "tab": "GA 068d 15b Temperaments 2"
+                },
+                {
+                    "name": "GA 068d 16 Temperaments 3",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 16 Temperaments 3",
+                    "version": "de86e4aa94ebe355da9189d836b0c9bf9e6b71922be5e780aeb53161b9717e1d",
+                    "cards": 50,
+                    "tab": "GA 068d 16 Temperaments 3"
+                },
+                {
+                    "name": "GA 068d 17 Nutrition",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 17 Nutrition",
+                    "version": "2093253293f0b371c40ae6415c40b25792e529b5a106a2c55785f369dd05c277",
+                    "cards": 46,
+                    "tab": "GA 068d 17 Nutrition"
+                },
+                {
+                    "name": "GA 068d 18 Health questions 1",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 18 Health questions 1",
+                    "version": "1d0680d0ea3b388365cd686acdc09a97e84963c0d952c630a4e1f2d7d86c87c0",
+                    "cards": 55,
+                    "tab": "GA 068d 18 Health questions 1"
+                },
+                {
+                    "name": "GA 068d 19 Health questions 2",
+                    "source": "GA 068d Nature of Man.xlsx#GA 068d 19 Health questions 2",
+                    "version": "538e4bb67a3de6947aa12863d05c04c4a64397dc24ca437ae2417825f7b8dcd5",
+                    "cards": 31,
+                    "tab": "GA 068d 19 Health questions 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 069a Truths and Errors.xlsx",
+            "bytes": 44995,
+            "sha256": "67ab5beedf1a8d89d66c03165146072a520def1153792a57e5ee0cddca5b9ee2",
+            "group": [
+                "GA",
+                "GA 069a Truths and Errors"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 069a 01 Future of humanity",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 01 Future of humanity",
+                    "version": "cf875d26d6f184f9f67c7692046f49193a7a145727339b759cd6da4b435db6b4",
+                    "cards": 51,
+                    "tab": "GA 069a 01 Future of humanity"
+                },
+                {
+                    "name": "GA 069a 02a Against theosophy 1",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 02a Against theosophy 1",
+                    "version": "14dab6a052ecad6186849ea2e8777c83e43f5fdb109370ed5e4069e61eeb43ef",
+                    "cards": 39,
+                    "tab": "GA 069a 02a Against theosophy 1"
+                },
+                {
+                    "name": "GA 069a 02b Against theosophy 2",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 02b Against theosophy 2",
+                    "version": "66dc35e24d8e38cacac16a094cbe16d46218920b1403e0e0d36769be6740bffc",
+                    "cards": 38,
+                    "tab": "GA 069a 02b Against theosophy 2"
+                },
+                {
+                    "name": "GA 069a 03 Defending theosophy",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 03 Defending theosophy",
+                    "version": "31b42fdbf926caeaf27cf397020ecf7acc630bb857f4ae4a5cc3a84a30c84e4b",
+                    "cards": 55,
+                    "tab": "GA 069a 03 Defending theosophy"
+                },
+                {
+                    "name": "GA 069a 04a Research truths 1",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 04a Research truths 1",
+                    "version": "8af6645e2d2a452249439b32c46fe283fa9cbf1ebebd6ad9fc2c7b7d1c696456",
+                    "cards": 41,
+                    "tab": "GA 069a 04a Research truths 1"
+                },
+                {
+                    "name": "GA 069a 04b Research truths 2",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 04b Research truths 2",
+                    "version": "64496b15e3a50088b8fc1b1c4c53328e8fa9be9773d9bdb87c023c2b4fe8411c",
+                    "cards": 43,
+                    "tab": "GA 069a 04b Research truths 2"
+                },
+                {
+                    "name": "GA 069a 05a Research errors 1",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 05a Research errors 1",
+                    "version": "ab061b6eb98cfe99a191ad34a63a47b283405ce5580a9db7cc69acaaa6343a2b",
+                    "cards": 38,
+                    "tab": "GA 069a 05a Research errors 1"
+                },
+                {
+                    "name": "GA 069a 05b Research errors 2",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 05b Research errors 2",
+                    "version": "6b599ec713f7adae8a3fcadc5776455bd15d16144e87a27912c8f40a17443492",
+                    "cards": 38,
+                    "tab": "GA 069a 05b Research errors 2"
+                },
+                {
+                    "name": "GA 069a 06 Errors, Stuttgart",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 06 Errors, Stuttgart",
+                    "version": "a9c12ad448aca7f6e8f1bc7b5ce761a56a98a0357dc934ece6d69ad09589deaa",
+                    "cards": 56,
+                    "tab": "GA 069a 06 Errors, Stuttgart"
+                },
+                {
+                    "name": "GA 069a 07 Death, Tübingen",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 07 Death, Tübingen",
+                    "version": "6cdc15784848c36d6f50ff18f87d7b092e74c125ececc153bd4106e31d951149",
+                    "cards": 48,
+                    "tab": "GA 069a 07 Death, Tübingen"
+                },
+                {
+                    "name": "GA 069a 08 Death, Stuttgart",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 08 Death, Stuttgart",
+                    "version": "4c5cbe79fad96b9a40c86444e80e8ea638092eb9ce2eec98e9bd8dda116a723c",
+                    "cards": 55,
+                    "tab": "GA 069a 08 Death, Stuttgart"
+                },
+                {
+                    "name": "GA 069a 09 Riddles, Karlsruhe",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 09 Riddles, Karlsruhe",
+                    "version": "700d55d61a73368e2f954b84a864ef447a69ea32d6d4cffe0eadf1e89d5fee11",
+                    "cards": 58,
+                    "tab": "GA 069a 09 Riddles, Karlsruhe"
+                },
+                {
+                    "name": "GA 069a 10 Riddles, Frankfurt",
+                    "source": "GA 069a Truths and Errors.xlsx#GA 069a 10 Riddles, Frankfurt",
+                    "version": "a5d0ffe96e9cfaf3192ac580021b895361619ec8e14a4dd8f79e92c23aa8b28b",
+                    "cards": 58,
+                    "tab": "GA 069a 10 Riddles, Frankfurt"
+                }
+            ]
+        },
+        {
+            "file": "GA 069b Knowledge and Immortality.xlsx",
+            "bytes": 33706,
+            "sha256": "c96cbab38604de91f9339f623ee9c2ee18763233554be8bf95e3c3334728bb5f",
+            "group": [
+                "GA",
+                "GA 069b Knowledge and Immortality"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 069b 01 Immortality 1",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 01 Immortality 1",
+                    "version": "e790582727d856e2dfc0cacb5ba87fe95094599ff0067903fea107c626490351",
+                    "cards": 41,
+                    "tab": "GA 069b 01 Immortality 1"
+                },
+                {
+                    "name": "GA 069b 02 Immortality 2",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 02 Immortality 2",
+                    "version": "1cae99de3308a90112ef1fa65ed0c80181a3605c85f0b58014ec2c1c923fbd99",
+                    "cards": 55,
+                    "tab": "GA 069b 02 Immortality 2"
+                },
+                {
+                    "name": "GA 069b 03 Immortality 3",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 03 Immortality 3",
+                    "version": "cb6bab1fe43ceb4525a9e2b4cbbde7beb37687e991da8cad77c20ce3e9668c9a",
+                    "cards": 49,
+                    "tab": "GA 069b 03 Immortality 3"
+                },
+                {
+                    "name": "GA 069b 04 Child's gifts",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 04 Child's gifts",
+                    "version": "cd97162a945bcd36420b9ec199c39adb2fe5db2af32da52e6fa1dad90355c691",
+                    "cards": 53,
+                    "tab": "GA 069b 04 Child's gifts"
+                },
+                {
+                    "name": "GA 069b 05 Gifts, upbringing 1",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 05 Gifts, upbringing 1",
+                    "version": "df0273de89aae6b32f30223e880a4282ce4e5f1c923866edbe9e1646e97ce556",
+                    "cards": 53,
+                    "tab": "GA 069b 05 Gifts, upbringing 1"
+                },
+                {
+                    "name": "GA 069b 06 Gifts, upbringing 2",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 06 Gifts, upbringing 2",
+                    "version": "ca3a24773865c9498bf74f7670540f00fac8c56a029ca33a1f9810f862c72953",
+                    "cards": 40,
+                    "tab": "GA 069b 06 Gifts, upbringing 2"
+                },
+                {
+                    "name": "GA 069b 07a Zarathustra 1",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 07a Zarathustra 1",
+                    "version": "6d2dc641501c6902267a715e52186d869a2ed870711405a3dee44bdfc3695b84",
+                    "cards": 46,
+                    "tab": "GA 069b 07a Zarathustra 1"
+                },
+                {
+                    "name": "GA 069b 07b Zarathustra 2",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 07b Zarathustra 2",
+                    "version": "2c6450b1bc366c8f9be8439143df174b41603a4511a54d04b7485b1e49a035c0",
+                    "cards": 43,
+                    "tab": "GA 069b 07b Zarathustra 2"
+                },
+                {
+                    "name": "GA 069b 08 Moses",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 08 Moses",
+                    "version": "5da5adf254d4315605504d59d2f5b1635e7665711f8cb611edeaef10244060cf",
+                    "cards": 57,
+                    "tab": "GA 069b 08 Moses"
+                },
+                {
+                    "name": "GA 069b 09 Everyday life",
+                    "source": "GA 069b Knowledge and Immortality.xlsx#GA 069b 09 Everyday life",
+                    "version": "69d1c0e04ebfcdeab9e41ba87c20cd72b6c877f670765abc85b72c44ff525f61",
+                    "cards": 43,
+                    "tab": "GA 069b 09 Everyday life"
+                }
+            ]
+        },
+        {
+            "file": "GA 069c New Experience of Christ.xlsx",
+            "bytes": 37135,
+            "sha256": "96a37c930e9c3dab73c28216bab461b36e44561d989a61d9dfa6193bd4b751d6",
+            "group": [
+                "GA",
+                "GA 069c New Experience of Christ"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 069c 01 Christ, Oslo 1910",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 01 Christ, Oslo 1910",
+                    "version": "b3a5809d0f7ea23b5696af39b16c0a98836d0f0edb3b3f5a984253e63cdc01e6",
+                    "cards": 49,
+                    "tab": "GA 069c 01 Christ, Oslo 1910"
+                },
+                {
+                    "name": "GA 069c 02 Christ, Cologne 1912",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 02 Christ, Cologne 1912",
+                    "version": "8eb8fb76dd257c2133fa2c9c495eb5a6777d5543dd6ef4a30292fb55397a4858",
+                    "cards": 57,
+                    "tab": "GA 069c 02 Christ, Cologne 1912"
+                },
+                {
+                    "name": "GA 069c 03 Christ, Hamburg 1912",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 03 Christ, Hamburg 1912",
+                    "version": "815d30aa9bd96ba488014e85ec65144440b306b72a1764f349700b1652a081d9",
+                    "cards": 55,
+                    "tab": "GA 069c 03 Christ, Hamburg 1912"
+                },
+                {
+                    "name": "GA 069c 04 Christ, Bremen 1914",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 04 Christ, Bremen 1914",
+                    "version": "d16ae064927aa6763c0b87ea2df82455b3f13aa311143d5059c5d9a806cb0a4a",
+                    "cards": 40,
+                    "tab": "GA 069c 04 Christ, Bremen 1914"
+                },
+                {
+                    "name": "GA 069c 05a Christianity 1",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 05a Christianity 1",
+                    "version": "12fcd61fb8229025ba469cee6c745d775ff94f188c89bca319868a84d96519b2",
+                    "cards": 46,
+                    "tab": "GA 069c 05a Christianity 1"
+                },
+                {
+                    "name": "GA 069c 05b Christianity 2",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 05b Christianity 2",
+                    "version": "f2527f46fc06d3d13d503466f58f17c1aad16590183b8300cc56d4a82531c644",
+                    "cards": 42,
+                    "tab": "GA 069c 05b Christianity 2"
+                },
+                {
+                    "name": "GA 069c 06 Jesus to Christ 1911",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 06 Jesus to Christ 1911",
+                    "version": "2692b7e4db2b3eec9e991f59d3e2305c14caf569c16ed493ec04dfd4fa04cbda",
+                    "cards": 45,
+                    "tab": "GA 069c 06 Jesus to Christ 1911"
+                },
+                {
+                    "name": "GA 069c 07a Christ 1913, part 1",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 07a Christ 1913, part 1",
+                    "version": "f446e6eac6831f1cefdd74065055fe4a89276d16f6e8b51e3cfed9b50699775b",
+                    "cards": 41,
+                    "tab": "GA 069c 07a Christ 1913, part 1"
+                },
+                {
+                    "name": "GA 069c 07b Christ 1913, part 2",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 07b Christ 1913, part 2",
+                    "version": "ce0e061e6815b46dfe78b3ae73ea648e32a3ed75876ce89908c8ca4624b96311",
+                    "cards": 42,
+                    "tab": "GA 069c 07b Christ 1913, part 2"
+                },
+                {
+                    "name": "GA 069c 08 Raphael, Munich",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 08 Raphael, Munich",
+                    "version": "d6e2f089723618d9582871a9418d99a3430589cdc219f3c66efadc150b65f984",
+                    "cards": 60,
+                    "tab": "GA 069c 08 Raphael, Munich"
+                },
+                {
+                    "name": "GA 069c 09 Raphael, Stuttgart",
+                    "source": "GA 069c New Experience of Christ.xlsx#GA 069c 09 Raphael, Stuttgart",
+                    "version": "36600db45dd7b3de52dd898e2e539b20975aa5a64efd9f3d2e997c64944b8592",
+                    "cards": 44,
+                    "tab": "GA 069c 09 Raphael, Stuttgart"
+                }
+            ]
+        },
+        {
+            "file": "GA 069d Death and Immortality.xlsx",
+            "bytes": 59238,
+            "sha256": "291459ae596ecd1177d3526d407eaab180458e477b25ac819995544bf7d5a6e6",
+            "group": [
+                "GA",
+                "GA 069d Death and Immortality"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 069d 01 Life and death",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 01 Life and death",
+                    "version": "48fc0f3e6529d3c9b75e6fc948136a549a091f03881d93eb0f129d87332c7072",
+                    "cards": 46,
+                    "tab": "GA 069d 01 Life and death"
+                },
+                {
+                    "name": "GA 069d 02 Immortality 1911",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 02 Immortality 1911",
+                    "version": "9dfd8e5e09f56fd3271cfc2f70dfd5f98d75ed49988d75129921e2835a92d385",
+                    "cards": 44,
+                    "tab": "GA 069d 02 Immortality 1911"
+                },
+                {
+                    "name": "GA 069d 03 Immortality 1912",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 03 Immortality 1912",
+                    "version": "cbd0560b7aa4823a7d2c46bb8dfc0e71c1c7f6ba83b4cde2b9bef6408fb43564",
+                    "cards": 56,
+                    "tab": "GA 069d 03 Immortality 1912"
+                },
+                {
+                    "name": "GA 069d 04 Nature of eternity",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 04 Nature of eternity",
+                    "version": "d926b71433c78795b16a2fbac806ca8008a0922522d779818f45d02b08e49c77",
+                    "cards": 58,
+                    "tab": "GA 069d 04 Nature of eternity"
+                },
+                {
+                    "name": "GA 069d 05 Supersensible worlds",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 05 Supersensible worlds",
+                    "version": "77c44838714c6d78cbab28bcc3cd8b9769b81be184d8e0f2b0eb4d65be4e0e21",
+                    "cards": 58,
+                    "tab": "GA 069d 05 Supersensible worlds"
+                },
+                {
+                    "name": "GA 069d 06 Depths of the soul",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 06 Depths of the soul",
+                    "version": "a0c16bf5d90b32068bc274c1797824836836ef4ec3c971c9f16cc79aa11df330",
+                    "cards": 56,
+                    "tab": "GA 069d 06 Depths of the soul"
+                },
+                {
+                    "name": "GA 069d 07 Origin of man",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 07 Origin of man",
+                    "version": "37982f521895fdf2abe00f137766a232549dc06be56294d7bc0a904cb3c3c693",
+                    "cards": 49,
+                    "tab": "GA 069d 07 Origin of man"
+                },
+                {
+                    "name": "GA 069d 08 Science and riddles",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 08 Science and riddles",
+                    "version": "6e7875f80172be8ac6aef3ccfca3cc7bdca26d57b15cebd2f32f36572f15db07",
+                    "cards": 58,
+                    "tab": "GA 069d 08 Science and riddles"
+                },
+                {
+                    "name": "GA 069d 09 Soul, death 1",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 09 Soul, death 1",
+                    "version": "807699ba6161b57d713e67defd4bab828df41b014c76d8d4fea5f3922289fa5b",
+                    "cards": 51,
+                    "tab": "GA 069d 09 Soul, death 1"
+                },
+                {
+                    "name": "GA 069d 10 Higher worlds",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 10 Higher worlds",
+                    "version": "1ef90fa4da85a32285967c5c79b1dc874f0c11760c16774e2559a6cb47ea52e9",
+                    "cards": 56,
+                    "tab": "GA 069d 10 Higher worlds"
+                },
+                {
+                    "name": "GA 069d 11 Soul, death 2",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 11 Soul, death 2",
+                    "version": "a5d8be625d63838e6dfddfcadeb4dc76239fab754478e7200c64722c7eda19d2",
+                    "cards": 55,
+                    "tab": "GA 069d 11 Soul, death 2"
+                },
+                {
+                    "name": "GA 069d 12 Riddle of death",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 12 Riddle of death",
+                    "version": "c9e0936be8e08067aab878dc0d7d4ffc5c2f3c902b885f52cdfcf14a2f5e20d4",
+                    "cards": 37,
+                    "tab": "GA 069d 12 Riddle of death"
+                },
+                {
+                    "name": "GA 069d 13 Origin of evil",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 13 Origin of evil",
+                    "version": "b01926a96abf13971222a8a75c4988c9af660de876952f3b801dfaf18896d2ba",
+                    "cards": 40,
+                    "tab": "GA 069d 13 Origin of evil"
+                },
+                {
+                    "name": "GA 069d 14 On death",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 14 On death",
+                    "version": "db235bf4ba3b6e6f8ecc36e4e0ab0d142a3fa00a07cb7d195081f8fc5abb9525",
+                    "cards": 60,
+                    "tab": "GA 069d 14 On death"
+                },
+                {
+                    "name": "GA 069d 15a Soul's true self 1",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 15a Soul's true self 1",
+                    "version": "822f7c594730fb62d8933ecf77ba6b3bf8155f4bb76e5e41f802a1036b896269",
+                    "cards": 49,
+                    "tab": "GA 069d 15a Soul's true self 1"
+                },
+                {
+                    "name": "GA 069d 15b Soul's true self 2",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 15b Soul's true self 2",
+                    "version": "2efd8dbce042863bb3a22f3caf29a4f4952de6b74b313c24b4636cc9386fcb18",
+                    "cards": 43,
+                    "tab": "GA 069d 15b Soul's true self 2"
+                },
+                {
+                    "name": "GA 069d 16 Animal soul, karma",
+                    "source": "GA 069d Death and Immortality.xlsx#GA 069d 16 Animal soul, karma",
+                    "version": "2e1901ba7cc3d3d8e86efe4d40d5d3650ac1d00c80d77ce1cc867d4bbc81cacb",
+                    "cards": 32,
+                    "tab": "GA 069d 16 Animal soul, karma"
+                }
+            ]
+        },
+        {
             "file": "GA 073 Anthroposophy and the Sciences.xlsx",
             "bytes": 61445,
             "sha256": "56d974b6858250ddb049215471c633e80a81d87e71a533e3365e27a9ce0655dd",
