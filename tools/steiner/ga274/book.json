@@ -1,0 +1,10 @@
+{
+  "file": "GA 274 Christmas Plays.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA274/English/SOL/",
+  "places": "Dornach, 1917 to 1924",
+  "tabs": [
+    {"id": "01", "name": "GA 274 Addresses 1917, 1918", "page": "19170103.html 19170107.html 19171230.html 19180106.html", "places": "Dornach, 3 and 7 January and 30 December 1917, 6 January 1918"},
+    {"id": "02", "name": "GA 274 Addresses 1920 to 1923", "page": "19201219.html 19201222.html 19211223.html 19220108.html 19221224.html 19230101.html", "places": "Dornach, 19 and 22 December 1920, 23 December 1921, 8 January and 24 December 1922, 1 January 1923"},
+    {"id": "03", "name": "GA 274 Addresses 1923, 1924", "page": "19231214.html 19231224.html 19231225.html 19231227.html 19231229.html 19231231.html 19240106.html", "places": "Dornach, 14, 24, 25, 27, 29 and 31 December 1923, 6 January 1924"}
+  ]
+}

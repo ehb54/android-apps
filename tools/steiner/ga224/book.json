@@ -1,0 +1,18 @@
+{
+  "file": "GA 224 The Human Soul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA224/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 224 Lecture 01", "page": "19230406p01.html", "places": "Bern, 6 April 1923"},
+    {"id": "02", "name": "GA 224 Lecture 02", "page": "19230413p01.html", "places": "Dornach, 13 April 1923"},
+    {"id": "03", "name": "GA 224 Lecture 03", "page": "https://rsarchive.org/Lectures/GA224/English/SBC1970/19230428p01.html", "places": "Prague, 28 April 1923"},
+    {"id": "04", "name": "GA 224 Lecture 04", "page": "https://rsarchive.org/Lectures/GA224/English/SBC1970/19230429p01.html 19230429p01.html#24-27", "places": "Prague, 29 April 1923"},
+    {"id": "05", "name": "GA 224 Lecture 05", "page": "https://rsarchive.org/Lectures/GA224/English/Singles/19230502p01.html", "places": "Stuttgart, 2 May 1923"},
+    {"id": "06", "name": "GA 224 Lecture 06", "page": "https://rsarchive.org/Lectures/AscenPent/19230507p01.html", "from": 2, "places": "Dornach, 7 May 1923"},
+    {"id": "07a", "name": "GA 224 Lecture 07, I", "page": "https://rsarchive.org/Lectures/GA224/English/Singles/19230523p02.html", "from": 1, "to": 29, "places": "Berlin, 23 May 1923"},
+    {"id": "07b", "name": "GA 224 Lecture 07, II", "page": "https://rsarchive.org/Lectures/GA224/English/Singles/19230523p02.html 19230523p01.html#50-52", "from": 30, "places": "Berlin, 23 May 1923"},
+    {"id": "08", "name": "GA 224 Lecture 08", "page": "19230621p01.html", "places": "Stuttgart, 21 June 1923"},
+    {"id": "09", "name": "GA 224 Lecture 09", "page": "https://rsarchive.org/Lectures/GA224/English/Singles/19230624p01.html", "places": "Dornach, 24 June 1923"},
+    {"id": "10", "name": "GA 224 Lecture 10", "page": "19230704p01.html", "places": "Stuttgart, 4 July 1923"},
+    {"id": "11", "name": "GA 224 Lecture 11", "page": "19230711p01.html", "places": "Stuttgart, 11 July 1923"}
+  ]
+}

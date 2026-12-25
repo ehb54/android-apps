@@ -1,0 +1,17 @@
+{
+  "file": "GA 271 Understanding Art.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA271/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 271 01 Goethe's Aesthetics", "page": "https://rsarchive.org/Articles/GA030/English/Singles/GoeAes.html", "places": "Vienna, 9 November 1888"},
+    {"id": "02", "name": "GA 271 02 The Comic", "page": "1888.html 1890.html", "places": "a notebook of 1888, and an essay of about 1890"},
+    {"id": "03", "name": "GA 271 03 Essays on Art, 1898", "page": "1898_1.html 1898_2.html https://rsarchive.org/Articles/GA030/English/Singles/TruVer.html", "places": "essays of 1898"},
+    {"id": "04", "name": "GA 271 04 Nature of the Arts", "page": "https://rsarchive.org/Lectures/GA271/English/Singles/19091028p01.html", "places": "Berlin, 28 October 1909"},
+    {"id": "05", "name": "GA 271 05 Art and the Senses I", "page": "https://rsarchive.org/Lectures/GA271/English/Singles/19180215p01.html", "places": "Munich, 15 February 1918"},
+    {"id": "06", "name": "GA 271 06 Art and the Senses II", "page": "19180217.html", "places": "Munich, 17 February 1918"},
+    {"id": "07", "name": "GA 271 07 Sources of Art I", "page": "19180505.html", "places": "Munich, 5 May 1918"},
+    {"id": "08", "name": "GA 271 08 Sources of Art II", "page": "19180506.html", "places": "Munich, 6 May 1918"},
+    {"id": "09", "name": "GA 271 09 Artistic Creation", "page": "19180601.html", "places": "Vienna, 1 June 1918"},
+    {"id": "10", "name": "GA 271 10 Origin of Art", "page": "19200912.html", "places": "Dornach, 12 September 1920"},
+    {"id": "11", "name": "GA 271 11 Psychology of Art", "page": "19210409.html", "places": "Dornach, 9 April 1921"}
+  ]
+}

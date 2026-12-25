@@ -23062,6 +23062,196 @@
             ]
         },
         {
+            "file": "GA 224 The Human Soul.xlsx",
+            "bytes": 37518,
+            "sha256": "c2690346ea5794fc43e226e8b5b062bb6897418c7d3ade36d0f8715d5cabcbf4",
+            "group": [
+                "GA",
+                "GA 224 The Human Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 224 Lecture 01",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 01",
+                    "version": "bee2c05e4993f70c19d3bf515e6141b76f9192510b83ea381b30d71fee7ebefd",
+                    "cards": 56,
+                    "tab": "GA 224 Lecture 01"
+                },
+                {
+                    "name": "GA 224 Lecture 02",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 02",
+                    "version": "a40b96dda585e2d6df3b2f9ac18ebb4d8f92a0b7366212d3933a29ebf4931c46",
+                    "cards": 37,
+                    "tab": "GA 224 Lecture 02"
+                },
+                {
+                    "name": "GA 224 Lecture 03",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 03",
+                    "version": "928cade79a3873beadcc6e87c1b71f081a10142c52408f9e62e9b4de3c59f273",
+                    "cards": 36,
+                    "tab": "GA 224 Lecture 03"
+                },
+                {
+                    "name": "GA 224 Lecture 04",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 04",
+                    "version": "e2cd131b1db2e93bd55fdf305d65dfea269c30905f8ca71982445805ddaae536",
+                    "cards": 50,
+                    "tab": "GA 224 Lecture 04"
+                },
+                {
+                    "name": "GA 224 Lecture 05",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 05",
+                    "version": "be3735084405114992f38218d692ba3eb511ffd4557f7b7e6e1eeab1cb37a9d9",
+                    "cards": 43,
+                    "tab": "GA 224 Lecture 05"
+                },
+                {
+                    "name": "GA 224 Lecture 06",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 06",
+                    "version": "5ac0608a56093053f5ee2568d7a7c8342db2ab8e452d96f4c25be54f01469abc",
+                    "cards": 36,
+                    "tab": "GA 224 Lecture 06"
+                },
+                {
+                    "name": "GA 224 Lecture 07, I",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 07, I",
+                    "version": "186c30278ffb1cd96a97d5babb9bb79dc21cc1fd0d3b22f8fcf551cb781a6d30",
+                    "cards": 47,
+                    "tab": "GA 224 Lecture 07, I"
+                },
+                {
+                    "name": "GA 224 Lecture 07, II",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 07, II",
+                    "version": "5daa64990b66f8670707a74a62b95034468a871d6d027a68ad086116b31fcfcd",
+                    "cards": 32,
+                    "tab": "GA 224 Lecture 07, II"
+                },
+                {
+                    "name": "GA 224 Lecture 08",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 08",
+                    "version": "fb9b7e961e484698970720f1bd08c0c2e7362aa0f98279fac6595e133e87e4e9",
+                    "cards": 50,
+                    "tab": "GA 224 Lecture 08"
+                },
+                {
+                    "name": "GA 224 Lecture 09",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 09",
+                    "version": "0e3bccff5b0d19cde1947ab2cd793f49eee67584fbd8781d120a90d3a6f5317b",
+                    "cards": 37,
+                    "tab": "GA 224 Lecture 09"
+                },
+                {
+                    "name": "GA 224 Lecture 10",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 10",
+                    "version": "7aa85c05bf8e7048b3171f13e1fcdb9a3a6823a2bddd63dcd1f478e5b84830b3",
+                    "cards": 56,
+                    "tab": "GA 224 Lecture 10"
+                },
+                {
+                    "name": "GA 224 Lecture 11",
+                    "source": "GA 224 The Human Soul.xlsx#GA 224 Lecture 11",
+                    "version": "b6b8681af368ff20a1c4132a19c90508d8814fb8e7f8f806c9df5dee4a29c07b",
+                    "cards": 56,
+                    "tab": "GA 224 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 225 Three Perspectives.xlsx",
+            "bytes": 37577,
+            "sha256": "8285e15a4f733d13483655b58a940ac1809ef40e12685ca966bd02d1ba5b1c16",
+            "group": [
+                "GA",
+                "GA 225 Three Perspectives"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 225 Lecture 01",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 01",
+                    "version": "09db6d9802d18288926e2170631eed87640881380061b2c375ecfc3fa33c7313",
+                    "cards": 48,
+                    "tab": "GA 225 Lecture 01"
+                },
+                {
+                    "name": "GA 225 Lecture 02",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 02",
+                    "version": "5756c05a8876c3f4c3c66ab0ecaa035cdb381d665829b6b94543c034e5c60509",
+                    "cards": 40,
+                    "tab": "GA 225 Lecture 02"
+                },
+                {
+                    "name": "GA 225 Lecture 03",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 03",
+                    "version": "e83a06e4f1a3f26ead333525d8f4fb30df1004285b581e36d48d64325b4dd0b5",
+                    "cards": 55,
+                    "tab": "GA 225 Lecture 03"
+                },
+                {
+                    "name": "GA 225 Lecture 04",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 04",
+                    "version": "f0c55f4b9394576a8bc4fd28e701eb940fefb091b49c02d0c6d8b1058719cd37",
+                    "cards": 38,
+                    "tab": "GA 225 Lecture 04"
+                },
+                {
+                    "name": "GA 225 Lecture 05",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 05",
+                    "version": "e77bfea905e9f24135d94f7fdb7a7501e635b92a6efa0732a81d2c2ed8911f6d",
+                    "cards": 40,
+                    "tab": "GA 225 Lecture 05"
+                },
+                {
+                    "name": "GA 225 Lecture 06",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 06",
+                    "version": "c894e66948c5ab381a24fd3aafe3a102b00d5bc99c22f64bad26cef497e9c86c",
+                    "cards": 40,
+                    "tab": "GA 225 Lecture 06"
+                },
+                {
+                    "name": "GA 225 Lecture 07",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 07",
+                    "version": "0e2fc2e954b4aae715753044577d1af138f13e8543f50067276d7abea02ec96c",
+                    "cards": 36,
+                    "tab": "GA 225 Lecture 07"
+                },
+                {
+                    "name": "GA 225 Lecture 08",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 08",
+                    "version": "53bf1f18c99a496dccab18e0ca12cdcc46165be26fd721a546e7aa11896e4e8e",
+                    "cards": 41,
+                    "tab": "GA 225 Lecture 08"
+                },
+                {
+                    "name": "GA 225 Lecture 09",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 09",
+                    "version": "e5bd9112a39f56e313cf32696bf499509930147c7f1678bf333fc37af7a08f39",
+                    "cards": 51,
+                    "tab": "GA 225 Lecture 09"
+                },
+                {
+                    "name": "GA 225 Lecture 10",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 10",
+                    "version": "0eae2e6c597dadca5cb6d0c12998e19e5e001169e6f01f126641b0da95e7fe2b",
+                    "cards": 43,
+                    "tab": "GA 225 Lecture 10"
+                },
+                {
+                    "name": "GA 225 Lecture 11",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 11",
+                    "version": "5ed64a9d58e284e0f5bcd405da01ef8ca7c2f0d3f0e38c806ca3f1a0e3393b0b",
+                    "cards": 41,
+                    "tab": "GA 225 Lecture 11"
+                },
+                {
+                    "name": "GA 225 Lecture 12",
+                    "source": "GA 225 Three Perspectives.xlsx#GA 225 Lecture 12",
+                    "version": "d34bfa27dc8c316f54cf462d6fa959d387a8c62569fb2b9a51f6ed82f17a4533",
+                    "cards": 47,
+                    "tab": "GA 225 Lecture 12"
+                }
+            ]
+        },
+        {
             "file": "GA 226 Man's Being, His Destiny.xlsx",
             "bytes": 26573,
             "sha256": "25690d5bf71a6b893073282e3d2b16a2c3377b22adf2f2ce0984342a089bb867",
@@ -23248,6 +23438,80 @@
                     "version": "32bbf3cd46e9f5275af68952b1f617b8dc911843c8744ca503e2642636e27bf2",
                     "cards": 39,
                     "tab": "GA 227 Welcome and farewell"
+                }
+            ]
+        },
+        {
+            "file": "GA 228 Man Past Present and Future.xlsx",
+            "bytes": 27856,
+            "sha256": "2b91f1f2a7d9ba5531d92cbeca26f11df2c38ab1827c3e90a7ec049424653f90",
+            "group": [
+                "GA",
+                "GA 228 Man Past Present and Future"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 228 Lecture 01",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 01",
+                    "version": "0eb8f7bdf57e3bfdd9f432d0f4a1dd6a19a2cdfa5b76172ed7e34c0bb8ae8784",
+                    "cards": 40,
+                    "tab": "GA 228 Lecture 01"
+                },
+                {
+                    "name": "GA 228 Lecture 02",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 02",
+                    "version": "2798a0015999a132f0669f77d67f1b913b00009664cde732f876844165f10a20",
+                    "cards": 41,
+                    "tab": "GA 228 Lecture 02"
+                },
+                {
+                    "name": "GA 228 Lecture 03",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 03",
+                    "version": "03c338b4896a0cfe1717129cd0abb971067e46cb69101b03792ae8b14bc5097f",
+                    "cards": 45,
+                    "tab": "GA 228 Lecture 03"
+                },
+                {
+                    "name": "GA 228 Lecture 04",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 04",
+                    "version": "039a0b26082b26f2fb081809b4c874804012b3c568598909dd79de43c31f6436",
+                    "cards": 44,
+                    "tab": "GA 228 Lecture 04"
+                },
+                {
+                    "name": "GA 228 Lecture 05",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 05",
+                    "version": "a02c3acb33ae46cc900bae8a1e092c5d14d120a746cdeb1e0be495932907ce4d",
+                    "cards": 35,
+                    "tab": "GA 228 Lecture 05"
+                },
+                {
+                    "name": "GA 228 Lecture 06",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 06",
+                    "version": "16d357bab07d843b30e6a31a3851fe3169e8d4967776e7020c1601065bb29a03",
+                    "cards": 39,
+                    "tab": "GA 228 Lecture 06"
+                },
+                {
+                    "name": "GA 228 Lecture 07",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 07",
+                    "version": "f82cf30911edce6f920e8cda7dbebead3640b44d5351e09296961b0c4acc0d43",
+                    "cards": 38,
+                    "tab": "GA 228 Lecture 07"
+                },
+                {
+                    "name": "GA 228 Lecture 08",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 08",
+                    "version": "0f0e08b84418ec717c30469e73b611ae1ed8b5bc75bf88166d401c69ae5e3ca5",
+                    "cards": 49,
+                    "tab": "GA 228 Lecture 08"
+                },
+                {
+                    "name": "GA 228 Lecture 09",
+                    "source": "GA 228 Man Past Present and Future.xlsx#GA 228 Lecture 09",
+                    "version": "726e5249089c90000c39387d236b7d806749ff1cb2a49567cc2331700bb2569a",
+                    "cards": 49,
+                    "tab": "GA 228 Lecture 09"
                 }
             ]
         },
@@ -24997,6 +25261,330 @@
                     "version": "b8f7d5147917312acc23557cce18b3113c87e377d4069a9218ab333660ac05fd",
                     "cards": 35,
                     "tab": "GA 260 The Closing Lecture"
+                }
+            ]
+        },
+        {
+            "file": "GA 271 Understanding Art.xlsx",
+            "bytes": 34588,
+            "sha256": "a6b16aed7855f673e47891de865453eb6bad456e7585360557dbab715ffc6faa",
+            "group": [
+                "GA",
+                "GA 271 Understanding Art"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 271 01 Goethe's Aesthetics",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 01 Goethe's Aesthetics",
+                    "version": "a3c663ae74bf94feba1549495342dac5d606101208cd8391233dc5b0338f0f2e",
+                    "cards": 58,
+                    "tab": "GA 271 01 Goethe's Aesthetics"
+                },
+                {
+                    "name": "GA 271 02 The Comic",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 02 The Comic",
+                    "version": "d2344d10532a3d9ceb59eec47177de5c1ff8bc82af6dae5b2cf580870d7e2cf6",
+                    "cards": 35,
+                    "tab": "GA 271 02 The Comic"
+                },
+                {
+                    "name": "GA 271 03 Essays on Art, 1898",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 03 Essays on Art, 1898",
+                    "version": "c69288454e61c020ce0f81ebbc810fc260fb4453e2aa04198755520544b9d5a3",
+                    "cards": 33,
+                    "tab": "GA 271 03 Essays on Art, 1898"
+                },
+                {
+                    "name": "GA 271 04 Nature of the Arts",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 04 Nature of the Arts",
+                    "version": "fcb18c42d10219f9d3e3c2ae29535681bd0e680636c3bd8f9da37d97c1c52d73",
+                    "cards": 50,
+                    "tab": "GA 271 04 Nature of the Arts"
+                },
+                {
+                    "name": "GA 271 05 Art and the Senses I",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 05 Art and the Senses I",
+                    "version": "8bb55a6a037bbc4c6b9ffb7c8ba4b3f8ef3ad5324b17f72a4aeba8a6d4700ec2",
+                    "cards": 55,
+                    "tab": "GA 271 05 Art and the Senses I"
+                },
+                {
+                    "name": "GA 271 06 Art and the Senses II",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 06 Art and the Senses II",
+                    "version": "3e6ec81ef7ebbbcc8c1f1410a2c33a6a601d64e67577679ad1cf830ed4c4cb32",
+                    "cards": 48,
+                    "tab": "GA 271 06 Art and the Senses II"
+                },
+                {
+                    "name": "GA 271 07 Sources of Art I",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 07 Sources of Art I",
+                    "version": "ca72d3bb7e71a3d1c1fbbf0d186544b6c843812ded6fd18a5299c4184d744392",
+                    "cards": 47,
+                    "tab": "GA 271 07 Sources of Art I"
+                },
+                {
+                    "name": "GA 271 08 Sources of Art II",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 08 Sources of Art II",
+                    "version": "16f2b562191e5827b48f2a81a664d9e985748b068b485ab5d2cb0409d6d4d608",
+                    "cards": 42,
+                    "tab": "GA 271 08 Sources of Art II"
+                },
+                {
+                    "name": "GA 271 09 Artistic Creation",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 09 Artistic Creation",
+                    "version": "7f98d2f185bb24b9f790f30d6b05bee303d07bcddd9fa1aa503f4627c221a6d8",
+                    "cards": 42,
+                    "tab": "GA 271 09 Artistic Creation"
+                },
+                {
+                    "name": "GA 271 10 Origin of Art",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 10 Origin of Art",
+                    "version": "07ab6d0cf6b2dbee16e355929ec1439e00c4494e371283e4651d331cd16dedfe",
+                    "cards": 39,
+                    "tab": "GA 271 10 Origin of Art"
+                },
+                {
+                    "name": "GA 271 11 Psychology of Art",
+                    "source": "GA 271 Understanding Art.xlsx#GA 271 11 Psychology of Art",
+                    "version": "23bf040adc359209a604f7d7b8ba4482e8306a8aad66148b148012b42bd4ce53",
+                    "cards": 40,
+                    "tab": "GA 271 11 Psychology of Art"
+                }
+            ]
+        },
+        {
+            "file": "GA 272 Faust the Striving Human Being.xlsx",
+            "bytes": 48546,
+            "sha256": "b5368275c4c04f9a88b120fe6f670591cd6ee6b59f1f1381cc0ef3108a281ca1",
+            "group": [
+                "GA",
+                "GA 272 Faust the Striving Human Being"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 272 Lecture 01",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 01",
+                    "version": "2395f4b7c3e03f06039acbaa67d63ed2b6476433cb68f8936793d003cc15eeae",
+                    "cards": 56,
+                    "tab": "GA 272 Lecture 01"
+                },
+                {
+                    "name": "GA 272 Lecture 02",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 02",
+                    "version": "7bea3c1149c7ea70620be041b3072774db4683730c5f1f33d7b3536f7f5621e1",
+                    "cards": 43,
+                    "tab": "GA 272 Lecture 02"
+                },
+                {
+                    "name": "GA 272 Lecture 03",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 03",
+                    "version": "a7952f5a01977cc7a626701d0a2b6b5d4e2f3aee7f29badf9e300f168b279d3e",
+                    "cards": 44,
+                    "tab": "GA 272 Lecture 03"
+                },
+                {
+                    "name": "GA 272 Lecture 04",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 04",
+                    "version": "e2d70b82c9f16cd354cd494bc4226401c8eda5231f670aab78308842e2bc6369",
+                    "cards": 54,
+                    "tab": "GA 272 Lecture 04"
+                },
+                {
+                    "name": "GA 272 Lecture 05",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 05",
+                    "version": "e4bf6d5998705541d100d099afe5456ec116f7f81cbfc927e87e77d0a41e2655",
+                    "cards": 56,
+                    "tab": "GA 272 Lecture 05"
+                },
+                {
+                    "name": "GA 272 Lecture 06",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 06",
+                    "version": "d282abacf560e30990abb28a88c87808c7be2649cc9db473a05abb6a78c9e7cd",
+                    "cards": 33,
+                    "tab": "GA 272 Lecture 06"
+                },
+                {
+                    "name": "GA 272 Lecture 07",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 07",
+                    "version": "c4df0208de26703551e4b01f043d50d017a004dc0b9999f58c041382118927d3",
+                    "cards": 47,
+                    "tab": "GA 272 Lecture 07"
+                },
+                {
+                    "name": "GA 272 Lecture 08",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 08",
+                    "version": "e921572debab442125350e00e1f4273e0cd47c4a018d3e9d9db29205a751ce96",
+                    "cards": 46,
+                    "tab": "GA 272 Lecture 08"
+                },
+                {
+                    "name": "GA 272 Lecture 09",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 09",
+                    "version": "bef9f503a40e3ed7af4ada2af628a19254f48d98bc62d369c0819d69ee1ea4e6",
+                    "cards": 53,
+                    "tab": "GA 272 Lecture 09"
+                },
+                {
+                    "name": "GA 272 Lecture 10",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 10",
+                    "version": "a8114245c6dc852d90b80facea015e8dcba45cefd3d559759c1ce890f1911e99",
+                    "cards": 49,
+                    "tab": "GA 272 Lecture 10"
+                },
+                {
+                    "name": "GA 272 Lecture 11",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 11",
+                    "version": "fc827d49f49e2a4c88122b4e2799c0040098f488a16987237833b0e701c97823",
+                    "cards": 51,
+                    "tab": "GA 272 Lecture 11"
+                },
+                {
+                    "name": "GA 272 Lecture 12",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 12",
+                    "version": "4174e1f531cced1903443daf3a2fe1253dfd00aec0a2be7122937adf798e90bf",
+                    "cards": 46,
+                    "tab": "GA 272 Lecture 12"
+                },
+                {
+                    "name": "GA 272 Lecture 13",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 13",
+                    "version": "32beb5033dc218a95c8f156d2799632cb7988716ec29ccf731a72a2d2d82fcd6",
+                    "cards": 56,
+                    "tab": "GA 272 Lecture 13"
+                },
+                {
+                    "name": "GA 272 Lecture 14",
+                    "source": "GA 272 Faust the Striving Human Being.xlsx#GA 272 Lecture 14",
+                    "version": "7144c872ee2075316e22253ee29870950b0190b78dc6acd32f5101e5d44d1c7c",
+                    "cards": 56,
+                    "tab": "GA 272 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 273 The Faust Problem.xlsx",
+            "bytes": 42424,
+            "sha256": "2a3a58a9643d776a4bdb39ff915bfc32f267655468dec87c35a2ca9463b1152f",
+            "group": [
+                "GA",
+                "GA 273 The Faust Problem"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 273 Lecture 01",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 01",
+                    "version": "5368cb44e56823e47673b18d28e5f32e5eb2f47a19290d27efaa45e38a696dc3",
+                    "cards": 53,
+                    "tab": "GA 273 Lecture 01"
+                },
+                {
+                    "name": "GA 273 Lecture 02",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 02",
+                    "version": "9a725d2cc6ba4c8b9972b23c2c3bad4e2ad867c65557977ba82b1bd2afcdc60a",
+                    "cards": 55,
+                    "tab": "GA 273 Lecture 02"
+                },
+                {
+                    "name": "GA 273 Lecture 03",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 03",
+                    "version": "02529ce3f15009fea7b65ec31310ba638b86d027d5741b93983e9e209e1b3dfc",
+                    "cards": 37,
+                    "tab": "GA 273 Lecture 03"
+                },
+                {
+                    "name": "GA 273 Lecture 04",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 04",
+                    "version": "e7f8b74edaf7063979490ef66dbfd6b0b7f29d1dad4fa77ebb6aa16b6e6b3ae7",
+                    "cards": 43,
+                    "tab": "GA 273 Lecture 04"
+                },
+                {
+                    "name": "GA 273 Lecture 05",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 05",
+                    "version": "9433319fb2f7a7831cd892de2d012aade62c56e006e37388c4e79a3d5e66a309",
+                    "cards": 46,
+                    "tab": "GA 273 Lecture 05"
+                },
+                {
+                    "name": "GA 273 Lecture 06",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 06",
+                    "version": "ad5909b81656eb424d2ad6603d67b6d9f3d2fcdcdc2d33e783712a2f5002c42f",
+                    "cards": 46,
+                    "tab": "GA 273 Lecture 06"
+                },
+                {
+                    "name": "GA 273 Lecture 07",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 07",
+                    "version": "945e6469c1af9694a689347f76622c1c1ba1e132995a7a912272da900c7fd1d9",
+                    "cards": 56,
+                    "tab": "GA 273 Lecture 07"
+                },
+                {
+                    "name": "GA 273 Lecture 08",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 08",
+                    "version": "71f907d8a71c91b0b3b2669125cbd20efde2052513056289a8cf5bc4b398fc6a",
+                    "cards": 57,
+                    "tab": "GA 273 Lecture 08"
+                },
+                {
+                    "name": "GA 273 Lecture 09",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 09",
+                    "version": "0334c03c7cf53149327e80611003ea641a426ad9779363ea1e1af04d2b21c65a",
+                    "cards": 57,
+                    "tab": "GA 273 Lecture 09"
+                },
+                {
+                    "name": "GA 273 Lecture 10",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 10",
+                    "version": "b2ad855e5516f9c58304856ea7aecc43238bf27f518826c17600936c212f45bb",
+                    "cards": 55,
+                    "tab": "GA 273 Lecture 10"
+                },
+                {
+                    "name": "GA 273 Lecture 11",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 11",
+                    "version": "8f2b23efb7e14962fd00ffa842f424f0878787a07a660ff3dfc9918165c99995",
+                    "cards": 42,
+                    "tab": "GA 273 Lecture 11"
+                },
+                {
+                    "name": "GA 273 Lecture 12",
+                    "source": "GA 273 The Faust Problem.xlsx#GA 273 Lecture 12",
+                    "version": "1f1d5c91d080fec16324044921bf8283437166b3ea1f101e6553f12c17eff91f",
+                    "cards": 56,
+                    "tab": "GA 273 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 274 Christmas Plays.xlsx",
+            "bytes": 10697,
+            "sha256": "cb1ccbacb2e821d9a534ed105c3ef47ef899651d4f5852e1911f4cb390a0f628",
+            "group": [
+                "GA",
+                "GA 274 Christmas Plays"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 274 Addresses 1917, 1918",
+                    "source": "GA 274 Christmas Plays.xlsx#GA 274 Addresses 1917, 1918",
+                    "version": "66eb0426abf54dacc461fd98d31aa7e741202a2f7afcf6f512c5b0a2a8b7bda3",
+                    "cards": 47,
+                    "tab": "GA 274 Addresses 1917, 1918"
+                },
+                {
+                    "name": "GA 274 Addresses 1920 to 1923",
+                    "source": "GA 274 Christmas Plays.xlsx#GA 274 Addresses 1920 to 1923",
+                    "version": "747e9d53b7844659d97d6456899f60815bbdc1c26a31444179c844c74485f7d7",
+                    "cards": 46,
+                    "tab": "GA 274 Addresses 1920 to 1923"
+                },
+                {
+                    "name": "GA 274 Addresses 1923, 1924",
+                    "source": "GA 274 Christmas Plays.xlsx#GA 274 Addresses 1923, 1924",
+                    "version": "b84f84af795c935baa5cf7f66bd08b6a01dfb23d3f77bf3a715e50a88085b852",
+                    "cards": 44,
+                    "tab": "GA 274 Addresses 1923, 1924"
                 }
             ]
         },
