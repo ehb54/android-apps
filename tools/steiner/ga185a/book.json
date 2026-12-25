@@ -1,0 +1,18 @@
+{
+  "file": "GA 185a Social Judgment.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA185a/English/SOL/",
+  "places": "Dornach, 9 to 24 November 1918",
+  "tabs": [
+    {"id": "01", "name": "GA 185a Lecture 01", "page": "19181109p01.html"},
+    {"id": "02a", "name": "GA 185a Lecture 02, I", "page": "19181110p01.html", "from": 1, "to": 18},
+    {"id": "02b", "name": "GA 185a Lecture 02, II", "page": "19181110p01.html", "from": 19},
+    {"id": "03", "name": "GA 185a Lecture 03", "page": "19181115p01.html"},
+    {"id": "04", "name": "GA 185a Lecture 04", "page": "19181116p01.html"},
+    {"id": "05a", "name": "GA 185a Lecture 05, I", "page": "19181117p01.html", "from": 1, "to": 25},
+    {"id": "05b", "name": "GA 185a Lecture 05, II", "page": "19181117p01.html", "from": 26},
+    {"id": "06", "name": "GA 185a Lecture 06", "page": "19181122p01.html"},
+    {"id": "07", "name": "GA 185a Lecture 07", "page": "19181123p01.html"},
+    {"id": "08a", "name": "GA 185a Lecture 08, I", "page": "19181124p01.html", "from": 1, "to": 21},
+    {"id": "08b", "name": "GA 185a Lecture 08, II", "page": "19181124p01.html", "from": 22}
+  ]
+}

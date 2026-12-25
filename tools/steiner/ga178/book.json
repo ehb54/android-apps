@@ -1,0 +1,18 @@
+{
+  "file": "GA 178 Individual Spirit Beings.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA178/English/SOL/",
+  "places": "St. Gallen, 15 and 16 November 1917 (01, 02); Zurich, 6 and 13 November (03, 04); Dornach, 10 and 11 November (05, 06, on psychoanalysis), 18, 19 and 25 November 1917 (07 to 09)",
+  "tabs": [
+    {"id": "01a", "name": "GA 178 Lecture 01, I", "page": "../MP1986/19171115p01.html", "from": 1, "to": 21},
+    {"id": "01b", "name": "GA 178 Lecture 01, II", "page": "../MP1986/19171115p01.html", "from": 22},
+    {"id": "02a", "name": "GA 178 Lecture 02, I", "page": "../MP1986/19171116p01.html", "from": 1, "to": 29},
+    {"id": "02b", "name": "GA 178 Lecture 02, II", "page": "../MP1986/19171116p01.html", "from": 30},
+    {"id": "03", "name": "GA 178 Lecture 03", "page": "../RSPC1947/19171106p01.html"},
+    {"id": "04", "name": "GA 178 Lecture 04", "page": "../RSPC1947/19171113p01.html"},
+    {"id": "05", "name": "GA 178 Lecture 05", "page": "https://rsarchive.org/Lectures/Psych/English/AP1946/19171110p01.html"},
+    {"id": "06", "name": "GA 178 Lecture 06", "page": "https://rsarchive.org/Lectures/Psych/English/AP1946/19171111p01.html"},
+    {"id": "07", "name": "GA 178 Lecture 07", "page": "https://rsarchive.org/Lectures/ReapChrist/19171118p01.html"},
+    {"id": "08", "name": "GA 178 Lecture 08", "page": "https://rsarchive.org/Lectures/ReapChrist/19171119p01.html"},
+    {"id": "09", "name": "GA 178 Lecture 09", "page": "https://rsarchive.org/Lectures/ReapChrist/19171125p01.html"}
+  ]
+}

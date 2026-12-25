@@ -19909,6 +19909,734 @@
             ]
         },
         {
+            "file": "GA 178 Individual Spirit Beings.xlsx",
+            "bytes": 40940,
+            "sha256": "2989794be6bb65d7ccb58b650756e5a1433c379a6d2296eb070f402659882516",
+            "group": [
+                "GA",
+                "GA 178 Individual Spirit Beings"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 178 Lecture 01, I",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 01, I",
+                    "version": "f33b07bf9a9c5bde0e683752b53ddc52401c8581f3cef56b49a27680c3a3329f",
+                    "cards": 47,
+                    "tab": "GA 178 Lecture 01, I"
+                },
+                {
+                    "name": "GA 178 Lecture 01, II",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 01, II",
+                    "version": "bb3cf8044ed69e91f525ad8c61d932c06f5057ac17644391caa13d7c05086cc0",
+                    "cards": 55,
+                    "tab": "GA 178 Lecture 01, II"
+                },
+                {
+                    "name": "GA 178 Lecture 02, I",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 02, I",
+                    "version": "0f7709f359203ca627467a7b232ef83f195f04e79e6984616a9fc141c2d6db18",
+                    "cards": 43,
+                    "tab": "GA 178 Lecture 02, I"
+                },
+                {
+                    "name": "GA 178 Lecture 02, II",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 02, II",
+                    "version": "6c58fdd7ef8063c50079416f4808993167f7dc7dde34097e2c3782589624d8b5",
+                    "cards": 43,
+                    "tab": "GA 178 Lecture 02, II"
+                },
+                {
+                    "name": "GA 178 Lecture 03",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 03",
+                    "version": "bd0ba6c36e93c743183ec461b0860db9e0601ab8da52b9d319c992a240710416",
+                    "cards": 55,
+                    "tab": "GA 178 Lecture 03"
+                },
+                {
+                    "name": "GA 178 Lecture 04",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 04",
+                    "version": "79ccabf52ea74e357f82027358cd9c55e4f2a007d92191bfd55de606ff1fc1ad",
+                    "cards": 55,
+                    "tab": "GA 178 Lecture 04"
+                },
+                {
+                    "name": "GA 178 Lecture 05",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 05",
+                    "version": "90048e77a635ac23df8902b530817a616650d295f9e9c32f1673538b9fa6fdaa",
+                    "cards": 57,
+                    "tab": "GA 178 Lecture 05"
+                },
+                {
+                    "name": "GA 178 Lecture 06",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 06",
+                    "version": "4210ab228208395fb9fd26c44f2045e9da1b1c4a7cb4cf032874618953f5baad",
+                    "cards": 49,
+                    "tab": "GA 178 Lecture 06"
+                },
+                {
+                    "name": "GA 178 Lecture 07",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 07",
+                    "version": "d858b52a2dc3a371c7c37185681e9897bd31270eb6a7151af4e3a28916adcb85",
+                    "cards": 55,
+                    "tab": "GA 178 Lecture 07"
+                },
+                {
+                    "name": "GA 178 Lecture 08",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 08",
+                    "version": "6095bad849d265195c552f649fc99645dcd33db7aa3fa9c74caa35783c574ba2",
+                    "cards": 52,
+                    "tab": "GA 178 Lecture 08"
+                },
+                {
+                    "name": "GA 178 Lecture 09",
+                    "source": "GA 178 Individual Spirit Beings.xlsx#GA 178 Lecture 09",
+                    "version": "01b1beedebba28543adfbc37a95b092696a834a05d71385573f6267fd9b6c545",
+                    "cards": 52,
+                    "tab": "GA 178 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 179 Historical Necessity.xlsx",
+            "bytes": 27963,
+            "sha256": "4128d8f9b2fc94743672b4f5407f62e20a2e6c9141b16c73fa696a36b518aa42",
+            "group": [
+                "GA",
+                "GA 179 Historical Necessity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 179 Lecture 01",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 01",
+                    "version": "de23a0114c6e1380a9cd5ce79335d34b4fd82a1aa4a08287ecea26ef1e7ec8a3",
+                    "cards": 56,
+                    "tab": "GA 179 Lecture 01"
+                },
+                {
+                    "name": "GA 179 Lecture 02",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 02",
+                    "version": "05b00d710ac183931d1c7a6333320d35e47a800cd3b4117ee2dfc3e139bf9274",
+                    "cards": 52,
+                    "tab": "GA 179 Lecture 02"
+                },
+                {
+                    "name": "GA 179 Lecture 03",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 03",
+                    "version": "04a955365e53ff1320897bed843c7a08b00127131e564d009ac0cc2be85ed2c3",
+                    "cards": 41,
+                    "tab": "GA 179 Lecture 03"
+                },
+                {
+                    "name": "GA 179 Lecture 04",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 04",
+                    "version": "3176359ebd71fdaa091eafb114447009e704b9bbcd77d9cc4ba00374a94a4cbf",
+                    "cards": 48,
+                    "tab": "GA 179 Lecture 04"
+                },
+                {
+                    "name": "GA 179 Lecture 05",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 05",
+                    "version": "f193b78487bc893f9726ab3e67ad2799244f7d26c0cc435908b446fa16a38513",
+                    "cards": 41,
+                    "tab": "GA 179 Lecture 05"
+                },
+                {
+                    "name": "GA 179 Lecture 06",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 06",
+                    "version": "7aba47112b397def813129a3d5e464c3f58a6769f21b15309ba9e35f6399ed31",
+                    "cards": 45,
+                    "tab": "GA 179 Lecture 06"
+                },
+                {
+                    "name": "GA 179 Lecture 07",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 07",
+                    "version": "7ca7c3af29b1a6daf41c97ac26f06b59329afda6a3bbaff25614e0786d11a704",
+                    "cards": 54,
+                    "tab": "GA 179 Lecture 07"
+                },
+                {
+                    "name": "GA 179 Lecture 08",
+                    "source": "GA 179 Historical Necessity.xlsx#GA 179 Lecture 08",
+                    "version": "6a329471e78453b9c9fa23dfe25c593b13b6e1fa42782af185b6b51c64324592",
+                    "cards": 47,
+                    "tab": "GA 179 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 180 Mystery Truths.xlsx",
+            "bytes": 60558,
+            "sha256": "10abd05911456313a5f4728908672d9a975e0e0fea6d3cc10096b1eafcdabeb7",
+            "group": [
+                "GA",
+                "GA 180 Mystery Truths"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 180 Lecture 01",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 01",
+                    "version": "c0c638def483e793e7d5d77d23318b8d9c1f64d64f7033cc74aca31488f2b54a",
+                    "cards": 50,
+                    "tab": "GA 180 Lecture 01"
+                },
+                {
+                    "name": "GA 180 Lecture 02",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 02",
+                    "version": "76692c5ccbe747e1ef25566fa249975124b3037c539b039be69b00af977e2c34",
+                    "cards": 39,
+                    "tab": "GA 180 Lecture 02"
+                },
+                {
+                    "name": "GA 180 Lecture 03",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 03",
+                    "version": "704b3193c0d187e37c9a2389a46e2e841d485c348f011748c5fa58db2ebc263f",
+                    "cards": 42,
+                    "tab": "GA 180 Lecture 03"
+                },
+                {
+                    "name": "GA 180 Lecture 04",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 04",
+                    "version": "62a0dc7ad54869b0ae3d169f361db239d7aab75777be70eb36a64b8239926292",
+                    "cards": 46,
+                    "tab": "GA 180 Lecture 04"
+                },
+                {
+                    "name": "GA 180 Lecture 05",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 05",
+                    "version": "2520b0abc972c1fe7b6f4d5bb67d4e0d575523153c78b1cadda7d27d836a5bac",
+                    "cards": 49,
+                    "tab": "GA 180 Lecture 05"
+                },
+                {
+                    "name": "GA 180 Lecture 06",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 06",
+                    "version": "e23d521240337f623d275824acffac270f9c0f99d7c82364b8d541f3f2e046b7",
+                    "cards": 54,
+                    "tab": "GA 180 Lecture 06"
+                },
+                {
+                    "name": "GA 180 Lecture 07",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 07",
+                    "version": "74945b2e1fd5048936de547c547f4be6378168ed143ac6dc79dd9476e8b2c85c",
+                    "cards": 51,
+                    "tab": "GA 180 Lecture 07"
+                },
+                {
+                    "name": "GA 180 Lecture 08",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 08",
+                    "version": "026e029f45b370b733ae5edebb0f4434119d96f7552822a7437becf9152958ef",
+                    "cards": 48,
+                    "tab": "GA 180 Lecture 08"
+                },
+                {
+                    "name": "GA 180 Lecture 09",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 09",
+                    "version": "2fcd218cc87d54133a5a1ac631287f19ae2fb80152c271163ad55475fa236c8f",
+                    "cards": 50,
+                    "tab": "GA 180 Lecture 09"
+                },
+                {
+                    "name": "GA 180 Lecture 10",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 10",
+                    "version": "34efda9c96c770e058770f118bc528385bef6dd738251779ad5b6b3051ab9605",
+                    "cards": 50,
+                    "tab": "GA 180 Lecture 10"
+                },
+                {
+                    "name": "GA 180 Lecture 11",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 11",
+                    "version": "3ac68b3246aa7df7cacd5a2af70222fecc56459d83dc2c29712708d6fa755580",
+                    "cards": 51,
+                    "tab": "GA 180 Lecture 11"
+                },
+                {
+                    "name": "GA 180 Lecture 12",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 12",
+                    "version": "cd4b1e8e91501c9aa5bed02a03c04e0d12aaa8af6e925ecd9442988b0a904145",
+                    "cards": 49,
+                    "tab": "GA 180 Lecture 12"
+                },
+                {
+                    "name": "GA 180 Lecture 13",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 13",
+                    "version": "2dd07c24d54e63e3fa580405b5a56816fdc4fb6a5a8ea316c9999430203f3ae2",
+                    "cards": 55,
+                    "tab": "GA 180 Lecture 13"
+                },
+                {
+                    "name": "GA 180 Lecture 14, I",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 14, I",
+                    "version": "05a33886a178b3973e8c5ba83f4ca93f677e522a9dfa2fa82965dae32d4f9091",
+                    "cards": 40,
+                    "tab": "GA 180 Lecture 14, I"
+                },
+                {
+                    "name": "GA 180 Lecture 14, II",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 14, II",
+                    "version": "19740cd717e7ad4ed61fb409a9b56ec450106e2c4cbcb1856654384f62cc226b",
+                    "cards": 37,
+                    "tab": "GA 180 Lecture 14, II"
+                },
+                {
+                    "name": "GA 180 Lecture 15",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 15",
+                    "version": "7df1ce355fb7f5df03fcd4b0bb48bb8bc210e84b2187182a3f82f1bd78ee4a2b",
+                    "cards": 55,
+                    "tab": "GA 180 Lecture 15"
+                },
+                {
+                    "name": "GA 180 Lecture 16, I",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 16, I",
+                    "version": "750d56787e6a9d2a14ddbb791029da2db870ee7260906fbf2227cda5cea3cb8c",
+                    "cards": 41,
+                    "tab": "GA 180 Lecture 16, I"
+                },
+                {
+                    "name": "GA 180 Lecture 16, II",
+                    "source": "GA 180 Mystery Truths.xlsx#GA 180 Lecture 16, II",
+                    "version": "2e8c9119f4997b5dfa34db781081d1f0d5d257d8080333e1815f1d8f5677f920",
+                    "cards": 43,
+                    "tab": "GA 180 Lecture 16, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 181 Earthly Death, Cosmic Life.xlsx",
+            "bytes": 71627,
+            "sha256": "7d9bf34307b399d0c94a14978d5c59497a35331eff833e37fa0b80472409da75",
+            "group": [
+                "GA",
+                "GA 181 Earthly Death, Cosmic Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 181 Lecture 01",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 01",
+                    "version": "9107f33a3139cbb81a198ad3f70200f96ed3e0a955ba62ab9dae80633ffeb26a",
+                    "cards": 42,
+                    "tab": "GA 181 Lecture 01"
+                },
+                {
+                    "name": "GA 181 Lecture 02",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 02",
+                    "version": "e4ad9ab53244fcc82b391bdc35e200ddab2d2a00f91a1861f4c1b1b2dbf06a8d",
+                    "cards": 52,
+                    "tab": "GA 181 Lecture 02"
+                },
+                {
+                    "name": "GA 181 Lecture 03",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 03",
+                    "version": "33d2c317d704558638c64287e1db50b3b227c946fad43936f9f19c4fb2cfba42",
+                    "cards": 42,
+                    "tab": "GA 181 Lecture 03"
+                },
+                {
+                    "name": "GA 181 Lecture 04",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 04",
+                    "version": "75f9cfd3acf0d6091cc4e594d7b664e03e822c1c99c214b2c33fb966607cf9f3",
+                    "cards": 48,
+                    "tab": "GA 181 Lecture 04"
+                },
+                {
+                    "name": "GA 181 Lecture 05",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 05",
+                    "version": "fe4f993a86e118a36194eb9ff0fd87403a73ca061a8e96f794d8f2236ca04757",
+                    "cards": 41,
+                    "tab": "GA 181 Lecture 05"
+                },
+                {
+                    "name": "GA 181 Lecture 06",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 06",
+                    "version": "4f9e029321b24e9018c78e5807a7514a063dbb7a1da1cc11ec81c295507bf4da",
+                    "cards": 45,
+                    "tab": "GA 181 Lecture 06"
+                },
+                {
+                    "name": "GA 181 Lecture 07",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 07",
+                    "version": "e4016defea0ab5fdb8bd97ed716ed682c23009234122eacc256a9e7110bbb0e9",
+                    "cards": 44,
+                    "tab": "GA 181 Lecture 07"
+                },
+                {
+                    "name": "GA 181 Lecture 08",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 08",
+                    "version": "e6387c22442f2ef4378bdbb5026330a9c74eb1a127fd535d215d90eb9f22aa18",
+                    "cards": 47,
+                    "tab": "GA 181 Lecture 08"
+                },
+                {
+                    "name": "GA 181 Lecture 09",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 09",
+                    "version": "9cbde694fc0b08e55f9402c21db2cfd3b86ae6c04cdf3664c109a16d2a5dec91",
+                    "cards": 50,
+                    "tab": "GA 181 Lecture 09"
+                },
+                {
+                    "name": "GA 181 Lecture 10",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 10",
+                    "version": "bbe91da8789d9aafb10c044e79b3e0c1f235890d6864b509c66bad0a2f361142",
+                    "cards": 55,
+                    "tab": "GA 181 Lecture 10"
+                },
+                {
+                    "name": "GA 181 Lecture 11",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 11",
+                    "version": "3e70a3fbae78cc0d55a70438288f20f5a62827a1a274a9854d02c5a2e0e28e05",
+                    "cards": 41,
+                    "tab": "GA 181 Lecture 11"
+                },
+                {
+                    "name": "GA 181 Lecture 12",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 12",
+                    "version": "7c4d208e15a191ca48d85c41f2bce91ac73e89133089f998887b8e009d07185a",
+                    "cards": 47,
+                    "tab": "GA 181 Lecture 12"
+                },
+                {
+                    "name": "GA 181 Lecture 13",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 13",
+                    "version": "70b8492600a6dec8105c41e731db3646c4fd3f4e9f692236ea6ebaed2f5a9b96",
+                    "cards": 54,
+                    "tab": "GA 181 Lecture 13"
+                },
+                {
+                    "name": "GA 181 Lecture 14",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 14",
+                    "version": "9b7ce38e60cdd5f3e56a13d35bf4ee763acf57ec39834be194a7b1ffce647788",
+                    "cards": 53,
+                    "tab": "GA 181 Lecture 14"
+                },
+                {
+                    "name": "GA 181 Lecture 15",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 15",
+                    "version": "5c224575154f9c735cd2abc0d1722a1c63be053499f44918bce1344cdd88eccf",
+                    "cards": 43,
+                    "tab": "GA 181 Lecture 15"
+                },
+                {
+                    "name": "GA 181 Lecture 16",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 16",
+                    "version": "c7038f50ee44037de7ac98974e2c1ea8721fcde5f01eacf65b734a2469dbe7c8",
+                    "cards": 55,
+                    "tab": "GA 181 Lecture 16"
+                },
+                {
+                    "name": "GA 181 Lecture 17",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 17",
+                    "version": "3febe362789dc1a93bee64ce9e42624569f7c23afb1dc518e3928e20f6659a97",
+                    "cards": 43,
+                    "tab": "GA 181 Lecture 17"
+                },
+                {
+                    "name": "GA 181 Lecture 18",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 18",
+                    "version": "7098deae616432c63b0f682b91845b8d05b96cfd150e24afe263c9aaa356e780",
+                    "cards": 50,
+                    "tab": "GA 181 Lecture 18"
+                },
+                {
+                    "name": "GA 181 Lecture 19",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 19",
+                    "version": "ab91ebbb4f774c1753d172aff84c5fe84307aef3b67ddafd925498b47177a870",
+                    "cards": 56,
+                    "tab": "GA 181 Lecture 19"
+                },
+                {
+                    "name": "GA 181 Lecture 20",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 20",
+                    "version": "d92fd7c53f732294a481f31104452a835caff1d67562ef3ac0737b2ed27dc38b",
+                    "cards": 55,
+                    "tab": "GA 181 Lecture 20"
+                },
+                {
+                    "name": "GA 181 Lecture 21",
+                    "source": "GA 181 Earthly Death, Cosmic Life.xlsx#GA 181 Lecture 21",
+                    "version": "8328de21b5c6e8b2874373348ff0cd51298e7c01f4f91b65ff2a56c161754f70",
+                    "cards": 55,
+                    "tab": "GA 181 Lecture 21"
+                }
+            ]
+        },
+        {
+            "file": "GA 182 Death as Metamorphosis.xlsx",
+            "bytes": 32174,
+            "sha256": "441346b30eb4e06dd5d1ec98a381bbf4d613bffcc57280ebf40b246c7620c418",
+            "group": [
+                "GA",
+                "GA 182 Death as Metamorphosis"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 182 Lecture 01",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 01",
+                    "version": "de3b983b2b83325ab1b706601252dd06fa5ba484c3b9888c9e6b12e88862d142",
+                    "cards": 56,
+                    "tab": "GA 182 Lecture 01"
+                },
+                {
+                    "name": "GA 182 Lecture 02",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 02",
+                    "version": "8fe6cf3fd1fc9f16b76211114fd2335c7b148a32cef2b2f604a11979180f86e4",
+                    "cards": 55,
+                    "tab": "GA 182 Lecture 02"
+                },
+                {
+                    "name": "GA 182 Lecture 03",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 03",
+                    "version": "80a914127f9c417c60fd1c633e1aea3c16493a8e79d4591fce943f69018aa930",
+                    "cards": 55,
+                    "tab": "GA 182 Lecture 03"
+                },
+                {
+                    "name": "GA 182 Lecture 04",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 04",
+                    "version": "74531fd2e1bbab034152033560cab002f9d38351b56ec2cc8bef4620639dc04f",
+                    "cards": 56,
+                    "tab": "GA 182 Lecture 04"
+                },
+                {
+                    "name": "GA 182 Lecture 05, I",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 05, I",
+                    "version": "bc8d8718ef643174d5d525970f9ed17afd7ecfa7a747d830a86dda788b3e8132",
+                    "cards": 50,
+                    "tab": "GA 182 Lecture 05, I"
+                },
+                {
+                    "name": "GA 182 Lecture 05, II",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 05, II",
+                    "version": "03cca4fe5e77be402f9b8bfc6740eac9eda608c20c205858a351be941d6a7408",
+                    "cards": 53,
+                    "tab": "GA 182 Lecture 05, II"
+                },
+                {
+                    "name": "GA 182 Lecture 06",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 06",
+                    "version": "9c642076997d7a44ac16b5a6a7009b6def9a2671e5ed2c36aae0ca0a1295505e",
+                    "cards": 55,
+                    "tab": "GA 182 Lecture 06"
+                },
+                {
+                    "name": "GA 182 Lecture 07, I",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 07, I",
+                    "version": "bef4dc3a87d0cf906ddc10f1dc1f1f4986c6e2aaa71ffee4fd842ee8db94d3b1",
+                    "cards": 36,
+                    "tab": "GA 182 Lecture 07, I"
+                },
+                {
+                    "name": "GA 182 Lecture 07, II",
+                    "source": "GA 182 Death as Metamorphosis.xlsx#GA 182 Lecture 07, II",
+                    "version": "13a69ec11a521d71a83c955afba4a499c6609fa3d20260502b5b11deab9ca0f2",
+                    "cards": 46,
+                    "tab": "GA 182 Lecture 07, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 183 Human Development.xlsx",
+            "bytes": 32780,
+            "sha256": "caf5605732fa87be731824cb0e54d9bedc160ec325db3a8ee11e0d426e94c95b",
+            "group": [
+                "GA",
+                "GA 183 Human Development"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 183 Lecture 01",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 01",
+                    "version": "98a452d1706cd93290617b9f597e9d3959d1ae81fa673cefc8ff167df8fc6de8",
+                    "cards": 51,
+                    "tab": "GA 183 Lecture 01"
+                },
+                {
+                    "name": "GA 183 Lecture 02",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 02",
+                    "version": "485488f29a4896e7271f87b50a55f2df3a8e17cbe737c9fa76a942393e3933fb",
+                    "cards": 32,
+                    "tab": "GA 183 Lecture 02"
+                },
+                {
+                    "name": "GA 183 Lecture 03",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 03",
+                    "version": "6a4f069d36336e1047329dad2f908e8c859dd0eec80c18d8805231c9dee83c7a",
+                    "cards": 38,
+                    "tab": "GA 183 Lecture 03"
+                },
+                {
+                    "name": "GA 183 Lecture 04",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 04",
+                    "version": "e551d900e2c993d65d064f4cab96af1e703ac4f0544f5b8b2fbeb19eea14828b",
+                    "cards": 39,
+                    "tab": "GA 183 Lecture 04"
+                },
+                {
+                    "name": "GA 183 Lecture 05",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 05",
+                    "version": "8ac5fc9f9fe5c4407a38386912a1b29e9966b1b8287903b63c6e03106487a91b",
+                    "cards": 52,
+                    "tab": "GA 183 Lecture 05"
+                },
+                {
+                    "name": "GA 183 Lecture 06",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 06",
+                    "version": "d732ae01048307e453daedcc9d4636378b91c5f3e3b4d33c49de107184f1e6eb",
+                    "cards": 55,
+                    "tab": "GA 183 Lecture 06"
+                },
+                {
+                    "name": "GA 183 Lecture 07",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 07",
+                    "version": "7812621ccefeb5a1fd34cb6a189fc84c5771506b164947cd71d630ec89dca1d6",
+                    "cards": 55,
+                    "tab": "GA 183 Lecture 07"
+                },
+                {
+                    "name": "GA 183 Lecture 08",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 08",
+                    "version": "6c479b7a113c00d55f821810799facdedfb875a202c05dfe08d43e7d5fbf6fe1",
+                    "cards": 41,
+                    "tab": "GA 183 Lecture 08"
+                },
+                {
+                    "name": "GA 183 Lecture 09, I",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 09, I",
+                    "version": "bcda16e605e4e9ec26a5240cfa138487d15422836d1c58eafa7b2411dd90d62c",
+                    "cards": 43,
+                    "tab": "GA 183 Lecture 09, I"
+                },
+                {
+                    "name": "GA 183 Lecture 09, II",
+                    "source": "GA 183 Human Development.xlsx#GA 183 Lecture 09, II",
+                    "version": "9c3b608006cf21716c9f78902599b1304d23843396b6f18703e34c459a1305e1",
+                    "cards": 39,
+                    "tab": "GA 183 Lecture 09, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 184 Duration and Development.xlsx",
+            "bytes": 54144,
+            "sha256": "4dc6e2c22a2ae1802f0c6b6de29eceeab83068e3034b6d8c47122c3de350c707",
+            "group": [
+                "GA",
+                "GA 184 Duration and Development"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 184 Lecture 01",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 01",
+                    "version": "f99f569ebff9601abbd1319cad91523c38705b1f7f0cb15d08da4212201f12b3",
+                    "cards": 55,
+                    "tab": "GA 184 Lecture 01"
+                },
+                {
+                    "name": "GA 184 Lecture 02",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 02",
+                    "version": "4d3910e8e4490556643d575d7433d4493952d9af002981f48cfa266ab7cbab97",
+                    "cards": 53,
+                    "tab": "GA 184 Lecture 02"
+                },
+                {
+                    "name": "GA 184 Lecture 03, I",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 03, I",
+                    "version": "9b894437b49338faa510f305b09ac0deeec66ff8cdbe78c012627bfaa1161258",
+                    "cards": 38,
+                    "tab": "GA 184 Lecture 03, I"
+                },
+                {
+                    "name": "GA 184 Lecture 03, II",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 03, II",
+                    "version": "7495700fbbda13911f0a43ee5658391308173466947a63018bf79bc9dba6c237",
+                    "cards": 39,
+                    "tab": "GA 184 Lecture 03, II"
+                },
+                {
+                    "name": "GA 184 Lecture 04",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 04",
+                    "version": "c58f1e67695d15a16c8bc763f10c486fadb133f81a3a3b0f840c104002ca0d63",
+                    "cards": 55,
+                    "tab": "GA 184 Lecture 04"
+                },
+                {
+                    "name": "GA 184 Lecture 05",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 05",
+                    "version": "b284c356369e8ee58662326ee0217895a43690680a7008327406d70e8d06a183",
+                    "cards": 54,
+                    "tab": "GA 184 Lecture 05"
+                },
+                {
+                    "name": "GA 184 Lecture 06",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 06",
+                    "version": "3cb9972e376a03165cfe40866b21d5684c558dd625444ed613f9d6d4e1f2a28c",
+                    "cards": 55,
+                    "tab": "GA 184 Lecture 06"
+                },
+                {
+                    "name": "GA 184 Lecture 07",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 07",
+                    "version": "44feb2570bf7b00b2d35a0e8edb493fc5b217610e3f87b8975a8bc2860c1b0ec",
+                    "cards": 37,
+                    "tab": "GA 184 Lecture 07"
+                },
+                {
+                    "name": "GA 184 Lecture 08",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 08",
+                    "version": "0660fbb5c43ec96aacafd57e56b0ea43c40b691c1d729bf293c450d1309a1800",
+                    "cards": 47,
+                    "tab": "GA 184 Lecture 08"
+                },
+                {
+                    "name": "GA 184 Lecture 09",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 09",
+                    "version": "1310165fe993121faee3152c4eda7be1d86b9d75bfec0ad8a8961b517a5ebd05",
+                    "cards": 55,
+                    "tab": "GA 184 Lecture 09"
+                },
+                {
+                    "name": "GA 184 Lecture 10",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 10",
+                    "version": "d6fa0dab83d6e645df5e6e901072d070d2921deea5c4d9b679476920d348f331",
+                    "cards": 53,
+                    "tab": "GA 184 Lecture 10"
+                },
+                {
+                    "name": "GA 184 Lecture 11",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 11",
+                    "version": "a761272868e38ed0634985d268807ba998201c211e0fe0a7d4dd46b75758ddfe",
+                    "cards": 38,
+                    "tab": "GA 184 Lecture 11"
+                },
+                {
+                    "name": "GA 184 Lecture 12",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 12",
+                    "version": "7855adb79d8e9153f6d8c4740535bbc3b60023b53cdb56c76a8b704e883e89e9",
+                    "cards": 55,
+                    "tab": "GA 184 Lecture 12"
+                },
+                {
+                    "name": "GA 184 Lecture 13",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 13",
+                    "version": "e597986e537b7fde2f0c2f5633f18aca1ec15f6ff60f33aaf33b45cb46a52f01",
+                    "cards": 53,
+                    "tab": "GA 184 Lecture 13"
+                },
+                {
+                    "name": "GA 184 Lecture 14",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 14",
+                    "version": "e6ef461c6df56835476e58f220a2610803706444bf9a09aa2d0b99fd2647ccf2",
+                    "cards": 56,
+                    "tab": "GA 184 Lecture 14"
+                },
+                {
+                    "name": "GA 184 Lecture 15",
+                    "source": "GA 184 Duration and Development.xlsx#GA 184 Lecture 15",
+                    "version": "499695fa2e1fafe5fa93231d39750efc46678989ee8897c737c2d5c8cf241d91",
+                    "cards": 55,
+                    "tab": "GA 184 Lecture 15"
+                }
+            ]
+        },
+        {
             "file": "GA 185 From Symptom to Reality.xlsx",
             "bytes": 40383,
             "sha256": "e2d4b1f23680c72f1a8c70874ece3ed5aa726c8e081b51e4fd86563b5c7b0231",
@@ -19986,6 +20714,94 @@
                     "version": "ae16a67d00fe2e353df3a4f8d71f8b2803b8b913f299898ba25fc3b817c1c066",
                     "cards": 54,
                     "tab": "GA 185 Lecture 09b"
+                }
+            ]
+        },
+        {
+            "file": "GA 185a Social Judgment.xlsx",
+            "bytes": 39960,
+            "sha256": "1c0bde972e5fb1e7c02182c40c4c24880356396b5f446f7457feba43f015113a",
+            "group": [
+                "GA",
+                "GA 185a Social Judgment"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 185a Lecture 01",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 01",
+                    "version": "0328d78e41391ba49ee09abf4b97d62e5694b88c94438d95d28902f92791192c",
+                    "cards": 56,
+                    "tab": "GA 185a Lecture 01"
+                },
+                {
+                    "name": "GA 185a Lecture 02, I",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 02, I",
+                    "version": "1206df1f5847a36d0e3110e887cfaa68ee16b2759cbea0e6264a1f907a56b75e",
+                    "cards": 45,
+                    "tab": "GA 185a Lecture 02, I"
+                },
+                {
+                    "name": "GA 185a Lecture 02, II",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 02, II",
+                    "version": "7e2692d126b68a36a28c5c64e2c08d91bfc991996c350cdf3b29cf40cf07a01c",
+                    "cards": 43,
+                    "tab": "GA 185a Lecture 02, II"
+                },
+                {
+                    "name": "GA 185a Lecture 03",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 03",
+                    "version": "2a538c5c36991b6d744c9fd07ad481083e03a5306e1d641f5a2283083d2c18fd",
+                    "cards": 55,
+                    "tab": "GA 185a Lecture 03"
+                },
+                {
+                    "name": "GA 185a Lecture 04",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 04",
+                    "version": "28a7aa5a84691bb1da45146bc9e33ce1de0d7e27d77912c794ab4625afb00ae7",
+                    "cards": 56,
+                    "tab": "GA 185a Lecture 04"
+                },
+                {
+                    "name": "GA 185a Lecture 05, I",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 05, I",
+                    "version": "b3c91ed0449a3748d4db50c6b399fd87c9480c9307e1afa288f5eaf0d19b7ba3",
+                    "cards": 53,
+                    "tab": "GA 185a Lecture 05, I"
+                },
+                {
+                    "name": "GA 185a Lecture 05, II",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 05, II",
+                    "version": "bcf027725bf8f01d74c93a2edefcf38b6facf484ed04bb8ef2d514e24639abc5",
+                    "cards": 54,
+                    "tab": "GA 185a Lecture 05, II"
+                },
+                {
+                    "name": "GA 185a Lecture 06",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 06",
+                    "version": "b2f09d37cec0fd2cffe3973451a64786bea7bbe02a40705f8984a91bc5d9ba00",
+                    "cards": 57,
+                    "tab": "GA 185a Lecture 06"
+                },
+                {
+                    "name": "GA 185a Lecture 07",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 07",
+                    "version": "e5dd075f736cdb4afe3ab6a16c27dc0312b63949f3b5f96f8bcb83a8a98e2653",
+                    "cards": 57,
+                    "tab": "GA 185a Lecture 07"
+                },
+                {
+                    "name": "GA 185a Lecture 08, I",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 08, I",
+                    "version": "81fe00d4667912a9bede66b64cb0069ee23ddca97b7633dddcd41851f97ac6f2",
+                    "cards": 39,
+                    "tab": "GA 185a Lecture 08, I"
+                },
+                {
+                    "name": "GA 185a Lecture 08, II",
+                    "source": "GA 185a Social Judgment.xlsx#GA 185a Lecture 08, II",
+                    "version": "3e0c53f74674db3d3567221a27bd62c0deae9c0d791734697f6240df416271cc",
+                    "cards": 37,
+                    "tab": "GA 185a Lecture 08, II"
                 }
             ]
         },

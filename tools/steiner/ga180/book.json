@@ -1,0 +1,25 @@
+{
+  "file": "GA 180 Mystery Truths.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA180/English/SOL/",
+  "places": "Basel, 23 December 1917 (01); Dornach, 24 December 1917 to 17 January 1918 (02 to 16)",
+  "tabs": [
+    {"id": "01", "name": "GA 180 Lecture 01", "page": "../Singles/19171223p01.html"},
+    {"id": "02", "name": "GA 180 Lecture 02", "page": "19171224p01.html"},
+    {"id": "03", "name": "GA 180 Lecture 03", "page": "../AM1929/19171225p01.html"},
+    {"id": "04", "name": "GA 180 Lecture 04", "page": "../AM1929/19171226p01.html"},
+    {"id": "05", "name": "GA 180 Lecture 05", "page": "../AM1929/19171229p01.html#1-22 19171229p01.html#23 ../AM1929/19171229p01.html#23-30"},
+    {"id": "06", "name": "GA 180 Lecture 06", "page": "19171230p01.html"},
+    {"id": "07", "name": "GA 180 Lecture 07", "page": "19171231p01.html"},
+    {"id": "08", "name": "GA 180 Lecture 08", "page": "../SBC1971/19180104p01.html"},
+    {"id": "09", "name": "GA 180 Lecture 09", "page": "../SBC1971/19180105p01.html"},
+    {"id": "10", "name": "GA 180 Lecture 10", "page": "../SBC1971/19180106p01.html"},
+    {"id": "11", "name": "GA 180 Lecture 11", "page": "../SBC1971/19180108p01.html"},
+    {"id": "12", "name": "GA 180 Lecture 12", "page": "../SBC1971/19180111p01.html"},
+    {"id": "13", "name": "GA 180 Lecture 13", "page": "../SBC1971/19180112p01.html"},
+    {"id": "14a", "name": "GA 180 Lecture 14, I", "page": "../SBC1971/19180113p01.html", "from": 1, "to": 27},
+    {"id": "14b", "name": "GA 180 Lecture 14, II", "page": "../SBC1971/19180113p01.html", "from": 28},
+    {"id": "15", "name": "GA 180 Lecture 15", "page": "19180114p01.html"},
+    {"id": "16a", "name": "GA 180 Lecture 16, I", "page": "19180117p01.html", "from": 1, "to": 30},
+    {"id": "16b", "name": "GA 180 Lecture 16, II", "page": "19180117p01.html", "from": 31}
+  ]
+}

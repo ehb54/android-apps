@@ -1,0 +1,23 @@
+{
+  "file": "GA 184 Duration and Development.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA184/English/SOL/",
+  "places": "Dornach, 6 September to 13 October 1918",
+  "tabs": [
+    {"id": "01", "name": "GA 184 Lecture 01", "page": "../UNK1964/19180906p02.html"},
+    {"id": "02", "name": "GA 184 Lecture 02", "page": "../UNK1964/19180907p02.html"},
+    {"id": "03a", "name": "GA 184 Lecture 03, I", "page": "19180908p01.html", "from": 1, "to": 22},
+    {"id": "03b", "name": "GA 184 Lecture 03, II", "page": "19180908p01.html", "from": 23},
+    {"id": "04", "name": "GA 184 Lecture 04", "page": "19180913p01.html"},
+    {"id": "05", "name": "GA 184 Lecture 05", "page": "19180914p01.html"},
+    {"id": "06", "name": "GA 184 Lecture 06", "page": "19180915p01.html"},
+    {"id": "07", "name": "GA 184 Lecture 07", "page": "19180920p01.html#1-4 ../UNK1965/19180920p01.html"},
+    {"id": "08", "name": "GA 184 Lecture 08", "page": "../UNK1965/19180921p01.html"},
+    {"id": "09", "name": "GA 184 Lecture 09", "page": "../UNK1965/19180922p01.html"},
+    {"id": "10", "name": "GA 184 Lecture 10", "page": "../RSP1985/19181004p02.html"},
+    {"id": "11", "name": "GA 184 Lecture 11", "page": "../RSP1985/19181005p02.html"},
+    {"id": "12", "name": "GA 184 Lecture 12", "page": "../RSP1985/19181006p02.html"},
+    {"id": "13", "name": "GA 184 Lecture 13", "page": "../RSP1985/19181011p02.html"},
+    {"id": "14", "name": "GA 184 Lecture 14", "page": "../RSP1985/19181012p02.html"},
+    {"id": "15", "name": "GA 184 Lecture 15", "page": "../RSP1985/19181013p02.html#1-27 19181013p01.html#28-29 ../RSP1985/19181013p02.html#28-31"}
+  ]
+}

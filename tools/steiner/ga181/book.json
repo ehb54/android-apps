@@ -1,0 +1,28 @@
+{
+  "file": "GA 181 Earthly Death, Cosmic Life.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA181/English/SOL/",
+  "places": "Berlin, 22 January to 6 August 1918: Earthly Death and Cosmic Life (01 to 07), Anthroposophical Life Gifts (08 to 14), A Sound Outlook for Today (15 to 21)",
+  "tabs": [
+    {"id": "01", "name": "GA 181 Lecture 01", "page": "../APC1927/19180122p01.html"},
+    {"id": "02", "name": "GA 181 Lecture 02", "page": "../APC1927/19180129p01.html"},
+    {"id": "03", "name": "GA 181 Lecture 03", "page": "../APC1927/19180205p01.html"},
+    {"id": "04", "name": "GA 181 Lecture 04", "page": "../APC1927/19180305p01.html"},
+    {"id": "05", "name": "GA 181 Lecture 05", "page": "../APC1927/19180312p01.html"},
+    {"id": "06", "name": "GA 181 Lecture 06", "page": "../APC1927/19180319p01.html"},
+    {"id": "07", "name": "GA 181 Lecture 07", "page": "../APC1927/19180326p01.html"},
+    {"id": "08", "name": "GA 181 Lecture 08", "page": "../LRC0049/19180330p02.html"},
+    {"id": "09", "name": "GA 181 Lecture 09", "page": "../LRC0049/19180401p02.html"},
+    {"id": "10", "name": "GA 181 Lecture 10", "page": "../LRC0049/19180402p01.html"},
+    {"id": "11", "name": "GA 181 Lecture 11", "page": "../LRC0049/19180409p01.html"},
+    {"id": "12", "name": "GA 181 Lecture 12", "page": "../LRC0049/19180416p01.html"},
+    {"id": "13", "name": "GA 181 Lecture 13", "page": "../LRC0049/19180514p01.html"},
+    {"id": "14", "name": "GA 181 Lecture 14", "page": "../LRC0049/19180521p01.html"},
+    {"id": "15", "name": "GA 181 Lecture 15", "page": "../UNK1954/19180625p01.html"},
+    {"id": "16", "name": "GA 181 Lecture 16", "page": "../UNK1954/19180703p01.html"},
+    {"id": "17", "name": "GA 181 Lecture 17", "page": "../UNK1954/19180709p01.html"},
+    {"id": "18", "name": "GA 181 Lecture 18", "page": "../UNK1954/19180716p01.html"},
+    {"id": "19", "name": "GA 181 Lecture 19", "page": "../UNK1954/19180723p01.html"},
+    {"id": "20", "name": "GA 181 Lecture 20", "page": "../UNK1954/19180730p01.html"},
+    {"id": "21", "name": "GA 181 Lecture 21", "page": "../UNK1954/19180806p01.html"}
+  ]
+}
