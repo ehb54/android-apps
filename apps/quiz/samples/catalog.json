@@ -6657,6 +6657,213 @@
             ]
         },
         {
+            "file": "GA 068a Essence of Christianity.xlsx",
+            "bytes": 86277,
+            "sha256": "eb4f0261cdce1ed70bb1912c2c61b77c5fb929ae8149a118feeca1bdf0640719",
+            "group": [
+                "GA",
+                "GA 068a Essence of Christianity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 068a 01 Weimar 1903 I",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 01 Weimar 1903 I",
+                    "version": "f49d524c1694962fa9214a5f4782c10b62114c89a143c328fb14b2122f5933ff",
+                    "cards": 42,
+                    "tab": "GA 068a 01 Weimar 1903 I"
+                },
+                {
+                    "name": "GA 068a 02 Weimar 1903-04 II",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 02 Weimar 1903-04 II",
+                    "version": "004151d2abf1137a66d34135fb5b5b4e1e74d09396ec85246c9e74bdc04bddde",
+                    "cards": 51,
+                    "tab": "GA 068a 02 Weimar 1903-04 II"
+                },
+                {
+                    "name": "GA 068a 03 Germanic Peoples",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 03 Germanic Peoples",
+                    "version": "11a02380259fc7eb47eb36b3dbb5cb71cbd33cacd2b10f427c0925cc7d0eccf6",
+                    "cards": 28,
+                    "tab": "GA 068a 03 Germanic Peoples"
+                },
+                {
+                    "name": "GA 068a 04 Christian Wisdom",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 04 Christian Wisdom",
+                    "version": "42a5820cb69a5fe7e203bce9e738c664743d4d1286f3bdf98b224b6f4e6bd2f3",
+                    "cards": 56,
+                    "tab": "GA 068a 04 Christian Wisdom"
+                },
+                {
+                    "name": "GA 068a 05 Wisdom in Religions",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 05 Wisdom in Religions",
+                    "version": "11a59d8e39c0955643e2335e278e261986721d0588a9112c78dbe8ce9939a5ec",
+                    "cards": 40,
+                    "tab": "GA 068a 05 Wisdom in Religions"
+                },
+                {
+                    "name": "GA 068a 06 Freedom and Destiny",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 06 Freedom and Destiny",
+                    "version": "e9d12d00b2ce30c06b82a50bc6a62085fb40231122bfb7c9d655db734dec0508",
+                    "cards": 31,
+                    "tab": "GA 068a 06 Freedom and Destiny"
+                },
+                {
+                    "name": "GA 068a 07 Germanic and Indian",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 07 Germanic and Indian",
+                    "version": "ac42730ec0ac0d64b77f218530f91c2b68ec3d224187701ebf01d21f4d61fee2",
+                    "cards": 56,
+                    "tab": "GA 068a 07 Germanic and Indian"
+                },
+                {
+                    "name": "GA 068a 08 Lucifer",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 08 Lucifer",
+                    "version": "4ffe03259db334c8465073f7442952520d24ff156fd1a48ceb57586359127474",
+                    "cards": 48,
+                    "tab": "GA 068a 08 Lucifer"
+                },
+                {
+                    "name": "GA 068a 09 Esoteric Teaching",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 09 Esoteric Teaching",
+                    "version": "3c2b73778c3ae7dc6b82320da25f28254b6e3ef313d71562ca03d2daa220c336",
+                    "cards": 44,
+                    "tab": "GA 068a 09 Esoteric Teaching"
+                },
+                {
+                    "name": "GA 068a 10 Bible and Wisdom",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 10 Bible and Wisdom",
+                    "version": "6eab6896893b7f23dc89b8d1f89390aeebc347044ff78a72cda7121b216e9277",
+                    "cards": 38,
+                    "tab": "GA 068a 10 Bible and Wisdom"
+                },
+                {
+                    "name": "GA 068a 11 Origin of Evil",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 11 Origin of Evil",
+                    "version": "19f5aa7b154c17d99aeccd6fe80457f0f7941d53a1848f56de7fbc8bb2e46733",
+                    "cards": 58,
+                    "tab": "GA 068a 11 Origin of Evil"
+                },
+                {
+                    "name": "GA 068a 12 Buddhism",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 12 Buddhism",
+                    "version": "626fc0a330f2a74325f4a0a13ff81d2838736785cc1238379059434b040d10d0",
+                    "cards": 33,
+                    "tab": "GA 068a 12 Buddhism"
+                },
+                {
+                    "name": "GA 068a 13 Unjust Steward",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 13 Unjust Steward",
+                    "version": "811c3c99b542d97a46f4834e4c425f91c18a94102ae0dace3ee40ebfc95a04fd",
+                    "cards": 31,
+                    "tab": "GA 068a 13 Unjust Steward"
+                },
+                {
+                    "name": "GA 068a 14 Bible and Critics",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 14 Bible and Critics",
+                    "version": "6501c3dd8c6a61596e08d44bac4056896a144f01077c469ccbb95f74652d882d",
+                    "cards": 52,
+                    "tab": "GA 068a 14 Bible and Critics"
+                },
+                {
+                    "name": "GA 068a 15 Bible and Seers",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 15 Bible and Seers",
+                    "version": "5ffa8b5eef542a1c84a2c4641c9f8806bd561dfd77c2232bb5b0900aebbcd313",
+                    "cards": 41,
+                    "tab": "GA 068a 15 Bible and Seers"
+                },
+                {
+                    "name": "GA 068a 16 Old Testament",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 16 Old Testament",
+                    "version": "f1021bc57912fac99fe665913afde61f13ee152f7dd434c3761defacdf0cec2f",
+                    "cards": 47,
+                    "tab": "GA 068a 16 Old Testament"
+                },
+                {
+                    "name": "GA 068a 17 New Testament",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 17 New Testament",
+                    "version": "ceb92313422fb1a7367ff5cbfc2f05a81d5279bb6706009e88f2a757bc75235e",
+                    "cards": 55,
+                    "tab": "GA 068a 17 New Testament"
+                },
+                {
+                    "name": "GA 068a 18 John and the Future",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 18 John and the Future",
+                    "version": "29fd5951384a21d29de3039fa49fb07efeca5e9c796f23dfc62389c67103fa9a",
+                    "cards": 47,
+                    "tab": "GA 068a 18 John and the Future"
+                },
+                {
+                    "name": "GA 068a 19 The Initiation",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 19 The Initiation",
+                    "version": "0accc7065a252b8e7eb39f218b27a40d2d1107acb3024872dee0fd4c1f7596d4",
+                    "cards": 48,
+                    "tab": "GA 068a 19 The Initiation"
+                },
+                {
+                    "name": "GA 068a 20 Initiation, Dangers",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 20 Initiation, Dangers",
+                    "version": "c1532cfcc4073951a69cb59a69c5381679bfdc0c1a4d0fbe33490f85dacda619",
+                    "cards": 43,
+                    "tab": "GA 068a 20 Initiation, Dangers"
+                },
+                {
+                    "name": "GA 068a 21 Religion and Science",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 21 Religion and Science",
+                    "version": "e590200ff0f559d993cd2f2f14d98920fc9507ca3032813ca4f9e19743dbed7a",
+                    "cards": 32,
+                    "tab": "GA 068a 21 Religion and Science"
+                },
+                {
+                    "name": "GA 068a 22 Gospel of John",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 22 Gospel of John",
+                    "version": "d2ec843c4ebab9919db9cc1f1b0b8191ab81f8a40d999c3bb1cc0e3da8343576",
+                    "cards": 55,
+                    "tab": "GA 068a 22 Gospel of John"
+                },
+                {
+                    "name": "GA 068a 23 Bible, Hanover 1908",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 23 Bible, Hanover 1908",
+                    "version": "34cf00aad9dac9c654d0215ffee3fdc2a82b3368e75e778bcf5075c8d938e160",
+                    "cards": 58,
+                    "tab": "GA 068a 23 Bible, Hanover 1908"
+                },
+                {
+                    "name": "GA 068a 24 Wisdom, Basel 1909",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 24 Wisdom, Basel 1909",
+                    "version": "2652d2d729a5eba926d718791962f2d4e1a1108b382a6346276236fb62d5b542",
+                    "cards": 47,
+                    "tab": "GA 068a 24 Wisdom, Basel 1909"
+                },
+                {
+                    "name": "GA 068a 25 Christian Future",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 25 Christian Future",
+                    "version": "a6f39d7ffd75d2a7994df994fa2097eb23a007dce81c9a4df5729db85cf12af7",
+                    "cards": 40,
+                    "tab": "GA 068a 25 Christian Future"
+                },
+                {
+                    "name": "GA 068a 26 Ten Commandments",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 26 Ten Commandments",
+                    "version": "e00d311f4e82dfda4838593149e5c313a45430089b7eca5ffa063347d0a1ed9b",
+                    "cards": 34,
+                    "tab": "GA 068a 26 Ten Commandments"
+                },
+                {
+                    "name": "GA 068a 27 Paul and the Gospels",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 27 Paul and the Gospels",
+                    "version": "b2226596bd0860a84eefdbbb433ed3254377363d70005c640b35a2890573f29a",
+                    "cards": 48,
+                    "tab": "GA 068a 27 Paul and the Gospels"
+                },
+                {
+                    "name": "GA 068a 28 Six Millennia",
+                    "source": "GA 068a Essence of Christianity.xlsx#GA 068a 28 Six Millennia",
+                    "version": "0a6eb24366ed892b4a935933e2228f5654564297f0693ab445f6fdd552f8796f",
+                    "cards": 41,
+                    "tab": "GA 068a 28 Six Millennia"
+                }
+            ]
+        },
+        {
             "file": "GA 073 Anthroposophy and the Sciences.xlsx",
             "bytes": 61445,
             "sha256": "56d974b6858250ddb049215471c633e80a81d87e71a533e3365e27a9ce0655dd",
