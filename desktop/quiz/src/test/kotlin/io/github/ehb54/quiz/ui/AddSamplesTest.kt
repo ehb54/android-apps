@@ -15,6 +15,7 @@ import kotlinx.coroutines.test.setMain
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
 import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.coroutines.yield
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Before
@@ -63,6 +64,9 @@ class AddSamplesTest {
         for ((file, total) in listOf("History nouns.xlsx" to 3, "German starter.xlsx" to 5)) {
             withContext(Dispatchers.Main) { vm.addSamples(sources(file)) }
             vm.waitFor { it.quizzes.size == total && it.library.busy.isEmpty() }
+            // That can be before the main thread is done with the file. The watcher runs there
+            // too, so once it has noted the change, the message of the file is waiting as well.
+            withContext(Dispatchers.Main) { withTimeout(10_000) { while (sizes.last() != total) yield() } }
         }
         watching.cancel()
         assertEquals("the list changed once a file", listOf(0, 3, 5), sizes.distinct())
