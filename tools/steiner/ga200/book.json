@@ -1,0 +1,13 @@
+{
+  "file": "GA 200 The New Spirituality.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA200/English/RSP1988/",
+  "tabs": [
+    {"id": "01", "name": "GA 200 Lecture 01", "page": "19201017p01.html"},
+    {"id": "02", "name": "GA 200 Lecture 02", "page": "19201022p01.html"},
+    {"id": "03", "name": "GA 200 Lecture 03", "page": "19201023p01.html"},
+    {"id": "04", "name": "GA 200 Lecture 04", "page": "19201024p01.html"},
+    {"id": "05", "name": "GA 200 Lecture 05", "page": "19201029p01.html"},
+    {"id": "06", "name": "GA 200 Lecture 06", "page": "19201030p01.html"},
+    {"id": "07", "name": "GA 200 Lecture 07", "page": "19201031p02.html"}
+  ]
+}

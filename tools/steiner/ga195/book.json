@@ -1,0 +1,11 @@
+{
+  "file": "GA 195 The Cosmic New Year.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA195/English/RSPC1938/",
+  "tabs": [
+    {"id": "01", "name": "GA 195 Lecture 01", "page": "19191221p01.html"},
+    {"id": "02", "name": "GA 195 Lecture 02", "page": "19191225a01.html"},
+    {"id": "03", "name": "GA 195 Lecture 03", "page": "19191228p01.html"},
+    {"id": "04", "name": "GA 195 Lecture 04", "page": "19191231a01.html"},
+    {"id": "05", "name": "GA 195 Lecture 05", "page": "19200101p01.html"}
+  ]
+}

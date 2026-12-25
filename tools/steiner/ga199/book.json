@@ -1,0 +1,24 @@
+{
+  "file": "GA 199 Foundation for Social Forms.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA199/English/AP1986/",
+  "tabs": [
+    {"id": "01", "name": "GA 199 Lecture 01", "page": "19200806p01.html"},
+    {"id": "02", "name": "GA 199 Lecture 02", "page": "19200807p01.html"},
+    {"id": "03", "name": "GA 199 Lecture 03", "page": "19200808p01.html"},
+    {"id": "04", "name": "GA 199 Lecture 04", "page": "19200814p01.html"},
+    {"id": "05", "name": "GA 199 Lecture 05", "page": "19200815p01.html"},
+    {"id": "06", "name": "GA 199 Lecture 06", "page": "19200820p01.html"},
+    {"id": "07", "name": "GA 199 Lecture 07", "page": "19200821p01.html"},
+    {"id": "08", "name": "GA 199 Lecture 08", "page": "19200822p01.html"},
+    {"id": "09", "name": "GA 199 Lecture 09", "page": "19200827p01.html"},
+    {"id": "10", "name": "GA 199 Lecture 10", "page": "19200828p01.html"},
+    {"id": "11", "name": "GA 199 Lecture 11", "page": "19200829p01.html"},
+    {"id": "12", "name": "GA 199 Lecture 12", "page": "19200903p01.html"},
+    {"id": "13", "name": "GA 199 Lecture 13", "page": "19200904p01.html"},
+    {"id": "14", "name": "GA 199 Lecture 14", "page": "19200905p01.html"},
+    {"id": "15", "name": "GA 199 Lecture 15", "page": "19200910p01.html"},
+    {"id": "16", "name": "GA 199 Lecture 16", "page": "19200911p01.html"},
+    {"id": "17", "name": "GA 199 Address, Berlin branch", "page": "19200917p01.html"},
+    {"id": "18", "name": "GA 199 Lecture 17", "page": "19200918p01.html"}
+  ]
+}
