@@ -1,0 +1,24 @@
+{
+  "file": "GA 348 Health and Illness.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA348/English/AP1981/",
+  "tabs": [
+    {"id": "01", "name": "GA 348 Lecture 01", "page": "19221019p01.html"},
+    {"id": "02", "name": "GA 348 Lecture 02", "page": "19221024p01.html"},
+    {"id": "03", "name": "GA 348 Lecture 03", "page": "19221129p01.html"},
+    {"id": "04", "name": "GA 348 Lecture 04", "page": "19221202a01.html"},
+    {"id": "05", "name": "GA 348 Lecture 05", "page": "19221213p01.html"},
+    {"id": "06", "name": "GA 348 Lecture 06", "page": "19221216a01.html"},
+    {"id": "07", "name": "GA 348 Lecture 07", "page": "19221220p01.html"},
+    {"id": "08", "name": "GA 348 Lecture 08", "page": "19221223a01.html"},
+    {"id": "09", "name": "GA 348 Lecture 09", "page": "19221227a01.html"},
+    {"id": "10", "name": "GA 348 Lecture 10", "page": "../AP1983/19221230a01.html ../SOL/19221230.html#38"},
+    {"id": "11", "name": "GA 348 Lecture 11", "page": "../AP1983/19230105p01.html"},
+    {"id": "12", "name": "GA 348 Lecture 12", "page": "../AP1983/19230108p01.html"},
+    {"id": "13", "name": "GA 348 Lecture 13", "page": "../AP1983/19230110p01.html"},
+    {"id": "14", "name": "GA 348 Lecture 14", "page": "../AP1983/19230113a01.html"},
+    {"id": "15", "name": "GA 348 Lecture 15", "page": "../AP1983/19230120p01.html"},
+    {"id": "16", "name": "GA 348 Lecture 16", "page": "../AP1983/19230127a01.html"},
+    {"id": "17", "name": "GA 348 Lecture 17", "page": "../AP1983/19230203p02.html"},
+    {"id": "18", "name": "GA 348 Lecture 18", "page": "../AP1983/19230210p01.html"}
+  ]
+}

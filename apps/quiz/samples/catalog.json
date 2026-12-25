@@ -17333,6 +17333,368 @@
             ]
         },
         {
+            "file": "GA 348 Health and Illness.xlsx",
+            "bytes": 62719,
+            "sha256": "1e4badd2ecc29ba222eaf466d6156135c961f741ec15d385fe84e355c29afac6",
+            "group": [
+                "GA",
+                "GA 348 Health and Illness"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 348 Lecture 01",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 01",
+                    "version": "1e76abfe9de8fa8adf314832ca91f9125ce3c909334eb2f7d3b028a603548322",
+                    "cards": 55,
+                    "tab": "GA 348 Lecture 01"
+                },
+                {
+                    "name": "GA 348 Lecture 02",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 02",
+                    "version": "92c2f3abd8eba2ae5e7b8ed21c9805adc217d1c514592003ac94f624bcebf7b9",
+                    "cards": 57,
+                    "tab": "GA 348 Lecture 02"
+                },
+                {
+                    "name": "GA 348 Lecture 03",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 03",
+                    "version": "d85ad53b85e1a016f37d96da627015408251da3a251328197e2fb787439ae95f",
+                    "cards": 47,
+                    "tab": "GA 348 Lecture 03"
+                },
+                {
+                    "name": "GA 348 Lecture 04",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 04",
+                    "version": "4ab04ae97bac763457437b92fff8ceb2d0c08a7cac3899f37f147aa3265d6a3a",
+                    "cards": 52,
+                    "tab": "GA 348 Lecture 04"
+                },
+                {
+                    "name": "GA 348 Lecture 05",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 05",
+                    "version": "4714c8c2e999090608f485b1eaf57025bf13a8213b4e2cd71110ed5b5f87b4c7",
+                    "cards": 56,
+                    "tab": "GA 348 Lecture 05"
+                },
+                {
+                    "name": "GA 348 Lecture 06",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 06",
+                    "version": "c70ac2943cc5d6db446e5f4bd6506d2f6acf228b8aa376e8f0b54ee5a1c94cfd",
+                    "cards": 51,
+                    "tab": "GA 348 Lecture 06"
+                },
+                {
+                    "name": "GA 348 Lecture 07",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 07",
+                    "version": "bdc934855b5863ea2648aa15f6907c07310fc5f116fa729b12d078c22996d220",
+                    "cards": 52,
+                    "tab": "GA 348 Lecture 07"
+                },
+                {
+                    "name": "GA 348 Lecture 08",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 08",
+                    "version": "0caadf3ae6cba8075b7ada5571090464d7cb43e8c264b57d3aaf3c6029fe7d7f",
+                    "cards": 54,
+                    "tab": "GA 348 Lecture 08"
+                },
+                {
+                    "name": "GA 348 Lecture 09",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 09",
+                    "version": "5f1a491381468287ab25946e50434dca6c9f1a195fb47b0537f10bf76a42cb34",
+                    "cards": 52,
+                    "tab": "GA 348 Lecture 09"
+                },
+                {
+                    "name": "GA 348 Lecture 10",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 10",
+                    "version": "05b0299e60a53da6cee748a0a4cacdbfb7a4581a29383537b0df98518e2d846f",
+                    "cards": 58,
+                    "tab": "GA 348 Lecture 10"
+                },
+                {
+                    "name": "GA 348 Lecture 11",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 11",
+                    "version": "eebb2e4a248b95f64a24f018793f2ce03766709a0e951478a4cba3fa7618dc99",
+                    "cards": 47,
+                    "tab": "GA 348 Lecture 11"
+                },
+                {
+                    "name": "GA 348 Lecture 12",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 12",
+                    "version": "4a7b4d8ccf23dbbef4f25c41b979435f9209e76de03cd4b7a82489cdc7af6e7e",
+                    "cards": 55,
+                    "tab": "GA 348 Lecture 12"
+                },
+                {
+                    "name": "GA 348 Lecture 13",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 13",
+                    "version": "b5817277ea2088748d563a308573e0b455130de4a7c378097a6697fff551cbe6",
+                    "cards": 52,
+                    "tab": "GA 348 Lecture 13"
+                },
+                {
+                    "name": "GA 348 Lecture 14",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 14",
+                    "version": "434add4edcac9d21b1280c11557c94a2b03299507ee381c9f2168f6067b3e14b",
+                    "cards": 58,
+                    "tab": "GA 348 Lecture 14"
+                },
+                {
+                    "name": "GA 348 Lecture 15",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 15",
+                    "version": "0e5ed3188f827c0166177d27612c083f8c6eed80a09c3ddf8a33b9770f0d1c1a",
+                    "cards": 54,
+                    "tab": "GA 348 Lecture 15"
+                },
+                {
+                    "name": "GA 348 Lecture 16",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 16",
+                    "version": "33e3a9f67cf8c222f1e0ce5f0681ae4b77b0525da18e339927edd64c1e6674e4",
+                    "cards": 56,
+                    "tab": "GA 348 Lecture 16"
+                },
+                {
+                    "name": "GA 348 Lecture 17",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 17",
+                    "version": "b0c6df5d1bdf91ca79e56b17e3874d36299c6883588d85f1f1d051fb3bfca934",
+                    "cards": 58,
+                    "tab": "GA 348 Lecture 17"
+                },
+                {
+                    "name": "GA 348 Lecture 18",
+                    "source": "GA 348 Health and Illness.xlsx#GA 348 Lecture 18",
+                    "version": "b4f04cf4aaaf3fc1afb15c114c9808c78a5cf54d3cb5b9ce928f7dfda1a99985",
+                    "cards": 53,
+                    "tab": "GA 348 Lecture 18"
+                }
+            ]
+        },
+        {
+            "file": "GA 351 Man and World, Bees.xlsx",
+            "bytes": 49528,
+            "sha256": "5cfcea8b1dee40c0a3fe61b1a4483e10318196a7809a48dfb546542ca7c4f88a",
+            "group": [
+                "GA",
+                "GA 351 Man and World, Bees"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 351 Lecture 01",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 01",
+                    "version": "1ae80d7f29160a509e0872f32b47b355834756909748f7971747b24ee1724a45",
+                    "cards": 56,
+                    "tab": "GA 351 Lecture 01"
+                },
+                {
+                    "name": "GA 351 Lecture 02",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 02",
+                    "version": "28a5f45f51062344b4993d9790a0eee32a85fca7eefdae3ec2ae7dd11396fd92",
+                    "cards": 57,
+                    "tab": "GA 351 Lecture 02"
+                },
+                {
+                    "name": "GA 351 Lecture 03",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 03",
+                    "version": "8156c1eb1d4c01ad7f5cfe62b9b99381119d94e51a38cc4de0d964141c1f6e3a",
+                    "cards": 58,
+                    "tab": "GA 351 Lecture 03"
+                },
+                {
+                    "name": "GA 351 Lecture 04",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 04",
+                    "version": "0c70efaa6c59119aec7239e666467e3a8461976ed5e6e8345723cd5d3f537892",
+                    "cards": 54,
+                    "tab": "GA 351 Lecture 04"
+                },
+                {
+                    "name": "GA 351 Lecture 05",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 05",
+                    "version": "e127b0530cc7cd6b7890de0a599bfdc8077424b2e11cd018119494aafcfc20ff",
+                    "cards": 54,
+                    "tab": "GA 351 Lecture 05"
+                },
+                {
+                    "name": "GA 351 Lecture 06",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 06",
+                    "version": "06ff3c8489387ccc965603ef20269765a94dfab1d4ed67a357d3bb62afdceee6",
+                    "cards": 44,
+                    "tab": "GA 351 Lecture 06"
+                },
+                {
+                    "name": "GA 351 Lecture 07",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 07",
+                    "version": "437cc682a86733b2059128dbfe75f122bdf313cb58c3eeaef076c209ed104ef5",
+                    "cards": 49,
+                    "tab": "GA 351 Lecture 07"
+                },
+                {
+                    "name": "GA 351 Lectures 08-09",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lectures 08-09",
+                    "version": "4770e31ea5a66d360dc9fada0467f47a2e1eff3fe45c7a5afc65f61992bcc46e",
+                    "cards": 55,
+                    "tab": "GA 351 Lectures 08-09"
+                },
+                {
+                    "name": "GA 351 Lecture 10",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 10",
+                    "version": "45f50409f6cb164e8ecc5807e43ca4821db26a1959df943ca11dcada98349561",
+                    "cards": 49,
+                    "tab": "GA 351 Lecture 10"
+                },
+                {
+                    "name": "GA 351 Lecture 11",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 11",
+                    "version": "65511a464ca958f14cc2eff39255c1aaebba56143559a31b9a5a82fdaa1277b9",
+                    "cards": 58,
+                    "tab": "GA 351 Lecture 11"
+                },
+                {
+                    "name": "GA 351 Lecture 12",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 12",
+                    "version": "be879a02a4913a628f7dfe5266b8e2011bb804326e5c0d798df223eda7fcc132",
+                    "cards": 52,
+                    "tab": "GA 351 Lecture 12"
+                },
+                {
+                    "name": "GA 351 Lecture 13",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 13",
+                    "version": "901bcc2a1209f1b8cb2dbf8250aba101671cd5748b81eebdf58b4ae44641a702",
+                    "cards": 54,
+                    "tab": "GA 351 Lecture 13"
+                },
+                {
+                    "name": "GA 351 Lecture 14",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 14",
+                    "version": "9113a6cee58c46ad3c91f1c51af712885d59cd3de774fe9797bda7370750ae0d",
+                    "cards": 55,
+                    "tab": "GA 351 Lecture 14"
+                },
+                {
+                    "name": "GA 351 Lecture 15",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 15",
+                    "version": "2b448c06ce2f8ee90596ddb6e0f3be37a57b139f6d3e3cde6d8bc68b942d0789",
+                    "cards": 55,
+                    "tab": "GA 351 Lecture 15"
+                },
+                {
+                    "name": "GA 351 Lecture 16",
+                    "source": "GA 351 Man and World, Bees.xlsx#GA 351 Lecture 16",
+                    "version": "f72117933ffa52438e8bfc7dc7fbc1b3efbfd5b17cd3398aecba9a20e87484bd",
+                    "cards": 55,
+                    "tab": "GA 351 Lecture 16"
+                }
+            ]
+        },
+        {
+            "file": "GA 354 Evolution of Earth and Man.xlsx",
+            "bytes": 48911,
+            "sha256": "7ba1ae54f05745aa4e42a0cb7a922d8b038dda027ef4b6db1fd41409cde316ab",
+            "group": [
+                "GA",
+                "GA 354 Evolution of Earth and Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 354 Lecture 01",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 01",
+                    "version": "31e3f32265f4b84a9475e74905b046610bb571f519a91802d890117bd605f65d",
+                    "cards": 55,
+                    "tab": "GA 354 Lecture 01"
+                },
+                {
+                    "name": "GA 354 Lecture 02",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 02",
+                    "version": "df69907e44aec9859834d8f52ae22daf72c4de9572ad812f42b778298bc8d2c8",
+                    "cards": 44,
+                    "tab": "GA 354 Lecture 02"
+                },
+                {
+                    "name": "GA 354 Lecture 03",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 03",
+                    "version": "12f03f3955d405292b6d403044e6b67bf2296e3481382d4612617715fb901897",
+                    "cards": 45,
+                    "tab": "GA 354 Lecture 03"
+                },
+                {
+                    "name": "GA 354 Lecture 04",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 04",
+                    "version": "cff0c77fc9369dc9bcc82ad5b6613c7fa83aacdb12030881cf8b3d028f2ac96b",
+                    "cards": 54,
+                    "tab": "GA 354 Lecture 04"
+                },
+                {
+                    "name": "GA 354 Lecture 05",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 05",
+                    "version": "2e05cabe23d5c9c5ca3b387fdf7a29806d00fef553aeee9bfa79e6cb8cdacdb1",
+                    "cards": 56,
+                    "tab": "GA 354 Lecture 05"
+                },
+                {
+                    "name": "GA 354 Lecture 06",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 06",
+                    "version": "08dfebe9a91c28a5d45938bd82270aaea85cfbf3ca43894209988fe91baa6395",
+                    "cards": 57,
+                    "tab": "GA 354 Lecture 06"
+                },
+                {
+                    "name": "GA 354 Lecture 07",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 07",
+                    "version": "6f62634275481e2149c26422630117553a47944c84ed1362388ff60496c5a38e",
+                    "cards": 52,
+                    "tab": "GA 354 Lecture 07"
+                },
+                {
+                    "name": "GA 354 Lecture 08",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 08",
+                    "version": "474e658a5a87975bf05cca4f6b9f5ba49f8105794c1575dccdff749707cae82c",
+                    "cards": 56,
+                    "tab": "GA 354 Lecture 08"
+                },
+                {
+                    "name": "GA 354 Lecture 09",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 09",
+                    "version": "eb6badb9759cdf0a1b84e55a9e237aeeada7a85d06f68500cc029b84becb93fc",
+                    "cards": 55,
+                    "tab": "GA 354 Lecture 09"
+                },
+                {
+                    "name": "GA 354 Lecture 10",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 10",
+                    "version": "f78445e7bb62f45afcdfb8e6afd91cd514ea4d67a1167058dbeabe7ab655b583",
+                    "cards": 56,
+                    "tab": "GA 354 Lecture 10"
+                },
+                {
+                    "name": "GA 354 Lecture 11",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 11",
+                    "version": "984181eff99e50917894cbd22b09bd7ff9298a594aaa9046fae2032efccb96a0",
+                    "cards": 55,
+                    "tab": "GA 354 Lecture 11"
+                },
+                {
+                    "name": "GA 354 Lecture 12",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 12",
+                    "version": "aff87253fd74a60d8752f6165d625a657753e3db2e16554be774429f453c15d2",
+                    "cards": 55,
+                    "tab": "GA 354 Lecture 12"
+                },
+                {
+                    "name": "GA 354 Lecture 13",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 13",
+                    "version": "31a8e5e275cce86da0e352243332f80d3a9dc779ba5860e4ca7660e60407584b",
+                    "cards": 56,
+                    "tab": "GA 354 Lecture 13"
+                },
+                {
+                    "name": "GA 354 Lecture 14",
+                    "source": "GA 354 Evolution of Earth and Man.xlsx#GA 354 Lecture 14",
+                    "version": "c3e1f31a0ab66d28f1a33c6616d86e8fbc633379a291c5495f072f67ce377b68",
+                    "cards": 54,
+                    "tab": "GA 354 Lecture 14"
+                }
+            ]
+        },
+        {
             "file": "German reading 1 Short tales words.xlsx",
             "bytes": 23600,
             "sha256": "ad85f564d5bfe8c76574f869fcfa7655c3777f53d9db9fdb993608e6f6a1030e",
