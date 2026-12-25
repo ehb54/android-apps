@@ -36,11 +36,12 @@ import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportProblem
 import io.github.ehb54.quiz.engine.Filter
+import io.github.ehb54.quiz.engine.NameSearch
+import io.github.ehb54.quiz.engine.SearchTexts
 import io.github.ehb54.quiz.engine.existing
 import io.github.ehb54.quiz.engine.inListOrder
 import io.github.ehb54.quiz.engine.isIn
 import io.github.ehb54.quiz.engine.level
-import io.github.ehb54.quiz.engine.matchesQuery
 import io.github.ehb54.quiz.engine.passes
 import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.model.Direction
@@ -122,12 +123,17 @@ fun QuizListScreen(
                 SearchBar(path, browse, quizFilters, onBrowse)
                 // The group's groups and quizzes; or, flat, every quiz below it that matches.
                 val here = remember(quizzes, path) { level(quizzes, path) { it.path } }
+                val texts = remember(quizzes) { SearchTexts() }
                 val found = remember(quizzes, path, browse) {
-                    val matching = quizzes.filter { quiz ->
-                        quiz.path.isIn(path) && matchesQuery(browse.query, quiz.name, quiz.path) &&
-                            browse.filters.all { quiz.passes(it) }
+                    if (browse.flat) {
+                        val search = NameSearch(browse.query, texts)
+                        val matching = quizzes.filter { quiz ->
+                            quiz.path.isIn(path) && search.finds(quiz.name, quiz.path) && browse.filters.all { quiz.passes(it) }
+                        }
+                        inListOrder(matching, browse.filters)
+                    } else {
+                        emptyList()
                     }
-                    inListOrder(matching, browse.filters)
                 }
                 val recent = Filter.Recent in browse.filters
                 LazyColumn {

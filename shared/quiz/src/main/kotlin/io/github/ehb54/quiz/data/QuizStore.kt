@@ -1,6 +1,7 @@
 package io.github.ehb54.quiz.data
 
 import io.github.ehb54.quiz.engine.MatchSession
+import io.github.ehb54.quiz.engine.Quizzes
 import io.github.ehb54.quiz.engine.Session
 import io.github.ehb54.quiz.model.Quiz
 import kotlinx.serialization.builtins.ListSerializer
@@ -8,6 +9,7 @@ import kotlinx.serialization.json.Json
 import java.io.File
 import java.nio.file.Files
 import java.nio.file.StandardCopyOption
+import java.util.stream.Collectors
 
 /**
  * Keeps quizzes as one JSON file each, the running session, and the card
@@ -26,17 +28,18 @@ class QuizStore(root: File) {
 
     private val json = Json { ignoreUnknownKeys = true }
 
-    class Loaded(val quizzes: List<Quiz>, val unreadable: List<File>)
+    class Loaded(val quizzes: Quizzes, val unreadable: List<File>)
 
+    /** Every quiz, read on all the processor's cores: with all the samples added there are thousands. */
     fun loadQuizzes(): Loaded {
-        val quizzes = mutableListOf<Quiz>()
-        val unreadable = mutableListOf<File>()
-        quizDir.listFiles { file -> file.name.endsWith(".json") }.orEmpty().forEach { file ->
-            runCatching { json.decodeFromString(Quiz.serializer(), file.readText()) }
-                .onSuccess { quizzes += it }
-                .onFailure { unreadable += file }
-        }
-        return Loaded(quizzes.sortedBy { it.name.lowercase() }, unreadable)
+        val files = quizDir.listFiles { file -> file.name.endsWith(".json") }.orEmpty().asList()
+        val read = files.parallelStream()
+            .map { file -> file to runCatching { json.decodeFromString(Quiz.serializer(), file.readText()) } }
+            .collect(Collectors.toList())
+        return Loaded(
+            Quizzes(read.mapNotNull { (_, quiz) -> quiz.getOrNull() }),
+            read.filter { (_, quiz) -> quiz.isFailure }.map { (file, _) -> file },
+        )
     }
 
     fun saveQuiz(quiz: Quiz) =

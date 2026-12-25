@@ -5,6 +5,7 @@ import io.github.ehb54.quiz.model.MediaKind
 import io.github.ehb54.quiz.model.Quiz
 import io.github.ehb54.quiz.model.Stats
 import io.github.ehb54.quiz.model.mediaKind
+import java.util.concurrent.ConcurrentHashMap
 
 /*
  * Groups: quizzes and samples sit in groups within groups, like files in
@@ -17,13 +18,24 @@ private val wordLists = listOf("Children's books", "Core", "Fairy tales", "Goeth
 
 /** A German reading level's file, its quizzes or their words: the level is the group. */
 private val readingLevel = Regex("German reading (\\d .+?)( words)?")
+private val steinerVerses = Regex("Steiner verses \\d .+")
+private val steinerVolume = Regex("GA \\d{3}[a-z]? .+")
+private val bibleBook = Regex("Bible \\d{2} .+")
+private val rosicrucianText = Regex("Rosicrucian \\d{4} .+")
+private val blavatskyWork = Regex("Blavatsky \\d{4} .+")
+private val medievalText = Regex("Medieval \\d{4} .+")
+
+/** The groups of the files asked for so far: every quiz of a file asks, each time the list is laid out. */
+private val sampleGroups = ConcurrentHashMap<String, List<String>>()
 
 /**
  * The group a sample [file] belongs to. The catalog carries it too, so a file
  * this version does not know can still bring its own; this is for the samples
  * added before there were groups, and for building the catalog.
  */
-fun sampleGroup(file: String): List<String> {
+fun sampleGroup(file: String): List<String> = sampleGroups.getOrPut(file) { groupOfSample(file) }
+
+private fun groupOfSample(file: String): List<String> {
     val name = file.substringBeforeLast('.')
     val list = wordLists.firstOrNull { name.startsWith("$it ") }
     return when {
@@ -35,25 +47,25 @@ fun sampleGroup(file: String): List<String> {
         readingLevel.matches(name) -> listOf("German", "Reading", readingLevel.matchEntire(name)!!.groupValues[1])
         // The words of Rudolf Steiner's Seelenkalender and Grundsteinspruch, a quiz a level,
         // commonest first: "Steiner verses 1 Basic words" is in German, Steiner verses.
-        Regex("Steiner verses \\d .+").matches(name) -> listOf("German", "Steiner verses")
+        steinerVerses.matches(name) -> listOf("German", "Steiner verses")
         name == "French words" -> listOf("French")
         name == "Amino acids" || name == "Chemical symbols" -> listOf("Chemistry")
         // A volume of Rudolf Steiner's complete edition: "GA 013 Occult Science".
-        Regex("GA \\d{3}[a-z]? .+").matches(name) -> listOf("GA", name)
+        steinerVolume.matches(name) -> listOf("GA", name)
         // Topics gathered from several volumes, one quiz each, after the volumes.
         name == "Steiner topics" -> listOf("GA", "Topics")
         // A book of the Bible, numbered by its place among the 66 so the books keep their
         // order: "Bible 40 Matthew" is in Bible, 40 Matthew.
-        Regex("Bible \\d{2} .+").matches(name) -> listOf("Bible", name.removePrefix("Bible "))
+        bibleBook.matches(name) -> listOf("Bible", name.removePrefix("Bible "))
         // The Rosicrucian texts, by the year of their first print so they keep their order:
         // "Rosicrucian 1614 Fama Fraternitatis" is in Rosicrucian, 1614 Fama Fraternitatis.
-        Regex("Rosicrucian \\d{4} .+").matches(name) -> listOf("Rosicrucian", name.removePrefix("Rosicrucian "))
+        rosicrucianText.matches(name) -> listOf("Rosicrucian", name.removePrefix("Rosicrucian "))
         // H. P. Blavatsky's works, by the year of their first print: "Blavatsky 1888 Secret
         // Doctrine" is in Blavatsky, 1888 Secret Doctrine.
-        Regex("Blavatsky \\d{4} .+").matches(name) -> listOf("Blavatsky", name.removePrefix("Blavatsky "))
+        blavatskyWork.matches(name) -> listOf("Blavatsky", name.removePrefix("Blavatsky "))
         // Medieval Latin texts, quizzed in English, by the year they were written: "Medieval
         // 1182 Anticlaudianus" is in Medieval, 1182 Anticlaudianus.
-        Regex("Medieval \\d{4} .+").matches(name) -> listOf("Medieval", name.removePrefix("Medieval "))
+        medievalText.matches(name) -> listOf("Medieval", name.removePrefix("Medieval "))
         else -> emptyList()
     }
 }
@@ -104,10 +116,30 @@ fun allGroups(paths: Collection<List<String>>): List<List<String>> =
  */
 enum class Filter { Pictures, Sounds, Due, Started, Favorites, Recent, NotAdded, Update }
 
-/** Whether every word of [query] is in [name] or its group's path, whatever the case, accents or order. */
-fun matchesQuery(query: String, name: String, path: List<String>): Boolean {
-    val text = searchForm((path + name).joinToString(" "))
-    return searchForm(query).split(' ').all { it in text }
+/**
+ * What names and groups are searched as, kept for the next search: making it takes
+ * most of a search's time, and a search is made for every letter typed.
+ */
+class SearchTexts {
+    private val names = HashMap<String, String>()
+    private val paths = HashMap<List<String>, String>()
+
+    internal fun of(name: String) = names.getOrPut(name) { searchForm(name) }
+
+    internal fun of(path: List<String>) = paths.getOrPut(path) { searchForm(path.joinToString(" ")) }
+}
+
+/** A search of names in their groups for every word of [query], whatever the case, accents or order. */
+class NameSearch(query: String, private val texts: SearchTexts = SearchTexts()) {
+    private val words = searchForm(query).split(' ').filter { it.isNotEmpty() }
+
+    /** Whether every word is in [name] or its group's [path]. */
+    fun finds(name: String, path: List<String>): Boolean {
+        if (words.isEmpty()) return true
+        val inName = texts.of(name)
+        val inPath = texts.of(path)
+        return words.all { it in inName || it in inPath }
+    }
 }
 
 /**
@@ -120,15 +152,17 @@ fun Card.matchesQuery(query: String): Boolean {
     return searchForm(query).split(' ').all { it in text }
 }
 
+private val notSearched = Regex("[^\\p{L}\\p{N}]+")
+
 /** Letters and digits only, one space between words, as [normalizeAnswer] compares them ("Children's" -> "childrens"). */
 private fun searchForm(text: String) =
-    normalizeAnswer(text).replace("'", "").replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim()
+    normalizeAnswer(text).replace("'", "").replace(notSearched, " ").trim()
 
 /** Whether this quiz passes [filter]. The filters for samples let every quiz pass. */
 fun Quiz.passes(filter: Filter): Boolean = when (filter) {
     Filter.Pictures -> cards.any { card -> card.files().any { mediaKind(it) == MediaKind.Picture } }
     Filter.Sounds -> cards.any { card -> card.files().any { mediaKind(it) == MediaKind.Sound } }
-    Filter.Due -> due().isNotEmpty()
+    Filter.Due -> hasDue()
     Filter.Started -> cards.any { card -> card.allStats().any { it.asked > 0 } }
     Filter.Favorites -> favorite
     Filter.Recent -> lastPlayed != null

@@ -94,6 +94,8 @@ is dropped, as the original import did.
   has a different version it shows "update available": Update replaces the
   cards and keeps the quiz's name, settings and progress on unchanged cards.
   Removing a sample deletes the quiz (after asking); it can be added again.
+  A file is read once for all of its quizzes asked for, which come to the list
+  together, and one message tells of all that were added while another was on show.
   With issue reports (see Report an issue), this is the app's only network
   use (the INTERNET permission): it fetches public files, and sends only the
   reports the user makes (for Play's Data safety form).
@@ -144,6 +146,25 @@ is dropped, as the original import did.
   paste the text pauses a timed session, as any leaving does (see Speed mode:
   Pausing).
   `ui/Clipboard.kt`; the desktop has its own, with Java's clipboard.
+
+## Thousands of quizzes
+
+Added 2026-12-24 (eb: "when adding a lot of quizzes, it gets slower and slower
+adding the next one", with GA alone to grow to some 360 volumes of about 10 quizzes
+of 50 cards). What keeps the app quick at that size, and what to keep in mind:
+
+- **The quizzes are a `Quizzes`** (`engine/Quizzes.kt`): a list by name with indexes
+  by id and by sample. The sample library asks for every sample whether it is added,
+  each time it is drawn, so walking the list for each one made every redraw cost
+  samples times quizzes. Look quizzes up with `quiz(id)` and `from(source)`, never
+  with `find`.
+- **A sample file is read once** for all the quizzes added from it. Reading it again
+  for each of its tabs was most of the work of adding a volume.
+- **What a screen works out from all the quizzes or samples is remembered** until they
+  change (the groups, what a search finds, the text each name is searched as).
+- **All the quizzes are in memory**, cards and all, and are read when the app starts,
+  on all the processor's cores. A card never asked shares one empty record
+  (`Stats.None`) for all seven.
 
 ## Groups
 
@@ -719,6 +740,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `shared/quiz`: `engine/Spreadsheet.kt` | `.xlsx` reading |
 | `shared/quiz`: `engine/Samples.kt` | The sample catalog: its format, and building it from the sample files |
 | `shared/quiz`: `engine/Groups.kt` | Groups: a sample's group, what a group holds, search and filters |
+| `shared/quiz`: `engine/Quizzes.kt` | All the quizzes by name, found by id or by sample without walking the list |
 | `shared/quiz`: `data/QuizStore.kt` | JSON files in app storage, written atomically |
 | `shared/quiz`: `model/Media.kt` | Whether a side's file is a picture or a sound |
 | `shared/quiz`: `data/Sounds.kt` | Recognizing and storing sounds |

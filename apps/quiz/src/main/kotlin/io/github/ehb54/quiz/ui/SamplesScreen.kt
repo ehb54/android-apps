@@ -39,13 +39,14 @@ import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportScreen
 import io.github.ehb54.quiz.engine.Filter
+import io.github.ehb54.quiz.engine.NameSearch
 import io.github.ehb54.quiz.engine.SampleEntry
 import io.github.ehb54.quiz.engine.SampleFile
 import io.github.ehb54.quiz.engine.SampleStatus
+import io.github.ehb54.quiz.engine.SearchTexts
 import io.github.ehb54.quiz.engine.existing
 import io.github.ehb54.quiz.engine.isIn
 import io.github.ehb54.quiz.engine.level
-import io.github.ehb54.quiz.engine.matchesQuery
 import io.github.ehb54.quiz.engine.passes
 import io.github.ehb54.quiz.engine.path
 import io.github.ehb54.quiz.engine.sampleStatus
@@ -75,7 +76,26 @@ fun SamplesScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarHostState
     fun added(entry: SampleEntry) = state.quizFrom(entry.source)
     fun sources(entries: List<SampleEntry>, status: SampleStatus) =
         entries.filter { it.source !in library.busy && sampleStatus(it, added(it)) == status }.map { it.source }
-    val below = files.filter { it.path.isIn(path) }.flatMap { it.quizzes }
+    fun below() = files.filter { it.path.isIn(path) }.flatMap { it.quizzes }
+    // The group's groups, each with all the quizzes below it, and files.
+    val here = remember(files, path) { level(files, path) { it.path } }
+    val folders = remember(here) { here.folders.map { folder -> folder to folder.items.flatMap { it.quizzes } } }
+    // Flat, the files below with the quizzes that match.
+    val texts = remember(files) { SearchTexts() }
+    val found = remember(files, path, browse, state.quizzes) {
+        if (browse.flat) {
+            val search = NameSearch(browse.query, texts)
+            files.filter { it.path.isIn(path) }.map { file ->
+                file.copy(
+                    quizzes = file.quizzes.filter { entry ->
+                        search.finds(entry.name, file.path) && browse.filters.all { entry.passes(it, added(entry)) }
+                    },
+                )
+            }.filter { it.quizzes.isNotEmpty() }
+        } else {
+            emptyList()
+        }
+    }
 
     BackHandler(onBack = ::back)
 
@@ -90,8 +110,8 @@ fun SamplesScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarHostState
                         listOf(
                             R.string.check_updates to vm::refreshLibrary,
                             // All that the group open here holds.
-                            R.string.add_all to { vm.addSamples(sources(below, SampleStatus.NotAdded)) },
-                            R.string.update_all to { vm.updateSamples(sources(below, SampleStatus.UpdateAvailable)) },
+                            R.string.add_all to { vm.addSamples(sources(below(), SampleStatus.NotAdded)) },
+                            R.string.update_all to { vm.updateSamples(sources(below(), SampleStatus.UpdateAvailable)) },
                         ),
                     )
                 },
@@ -108,24 +128,11 @@ fun SamplesScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarHostState
                         HorizontalDivider()
                     }
                 }
-                val here = level(files, path) { it.path }
-                val shown = if (browse.flat) {
-                    files.filter { it.path.isIn(path) }.map { file ->
-                        file.copy(
-                            quizzes = file.quizzes.filter { entry ->
-                                matchesQuery(browse.query, entry.name, file.path) &&
-                                    browse.filters.all { entry.passes(it, added(entry)) }
-                            },
-                        )
-                    }.filter { it.quizzes.isNotEmpty() }
-                } else {
-                    here.items
-                }
+                val shown = if (browse.flat) found else here.items
                 if (browse.flat) {
                     item { FoundLine(shown.sumOf { it.quizzes.size }) }
                 } else {
-                    items(here.folders, key = { "group:${it.path}" }) { folder ->
-                        val entries = folder.items.flatMap { it.quizzes }
+                    items(folders, key = { (folder, _) -> "group:${folder.path}" }) { (folder, entries) ->
                         val summary = folderSummary(folder.groups, entries.size)
                         val count = entries.count { added(it) != null }
                         FolderRow(

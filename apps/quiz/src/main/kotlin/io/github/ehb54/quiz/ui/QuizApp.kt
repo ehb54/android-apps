@@ -65,7 +65,7 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
         is Screen.QuizDetail -> {
             val quiz = state.quiz(screen.quizId)
             if (quiz != null) {
-                QuizDetailScreen(quiz, allGroups(state.quizzes.map { it.path }), vm, snackbar)
+                QuizDetailScreen(quiz, { allGroups(state.quizzes.map { it.path }) }, vm, snackbar)
             } else {
                 LaunchedEffect(screen) { vm.showList() }
             }

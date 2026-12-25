@@ -38,6 +38,9 @@ data class Stats(
 
     companion object {
         const val MAX_WRONG = 3
+
+        /** The record of a card never asked; one for all, since most of a card's seven are this. */
+        val None = Stats()
     }
 }
 
@@ -67,16 +70,16 @@ data class Card(
     val soundA: String? = null,
     /** The same for side B. */
     val soundB: String? = null,
-    val statsAToB: Stats = Stats(),
-    val statsBToA: Stats = Stats(),
+    val statsAToB: Stats = Stats.None,
+    val statsBToA: Stats = Stats.None,
     /** Match mode's own record: recognizing a pair is easier than typing, so it is kept apart. */
-    val statsMatch: Stats = Stats(),
+    val statsMatch: Stats = Stats.None,
     /** Pick mode's own records, one per direction, kept apart for the same reason. */
-    val statsPickAToB: Stats = Stats(),
-    val statsPickBToA: Stats = Stats(),
+    val statsPickAToB: Stats = Stats.None,
+    val statsPickBToA: Stats = Stats.None,
     /** Speed mode's own records, one per direction, kept apart since its levels rise in one sitting. */
-    val statsSpeedAToB: Stats = Stats(),
-    val statsSpeedBToA: Stats = Stats(),
+    val statsSpeedAToB: Stats = Stats.None,
+    val statsSpeedBToA: Stats = Stats.None,
     /** Speed mode: the card's latest time to a right first pick, per direction; 0 before the first. */
     val speedMillisAToB: Long = 0,
     val speedMillisBToA: Long = 0,
@@ -148,13 +151,13 @@ data class Card(
     }
 
     fun withoutStats() = copy(
-        statsAToB = Stats(),
-        statsBToA = Stats(),
-        statsMatch = Stats(),
-        statsPickAToB = Stats(),
-        statsPickBToA = Stats(),
-        statsSpeedAToB = Stats(),
-        statsSpeedBToA = Stats(),
+        statsAToB = Stats.None,
+        statsBToA = Stats.None,
+        statsMatch = Stats.None,
+        statsPickAToB = Stats.None,
+        statsPickBToA = Stats.None,
+        statsSpeedAToB = Stats.None,
+        statsSpeedBToA = Stats.None,
         speedMillisAToB = 0,
         speedMillisBToA = 0,
     )
@@ -302,6 +305,11 @@ data class Quiz(
     fun due(mode: QuizMode = settings.mode, direction: Direction = settings.direction): List<Card> =
         askable(mode, direction).filter { isDue(it.level(mode, direction)) }
 
+    /** Whether the selected mode and direction have a card [due]. */
+    fun hasDue(): Boolean = cardsInRange().any {
+        it.canAsk(settings.mode, settings.direction) && isDue(it.level(settings.mode, settings.direction))
+    }
+
     /** Cards in range that [mode] can ask in [direction]. */
     fun askable(mode: QuizMode = settings.mode, direction: Direction = settings.direction) =
         cardsInRange().filter { it.canAsk(mode, direction) }
@@ -331,7 +339,14 @@ data class Quiz(
         return if (settings.hasRange || settings.sessionSize <= 0) due else due.take(settings.sessionSize)
     }
 
-    fun mediaFiles(): Set<String> = cards.flatMap { listOfNotNull(it.mediaA, it.mediaB, it.soundA, it.soundB) }.toSet()
+    fun mediaFiles(): Set<String> = buildSet {
+        for (card in cards) {
+            card.mediaA?.let(::add)
+            card.mediaB?.let(::add)
+            card.soundA?.let(::add)
+            card.soundB?.let(::add)
+        }
+    }
 
     /**
      * This quiz with [fresh]'s cards and text, e.g. a newer version of a sample. Keeps
@@ -343,13 +358,13 @@ data class Quiz(
             val old = previous[card.contentKey()]
             card.copy(
                 id = index + 1L,
-                statsAToB = old?.statsAToB ?: Stats(),
-                statsBToA = old?.statsBToA ?: Stats(),
-                statsMatch = old?.statsMatch ?: Stats(),
-                statsPickAToB = old?.statsPickAToB ?: Stats(),
-                statsPickBToA = old?.statsPickBToA ?: Stats(),
-                statsSpeedAToB = old?.statsSpeedAToB ?: Stats(),
-                statsSpeedBToA = old?.statsSpeedBToA ?: Stats(),
+                statsAToB = old?.statsAToB ?: Stats.None,
+                statsBToA = old?.statsBToA ?: Stats.None,
+                statsMatch = old?.statsMatch ?: Stats.None,
+                statsPickAToB = old?.statsPickAToB ?: Stats.None,
+                statsPickBToA = old?.statsPickBToA ?: Stats.None,
+                statsSpeedAToB = old?.statsSpeedAToB ?: Stats.None,
+                statsSpeedBToA = old?.statsSpeedBToA ?: Stats.None,
                 speedMillisAToB = old?.speedMillisAToB ?: 0,
                 speedMillisBToA = old?.speedMillisBToA ?: 0,
             )

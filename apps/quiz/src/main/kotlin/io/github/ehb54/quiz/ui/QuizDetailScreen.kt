@@ -84,7 +84,7 @@ private val choiceCounts = (2..8).toList()
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun QuizDetailScreen(quiz: Quiz, groups: List<List<String>>, vm: QuizViewModel, snackbar: SnackbarHostState) {
+fun QuizDetailScreen(quiz: Quiz, groups: () -> List<List<String>>, vm: QuizViewModel, snackbar: SnackbarHostState) {
     /** Card being edited: null for none, 0 for a new card. */
     var editing by rememberSaveable { mutableStateOf<Long?>(null) }
     var dialog by rememberSaveable { mutableStateOf(DetailDialog.None) }
@@ -204,7 +204,7 @@ fun QuizDetailScreen(quiz: Quiz, groups: List<List<String>>, vm: QuizViewModel, 
             vm.renameQuiz(quiz.id, it)
             dialog = DetailDialog.None
         }
-        DetailDialog.Move -> GroupDialog(quiz.path, groups, onDismiss = { dialog = DetailDialog.None }) {
+        DetailDialog.Move -> GroupDialog(quiz.path, remember { groups() }, onDismiss = { dialog = DetailDialog.None }) {
             vm.moveQuiz(quiz.id, it)
             dialog = DetailDialog.None
         }
