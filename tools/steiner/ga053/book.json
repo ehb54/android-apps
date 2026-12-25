@@ -1,0 +1,29 @@
+{
+  "file": "GA 053 Origin and Purpose of Humanity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA053/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 053 01 What Theosophy Offers", "page": "19040929p01.html"},
+    {"id": "02", "name": "GA 053 02 The Human Being", "page": "19041013p01.html"},
+    {"id": "03", "name": "GA 053 03 Reincarnation, Karma", "page": "19041020p01.html"},
+    {"id": "04", "name": "GA 053 04 Darwin", "page": "19041027p01.html"},
+    {"id": "05", "name": "GA 053 05 Tolstoy", "page": "https://rsarchive.org/Lectures/GA053/English/Singles/19041103p01.html"},
+    {"id": "06", "name": "GA 053 06 The World of the Soul", "page": "19041110p01.html"},
+    {"id": "07", "name": "GA 053 07 The Land of Spirits", "page": "19041117p01.html"},
+    {"id": "08", "name": "GA 053 08 Nietzsche", "page": "19041201p01.html"},
+    {"id": "09", "name": "GA 053 09 Inner Development", "page": "https://rsarchive.org/Lectures/GA053/English/Singles/19041215p01.html"},
+    {"id": "10", "name": "GA 053 10 Origin and Destiny", "page": "19050209p01.html"},
+    {"id": "11", "name": "GA 053 11 Forming of the Earth", "page": "19050309p01.html"},
+    {"id": "12", "name": "GA 053 12 The Great Initiates", "page": "19050316p01.html"},
+    {"id": "13", "name": "GA 053 13 Ibsen", "page": "19050323p01.html"},
+    {"id": "14", "name": "GA 053 14 Future of Humanity", "page": "19050330p01.html"},
+    {"id": "15", "name": "GA 053 15 Goethe's Gospel", "page": "19050126p01.html"},
+    {"id": "16", "name": "GA 053 16 Secret Revelation I", "page": "19050216p01.html"},
+    {"id": "17", "name": "GA 053 17 Secret Revelation II", "page": "19050223p01.html"},
+    {"id": "18", "name": "GA 053 18 Secret Revelation III", "page": "19050302p01.html"},
+    {"id": "19", "name": "GA 053 19 Schiller Today", "page": "19050504p01.html"},
+    {"id": "20", "name": "GA 053 20 Theology Faculty", "page": "19050511p01.html"},
+    {"id": "21", "name": "GA 053 21 Law Faculty", "page": "19050518p01.html"},
+    {"id": "22", "name": "GA 053 22 Medical Faculty", "page": "19050525p01.html"},
+    {"id": "23", "name": "GA 053 23 Philosophy Faculty", "page": "19050608p01.html"}
+  ]
+}

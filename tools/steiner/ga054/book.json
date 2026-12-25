@@ -1,0 +1,28 @@
+{
+  "file": "GA 054 World Riddles and Theosophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA054/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 054 01 Haeckel", "page": "19051005p01.html"},
+    {"id": "02", "name": "GA 054 02 War and Peace", "page": "19051012p01.html"},
+    {"id": "03", "name": "GA 054 03 Soul and Spirit", "page": "19051019p01.html"},
+    {"id": "04", "name": "GA 054 04 The Social Question", "page": "19051026p01.html"},
+    {"id": "05", "name": "GA 054 05 The Women's Question", "page": "19051102p01.html"},
+    {"id": "06", "name": "GA 054 06 Human Races", "page": "19051109p01.html"},
+    {"id": "07", "name": "GA 054 07 Wisdom in Religions", "page": "19051116p01.html"},
+    {"id": "08", "name": "GA 054 08 Brotherhood", "page": "19051123p01.html"},
+    {"id": "09", "name": "GA 054 09 Inner Development I", "page": "19051207p01.html"},
+    {"id": "10", "name": "GA 054 10 Christmas", "page": "19051214p01.html"},
+    {"id": "11", "name": "GA 054 11 Christian Wisdom", "page": "19060201p01.html"},
+    {"id": "12", "name": "GA 054 12 Reincarnation, Karma", "page": "19060215p01.html"},
+    {"id": "13", "name": "GA 054 13 Lucifer", "page": "19060222p01.html"},
+    {"id": "14", "name": "GA 054 14 Children of Lucifer", "page": "19060301p01.html"},
+    {"id": "15", "name": "GA 054 15 Germanic and Indian", "page": "19060308p01.html"},
+    {"id": "16", "name": "GA 054 16 German Theosophists", "page": "19060315p01.html"},
+    {"id": "17", "name": "GA 054 17 Siegfried", "page": "19060322p01.html"},
+    {"id": "18", "name": "GA 054 18 Parzival, Lohengrin", "page": "19060329p01.html"},
+    {"id": "19", "name": "GA 054 19 Easter", "page": "19060412p01.html"},
+    {"id": "20", "name": "GA 054 20 Inner Development II", "page": "19060419p01.html"},
+    {"id": "21", "name": "GA 054 21 Paracelsus", "page": "19060426p01.html"},
+    {"id": "22", "name": "GA 054 22 Jacob Boehme", "page": "19060503p01.html"}
+  ]
+}
