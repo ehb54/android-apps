@@ -1,0 +1,19 @@
+{
+  "file": "GA 213 Human Questions, Cosmic Answers.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA213/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 213 01 Soul and dimensions", "page": "19220624p01.html", "places": "Dornach, 24 June 1922"},
+    {"id": "02", "name": "GA 213 02 Sun, moon and riddles", "page": "19220625p01.html", "places": "Dornach, 25 June 1922"},
+    {"id": "03", "name": "GA 213 03 Planets and man", "page": "19220630p01.html", "places": "Dornach, 30 June 1922"},
+    {"id": "04", "name": "GA 213 04 Cosmos from outside", "page": "19220701p01.html", "places": "Dornach, 1 July 1922"},
+    {"id": "05", "name": "GA 213 05 Slate and limestone", "page": "19220702p01.html", "places": "Dornach, 2 July 1922"},
+    {"id": "06", "name": "GA 213 06 Brentano's tragedy", "page": "19220707p01.html", "places": "Dornach, 7 July 1922"},
+    {"id": "07", "name": "GA 213 07 Dead thought", "page": "19220708p01.html", "places": "Dornach, 8 July 1922"},
+    {"id": "08", "name": "GA 213 08 Brentano, Fick, Wahle", "page": "19220709p01.html", "places": "Dornach, 9 July 1922"},
+    {"id": "09", "name": "GA 213 09 Doubt and conviction", "page": "19220714p01.html", "places": "Dornach, 14 July 1922"},
+    {"id": "10", "name": "GA 213 10 Scholastics, Ahriman", "page": "19220715p01.html", "places": "Dornach, 15 July 1922"},
+    {"id": "11", "name": "GA 213 11 Iamblichus and Julian", "page": "19220716p01.html", "places": "Dornach, 16 July 1922"},
+    {"id": "12", "name": "GA 213 12 Werfel's Mirror Man", "page": "19220721p01.html", "places": "Dornach, 21 July 1922"},
+    {"id": "13", "name": "GA 213 13 Cosmos and Mendel", "page": "19220722p01.html", "places": "Dornach, 22 July 1922"}
+  ]
+}

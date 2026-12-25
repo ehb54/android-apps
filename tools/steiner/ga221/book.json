@@ -1,0 +1,15 @@
+{
+  "file": "GA 221 Earthly and Heavenly Knowledge.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA221/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 221 01 Know Thyself", "page": "https://rsarchive.org/Lectures/GA221/English/Singles/19230202p01.html", "places": "Dornach, 2 February 1923"},
+    {"id": "02", "name": "GA 221 02 Sleep and thinking", "page": "19230203p01.html", "places": "Dornach, 3 February 1923"},
+    {"id": "03", "name": "GA 221 03 Dead thought, Society", "page": "19230204p01.html", "places": "Dornach, 4 February 1923"},
+    {"id": "04", "name": "GA 221 04 Faust, Earth Spirit", "page": "19230209p01.html", "places": "Dornach, 9 February 1923"},
+    {"id": "05", "name": "GA 221 05 From stars to man", "page": "19230210p01.html", "places": "Dornach, 10 February 1923"},
+    {"id": "06", "name": "GA 221 06 The invisible man", "page": "19230211p01.html", "places": "Dornach, 11 February 1923"},
+    {"id": "07", "name": "GA 221 07 Nietzsche's honesty", "page": "19230216p01.html", "places": "Dornach, 16 February 1923"},
+    {"id": "08", "name": "GA 221 08 Morals and the body", "page": "19230217p01.html", "places": "Dornach, 17 February 1923"},
+    {"id": "09", "name": "GA 221 09 Knowledge with love", "page": "https://rsarchive.org/Lectures/GA221/English/Singles/19230218p01.html", "places": "Dornach, 18 February 1923"}
+  ]
+}

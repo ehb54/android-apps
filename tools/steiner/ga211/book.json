@@ -1,0 +1,18 @@
+{
+  "file": "GA 211 The Mystery of the Sun.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA211/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 211 01 Sleep, waking, dream", "page": "19220321p01.html", "places": "Bern, 21 March 1922"},
+    {"id": "02", "name": "GA 211 02 Night consciousness", "page": "19220324p01.html", "places": "Dornach, 24 March 1922"},
+    {"id": "03", "name": "GA 211 03 Changing worldviews", "page": "19220325p01.html", "places": "Dornach, 25 March 1922"},
+    {"id": "04", "name": "GA 211 04 Breathing in history", "page": "19220326p01.html", "places": "Dornach, 26 March 1922"},
+    {"id": "05", "name": "GA 211 05 Greek art", "page": "19220331p01.html", "places": "Dornach, 31 March 1922"},
+    {"id": "06", "name": "GA 211 06 Word of the world", "page": "19220401p01.html", "places": "Dornach, 1 April 1922"},
+    {"id": "07", "name": "GA 211 07 Esoteric Christianity", "page": "https://rsarchive.org/Lectures/GA211/English/Singles/19220402p02.html", "places": "Dornach, 2 April 1922"},
+    {"id": "08", "name": "GA 211 08 The risen Christ", "page": "https://rsarchive.org/Lectures/Easter/19220413p01.html", "from": 2, "places": "The Hague, 13 April 1922"},
+    {"id": "09", "name": "GA 211 09 Insight, initiation", "page": "19220414p01.html", "places": "London, 14 April 1922"},
+    {"id": "10", "name": "GA 211 10 Knowledge of Christ", "page": "19220415p01.html", "places": "London, 15 April 1922"},
+    {"id": "11", "name": "GA 211 11 The threefold sun", "page": "https://rsarchive.org/Lectures/PlanSphere/19220424p02.html", "places": "London, 24 April 1922"},
+    {"id": "12", "name": "GA 211 12 Spirit of Christ", "page": "19220611p01.html", "places": "Vienna, 11 June 1922"}
+  ]
+}
