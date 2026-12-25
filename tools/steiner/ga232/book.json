@@ -1,0 +1,20 @@
+{
+  "file": "GA 232 Mystery Knowledge.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA232/English/RSP1972/",
+  "tabs": [
+    {"id": "01", "name": "GA 232 Lecture 01", "page": "19231123p01.html"},
+    {"id": "02", "name": "GA 232 Lecture 02", "page": "19231124p01.html"},
+    {"id": "03", "name": "GA 232 Lecture 03", "page": "19231125p01.html"},
+    {"id": "04", "name": "GA 232 Lecture 04", "page": "19231130p01.html"},
+    {"id": "05", "name": "GA 232 Lecture 05", "page": "19231201p01.html"},
+    {"id": "06", "name": "GA 232 Lecture 06", "page": "19231202p01.html"},
+    {"id": "07", "name": "GA 232 Lecture 07", "page": "19231207p01.html"},
+    {"id": "08", "name": "GA 232 Lecture 08", "page": "19231208p01.html"},
+    {"id": "09", "name": "GA 232 Lecture 09", "page": "19231209p01.html"},
+    {"id": "10", "name": "GA 232 Lecture 10", "page": "19231214p01.html"},
+    {"id": "11", "name": "GA 232 Lecture 11", "page": "19231215p01.html"},
+    {"id": "12", "name": "GA 232 Lecture 12", "page": "19231221p01.html"},
+    {"id": "13", "name": "GA 232 Lecture 13", "page": "19231222p01.html"},
+    {"id": "14", "name": "GA 232 Lecture 14", "page": "19231223p01.html"}
+  ]
+}

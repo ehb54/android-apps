@@ -1,0 +1,16 @@
+{
+  "file": "GA 233a Rosicrucianism and Easter.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA233a/English/RSP1965/",
+  "tabs": [
+    {"id": "01", "name": "GA 233a Lecture 01", "page": "19240104p01.html"},
+    {"id": "02", "name": "GA 233a Lecture 02", "page": "19240105p01.html"},
+    {"id": "03", "name": "GA 233a Lecture 03", "page": "19240106p01.html"},
+    {"id": "04", "name": "GA 233a Lecture 04", "page": "19240111p01.html"},
+    {"id": "05", "name": "GA 233a Lecture 05", "page": "19240112p01.html"},
+    {"id": "06", "name": "GA 233a Lecture 06", "page": "19240113p02.html"},
+    {"id": "07", "name": "GA 233a Lecture 07", "page": "https://rsarchive.org/Lectures/GA233a/English/RSP1968/19240419p01.html"},
+    {"id": "08", "name": "GA 233a Lecture 08", "page": "https://rsarchive.org/Lectures/GA233a/English/RSP1968/19240420p01.html"},
+    {"id": "09", "name": "GA 233a Lecture 09", "page": "https://rsarchive.org/Lectures/GA233a/English/RSP1968/19240421p01.html"},
+    {"id": "10", "name": "GA 233a Lecture 10", "page": "https://rsarchive.org/Lectures/GA233a/English/RSP1968/19240422p01.html"}
+  ]
+}

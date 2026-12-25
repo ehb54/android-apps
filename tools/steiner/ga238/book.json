@@ -1,0 +1,17 @@
+{
+  "file": "GA 238 Karmic Relationships IV.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA238/English/APC1957/",
+  "tabs": [
+    {"id": "01", "name": "GA 238 Lecture 01", "page": "19240905p01.html"},
+    {"id": "02", "name": "GA 238 Lecture 02", "page": "19240907p01.html"},
+    {"id": "03", "name": "GA 238 Lecture 03", "page": "19240910a01.html"},
+    {"id": "04", "name": "GA 238 Lecture 04", "page": "19240912a01.html"},
+    {"id": "05", "name": "GA 238 Lecture 05", "page": "19240914a01.html"},
+    {"id": "06", "name": "GA 238 Lecture 06", "page": "19240916a01.html"},
+    {"id": "07", "name": "GA 238 Lecture 07", "page": "19240918b01.html"},
+    {"id": "08", "name": "GA 238 Lecture 08", "page": "19240919p01.html"},
+    {"id": "09", "name": "GA 238 Lecture 09", "page": "19240921p01.html"},
+    {"id": "10", "name": "GA 238 Lecture 10", "page": "19240923p01.html"},
+    {"id": "11", "name": "GA 238 Last Address", "page": "https://rsarchive.org/Lectures/GA238/English/Singles/19240928p01.html"}
+  ]
+}

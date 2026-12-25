@@ -10941,6 +10941,270 @@
             ]
         },
         {
+            "file": "GA 232 Mystery Knowledge.xlsx",
+            "bytes": 45247,
+            "sha256": "1c912c4cd52a16f0aa3cfbc1b55e09857bcf2484212605bbc1eeaba7b52cfc5d",
+            "group": [
+                "GA",
+                "GA 232 Mystery Knowledge"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 232 Lecture 01",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 01",
+                    "version": "88f90272face5cd3b7b3d1a76d298425a67ccc8e3a1789a819cfbcd14851bbd3",
+                    "cards": 44,
+                    "tab": "GA 232 Lecture 01"
+                },
+                {
+                    "name": "GA 232 Lecture 02",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 02",
+                    "version": "159dc773a4eda0c5e9cce614e3d8a6d937cac966627f9bb6fb1d57227abceede",
+                    "cards": 50,
+                    "tab": "GA 232 Lecture 02"
+                },
+                {
+                    "name": "GA 232 Lecture 03",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 03",
+                    "version": "4f8da0d55832a5f213d4dcea19c4b2159d6c6477280a7bb75e25fc61cf45e83b",
+                    "cards": 46,
+                    "tab": "GA 232 Lecture 03"
+                },
+                {
+                    "name": "GA 232 Lecture 04",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 04",
+                    "version": "532cef9b239345b6f15a64400da9f962a8c512fd0ac3ee898e722e6e7aa3c601",
+                    "cards": 45,
+                    "tab": "GA 232 Lecture 04"
+                },
+                {
+                    "name": "GA 232 Lecture 05",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 05",
+                    "version": "2eb237cc8667d89caa30d5776d81bbc80cfdba717da6cbe41e2a6567c6a04b89",
+                    "cards": 51,
+                    "tab": "GA 232 Lecture 05"
+                },
+                {
+                    "name": "GA 232 Lecture 06",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 06",
+                    "version": "9e79c33e1834c6498672e7a74890ffc06ce79ad665cca24a2befd45831197b0a",
+                    "cards": 43,
+                    "tab": "GA 232 Lecture 06"
+                },
+                {
+                    "name": "GA 232 Lecture 07",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 07",
+                    "version": "b151922e0f8c246dc0f28b6ac2895746767153e728f1a4cf5868927ae7f198e9",
+                    "cards": 37,
+                    "tab": "GA 232 Lecture 07"
+                },
+                {
+                    "name": "GA 232 Lecture 08",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 08",
+                    "version": "19870fe7af6b60b868265a7babbfbf7b17a1e7d3892f996261527511d15c9027",
+                    "cards": 39,
+                    "tab": "GA 232 Lecture 08"
+                },
+                {
+                    "name": "GA 232 Lecture 09",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 09",
+                    "version": "d1d4db3980498930f6090c13fe7b12a3e0f0a2a06f7ddc54b7fa1c79e1f9d75a",
+                    "cards": 59,
+                    "tab": "GA 232 Lecture 09"
+                },
+                {
+                    "name": "GA 232 Lecture 10",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 10",
+                    "version": "8b83c0575ac3de96ba2176514f487ae1ac88fac0eeb05eed26d93dc440ee2536",
+                    "cards": 53,
+                    "tab": "GA 232 Lecture 10"
+                },
+                {
+                    "name": "GA 232 Lecture 11",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 11",
+                    "version": "432421a51392d5a30cab6b40cfa3b7c7a04cfdf196faca1330f0d5132103584f",
+                    "cards": 47,
+                    "tab": "GA 232 Lecture 11"
+                },
+                {
+                    "name": "GA 232 Lecture 12",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 12",
+                    "version": "ad94a1c6e8034ff06d60a0de6a90e08a3c154269c45a27e220e04e1b99d2ef1f",
+                    "cards": 49,
+                    "tab": "GA 232 Lecture 12"
+                },
+                {
+                    "name": "GA 232 Lecture 13",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 13",
+                    "version": "048c64326adc7905ac93f0f3364d9eed15f6fd6846af8afdfd1141982dea589c",
+                    "cards": 46,
+                    "tab": "GA 232 Lecture 13"
+                },
+                {
+                    "name": "GA 232 Lecture 14",
+                    "source": "GA 232 Mystery Knowledge.xlsx#GA 232 Lecture 14",
+                    "version": "8a3313555b6e3e972afb29d61498e8570d7943441d189b089b6583b35d7ed4f3",
+                    "cards": 47,
+                    "tab": "GA 232 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 233 World History.xlsx",
+            "bytes": 32787,
+            "sha256": "4b0b489161298a928f5bdcb569bcffa7b32d31ee4b9e0bf79d2f36530bb47bca",
+            "group": [
+                "GA",
+                "GA 233 World History"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 233 Lecture 01",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 01",
+                    "version": "dd6ee34601b4a8a81a0c1aee38df26ff8ebe1034a8480f3b4bc9faf914f490ad",
+                    "cards": 51,
+                    "tab": "GA 233 Lecture 01"
+                },
+                {
+                    "name": "GA 233 Lecture 02",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 02",
+                    "version": "745380d299e9ca29e47dd63b756204ca52984e979690d814fc21898d5e74e459",
+                    "cards": 52,
+                    "tab": "GA 233 Lecture 02"
+                },
+                {
+                    "name": "GA 233 Lecture 03",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 03",
+                    "version": "31c074af73b7b32698e163a1727ac5e13245981ee859a9f52f6b200e92e69d8e",
+                    "cards": 59,
+                    "tab": "GA 233 Lecture 03"
+                },
+                {
+                    "name": "GA 233 Lecture 04",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 04",
+                    "version": "a4b3a07f4d03fda8dc10c4f1e3828e6a70485ba523976de6fdffb64cad70c8dc",
+                    "cards": 60,
+                    "tab": "GA 233 Lecture 04"
+                },
+                {
+                    "name": "GA 233 Lecture 05",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 05",
+                    "version": "71ec94a70d854574c2c0ae93afa524da340369361a44be942e0c9418723d2ece",
+                    "cards": 58,
+                    "tab": "GA 233 Lecture 05"
+                },
+                {
+                    "name": "GA 233 Lecture 06",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 06",
+                    "version": "0ab75e9a86d9fc3a2c8876708381f062d3ce75be291c8372fb7890da45dea316",
+                    "cards": 59,
+                    "tab": "GA 233 Lecture 06"
+                },
+                {
+                    "name": "GA 233 Lecture 07",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 07",
+                    "version": "3b7d07b1fc949c9bcc131a3011e1c2b4d1c199f3421b4f6bb7b6e68916d17dfc",
+                    "cards": 56,
+                    "tab": "GA 233 Lecture 07"
+                },
+                {
+                    "name": "GA 233 Lecture 08",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 08",
+                    "version": "1de13f7510c8046d8f29c506c263bc12fb92b0236bf9d758751b054a2a08195f",
+                    "cards": 55,
+                    "tab": "GA 233 Lecture 08"
+                },
+                {
+                    "name": "GA 233 Lecture 09",
+                    "source": "GA 233 World History.xlsx#GA 233 Lecture 09",
+                    "version": "2019cd60137cf47df12e0151b1c403aa8059198c36fc724cb9eabcad5a4874a1",
+                    "cards": 48,
+                    "tab": "GA 233 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 233a Rosicrucianism and Easter.xlsx",
+            "bytes": 34095,
+            "sha256": "0c58b0f9b60d49f1a41aa20918e748efa25ca6d112ba9c6ec70848942cc1c98f",
+            "group": [
+                "GA",
+                "GA 233a Rosicrucianism and Easter"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 233a Lecture 01",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 01",
+                    "version": "4c800924949c4eec9aa862beef2d4c77c7fbc1b95a7c8cb9eb41c0ab83a55cf6",
+                    "cards": 51,
+                    "tab": "GA 233a Lecture 01"
+                },
+                {
+                    "name": "GA 233a Lecture 02",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 02",
+                    "version": "eac9bfccc7940fd42ca36c97d53985eef5f0444e71f1aa3927888479434aaa5c",
+                    "cards": 51,
+                    "tab": "GA 233a Lecture 02"
+                },
+                {
+                    "name": "GA 233a Lecture 03",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 03",
+                    "version": "931d4a6022ef84c540573b14b70bbf359542bfbc1e7fc78a6b495a7087d81264",
+                    "cards": 50,
+                    "tab": "GA 233a Lecture 03"
+                },
+                {
+                    "name": "GA 233a Lecture 04",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 04",
+                    "version": "724ea87ff21be1e2cf00f6905c96acad8f6918932a44ee276aa85c8accd4719f",
+                    "cards": 44,
+                    "tab": "GA 233a Lecture 04"
+                },
+                {
+                    "name": "GA 233a Lecture 05",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 05",
+                    "version": "9e541d3ced7010e8b715f3d07430ed68d5fb72e132f242473a3d1ac36ddc1515",
+                    "cards": 48,
+                    "tab": "GA 233a Lecture 05"
+                },
+                {
+                    "name": "GA 233a Lecture 06",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 06",
+                    "version": "e427e23e00ff5c36184a14180b3ca0f8385cd344027accb87ead15e2205d02d1",
+                    "cards": 54,
+                    "tab": "GA 233a Lecture 06"
+                },
+                {
+                    "name": "GA 233a Lecture 07",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 07",
+                    "version": "1ab2c7e0209721b7634bf0ecd423b0cab558c773dccaad20ad38fc86a325260e",
+                    "cards": 46,
+                    "tab": "GA 233a Lecture 07"
+                },
+                {
+                    "name": "GA 233a Lecture 08",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 08",
+                    "version": "ff178955d3f254a30db56e21ecdc68bb6be2981778a5181147f4a13e058dc054",
+                    "cards": 58,
+                    "tab": "GA 233a Lecture 08"
+                },
+                {
+                    "name": "GA 233a Lecture 09",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 09",
+                    "version": "c83aa27cb9884150648f5043ff8138bf3a96029b21b567417ade854217b7a277",
+                    "cards": 49,
+                    "tab": "GA 233a Lecture 09"
+                },
+                {
+                    "name": "GA 233a Lecture 10",
+                    "source": "GA 233a Rosicrucianism and Easter.xlsx#GA 233a Lecture 10",
+                    "version": "c9e059e4706bcb423fd34131b1de3e6e444425c3e6c01a2a79dab6fa6f77fec4",
+                    "cards": 50,
+                    "tab": "GA 233a Lecture 10"
+                }
+            ]
+        },
+        {
             "file": "GA 234 Anthroposophy, an Introduction.xlsx",
             "bytes": 28074,
             "sha256": "3470172bb0d57c8592a644d8376c0f0a1331f74e7e8ec44149a3460eed2f2a24",
@@ -11011,6 +11275,537 @@
                     "version": "e0e13cf930687692a6042cde6461ac7259e2b92eaa11704725803723981ecc18",
                     "cards": 38,
                     "tab": "GA 234 09 Memory and real self"
+                }
+            ]
+        },
+        {
+            "file": "GA 235 Karmic Relationships I.xlsx",
+            "bytes": 42639,
+            "sha256": "95fe87e7244aea0e75cde844def4cc833fa963af1a18bc424d2d05c70c13dfb0",
+            "group": [
+                "GA",
+                "GA 235 Karmic Relationships I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 235 Lecture 01",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 01",
+                    "version": "73c759da0c476825eb030d34409fa689dae3bfcb6fc5ef842b45d6b7afddc110",
+                    "cards": 52,
+                    "tab": "GA 235 Lecture 01"
+                },
+                {
+                    "name": "GA 235 Lecture 02",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 02",
+                    "version": "ec7aff55e84c68c44578e99c5a71e576046087540e244957caa742fe0d4849f8",
+                    "cards": 53,
+                    "tab": "GA 235 Lecture 02"
+                },
+                {
+                    "name": "GA 235 Lecture 03",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 03",
+                    "version": "9563b2f85470497d769e59cc30e9221c0e62a91604aeb83f2e98130e8f21d16c",
+                    "cards": 53,
+                    "tab": "GA 235 Lecture 03"
+                },
+                {
+                    "name": "GA 235 Lecture 04",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 04",
+                    "version": "90c78cf74d96b6315cf94258016c3472b39cf48ffefca9174f596113ba047eb1",
+                    "cards": 52,
+                    "tab": "GA 235 Lecture 04"
+                },
+                {
+                    "name": "GA 235 Lecture 05",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 05",
+                    "version": "135c511f11bcda238f051b83c4a6af9b71355f34c48ff0e3aaec437b1f11662c",
+                    "cards": 49,
+                    "tab": "GA 235 Lecture 05"
+                },
+                {
+                    "name": "GA 235 Lecture 06",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 06",
+                    "version": "93570e4aab59b44239a242c2b144dac748d8809e44590f53b5a9e9bc04e7e41b",
+                    "cards": 55,
+                    "tab": "GA 235 Lecture 06"
+                },
+                {
+                    "name": "GA 235 Lecture 07",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 07",
+                    "version": "fbe0a16aa0f7b9be5b8c21bbf4e8c9eced25c46a5cbf99b1169384645ca205ec",
+                    "cards": 52,
+                    "tab": "GA 235 Lecture 07"
+                },
+                {
+                    "name": "GA 235 Lecture 08",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 08",
+                    "version": "9abeede1c1dbab0cd07c670cd8be617294ddf5bcfaad12c98fc0dc4c25de2c17",
+                    "cards": 49,
+                    "tab": "GA 235 Lecture 08"
+                },
+                {
+                    "name": "GA 235 Lecture 09",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 09",
+                    "version": "13d1cbeba3942b6e4bb08c6a36b4146dbe16a398cf3897445f938b862a3e159f",
+                    "cards": 56,
+                    "tab": "GA 235 Lecture 09"
+                },
+                {
+                    "name": "GA 235 Lecture 10",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 10",
+                    "version": "ea2972c0f3e48472908373fda264ed5ac59cac1d486f7734c7fc1c9478675761",
+                    "cards": 47,
+                    "tab": "GA 235 Lecture 10"
+                },
+                {
+                    "name": "GA 235 Lecture 11",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 11",
+                    "version": "6fbac694a860ba901a2aba1f6655aa2b13fe4ebc5dcc8e9852153a205dae109c",
+                    "cards": 54,
+                    "tab": "GA 235 Lecture 11"
+                },
+                {
+                    "name": "GA 235 Lecture 12",
+                    "source": "GA 235 Karmic Relationships I.xlsx#GA 235 Lecture 12",
+                    "version": "c28d074775ecbee0f5ab758b676351122d48fa843c439962669f24f745ba3446",
+                    "cards": 57,
+                    "tab": "GA 235 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 236 Karmic Relationships II.xlsx",
+            "bytes": 59141,
+            "sha256": "49ba922b66c131bf0b42d098a651d4fd26877b766c6cba1576d806492d785ffe",
+            "group": [
+                "GA",
+                "GA 236 Karmic Relationships II"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 236 Lecture 01",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 01",
+                    "version": "0046af9f1a6d651e4a86cad4d10cf972e73ac79337afcef1f35d83bebe5b804e",
+                    "cards": 45,
+                    "tab": "GA 236 Lecture 01"
+                },
+                {
+                    "name": "GA 236 Lecture 02",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 02",
+                    "version": "0de85fc6ca4b7e9de1084683ed355adba0e2fe43286c0e922682c821b8fcaca7",
+                    "cards": 56,
+                    "tab": "GA 236 Lecture 02"
+                },
+                {
+                    "name": "GA 236 Lecture 03",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 03",
+                    "version": "c1783811c63cb0e5cf2d3ae68bb0dc9505cb852b4172221f12a7730b0f6a1419",
+                    "cards": 59,
+                    "tab": "GA 236 Lecture 03"
+                },
+                {
+                    "name": "GA 236 Lecture 04",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 04",
+                    "version": "77eb128423ae92a80ebbca04ad7736624aab2a40a00c13f49d6c78ca533df898",
+                    "cards": 48,
+                    "tab": "GA 236 Lecture 04"
+                },
+                {
+                    "name": "GA 236 Lecture 05",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 05",
+                    "version": "805d03f0f14d8e2ea9ad6185b1444760fc1983fa2c1231397153c09e8963a78d",
+                    "cards": 47,
+                    "tab": "GA 236 Lecture 05"
+                },
+                {
+                    "name": "GA 236 Lecture 06",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 06",
+                    "version": "700cb53b33a2d10d9ce6d0e0d676f1830a6432f8fc2109c4cda313c3ae890818",
+                    "cards": 53,
+                    "tab": "GA 236 Lecture 06"
+                },
+                {
+                    "name": "GA 236 Lecture 07",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 07",
+                    "version": "033f1c62e66461f59e345ad427af37379ab27eb121d9b11739abec2e54d0e292",
+                    "cards": 52,
+                    "tab": "GA 236 Lecture 07"
+                },
+                {
+                    "name": "GA 236 Lecture 08",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 08",
+                    "version": "82a04194a52344fa90248bdf1b64c47845a132415c24d30617bee38bb08330aa",
+                    "cards": 57,
+                    "tab": "GA 236 Lecture 08"
+                },
+                {
+                    "name": "GA 236 Lecture 09",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 09",
+                    "version": "14af6ef010eab4a9f9af48fa3a2e4fb87cea3ead2a0b9044fbdfcab7bb1e2033",
+                    "cards": 53,
+                    "tab": "GA 236 Lecture 09"
+                },
+                {
+                    "name": "GA 236 Lecture 10",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 10",
+                    "version": "6efe2b511c93b381f2f6dacf76e5d3f75f107af655cd057ed282781c890d9596",
+                    "cards": 50,
+                    "tab": "GA 236 Lecture 10"
+                },
+                {
+                    "name": "GA 236 Lecture 11",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 11",
+                    "version": "2dfbc43ac1efc70a0f62823c370c6967f03278f21e5fbd2cfc8bf0fca5b8270e",
+                    "cards": 51,
+                    "tab": "GA 236 Lecture 11"
+                },
+                {
+                    "name": "GA 236 Lecture 12",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 12",
+                    "version": "75200468719a16d08e15624863f302249188dbaa97fd8dcbdc9fb0170c41a798",
+                    "cards": 44,
+                    "tab": "GA 236 Lecture 12"
+                },
+                {
+                    "name": "GA 236 Lecture 13",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 13",
+                    "version": "16bf1840093cd215b56df1e691a3a1f6e2103249db0694aea44e1a2bb8b51cd2",
+                    "cards": 49,
+                    "tab": "GA 236 Lecture 13"
+                },
+                {
+                    "name": "GA 236 Lecture 14",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 14",
+                    "version": "2d149e4ff8169a13e866f09a590972e3bda9b1950d9fb99eeddb8c2ee3b2d0f1",
+                    "cards": 48,
+                    "tab": "GA 236 Lecture 14"
+                },
+                {
+                    "name": "GA 236 Lecture 15",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 15",
+                    "version": "f2bb78fc0bab1ca6eab544e599ac9bcc0129d01eda9ea7d56a57d928ff0d13cb",
+                    "cards": 47,
+                    "tab": "GA 236 Lecture 15"
+                },
+                {
+                    "name": "GA 236 Lecture 16",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 Lecture 16",
+                    "version": "e94f4bbc517cceb16270a384032edf892aeb51f7d7fc43de7b8733ba96cf89a3",
+                    "cards": 54,
+                    "tab": "GA 236 Lecture 16"
+                },
+                {
+                    "name": "GA 236 4 June 1924",
+                    "source": "GA 236 Karmic Relationships II.xlsx#GA 236 4 June 1924",
+                    "version": "f3c266ed4f8e382749388cc2e6e3bbfdfe62cf1dcbf6def88102224eb8daf5e5",
+                    "cards": 54,
+                    "tab": "GA 236 4 June 1924"
+                }
+            ]
+        },
+        {
+            "file": "GA 237 Karmic Relationships III.xlsx",
+            "bytes": 40387,
+            "sha256": "a7b52bfb11ea76b5d09c4a0bc4e239e84d246e07c19294badfc3fc8fd7295c27",
+            "group": [
+                "GA",
+                "GA 237 Karmic Relationships III"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 237 Lecture 01",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 01",
+                    "version": "8b762284eec7e89822fb1e73498d678106fb1ff553e71e93a2a83f353128bb38",
+                    "cards": 50,
+                    "tab": "GA 237 Lecture 01"
+                },
+                {
+                    "name": "GA 237 Lecture 02",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 02",
+                    "version": "312a3c14fef364eaca08a778182e8507e8c6ce228ec68f4b6e87fd1bc30f78ad",
+                    "cards": 47,
+                    "tab": "GA 237 Lecture 02"
+                },
+                {
+                    "name": "GA 237 Lecture 03",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 03",
+                    "version": "17059da20f2222a1f7060f03ed3ff634d328a13f709c3c112f9f80446ff157e3",
+                    "cards": 48,
+                    "tab": "GA 237 Lecture 03"
+                },
+                {
+                    "name": "GA 237 Lecture 04",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 04",
+                    "version": "9d38fb2f503ac862e51f7de8ae4a946b9c24befd0ce2959e06b91e5b80fa60f3",
+                    "cards": 50,
+                    "tab": "GA 237 Lecture 04"
+                },
+                {
+                    "name": "GA 237 Lecture 05",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 05",
+                    "version": "895dea95e5d7bec1ef6654e258f9459e20e0814772f80bc37d715d0a3cd39f01",
+                    "cards": 51,
+                    "tab": "GA 237 Lecture 05"
+                },
+                {
+                    "name": "GA 237 Lecture 06",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 06",
+                    "version": "137a4017d8d4d3fedd769bf16a1441deed093eb4f9f49f4c268ed8e4dbbad6df",
+                    "cards": 58,
+                    "tab": "GA 237 Lecture 06"
+                },
+                {
+                    "name": "GA 237 Lecture 07",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 07",
+                    "version": "55ce0f996b914b205db278e27847a0483f8a107721be7d8e4f5fddcdbd2a2ef5",
+                    "cards": 58,
+                    "tab": "GA 237 Lecture 07"
+                },
+                {
+                    "name": "GA 237 Lecture 08",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 08",
+                    "version": "b890e169a666a7e1dd550b20423db8cef96ffed696dcfdbbdf782750d6e5d82b",
+                    "cards": 58,
+                    "tab": "GA 237 Lecture 08"
+                },
+                {
+                    "name": "GA 237 Lecture 09",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 09",
+                    "version": "2559ee63f51f55106f32ab7815be23fde6ab04549b27debc40f924ac45d8e7eb",
+                    "cards": 54,
+                    "tab": "GA 237 Lecture 09"
+                },
+                {
+                    "name": "GA 237 Lecture 10",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 10",
+                    "version": "9b41ac542fe0da6acd86a05ed2c7f92aa9bb6df04f42706e28608f8d320a8659",
+                    "cards": 53,
+                    "tab": "GA 237 Lecture 10"
+                },
+                {
+                    "name": "GA 237 Lecture 11",
+                    "source": "GA 237 Karmic Relationships III.xlsx#GA 237 Lecture 11",
+                    "version": "8fde5e964d6fe4e0e337724c3db1aabac6580a9d882a14e22d26a49cd151d795",
+                    "cards": 59,
+                    "tab": "GA 237 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 238 Karmic Relationships IV.xlsx",
+            "bytes": 39180,
+            "sha256": "c1b96c0a32b7a02e13dbb9767d2adef99e7865c280da81715200833592aab9e6",
+            "group": [
+                "GA",
+                "GA 238 Karmic Relationships IV"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 238 Lecture 01",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 01",
+                    "version": "e91a61a7e118c3409999e9a828204fa6f874e3bd97140cdfc509c935c7cbb213",
+                    "cards": 46,
+                    "tab": "GA 238 Lecture 01"
+                },
+                {
+                    "name": "GA 238 Lecture 02",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 02",
+                    "version": "b90fe3c9890f2f8225fffffe023e5faa56b757504352a127d62053fe87858f8f",
+                    "cards": 48,
+                    "tab": "GA 238 Lecture 02"
+                },
+                {
+                    "name": "GA 238 Lecture 03",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 03",
+                    "version": "23e5563fa0a221965e52dc5c9fd130c688f10bdd43c09605cbd5ecc4e4195e8b",
+                    "cards": 58,
+                    "tab": "GA 238 Lecture 03"
+                },
+                {
+                    "name": "GA 238 Lecture 04",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 04",
+                    "version": "79551fc73dabea46bdbf0aa21d7e2fef0de0081bc48e78f2cfb4e5cd6b1ec726",
+                    "cards": 58,
+                    "tab": "GA 238 Lecture 04"
+                },
+                {
+                    "name": "GA 238 Lecture 05",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 05",
+                    "version": "81fc383900e58c317ae455353d7877106dba7d9bc040a618f887e3d5965382a5",
+                    "cards": 46,
+                    "tab": "GA 238 Lecture 05"
+                },
+                {
+                    "name": "GA 238 Lecture 06",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 06",
+                    "version": "2b1d28f5ccab58fa00f292b262cbaa9af02e8fdbb9244575ae11b7299d36bfc8",
+                    "cards": 54,
+                    "tab": "GA 238 Lecture 06"
+                },
+                {
+                    "name": "GA 238 Lecture 07",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 07",
+                    "version": "0b20760bfac81ca0b64821d4146d7010bc90ce3503dcfc172de58fb053f0a61c",
+                    "cards": 48,
+                    "tab": "GA 238 Lecture 07"
+                },
+                {
+                    "name": "GA 238 Lecture 08",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 08",
+                    "version": "d59f357e0ea9816ab03d2e05b0811511621bb095d8edc6418187569d6b10a76d",
+                    "cards": 49,
+                    "tab": "GA 238 Lecture 08"
+                },
+                {
+                    "name": "GA 238 Lecture 09",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 09",
+                    "version": "47af0ae89952aeb0c20847abc3bbc9e4dce6e4c9a360e7d8574f7c6c4d74c15c",
+                    "cards": 58,
+                    "tab": "GA 238 Lecture 09"
+                },
+                {
+                    "name": "GA 238 Lecture 10",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Lecture 10",
+                    "version": "e6307a9eab074a8b3eb16c67853b8608fa168d9420e557d5f2303374c34e1db4",
+                    "cards": 54,
+                    "tab": "GA 238 Lecture 10"
+                },
+                {
+                    "name": "GA 238 Last Address",
+                    "source": "GA 238 Karmic Relationships IV.xlsx#GA 238 Last Address",
+                    "version": "13d574d4d5b1ce6b2752330df5e1474ab5dceef218569e007147c0371e4d8482",
+                    "cards": 34,
+                    "tab": "GA 238 Last Address"
+                }
+            ]
+        },
+        {
+            "file": "GA 239 Karmic Relationships V, VII.xlsx",
+            "bytes": 57251,
+            "sha256": "785f74d112813c3d2be5e97881655aabeb3f2535b904367c2112f12ff9a16a59",
+            "group": [
+                "GA",
+                "GA 239 Karmic Relationships V, VII"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 239 Lecture 01",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 01",
+                    "version": "334029c05631b1acb4a44b0708b004e05319c7cb427ef2c3e35d15035940a660",
+                    "cards": 35,
+                    "tab": "GA 239 Lecture 01"
+                },
+                {
+                    "name": "GA 239 Lecture 02",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 02",
+                    "version": "9fd76e12b274927dc2822af97155a3edb7d88614ced44880179facedbd711076",
+                    "cards": 54,
+                    "tab": "GA 239 Lecture 02"
+                },
+                {
+                    "name": "GA 239 Lecture 03",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 03",
+                    "version": "bf1779da1c1cd80b643bc62e2096ccb5b415ff0aa3eac68514f7699318e2da4d",
+                    "cards": 56,
+                    "tab": "GA 239 Lecture 03"
+                },
+                {
+                    "name": "GA 239 Lecture 04",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 04",
+                    "version": "ec3cc94b04924a943cb262e819251f7ee74f996cd65a2d1b387100a809e70111",
+                    "cards": 57,
+                    "tab": "GA 239 Lecture 04"
+                },
+                {
+                    "name": "GA 239 Lecture 05",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 05",
+                    "version": "9eb560a487cfa491abcfddc42e59ea6d800bf0f24cd378206ad0056655e849a6",
+                    "cards": 32,
+                    "tab": "GA 239 Lecture 05"
+                },
+                {
+                    "name": "GA 239 Lecture 06",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 06",
+                    "version": "7dd5e94360b0ccd2a6b1919b10285c0ba628fec728e61f31769712bcffd93145",
+                    "cards": 41,
+                    "tab": "GA 239 Lecture 06"
+                },
+                {
+                    "name": "GA 239 Lecture 07",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 07",
+                    "version": "ec23c2d4009383554a6b6369bbb7fa7d0b9abdfc7efe765c39974ca0a706216a",
+                    "cards": 58,
+                    "tab": "GA 239 Lecture 07"
+                },
+                {
+                    "name": "GA 239 Lecture 08",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 08",
+                    "version": "965c81be1432f7e6ef8edd2ceb91187d4d6e5658baad7ffc22ef4082cc04ae7f",
+                    "cards": 44,
+                    "tab": "GA 239 Lecture 08"
+                },
+                {
+                    "name": "GA 239 Lecture 09",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 09",
+                    "version": "2908f6d2419da594bc162a99703ac1f7496b9747a7cc79d4083e47842cb85949",
+                    "cards": 56,
+                    "tab": "GA 239 Lecture 09"
+                },
+                {
+                    "name": "GA 239 Lecture 10",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 10",
+                    "version": "46da741571867e105fda40cef4af1d44d7ec80c9ba6a04977d71f84c48fb4505",
+                    "cards": 56,
+                    "tab": "GA 239 Lecture 10"
+                },
+                {
+                    "name": "GA 239 Lecture 11",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 11",
+                    "version": "0ea5590971905a031041b6d4072eb12924adc337ae2cd6d455d1317a82c75375",
+                    "cards": 49,
+                    "tab": "GA 239 Lecture 11"
+                },
+                {
+                    "name": "GA 239 Lecture 12",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 12",
+                    "version": "d612fc0b8ce13062752d18bbbea88a6cf62e62933a47646f6a2f8b6632b08aac",
+                    "cards": 59,
+                    "tab": "GA 239 Lecture 12"
+                },
+                {
+                    "name": "GA 239 Lecture 13",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 13",
+                    "version": "a9207a3510373466fc643788fc569422db89d5d67942f9b7b9cb4b9f4f087da3",
+                    "cards": 59,
+                    "tab": "GA 239 Lecture 13"
+                },
+                {
+                    "name": "GA 239 Lecture 14",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 14",
+                    "version": "d5f54e5907719150141b478ba5ebf8b83b4003bf9fb40cca4bcf03efb5b3c96d",
+                    "cards": 50,
+                    "tab": "GA 239 Lecture 14"
+                },
+                {
+                    "name": "GA 239 Lecture 15",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 15",
+                    "version": "1f5793d2b827eb237c12ec621722d5c35b229599aebd0cf5487275a3abd419ab",
+                    "cards": 53,
+                    "tab": "GA 239 Lecture 15"
+                },
+                {
+                    "name": "GA 239 Lecture 16",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Lecture 16",
+                    "version": "e07120a7ba85f64c5acd92176134d74669420ff88d762bd2aedaab50dcf1ecf3",
+                    "cards": 49,
+                    "tab": "GA 239 Lecture 16"
+                },
+                {
+                    "name": "GA 239 Opening Remarks",
+                    "source": "GA 239 Karmic Relationships V, VII.xlsx#GA 239 Opening Remarks",
+                    "version": "c9bb707ca48695dbc5a2a7b75d04bfc37a1569a3f31f0db4298419a4501e0ef6",
+                    "cards": 35,
+                    "tab": "GA 239 Opening Remarks"
                 }
             ]
         },
