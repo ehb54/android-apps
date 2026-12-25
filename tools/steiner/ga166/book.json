@@ -1,0 +1,12 @@
+{
+  "file": "GA 166 Necessity and Freedom.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA166/English/AP1988/",
+  "tabs": [
+    {"id": "01", "name": "GA 166 Lecture 01", "page": "19160125p01.html"},
+    {"id": "02", "name": "GA 166 Lecture 02", "page": "19160127p01.html"},
+    {"id": "03", "name": "GA 166 Lecture 03", "page": "19160130p01.html"},
+    {"id": "04", "name": "GA 166 Lecture 04", "page": "19160201p01.html"},
+    {"id": "05a", "name": "GA 166 Lecture 05, part 1", "page": "19160208p01.html", "from": 1, "to": 26},
+    {"id": "05b", "name": "GA 166 Lecture 05, part 2", "page": "19160208p01.html", "from": 27}
+  ]
+}
