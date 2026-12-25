@@ -1,0 +1,28 @@
+{
+  "file": "GA 068c Goethe and the Present.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA068c/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 068c 01 Weimar and Goethe", "page": "18891122p01.html 18920222p01.html 18990828p01.html 19010618p01.html"},
+    {"id": "02", "name": "GA 068c 02 Women", "page": "18891229p01.html"},
+    {"id": "03", "name": "GA 068c 03 Tale, first talks", "page": "18911127p01.html 19040329p01.html 19041207p01.html"},
+    {"id": "04", "name": "GA 068c 04 Faust, five talks", "page": "19020213p01.html 19040422p01.html 19050118p01.html 19050318p01.html 19100213p01.html"},
+    {"id": "05", "name": "GA 068c 05 Faust and education", "page": "19031010p01.html"},
+    {"id": "06", "name": "GA 068c 06 Tale 1904, part 1", "page": "https://rsarchive.org/Lectures/SerpLily/19040404p01.html#1-16 https://rsarchive.org/Lectures/SerpLily/19041127p01.html#1-14"},
+    {"id": "07", "name": "GA 068c 07 Tale 1904, part 2", "page": "https://rsarchive.org/Lectures/SerpLily/19040404p01.html#17-44 https://rsarchive.org/Lectures/SerpLily/19041127p01.html#15-44"},
+    {"id": "08", "name": "GA 068c 08 Tale, Munich 1905", "page": "19050108p01.html"},
+    {"id": "09", "name": "GA 068c 09 Goethe's gospel 1", "page": "19050126p01.html 19060131p01.html"},
+    {"id": "10", "name": "GA 068c 10 Goethe's gospel 2", "page": "19050202p01.html"},
+    {"id": "11", "name": "GA 068c 11 Esoteric Goethe", "page": "19061128p01.html"},
+    {"id": "12", "name": "GA 068c 12 The Mysteries", "page": "19071231p01.html 19080222p01.html"},
+    {"id": "13", "name": "GA 068c 13 Goethe and Hegel", "page": "19080306p01.html 19080615p01.html"},
+    {"id": "14", "name": "GA 068c 14 Secret revelation 1", "page": "19090121p01.html#1-20 19110109p01.html#1-16"},
+    {"id": "15", "name": "GA 068c 15 Secret revelation 2", "page": "19090121p01.html#21-44 19110109p01.html#17-37"},
+    {"id": "16", "name": "GA 068c 16 Meaning of Faust", "page": "19090922p01.html"},
+    {"id": "17", "name": "GA 068c 17 Mysteries in Faust", "page": "19090923p01.html"},
+    {"id": "18", "name": "GA 068c 18 Mission of truth", "page": "19091206p01.html#1-18"},
+    {"id": "19", "name": "GA 068c 19 Truth and Pandora", "page": "19091206p01.html#19-44 19091025p01.html"},
+    {"id": "20", "name": "GA 068c 20 Egoism and art", "page": "19091128p01.html 19091129p01.html"},
+    {"id": "21", "name": "GA 068c 21 Paracelsus", "page": "19111119p01.html#1-16 19120113p01.html#1-32"},
+    {"id": "22", "name": "GA 068c 22 Paracelsus and Faust", "page": "19111119p01.html#17-38 19120113p01.html#33-56"}
+  ]
+}

@@ -6864,6 +6864,420 @@
             ]
         },
         {
+            "file": "GA 068b Circular Flow of Life.xlsx",
+            "bytes": 111154,
+            "sha256": "e08dfd43121484b5e683bbdd3baf3baa228368d8629ffdd29f4ec0425d7f5b4f",
+            "group": [
+                "GA",
+                "GA 068b Circular Flow of Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 068b 01 Reports 1904 to 1906",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 01 Reports 1904 to 1906",
+                    "version": "bc967b2b4c2d25f235233affa4a4385651eaed0efe89deb0e4838659676c0b93",
+                    "cards": 39,
+                    "tab": "GA 068b 01 Reports 1904 to 1906"
+                },
+                {
+                    "name": "GA 068b 02 Repeated earth lives",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 02 Repeated earth lives",
+                    "version": "9304586dbffb4a383b1566f78e2dfb601094706ec5dc75733be6584bc502ec19",
+                    "cards": 40,
+                    "tab": "GA 068b 02 Repeated earth lives"
+                },
+                {
+                    "name": "GA 068b 03 The three worlds",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 03 The three worlds",
+                    "version": "15e816fcf8ea17ead3d34037890eb972b8653606e3dbe1d7a10e300e576880a0",
+                    "cards": 41,
+                    "tab": "GA 068b 03 The three worlds"
+                },
+                {
+                    "name": "GA 068b 04 Illness and death",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 04 Illness and death",
+                    "version": "e734873790d4a15af2ad54f2d580a4be20f9dedf32d6b622eb6443532cd35b98",
+                    "cards": 58,
+                    "tab": "GA 068b 04 Illness and death"
+                },
+                {
+                    "name": "GA 068b 05 Death and life 1908",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 05 Death and life 1908",
+                    "version": "94266e45f7c29e3bb36c64abd82ffb08855c6a0665ddaf55e8fa6ff5ea58cc3c",
+                    "cards": 40,
+                    "tab": "GA 068b 05 Death and life 1908"
+                },
+                {
+                    "name": "GA 068b 06 Life after death",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 06 Life after death",
+                    "version": "807b534c1bb3000426c8843957213194f94bd4e5b86244965973c8e195c99569",
+                    "cards": 59,
+                    "tab": "GA 068b 06 Life after death"
+                },
+                {
+                    "name": "GA 068b 07 Riddle of death 1909",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 07 Riddle of death 1909",
+                    "version": "05b3ae9286e34e938a67996898b1ae3c2e071de0cb493135d99b34a741b43226",
+                    "cards": 34,
+                    "tab": "GA 068b 07 Riddle of death 1909"
+                },
+                {
+                    "name": "GA 068b 08 Immortality 1910",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 08 Immortality 1910",
+                    "version": "18cd926baafbd80c4657db7498c4b38a1a58ed9ffd4a395cf456f501e365b975",
+                    "cards": 27,
+                    "tab": "GA 068b 08 Immortality 1910"
+                },
+                {
+                    "name": "GA 068b 09 Destiny and sleep",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 09 Destiny and sleep",
+                    "version": "30353d26aeeeb053b7c59132fb2f5cff6e041e099bd001eda8e56aec976e0c2c",
+                    "cards": 36,
+                    "tab": "GA 068b 09 Destiny and sleep"
+                },
+                {
+                    "name": "GA 068b 10 Nietzsche to Hegel",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 10 Nietzsche to Hegel",
+                    "version": "73f72fc991e11051b6f47765aa4b7079fbf03a08f6736d5b9f57466803689441",
+                    "cards": 37,
+                    "tab": "GA 068b 10 Nietzsche to Hegel"
+                },
+                {
+                    "name": "GA 068b 11 German theosophists",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 11 German theosophists",
+                    "version": "0d6ec48fb2f2af6370bf3c2f8227d2211c91d102a7677ca8bd3361ddf636ebe7",
+                    "cards": 38,
+                    "tab": "GA 068b 11 German theosophists"
+                },
+                {
+                    "name": "GA 068b 12 Richard Wagner",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 12 Richard Wagner",
+                    "version": "c142f154fc7ed526927567c0c2276810f55280c7af9c97a017629062898aa8be",
+                    "cards": 57,
+                    "tab": "GA 068b 12 Richard Wagner"
+                },
+                {
+                    "name": "GA 068b 13 Tolstoy and Carnegie",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 13 Tolstoy and Carnegie",
+                    "version": "f4c8c28d46f767e6af33053f02565552d4cade459bd73d4a66c43f0c98a4f745",
+                    "cards": 58,
+                    "tab": "GA 068b 13 Tolstoy and Carnegie"
+                },
+                {
+                    "name": "GA 068b 14 Fichte to Hegel",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 14 Fichte to Hegel",
+                    "version": "5873cb73cc1058c90b2d2fe007d6eb65f6c49ea78fbedec98fb1f13032c8f16b",
+                    "cards": 52,
+                    "tab": "GA 068b 14 Fichte to Hegel"
+                },
+                {
+                    "name": "GA 068b 15 Origin of man 1905",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 15 Origin of man 1905",
+                    "version": "7d08646d6ac1e3b867cb07212796e9ee33413359c023d7ccb0884590d3e2e2eb",
+                    "cards": 52,
+                    "tab": "GA 068b 15 Origin of man 1905"
+                },
+                {
+                    "name": "GA 068b 16 Future of mankind",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 16 Future of mankind",
+                    "version": "f58f69af53576f254a1da3a243b1bbc091eae1fc89643fb3ebeed9b1194730c7",
+                    "cards": 47,
+                    "tab": "GA 068b 16 Future of mankind"
+                },
+                {
+                    "name": "GA 068b 17 Planetary evolution",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 17 Planetary evolution",
+                    "version": "f8e441371922b5d1fdc009dab72ee5a37f53a523944cf316d8a36975c31fc036",
+                    "cards": 58,
+                    "tab": "GA 068b 17 Planetary evolution"
+                },
+                {
+                    "name": "GA 068b 18 Origin of man 1907",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 18 Origin of man 1907",
+                    "version": "60330d8585cccb7db325efd74bef11987de1fa9f518269d8214eddacc1b6ea65",
+                    "cards": 59,
+                    "tab": "GA 068b 18 Origin of man 1907"
+                },
+                {
+                    "name": "GA 068b 19 Science, evolution",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 19 Science, evolution",
+                    "version": "b3eab6aa8965d2068f5ab3b68f2d63770bac60b82b933641b6c3a0562780b918",
+                    "cards": 56,
+                    "tab": "GA 068b 19 Science, evolution"
+                },
+                {
+                    "name": "GA 068b 20 Science, the atom",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 20 Science, the atom",
+                    "version": "2cd9fae8088747ecaef10c1c693f8f0244fb246ae41845b1b20af7d911cfd768",
+                    "cards": 60,
+                    "tab": "GA 068b 20 Science, the atom"
+                },
+                {
+                    "name": "GA 068b 21 Earth: start and end",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 21 Earth: start and end",
+                    "version": "f18119542463504350101ce98b64243615daefe6e81a9d63a246fc79faf29900",
+                    "cards": 55,
+                    "tab": "GA 068b 21 Earth: start and end"
+                },
+                {
+                    "name": "GA 068b 22 Ideals, initiation",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 22 Ideals, initiation",
+                    "version": "93cfe51723c1f3c3558f7163f1d8aebf6619bb102394b89e96a94018fa746dee",
+                    "cards": 41,
+                    "tab": "GA 068b 22 Ideals, initiation"
+                },
+                {
+                    "name": "GA 068b 23 Blood, special fluid",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 23 Blood, special fluid",
+                    "version": "05a91171eb3c7fa584ec459453700a62842c0f7f005ecf8a66b9d23e8d5134ea",
+                    "cards": 60,
+                    "tab": "GA 068b 23 Blood, special fluid"
+                },
+                {
+                    "name": "GA 068b 24 Riddles of existence",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 24 Riddles of existence",
+                    "version": "e923774f110cd384690bc21488e39ab6e17d45f911b247bfbfe57269ac3d6a24",
+                    "cards": 34,
+                    "tab": "GA 068b 24 Riddles of existence"
+                },
+                {
+                    "name": "GA 068b 25 Imagination",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 25 Imagination",
+                    "version": "f6e2af08bd0ef406b55208c1bd209266f08616cf8909d44096ca36c734fdc5c8",
+                    "cards": 60,
+                    "tab": "GA 068b 25 Imagination"
+                },
+                {
+                    "name": "GA 068b 26 Nature of man as key",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 26 Nature of man as key",
+                    "version": "2125cb1c6aacd57d0877cf8f7874cbc9f155e2653ea0c9a9038054141fb9f85e",
+                    "cards": 60,
+                    "tab": "GA 068b 26 Nature of man as key"
+                },
+                {
+                    "name": "GA 068b 27 Finding the spirit",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 27 Finding the spirit",
+                    "version": "ad7a49c9e678b386f2c71c1f420bcf84ae2c489b93d3ad67f47002642fc99c61",
+                    "cards": 59,
+                    "tab": "GA 068b 27 Finding the spirit"
+                },
+                {
+                    "name": "GA 068b 28 Training the mind",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 28 Training the mind",
+                    "version": "5566e4d2f513c4d0da93444f9e8051e83e0011778bc7759ffa4d149485ec9f97",
+                    "cards": 59,
+                    "tab": "GA 068b 28 Training the mind"
+                },
+                {
+                    "name": "GA 068b 29 Clairvoyance",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 29 Clairvoyance",
+                    "version": "196aee37d091527df8255930b03d97c1306f8b1495be0ada69b73a9798b828f3",
+                    "cards": 51,
+                    "tab": "GA 068b 29 Clairvoyance"
+                },
+                {
+                    "name": "GA 068b 30 Mission of wrath",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 30 Mission of wrath",
+                    "version": "8bc5dfb04a3b6d83e62f86c21584704e9c4f7a7675046e8ec8dab87c900c41b7",
+                    "cards": 51,
+                    "tab": "GA 068b 30 Mission of wrath"
+                },
+                {
+                    "name": "GA 068b 31 Prometheus bound",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 31 Prometheus bound",
+                    "version": "b93c3708805e7127d0706a9395be23fc50585172eed9cf8c59e6f49566ce4340",
+                    "cards": 37,
+                    "tab": "GA 068b 31 Prometheus bound"
+                },
+                {
+                    "name": "GA 068b 32 Human character",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 32 Human character",
+                    "version": "b8c8ec638c0e949f0fd3e2229721b7f97bcbdc0c3262bee9316a5991196bb3de",
+                    "cards": 58,
+                    "tab": "GA 068b 32 Human character"
+                },
+                {
+                    "name": "GA 068b 33 Asceticism, illness",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 33 Asceticism, illness",
+                    "version": "6c031a287e9a0140423fe8a76c1688297589449661a80a11a86df5048f2a27eb",
+                    "cards": 40,
+                    "tab": "GA 068b 33 Asceticism, illness"
+                },
+                {
+                    "name": "GA 068b 34 Mission of devotion",
+                    "source": "GA 068b Circular Flow of Life.xlsx#GA 068b 34 Mission of devotion",
+                    "version": "96edf31e9a3709dbca1f71d316d3b8a409dcb3d37be47d5d2206a6997acf25c7",
+                    "cards": 60,
+                    "tab": "GA 068b 34 Mission of devotion"
+                }
+            ]
+        },
+        {
+            "file": "GA 068c Goethe and the Present.xlsx",
+            "bytes": 73876,
+            "sha256": "4e8e990eabb2b495fe873254634f85d90b219f70a610d6e190ab83babca7fe8c",
+            "group": [
+                "GA",
+                "GA 068c Goethe and the Present"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 068c 01 Weimar and Goethe",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 01 Weimar and Goethe",
+                    "version": "1b599b5e53ee7740cadd8664b740440a5b0bd0403bf978ede8de2a94ba01bd71",
+                    "cards": 44,
+                    "tab": "GA 068c 01 Weimar and Goethe"
+                },
+                {
+                    "name": "GA 068c 02 Women",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 02 Women",
+                    "version": "e1c05afcd7cbbe088de5e7f2176607f5a9580f6c12825f2a979a2a366e8d3b29",
+                    "cards": 44,
+                    "tab": "GA 068c 02 Women"
+                },
+                {
+                    "name": "GA 068c 03 Tale, first talks",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 03 Tale, first talks",
+                    "version": "e1af44bbfdbd0a34a6be08ce7f19cd5bf33519f4ce36824b73d88c55f2865173",
+                    "cards": 38,
+                    "tab": "GA 068c 03 Tale, first talks"
+                },
+                {
+                    "name": "GA 068c 04 Faust, five talks",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 04 Faust, five talks",
+                    "version": "f343e7c4cd79cfd35535fb21399ee5b2928e170bafdb44ea15db7e2f9f1aa5f3",
+                    "cards": 58,
+                    "tab": "GA 068c 04 Faust, five talks"
+                },
+                {
+                    "name": "GA 068c 05 Faust and education",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 05 Faust and education",
+                    "version": "5228edaadeed5cb284e51c126909c5b3e45ac85e247efa0da8de7fd45e22a2cf",
+                    "cards": 42,
+                    "tab": "GA 068c 05 Faust and education"
+                },
+                {
+                    "name": "GA 068c 06 Tale 1904, part 1",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 06 Tale 1904, part 1",
+                    "version": "f36c895ade3ea06993401d17f3428a5dd5d4dc5c8d34dd265f00e07508ae6c37",
+                    "cards": 45,
+                    "tab": "GA 068c 06 Tale 1904, part 1"
+                },
+                {
+                    "name": "GA 068c 07 Tale 1904, part 2",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 07 Tale 1904, part 2",
+                    "version": "18e54df721ad36aad82495bb094f21dc948566c1a6eb2a544c557ec2b60b4e27",
+                    "cards": 59,
+                    "tab": "GA 068c 07 Tale 1904, part 2"
+                },
+                {
+                    "name": "GA 068c 08 Tale, Munich 1905",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 08 Tale, Munich 1905",
+                    "version": "adee988d96770f92ab476b19e4f204805285357c40e84981c0611630cef0bdef",
+                    "cards": 56,
+                    "tab": "GA 068c 08 Tale, Munich 1905"
+                },
+                {
+                    "name": "GA 068c 09 Goethe's gospel 1",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 09 Goethe's gospel 1",
+                    "version": "5d02d863c4230d9bc8e0b66f65f43d23952d27f6e5bdf19d8cfc356b3ca4279b",
+                    "cards": 57,
+                    "tab": "GA 068c 09 Goethe's gospel 1"
+                },
+                {
+                    "name": "GA 068c 10 Goethe's gospel 2",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 10 Goethe's gospel 2",
+                    "version": "8ba08ad4b62cbf759bc5ac6fc24082c2377bde4f7aa67fd75d7241b8399a8748",
+                    "cards": 47,
+                    "tab": "GA 068c 10 Goethe's gospel 2"
+                },
+                {
+                    "name": "GA 068c 11 Esoteric Goethe",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 11 Esoteric Goethe",
+                    "version": "bb885c25f9c1a189b120c48110d84bc650d5140d64be6458f365bbdd168a3fde",
+                    "cards": 42,
+                    "tab": "GA 068c 11 Esoteric Goethe"
+                },
+                {
+                    "name": "GA 068c 12 The Mysteries",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 12 The Mysteries",
+                    "version": "852a12cb8e0ed3d8f5297cf92427952971653568a6cbca87f860bee8a7a7845e",
+                    "cards": 44,
+                    "tab": "GA 068c 12 The Mysteries"
+                },
+                {
+                    "name": "GA 068c 13 Goethe and Hegel",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 13 Goethe and Hegel",
+                    "version": "9cd55a058436a420cd444236470a7e4f1f591f41d86ee0f5515155be5d53b194",
+                    "cards": 58,
+                    "tab": "GA 068c 13 Goethe and Hegel"
+                },
+                {
+                    "name": "GA 068c 14 Secret revelation 1",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 14 Secret revelation 1",
+                    "version": "0d20ee460d2348eec6f229f6756c911d3d5f9e02ea32cc6898e16a7632f28699",
+                    "cards": 58,
+                    "tab": "GA 068c 14 Secret revelation 1"
+                },
+                {
+                    "name": "GA 068c 15 Secret revelation 2",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 15 Secret revelation 2",
+                    "version": "2c90ed891ba1ec05f44e1d1a600b606a82acc3eb29c472ecef6ae871aa959c74",
+                    "cards": 51,
+                    "tab": "GA 068c 15 Secret revelation 2"
+                },
+                {
+                    "name": "GA 068c 16 Meaning of Faust",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 16 Meaning of Faust",
+                    "version": "4edf0942e39a004cceab86c7692834a19191de06900617fef58327f1fefa4c4f",
+                    "cards": 60,
+                    "tab": "GA 068c 16 Meaning of Faust"
+                },
+                {
+                    "name": "GA 068c 17 Mysteries in Faust",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 17 Mysteries in Faust",
+                    "version": "2155efc84bba69c99128a654f217096cbd2d64f5ed2c990caf95594dded44a1b",
+                    "cards": 59,
+                    "tab": "GA 068c 17 Mysteries in Faust"
+                },
+                {
+                    "name": "GA 068c 18 Mission of truth",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 18 Mission of truth",
+                    "version": "4e266e69c9224897e5768cad6702d0c6353c06ecfa4ab1c60f6d6c3e845166a1",
+                    "cards": 54,
+                    "tab": "GA 068c 18 Mission of truth"
+                },
+                {
+                    "name": "GA 068c 19 Truth and Pandora",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 19 Truth and Pandora",
+                    "version": "e353cd9eedfc81686706eac33630162e39fc4055d321b3c52f4fa073b3edf3d6",
+                    "cards": 48,
+                    "tab": "GA 068c 19 Truth and Pandora"
+                },
+                {
+                    "name": "GA 068c 20 Egoism and art",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 20 Egoism and art",
+                    "version": "2abef2e32a38530f14d8ab0ff8e4993fd82bb54cf264fccb2edf6bec59cf614f",
+                    "cards": 49,
+                    "tab": "GA 068c 20 Egoism and art"
+                },
+                {
+                    "name": "GA 068c 21 Paracelsus",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 21 Paracelsus",
+                    "version": "40bfad14a0db47312ed4c5d685ac377236fe0727c576458986c9b81372822b19",
+                    "cards": 59,
+                    "tab": "GA 068c 21 Paracelsus"
+                },
+                {
+                    "name": "GA 068c 22 Paracelsus and Faust",
+                    "source": "GA 068c Goethe and the Present.xlsx#GA 068c 22 Paracelsus and Faust",
+                    "version": "cdd450a14ca878b1568e8f4d6da3bea5cad5914f4a92512381ab8d64264e205b",
+                    "cards": 41,
+                    "tab": "GA 068c 22 Paracelsus and Faust"
+                }
+            ]
+        },
+        {
             "file": "GA 073 Anthroposophy and the Sciences.xlsx",
             "bytes": 61445,
             "sha256": "56d974b6858250ddb049215471c633e80a81d87e71a533e3365e27a9ce0655dd",
