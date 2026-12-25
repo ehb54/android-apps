@@ -1,0 +1,11 @@
+{
+  "file": "GA 090c Theosophy and Occultism.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA090c/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 090c 01 Templars, secrets", "page": "19030828p01.html 19030901p01.html#1-5 19030901p01.html#7-8 19030901p01.html#17-21 19030911p01.html", "places": "Berlin, 28 August, 1 September and 11 September 1903"},
+    {"id": "02", "name": "GA 090c 02 Moon and Earth", "page": "19030918p01.html 19031030p01.html 19031106p01.html", "places": "Berlin, 18 September, 30 October and 6 November 1903"},
+    {"id": "03", "name": "GA 090c 03 Kamaloka, rebirth", "page": "19030925p01.html 19031009p01.html", "places": "Berlin, 25 September and 9 October 1903"},
+    {"id": "04", "name": "GA 090c 04 Suffering and evil", "page": "19031002p01.html 19031013p01.html 19031016p01.html 19031020p01.html", "places": "Berlin, 2 October, 13 October, 16 October and 20 October 1903"},
+    {"id": "05", "name": "GA 090c 05 Mysteries, diet", "page": "19031113p01.html 19031204p01.html", "places": "Berlin, 13 November and 4 December 1903"}
+  ]
+}

@@ -10762,6 +10762,284 @@
             ]
         },
         {
+            "file": "GA 090b Self- and God-Knowledge II.xlsx",
+            "bytes": 63884,
+            "sha256": "fbe800cc0c5ce95beff7e033ce82eb6b0658d13831b982d3f212a95fca20d6ac",
+            "group": [
+                "GA",
+                "GA 090b Self- and God-Knowledge II"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 090b 01 Races, gods, planets",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 01 Races, gods, planets",
+                    "version": "3a4e7f02f0ce8bf1ad3b1972f551ec3f0177311cb51480be3d71402166bf9346",
+                    "cards": 47,
+                    "tab": "GA 090b 01 Races, gods, planets"
+                },
+                {
+                    "name": "GA 090b 02 The arts, Novalis",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 02 The arts, Novalis",
+                    "version": "a69f4cd6b79424346e7e7ff4b72d4d2d1c8bf582def253b0bc0e7ccd34657de0",
+                    "cards": 40,
+                    "tab": "GA 090b 02 The arts, Novalis"
+                },
+                {
+                    "name": "GA 090b 03 Apocalypse of John",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 03 Apocalypse of John",
+                    "version": "6ab4a58282af44ab89f09a95bb7a62dceacd5de3655363290186988c42dc8893",
+                    "cards": 45,
+                    "tab": "GA 090b 03 Apocalypse of John"
+                },
+                {
+                    "name": "GA 090b 04 Genesis, God",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 04 Genesis, God",
+                    "version": "2fcc7e11c9a92ad8fc9bcd049c425873c2d9115a9cd3324143a6a957bfed1dde",
+                    "cards": 39,
+                    "tab": "GA 090b 04 Genesis, God"
+                },
+                {
+                    "name": "GA 090b 05 Cosmology I",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 05 Cosmology I",
+                    "version": "56d1baca143fb1b7fab0e2fda86b86844b8492f838544199c22c313d1c47412a",
+                    "cards": 36,
+                    "tab": "GA 090b 05 Cosmology I"
+                },
+                {
+                    "name": "GA 090b 06 Cosmology II",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 06 Cosmology II",
+                    "version": "1c6465af02e885dd9178ecc1a4f2ec45fcabc368d8283875e96a86ce9b289626",
+                    "cards": 47,
+                    "tab": "GA 090b 06 Cosmology II"
+                },
+                {
+                    "name": "GA 090b 07 Cosmology III, IV",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 07 Cosmology III, IV",
+                    "version": "a642441fc6509be38fc58f9b59667d80d3ac4230119387945de453e263b2e29e",
+                    "cards": 41,
+                    "tab": "GA 090b 07 Cosmology III, IV"
+                },
+                {
+                    "name": "GA 090b 08 Cosmology V, VI",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 08 Cosmology V, VI",
+                    "version": "669b0504f69fd26efe2a2b506478e3ba41368d1a538271c3d957fb8528a067dc",
+                    "cards": 45,
+                    "tab": "GA 090b 08 Cosmology V, VI"
+                },
+                {
+                    "name": "GA 090b 09 The Mass, Easter",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 09 The Mass, Easter",
+                    "version": "282da3e782e3290154868bf12426dfaa6f6e292890c8e97e7628ba492a37687b",
+                    "cards": 42,
+                    "tab": "GA 090b 09 The Mass, Easter"
+                },
+                {
+                    "name": "GA 090b 10 Myths, weekdays",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 10 Myths, weekdays",
+                    "version": "2acbac9b06372837a2eb974120da4ff32bf27d9be86595d7953b216f0b61e9d1",
+                    "cards": 55,
+                    "tab": "GA 090b 10 Myths, weekdays"
+                },
+                {
+                    "name": "GA 090b 11 Mystic union",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 11 Mystic union",
+                    "version": "576dec3b52931c24151ce2fb4abe545d86afa4ee297729b85f2a79b365f62213",
+                    "cards": 52,
+                    "tab": "GA 090b 11 Mystic union"
+                },
+                {
+                    "name": "GA 090b 12 Sermon on the Mount",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 12 Sermon on the Mount",
+                    "version": "f5f8a0f07473b0d56469fe08343d597e19e7c1702710a0567016f54fd4b0c45f",
+                    "cards": 58,
+                    "tab": "GA 090b 12 Sermon on the Mount"
+                },
+                {
+                    "name": "GA 090b 13 Gospel of John",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 13 Gospel of John",
+                    "version": "4818f7a911d6a02872bb30d226f9f61a28366d53219a5f87647db7febe199ffe",
+                    "cards": 35,
+                    "tab": "GA 090b 13 Gospel of John"
+                },
+                {
+                    "name": "GA 090b 14 Healing",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 14 Healing",
+                    "version": "e8f8967e9f0ead39c1c9526733dc1e3ac0c0b8491abfa9a23a8381a48a11a16b",
+                    "cards": 47,
+                    "tab": "GA 090b 14 Healing"
+                },
+                {
+                    "name": "GA 090b 15 Knowledge of God",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 15 Knowledge of God",
+                    "version": "c5a68bcdc9fabe7c600e386b84a33efedd1436f1fd377075c665eabe087b16fc",
+                    "cards": 47,
+                    "tab": "GA 090b 15 Knowledge of God"
+                },
+                {
+                    "name": "GA 090b 16 Answers, freedom",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 16 Answers, freedom",
+                    "version": "16c72b89bf1a96e12a5d5516e90567734d5584e15dfa9c92cbff39032c30ca57",
+                    "cards": 37,
+                    "tab": "GA 090b 16 Answers, freedom"
+                },
+                {
+                    "name": "GA 090b 17 Everyday life",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 17 Everyday life",
+                    "version": "dcdf4a1955589172466683e0d00c8c38c8e8ce2c71670844f6a61565042c3f6e",
+                    "cards": 44,
+                    "tab": "GA 090b 17 Everyday life"
+                },
+                {
+                    "name": "GA 090b 18 The path, yoga",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 18 The path, yoga",
+                    "version": "cf1c5f866ac0bbedc3a02532da2cef753b63547beef9bd1f2f620af211249e5c",
+                    "cards": 47,
+                    "tab": "GA 090b 18 The path, yoga"
+                },
+                {
+                    "name": "GA 090b 19 Higher worlds II",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 19 Higher worlds II",
+                    "version": "c2a4fb1557526a94d2ae1c641bf2975bebe64738710bf33102faa8f3dd41cd15",
+                    "cards": 48,
+                    "tab": "GA 090b 19 Higher worlds II"
+                },
+                {
+                    "name": "GA 090b 20 Higher worlds III",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 20 Higher worlds III",
+                    "version": "8122f65b4d2abcceb6fb4f3596c37751eb0a2793d2ddbc3caf110173c95d448e",
+                    "cards": 50,
+                    "tab": "GA 090b 20 Higher worlds III"
+                },
+                {
+                    "name": "GA 090b 21 The eternal",
+                    "source": "GA 090b Self- and God-Knowledge II.xlsx#GA 090b 21 The eternal",
+                    "version": "c1b6d08814823852b1ee6d8e3ddec65dfad32a62750fa7df3381c98bc94cf37a",
+                    "cards": 53,
+                    "tab": "GA 090b 21 The eternal"
+                }
+            ]
+        },
+        {
+            "file": "GA 090c Theosophy and Occultism.xlsx",
+            "bytes": 16315,
+            "sha256": "79457ca0aba737cc49dfa636ea6d7c9c95c116e84daf8d8a9d8aa8aa641d14f7",
+            "group": [
+                "GA",
+                "GA 090c Theosophy and Occultism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 090c 01 Templars, secrets",
+                    "source": "GA 090c Theosophy and Occultism.xlsx#GA 090c 01 Templars, secrets",
+                    "version": "a911696457786383ee96b33494a7dbb2bb8a1d278e2738810547bab0d6f12068",
+                    "cards": 44,
+                    "tab": "GA 090c 01 Templars, secrets"
+                },
+                {
+                    "name": "GA 090c 02 Moon and Earth",
+                    "source": "GA 090c Theosophy and Occultism.xlsx#GA 090c 02 Moon and Earth",
+                    "version": "ae10ba98aeffda0ecc3307fd55612ad91a6ceb6057570ab196b8939c26c0f246",
+                    "cards": 55,
+                    "tab": "GA 090c 02 Moon and Earth"
+                },
+                {
+                    "name": "GA 090c 03 Kamaloka, rebirth",
+                    "source": "GA 090c Theosophy and Occultism.xlsx#GA 090c 03 Kamaloka, rebirth",
+                    "version": "a4c9f95ce8d1325ee9ee1d1952329a8731c9494246c378e9df2f101ae9aae839",
+                    "cards": 39,
+                    "tab": "GA 090c 03 Kamaloka, rebirth"
+                },
+                {
+                    "name": "GA 090c 04 Suffering and evil",
+                    "source": "GA 090c Theosophy and Occultism.xlsx#GA 090c 04 Suffering and evil",
+                    "version": "284e1e872518bd7158a7b468cd8a662a6d934e5e8a9703900a1f77b4c1cb4e56",
+                    "cards": 41,
+                    "tab": "GA 090c 04 Suffering and evil"
+                },
+                {
+                    "name": "GA 090c 05 Mysteries, diet",
+                    "source": "GA 090c Theosophy and Occultism.xlsx#GA 090c 05 Mysteries, diet",
+                    "version": "6f5f73ef8e23dff3de2eb468bfe83fb70c2371373a1bb704394f427b42117d1c",
+                    "cards": 41,
+                    "tab": "GA 090c 05 Mysteries, diet"
+                }
+            ]
+        },
+        {
+            "file": "GA 092 Occult Truths of Myths.xlsx",
+            "bytes": 29469,
+            "sha256": "625a76c0c708d209c615a25131851aae9c6844cb3eb74c81276bdecf3b013f9f",
+            "group": [
+                "GA",
+                "GA 092 Occult Truths of Myths"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 092 01 Good, evil, rebirth",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 01 Good, evil, rebirth",
+                    "version": "ee4cb19797cb2576a0807562019bef8f53fac0d8d6b6c703c9ea353902c58d96",
+                    "cards": 42,
+                    "tab": "GA 092 01 Good, evil, rebirth"
+                },
+                {
+                    "name": "GA 092 02 Parzival, Lohengrin",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 02 Parzival, Lohengrin",
+                    "version": "862b35d556bd34a745de6b09349c27a52b491481332d67bd9b56cf1d8765dcfa",
+                    "cards": 49,
+                    "tab": "GA 092 02 Parzival, Lohengrin"
+                },
+                {
+                    "name": "GA 092 03 Daedalus, Baldur",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 03 Daedalus, Baldur",
+                    "version": "e9ba09a6889a8b82d3ba8a3cd3456089dc9ee9f3e1b6ff704e24ba0650cb320f",
+                    "cards": 44,
+                    "tab": "GA 092 03 Daedalus, Baldur"
+                },
+                {
+                    "name": "GA 092 04 Argonauts, Odyssey",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 04 Argonauts, Odyssey",
+                    "version": "455b6570c3805dc44ddff45e9339f796c28ee41ab59d32394f054cbb71856e67",
+                    "cards": 40,
+                    "tab": "GA 092 04 Argonauts, Odyssey"
+                },
+                {
+                    "name": "GA 092 05 Siegfried",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 05 Siegfried",
+                    "version": "1fd22126dd0e9326a5853784f2737396febf282303302a6a508b1bf4c9b93bac",
+                    "cards": 35,
+                    "tab": "GA 092 05 Siegfried"
+                },
+                {
+                    "name": "GA 092 06 The Trojan War",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 06 The Trojan War",
+                    "version": "aa8664b98f94cc7887b77016ea73eddff48bbf6c27144f46a3cb848c64490137",
+                    "cards": 42,
+                    "tab": "GA 092 06 The Trojan War"
+                },
+                {
+                    "name": "GA 092 07 Wagner I, II",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 07 Wagner I, II",
+                    "version": "1f866838f28e24aee1ebf7a378223cd20cf5c01a6d0e133b5b857b9aac909c22",
+                    "cards": 49,
+                    "tab": "GA 092 07 Wagner I, II"
+                },
+                {
+                    "name": "GA 092 08 Wagner III, IV",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 08 Wagner III, IV",
+                    "version": "db7149d53a122dfb244f938ff717721142a9577929711a14f43a74977019d37f",
+                    "cards": 55,
+                    "tab": "GA 092 08 Wagner III, IV"
+                },
+                {
+                    "name": "GA 092 09 Wagner and mysticism",
+                    "source": "GA 092 Occult Truths of Myths.xlsx#GA 092 09 Wagner and mysticism",
+                    "version": "32ac08d5b990532f9760d5ded4627bbc249f6dd9ef61a6dc5f968e7b43b4660a",
+                    "cards": 54,
+                    "tab": "GA 092 09 Wagner and mysticism"
+                }
+            ]
+        },
+        {
             "file": "GA 093 Temple Legend.xlsx",
             "bytes": 72939,
             "sha256": "8bb6c06c5e3f81303e4b79c232a8d2f6e90f4a8699f456458cf71f6e92f8ddfb",

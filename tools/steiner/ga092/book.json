@@ -1,0 +1,15 @@
+{
+  "file": "GA 092 Occult Truths of Myths.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA092/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 092 01 Good, evil, rebirth", "page": "19040624p01.html 19040722p01.html", "places": "Berlin, 24 June and 22 July 1904"},
+    {"id": "02", "name": "GA 092 02 Parzival, Lohengrin", "page": "19040701p01.html 19051203p01.html", "places": "Berlin, 1 July 1904; Cologne, 3 December 1905"},
+    {"id": "03", "name": "GA 092 03 Daedalus, Baldur", "page": "19040708p01.html 19040715p01.html", "places": "Berlin, 8 July and 15 July 1904"},
+    {"id": "04", "name": "GA 092 04 Argonauts, Odyssey", "page": "../UNK2003/19041014p01.html", "places": "Berlin, 14 October 1904"},
+    {"id": "05", "name": "GA 092 05 Siegfried", "page": "../UNK2003/19041021p01.html#1 19041021p01.html#2-3 ../UNK2003/19041021p01.html#2-18", "places": "Berlin, 21 October 1904"},
+    {"id": "06", "name": "GA 092 06 The Trojan War", "page": "../UNK2003/19041028p01.html", "places": "Berlin, 28 October 1904"},
+    {"id": "07", "name": "GA 092 07 Wagner I, II", "page": "../GAS1937/19050328p01.html ../GAS1937/19050505p01.html#1 19050505p01.html#2-3 ../GAS1937/19050505p01.html#2-9 19050505p01.html#11-15", "places": "Berlin, 28 March and 5 May 1905"},
+    {"id": "08", "name": "GA 092 08 Wagner III, IV", "page": "19050512p01.html#1-5 ../GAS1937/19050512p01.html ../GAS1937/19050519p01.html", "places": "Berlin, 12 May and 19 May 1905"},
+    {"id": "09", "name": "GA 092 09 Wagner and mysticism", "page": "../Singles/19071202p01.html#1-8 19071202p01.html#9-10 ../Singles/19071202p01.html#9-43", "places": "Nuremberg, 2 December 1907"}
+  ]
+}
