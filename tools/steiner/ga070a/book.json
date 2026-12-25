@@ -1,0 +1,30 @@
+{
+  "file": "GA 070a Human Soul, Fate, Death.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA070a/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 070a 01a Barbarian people 1", "page": "19141201p01.html#1-42", "places": "Munich, 1 December 1914"},
+    {"id": "01b", "name": "GA 070a 01b Barbarian people 2", "page": "19141201p01.html#43-102", "places": "Munich, 1 December 1914, continued"},
+    {"id": "02", "name": "GA 070a 02 Soul, destiny, death", "page": "19141202p01.html", "places": "Munich, 2 December 1914"},
+    {"id": "03", "name": "GA 070a 03 Barbarian people 3", "page": "19150215p01.html#1-5 19150215p01.html#15-27 19150215p01.html#41-56 19150215p01.html#76-90 19150215p01.html#100-108 19150215p01.html#119-125 19141103p01.html", "places": "Stuttgart, 15 February 1915, and Hamburg, 3 November 1914 (what it adds to the fuller lectures before it)"},
+    {"id": "04a", "name": "GA 070a 04a What is immortal 1", "page": "19150216p01.html#1-36", "places": "Stuttgart, 16 February 1915"},
+    {"id": "04b", "name": "GA 070a 04b What is immortal 2", "page": "19150216p01.html#37-75", "places": "Stuttgart, 16 February 1915, continued"},
+    {"id": "05", "name": "GA 070a 05 National soul 1", "page": "19150218p01.html#1-11 19150218p01.html#25-42 19150218p01.html#61-69 19150218p01.html#96-103 19150218p01.html#112-118", "places": "Hanover, 18 February 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "06", "name": "GA 070a 06 National soul 2", "page": "19150220p01.html#1-41", "places": "Bremen, 20 February 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "07", "name": "GA 070a 07 German spirit 1", "page": "19150306p01.html#1-8 19150306p01.html#23-26 19150306p01.html#31-36 19150306p01.html#77-80 19150306p01.html#92-113", "places": "Leipzig, 6 March 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "08", "name": "GA 070a 08 Barbarian people 4", "page": "19150311p01.html#1-4 19150311p01.html#13-22 19150311p01.html#28-33 19150311p01.html#61-109", "places": "Nuremberg, 11 March 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "09a", "name": "GA 070a 09a What is immortal 3", "page": "19150312p01.html#1-24", "places": "Nuremberg, 12 March 1915"},
+    {"id": "09b", "name": "GA 070a 09b What is immortal 4", "page": "19150312p01.html#25-33 19150312p01.html#36-52 19150312p01.html#58-74", "places": "Nuremberg, 12 March 1915, continued"},
+    {"id": "10", "name": "GA 070a 10 Roots and blossoms", "page": "19150320p01.html", "places": "Munich, 20 March 1915"},
+    {"id": "11", "name": "GA 070a 11 What is immortal 5", "page": "19150321p01.html#1-2 19150321p01.html#6-7 19150321p01.html#15-18 19150321p01.html#25-57", "places": "Munich, 21 March 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "12", "name": "GA 070a 12 Supersensible, Basel", "page": "19150409p01.html#1-13 19150409p01.html#22-35 19150409p01.html#40-58", "places": "Basel, 9 April 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "13a", "name": "GA 070a 13a Knowledge, Vienna 1", "page": "19150506p01.html#1-32", "places": "Vienna, 6 May 1915"},
+    {"id": "13b", "name": "GA 070a 13b Knowledge, Vienna 2", "page": "19150506p01.html#33-65", "places": "Vienna, 6 May 1915, continued"},
+    {"id": "14a", "name": "GA 070a 14a Destiny, Vienna 1", "page": "19150508p01.html#6-34", "places": "Vienna, 8 May 1915"},
+    {"id": "14b", "name": "GA 070a 14b Destiny, Vienna 2", "page": "19150508p01.html#35-41 19150508p01.html#47-67 19150508p01.html#72-84", "places": "Vienna, 8 May 1915, continued"},
+    {"id": "15", "name": "GA 070a 15 Knowledge, Prague", "page": "19150514p01.html#1-10 19150514p01.html#15-18 19150514p01.html#23-38 19150514p01.html#43-47 19150514p01.html#56-65", "places": "Prague, 14 May 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "16", "name": "GA 070a 16 Knowledge, Linz", "page": "19150517p01.html#17-34 19150517p01.html#44-46 19150517p01.html#68-73", "places": "Linz, 17 May 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "17", "name": "GA 070a 17 German spirit 2", "page": "19150616p01.html#5-19 19150616p01.html#25-29 19150616p01.html#37-58 19150616p01.html#69-75 19150616p01.html#96-121", "places": "Düsseldorf, 16 June 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "18", "name": "GA 070a 18 National soul 3", "page": "19150618p01.html#6-15 19150618p01.html#19-35 19150618p01.html#49-73 19150618p01.html#99-116", "places": "Cologne, 18 June 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "19", "name": "GA 070a 19 Barbarian people 5", "page": "19150614p01.html#2-14 19150614p01.html#20-24 19150614p01.html#90-96 19150614p01.html#109-113", "places": "Elberfeld, 14 June 1915 (what it adds to the fuller lectures before it)"}
+  ]
+}

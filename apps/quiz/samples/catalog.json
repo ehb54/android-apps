@@ -7830,6 +7830,824 @@
             ]
         },
         {
+            "file": "GA 069e Future of Humanity.xlsx",
+            "bytes": 68229,
+            "sha256": "39873da9d91f9e95efbf8107c51f15ee0c10dde0b16bffb74a7861a11e2364db",
+            "group": [
+                "GA",
+                "GA 069e Future of Humanity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 069e 01 Future of humanity",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 01 Future of humanity",
+                    "version": "bff306fc30ca1193c0e7864bf293056515beb4502599f4729818c39e241282b5",
+                    "cards": 50,
+                    "tab": "GA 069e 01 Future of humanity"
+                },
+                {
+                    "name": "GA 069e 02 Against theosophy",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 02 Against theosophy",
+                    "version": "0aa88d4d576af7443f44136e23ed886fc15f10044a9299cf2a58f9942410a4ec",
+                    "cards": 55,
+                    "tab": "GA 069e 02 Against theosophy"
+                },
+                {
+                    "name": "GA 069e 03 Defending theosophy",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 03 Defending theosophy",
+                    "version": "83f52d9c13cd57c0ebac14bbcd140c08df54b1a355dae529b84e44789c29f2c9",
+                    "cards": 54,
+                    "tab": "GA 069e 03 Defending theosophy"
+                },
+                {
+                    "name": "GA 069e 04 Tasks of research",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 04 Tasks of research",
+                    "version": "e63c484ddb3c9a1ce14c2663b69a93bff8256ebebb80e65d58b948efb8cae45b",
+                    "cards": 51,
+                    "tab": "GA 069e 04 Tasks of research"
+                },
+                {
+                    "name": "GA 069e 05 The spirit and life",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 05 The spirit and life",
+                    "version": "f9c29195e9b80d863a11253c724233917795c6ed1350e97586e9931e96eb62de",
+                    "cards": 44,
+                    "tab": "GA 069e 05 The spirit and life"
+                },
+                {
+                    "name": "GA 069e 06 Research truths",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 06 Research truths",
+                    "version": "5f30f353ce3ea87c93164124f6ef87cbecc362f8e0365b876308f6ac4527ad0c",
+                    "cards": 54,
+                    "tab": "GA 069e 06 Research truths"
+                },
+                {
+                    "name": "GA 069e 07a Research errors 1",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 07a Research errors 1",
+                    "version": "6429d3161b2a9c82a049998810b29af10bbd79a464f0bcbb89126845ee3c3fb5",
+                    "cards": 37,
+                    "tab": "GA 069e 07a Research errors 1"
+                },
+                {
+                    "name": "GA 069e 07b Research errors 2",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 07b Research errors 2",
+                    "version": "2af4b218834dfe8b3bf9bfc2438aacba4d6f5906446174b5b3fce6e0bc6dc949",
+                    "cards": 40,
+                    "tab": "GA 069e 07b Research errors 2"
+                },
+                {
+                    "name": "GA 069e 08 Truths and errors",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 08 Truths and errors",
+                    "version": "e945877729b4fa0b4e1956b6b4e6fd9e1fe8846cc1a228160d03a788339e42a4",
+                    "cards": 49,
+                    "tab": "GA 069e 08 Truths and errors"
+                },
+                {
+                    "name": "GA 069e 09 Goals, Nuremberg",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 09 Goals, Nuremberg",
+                    "version": "7096598957a28da792d165971c308c9d8e3ac8dcb789035b530d6abc02260521",
+                    "cards": 30,
+                    "tab": "GA 069e 09 Goals, Nuremberg"
+                },
+                {
+                    "name": "GA 069e 10 Goals, Basel",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 10 Goals, Basel",
+                    "version": "255e7810d5d5ce94cf7d1ba0a5dff225bc01a2636506baddcf80287df95b4301",
+                    "cards": 55,
+                    "tab": "GA 069e 10 Goals, Basel"
+                },
+                {
+                    "name": "GA 069e 11a Goals, Munich 1",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 11a Goals, Munich 1",
+                    "version": "ca34c08dcccbe7eebc9c105b32a1c3433dee42d1efc81d7ac005ad9f73bd110a",
+                    "cards": 35,
+                    "tab": "GA 069e 11a Goals, Munich 1"
+                },
+                {
+                    "name": "GA 069e 11b Goals, Munich 2",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 11b Goals, Munich 2",
+                    "version": "6474f94e958f1177e475a8071ef330fe5594d040c574229a107c6c5c751a1edb",
+                    "cards": 33,
+                    "tab": "GA 069e 11b Goals, Munich 2"
+                },
+                {
+                    "name": "GA 069e 12 Goals, Leipzig",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 12 Goals, Leipzig",
+                    "version": "bd0af375aa4fc07ea8283e5f806f57be783063f18ebb760c6f060adf198477ef",
+                    "cards": 48,
+                    "tab": "GA 069e 12 Goals, Leipzig"
+                },
+                {
+                    "name": "GA 069e 13a Living theosophy 1",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 13a Living theosophy 1",
+                    "version": "9b1cf6c94070ccd3eedc2e3a665abff0c4c628c20abe3fe50efce2a0a3130dcc",
+                    "cards": 37,
+                    "tab": "GA 069e 13a Living theosophy 1"
+                },
+                {
+                    "name": "GA 069e 13b Living theosophy 2",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 13b Living theosophy 2",
+                    "version": "153d055be122ca2a74e97647c49fe58f0bafc6ceb60b4dfe259cebf3ab191161",
+                    "cards": 41,
+                    "tab": "GA 069e 13b Living theosophy 2"
+                },
+                {
+                    "name": "GA 069e 14 Antisophy, Berlin",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 14 Antisophy, Berlin",
+                    "version": "512951e882fc8d510bdff6ff93f11ae162269bfa6dbae69cac70e653855438a6",
+                    "cards": 55,
+                    "tab": "GA 069e 14 Antisophy, Berlin"
+                },
+                {
+                    "name": "GA 069e 15 Antisophy, two talks",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 15 Antisophy, two talks",
+                    "version": "1822656e09e76e24c4028a9b45ab0b4e0e52ce7b8a327792d7b36ca40ac7bb38",
+                    "cards": 35,
+                    "tab": "GA 069e 15 Antisophy, two talks"
+                },
+                {
+                    "name": "GA 069e 16a Religion, society 1",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 16a Religion, society 1",
+                    "version": "de7ab81b1bbc23c316fcc0d88387bff9c8983ae832950851e35dd684be4698e6",
+                    "cards": 37,
+                    "tab": "GA 069e 16a Religion, society 1"
+                },
+                {
+                    "name": "GA 069e 16b Religion, society 2",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 16b Religion, society 2",
+                    "version": "8c2c79ca293696d846493ec0c169087aae2aaa8b706e6cb5d285f654d786f572",
+                    "cards": 38,
+                    "tab": "GA 069e 16b Religion, society 2"
+                },
+                {
+                    "name": "GA 069e 17 Zarathustra, notes",
+                    "source": "GA 069e Future of Humanity.xlsx#GA 069e 17 Zarathustra, notes",
+                    "version": "bb9179c86c7b4d9565501f1578ae37bcc293fc51aa96161890408b3af4ca7102",
+                    "cards": 50,
+                    "tab": "GA 069e 17 Zarathustra, notes"
+                }
+            ]
+        },
+        {
+            "file": "GA 070a Human Soul, Fate, Death.xlsx",
+            "bytes": 74425,
+            "sha256": "5a21295b460091b26e3fcce04fd3bf0f38d618afbde2ca22af77ad1faa9f8b40",
+            "group": [
+                "GA",
+                "GA 070a Human Soul, Fate, Death"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 070a 01a Barbarian people 1",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 01a Barbarian people 1",
+                    "version": "40e29853048b56328c608670af213f5f7e0f3ef0282fb51f3518fbe76a61c277",
+                    "cards": 41,
+                    "tab": "GA 070a 01a Barbarian people 1"
+                },
+                {
+                    "name": "GA 070a 01b Barbarian people 2",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 01b Barbarian people 2",
+                    "version": "2fa8a89e584320fecbaf41320f5bb1a1a8e7b9a678cb4bec93533549d133d191",
+                    "cards": 44,
+                    "tab": "GA 070a 01b Barbarian people 2"
+                },
+                {
+                    "name": "GA 070a 02 Soul, destiny, death",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 02 Soul, destiny, death",
+                    "version": "f0594abc5c23305437dbf1a6b8529272c833d0267a53ab048b7209883272edc6",
+                    "cards": 55,
+                    "tab": "GA 070a 02 Soul, destiny, death"
+                },
+                {
+                    "name": "GA 070a 03 Barbarian people 3",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 03 Barbarian people 3",
+                    "version": "d90bdfbd1bd0ccba504b53f52a89f13b18ee3bf449b801de7182548ec008789e",
+                    "cards": 51,
+                    "tab": "GA 070a 03 Barbarian people 3"
+                },
+                {
+                    "name": "GA 070a 04a What is immortal 1",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 04a What is immortal 1",
+                    "version": "1e76ab404fbe1c163add2339be5ee5b602ffbb5c7a93a6afa6102bf1f884f305",
+                    "cards": 32,
+                    "tab": "GA 070a 04a What is immortal 1"
+                },
+                {
+                    "name": "GA 070a 04b What is immortal 2",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 04b What is immortal 2",
+                    "version": "cb9c73c6804177b7bb839eb1d11b34941d7fdf1d5c35790ced108aaa19fb2aef",
+                    "cards": 41,
+                    "tab": "GA 070a 04b What is immortal 2"
+                },
+                {
+                    "name": "GA 070a 05 National soul 1",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 05 National soul 1",
+                    "version": "0fe90661e320d73e3e0803612e0af67a3dc7bfb2e08240596989091b47b73472",
+                    "cards": 48,
+                    "tab": "GA 070a 05 National soul 1"
+                },
+                {
+                    "name": "GA 070a 06 National soul 2",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 06 National soul 2",
+                    "version": "fa09398dfbe515f9c8a8dee1db8bb8d477c1c13f6f5a0600091d5d58652d3483",
+                    "cards": 40,
+                    "tab": "GA 070a 06 National soul 2"
+                },
+                {
+                    "name": "GA 070a 07 German spirit 1",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 07 German spirit 1",
+                    "version": "6bea391a7df90cd4028352fd96c0dbb83f5fc60ca2dec0f188ef765e1113243d",
+                    "cards": 42,
+                    "tab": "GA 070a 07 German spirit 1"
+                },
+                {
+                    "name": "GA 070a 08 Barbarian people 4",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 08 Barbarian people 4",
+                    "version": "8c6eff8633f05ddfee7afa39b2c6b2b8bd1b690ba9feb486e5d26ab18b0e58ed",
+                    "cards": 52,
+                    "tab": "GA 070a 08 Barbarian people 4"
+                },
+                {
+                    "name": "GA 070a 09a What is immortal 3",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 09a What is immortal 3",
+                    "version": "39958e4f7c3141f1d37b7366ab40c445e3865ddf7dd46f6b7bd925b744406813",
+                    "cards": 35,
+                    "tab": "GA 070a 09a What is immortal 3"
+                },
+                {
+                    "name": "GA 070a 09b What is immortal 4",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 09b What is immortal 4",
+                    "version": "6045c8a06b53d50ae423a99de36916532350e57860e28c9edce67ff780c8a7a8",
+                    "cards": 43,
+                    "tab": "GA 070a 09b What is immortal 4"
+                },
+                {
+                    "name": "GA 070a 10 Roots and blossoms",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 10 Roots and blossoms",
+                    "version": "b4250995c296fc23a1697e63cc41ea682c587e76aa5842d7f5d5a61e5eadd624",
+                    "cards": 34,
+                    "tab": "GA 070a 10 Roots and blossoms"
+                },
+                {
+                    "name": "GA 070a 11 What is immortal 5",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 11 What is immortal 5",
+                    "version": "f654ea54f9590dfca910551b8c5914d43526c8860621a6bf82880ff4977b3afc",
+                    "cards": 46,
+                    "tab": "GA 070a 11 What is immortal 5"
+                },
+                {
+                    "name": "GA 070a 12 Supersensible, Basel",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 12 Supersensible, Basel",
+                    "version": "f05796c8049648c8d3675f7e4c87cf5fa2b989eb4e86524f2d49af4cd533c9e3",
+                    "cards": 47,
+                    "tab": "GA 070a 12 Supersensible, Basel"
+                },
+                {
+                    "name": "GA 070a 13a Knowledge, Vienna 1",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 13a Knowledge, Vienna 1",
+                    "version": "870e9f33bdf5c0a83a5857a7ae39373bb535893678fa8d5615a6990e9e18a47d",
+                    "cards": 36,
+                    "tab": "GA 070a 13a Knowledge, Vienna 1"
+                },
+                {
+                    "name": "GA 070a 13b Knowledge, Vienna 2",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 13b Knowledge, Vienna 2",
+                    "version": "71661171dbb462fc4456f23a39ac827f37b1d74e96698c030172145d518307b7",
+                    "cards": 34,
+                    "tab": "GA 070a 13b Knowledge, Vienna 2"
+                },
+                {
+                    "name": "GA 070a 14a Destiny, Vienna 1",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 14a Destiny, Vienna 1",
+                    "version": "23ae674826dfb58211f6dad51f8d19bcd3f17edd55b1a313202151db0c073417",
+                    "cards": 41,
+                    "tab": "GA 070a 14a Destiny, Vienna 1"
+                },
+                {
+                    "name": "GA 070a 14b Destiny, Vienna 2",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 14b Destiny, Vienna 2",
+                    "version": "619dc42a170262da548a94d459e625c12dc91ddf7419ddb47e149ae709f1ed93",
+                    "cards": 41,
+                    "tab": "GA 070a 14b Destiny, Vienna 2"
+                },
+                {
+                    "name": "GA 070a 15 Knowledge, Prague",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 15 Knowledge, Prague",
+                    "version": "5e9f8d59d4be150176092299671301663a392bfde3397558a9748e1d1ddac1fd",
+                    "cards": 49,
+                    "tab": "GA 070a 15 Knowledge, Prague"
+                },
+                {
+                    "name": "GA 070a 16 Knowledge, Linz",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 16 Knowledge, Linz",
+                    "version": "5aed452119a60589b09659e3c4cd155f1e8c905bdfed18c210c7a0490e3ecb3f",
+                    "cards": 34,
+                    "tab": "GA 070a 16 Knowledge, Linz"
+                },
+                {
+                    "name": "GA 070a 17 German spirit 2",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 17 German spirit 2",
+                    "version": "ea1b77ab8316712fd2a79d62b1b75727da37dfe03303953e6db5a5e03b2a3ce7",
+                    "cards": 54,
+                    "tab": "GA 070a 17 German spirit 2"
+                },
+                {
+                    "name": "GA 070a 18 National soul 3",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 18 National soul 3",
+                    "version": "ba802e30ce9c157d4e8bd25bba8eaec8e04ffd43278a76f1898645fb716cdbbb",
+                    "cards": 49,
+                    "tab": "GA 070a 18 National soul 3"
+                },
+                {
+                    "name": "GA 070a 19 Barbarian people 5",
+                    "source": "GA 070a Human Soul, Fate, Death.xlsx#GA 070a 19 Barbarian people 5",
+                    "version": "b408139a273edc0f5d63db76b2d10177b78d47f16978b88d55966150602df2d1",
+                    "cards": 32,
+                    "tab": "GA 070a 19 Barbarian people 5"
+                }
+            ]
+        },
+        {
+            "file": "GA 070b Eternal Forces of the Soul.xlsx",
+            "bytes": 68855,
+            "sha256": "13b0916759904c4e958241aa4f321948726722b88d6a4218a8224863f1ac9247",
+            "group": [
+                "GA",
+                "GA 070b Eternal Forces of the Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 070b 01a German idealism 1",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 01a German idealism 1",
+                    "version": "d2c27fd27f0d0cb477a0611ed0a06313a491f04c62e2b494a73f5b353d30e32d",
+                    "cards": 38,
+                    "tab": "GA 070b 01a German idealism 1"
+                },
+                {
+                    "name": "GA 070b 01b German idealism 2",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 01b German idealism 2",
+                    "version": "d2ba03bdd3d6bfed9af97ad37899358aa053177a808b24fb52c4d220ed3451f4",
+                    "cards": 50,
+                    "tab": "GA 070b 01b German idealism 2"
+                },
+                {
+                    "name": "GA 070b 02a Eternal forces 1",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 02a Eternal forces 1",
+                    "version": "ee25c7ab5cbf4dac1e7209448d203168b6ffdd002f01d9cd01b86fe21d7679f2",
+                    "cards": 41,
+                    "tab": "GA 070b 02a Eternal forces 1"
+                },
+                {
+                    "name": "GA 070b 02b Eternal forces 2",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 02b Eternal forces 2",
+                    "version": "65b2b16620733b1d32af2415a5706f75cc0d08256a7391e3d77ff1fe23cb5253",
+                    "cards": 39,
+                    "tab": "GA 070b 02b Eternal forces 2"
+                },
+                {
+                    "name": "GA 070b 03 Arena of thought",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 03 Arena of thought",
+                    "version": "bbca84e6861e7853fb68202b47e1de2ef99a6e4322c061b99bef1a336e12e6ac",
+                    "cards": 55,
+                    "tab": "GA 070b 03 Arena of thought"
+                },
+                {
+                    "name": "GA 070b 04 Eternal forces 3",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 04 Eternal forces 3",
+                    "version": "2210437a53a8967dc10064feb34b46e9dead42ba94caff0892e0f99cb350686b",
+                    "cards": 34,
+                    "tab": "GA 070b 04 Eternal forces 3"
+                },
+                {
+                    "name": "GA 070b 05a Eternal paths 1",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 05a Eternal paths 1",
+                    "version": "b5db156ddc24d5c16a9ad770e369fb68448f8cc710244cbb6b90d7cdba0d131e",
+                    "cards": 35,
+                    "tab": "GA 070b 05a Eternal paths 1"
+                },
+                {
+                    "name": "GA 070b 05b Eternal paths 2",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 05b Eternal paths 2",
+                    "version": "71ac419f99054e55e72b5fb612224787c1753f5bff09166e9be01ecf19538844",
+                    "cards": 38,
+                    "tab": "GA 070b 05b Eternal paths 2"
+                },
+                {
+                    "name": "GA 070b 06 Eternal paths 3",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 06 Eternal paths 3",
+                    "version": "e46ab64fa03c9ccb0bc0d6b62dd144cfe9e6386493a1bb11eb6fa1c6d1cef5e3",
+                    "cards": 38,
+                    "tab": "GA 070b 06 Eternal paths 3"
+                },
+                {
+                    "name": "GA 070b 07 Supersensible being",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 07 Supersensible being",
+                    "version": "dbe0f123d23b5d97ab7571e902e4228fdc714d149e67d1b70eb8b7ceb7bdf051",
+                    "cards": 56,
+                    "tab": "GA 070b 07 Supersensible being"
+                },
+                {
+                    "name": "GA 070b 08 Science and Dornach",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 08 Science and Dornach",
+                    "version": "afee239d4c92875836e625801ed7808221170daeb01d895d19e9ba25a8586fdb",
+                    "cards": 53,
+                    "tab": "GA 070b 08 Science and Dornach"
+                },
+                {
+                    "name": "GA 070b 09a German idealism 3",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 09a German idealism 3",
+                    "version": "dace87115e348eac7fd4abc9e89c1acd9ef7a9431a772b498b1d4659b4b24fd2",
+                    "cards": 44,
+                    "tab": "GA 070b 09a German idealism 3"
+                },
+                {
+                    "name": "GA 070b 09b German idealism 4",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 09b German idealism 4",
+                    "version": "740ba39792dc8c7f779ba529a7f921dafe96ffa0dfe06c8d22044702ca9ddf39",
+                    "cards": 39,
+                    "tab": "GA 070b 09b German idealism 4"
+                },
+                {
+                    "name": "GA 070b 10 German idealism 5",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 10 German idealism 5",
+                    "version": "bbaee01d318485b97b4301f09a95af854be67f456de9d25836a1635020f90b25",
+                    "cards": 44,
+                    "tab": "GA 070b 10 German idealism 5"
+                },
+                {
+                    "name": "GA 070b 11 Forgotten quest 1",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 11 Forgotten quest 1",
+                    "version": "92b8550c9726ce4f49d083896e90e48a745c0c30cc3aeda161964f942ec1469e",
+                    "cards": 35,
+                    "tab": "GA 070b 11 Forgotten quest 1"
+                },
+                {
+                    "name": "GA 070b 12 Forgotten quest 2",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 12 Forgotten quest 2",
+                    "version": "39039f7dd0501580299f1f9a796524a047ffe49f3206f4a5c5e82db04591fb38",
+                    "cards": 42,
+                    "tab": "GA 070b 12 Forgotten quest 2"
+                },
+                {
+                    "name": "GA 070b 13 Forgotten quest 3",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 13 Forgotten quest 3",
+                    "version": "d53aec6bab82383e3efb27594e60fb1a28aba159eca7d336473741ece05b922c",
+                    "cards": 33,
+                    "tab": "GA 070b 13 Forgotten quest 3"
+                },
+                {
+                    "name": "GA 070b 15a Studying the soul 1",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 15a Studying the soul 1",
+                    "version": "649ee647c8ee4500a2d9b38222a49fad55c67e2e7a8cbe8d8c1708ca0a16d77b",
+                    "cards": 38,
+                    "tab": "GA 070b 15a Studying the soul 1"
+                },
+                {
+                    "name": "GA 070b 15b Studying the soul 2",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 15b Studying the soul 2",
+                    "version": "2ce071f2423a56f501a8c00690417d1f5899d2451f5e9dd2a134bbbfc8142061",
+                    "cards": 41,
+                    "tab": "GA 070b 15b Studying the soul 2"
+                },
+                {
+                    "name": "GA 070b 16a Forgotten quest 4",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 16a Forgotten quest 4",
+                    "version": "e269bcaabd62e3b626dd9900168eed261955a906e50326c1676a1a92bbdb7b7c",
+                    "cards": 39,
+                    "tab": "GA 070b 16a Forgotten quest 4"
+                },
+                {
+                    "name": "GA 070b 16b Forgotten quest 5",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 16b Forgotten quest 5",
+                    "version": "4f9e175c9e4ab9c484c866767763131f4706d0e86720d1472ffae39d02d9b257",
+                    "cards": 37,
+                    "tab": "GA 070b 16b Forgotten quest 5"
+                },
+                {
+                    "name": "GA 070b 17a Healthy soul life 1",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 17a Healthy soul life 1",
+                    "version": "344eebf0ddb9f6aa1d25d553c449f00e40749977ad74d51c91fef35ac9e4fb60",
+                    "cards": 33,
+                    "tab": "GA 070b 17a Healthy soul life 1"
+                },
+                {
+                    "name": "GA 070b 17b Healthy soul life 2",
+                    "source": "GA 070b Eternal Forces of the Soul.xlsx#GA 070b 17b Healthy soul life 2",
+                    "version": "2195eb5cd22dd01ecb73067fa34a57060b43cfbc967bae18e229e6e7020c90b1",
+                    "cards": 38,
+                    "tab": "GA 070b 17b Healthy soul life 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 071a Soul Immortality, Destiny.xlsx",
+            "bytes": 80084,
+            "sha256": "46b61075926d24298b03e1a30d8d5048b44e3d20d1db68682d740c70906c3a39",
+            "group": [
+                "GA",
+                "GA 071a Soul Immortality, Destiny"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 071a 01a Task and Dornach 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 01a Task and Dornach 1",
+                    "version": "4bbe66b5e1a3ae099ac993c3fc6d99e12efe521dc9435d12a8931c8c5f8768b4",
+                    "cards": 40,
+                    "tab": "GA 071a 01a Task and Dornach 1"
+                },
+                {
+                    "name": "GA 071a 01b Task and Dornach 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 01b Task and Dornach 2",
+                    "version": "1f67a2a091b06cd70e9548e6e55d249500f26beb028dc62fbeb650adbf13911c",
+                    "cards": 41,
+                    "tab": "GA 071a 01b Task and Dornach 2"
+                },
+                {
+                    "name": "GA 071a 02a Human life 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 02a Human life 1",
+                    "version": "82669f20ffddcf2486191c2736a8653ffbf73650c6add25d8c67e300b3eb2348",
+                    "cards": 44,
+                    "tab": "GA 071a 02a Human life 1"
+                },
+                {
+                    "name": "GA 071a 02b Human life 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 02b Human life 2",
+                    "version": "973e7886556b7bee69623bfc7bef102c365a04844a8554bb12bbfd826d8b62e0",
+                    "cards": 41,
+                    "tab": "GA 071a 02b Human life 2"
+                },
+                {
+                    "name": "GA 071a 03a The eternal soul 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 03a The eternal soul 1",
+                    "version": "914fe696bbf4e56e4ec3a838b74245113a04d1f8cc1b980a38c18145821fe5e4",
+                    "cards": 40,
+                    "tab": "GA 071a 03a The eternal soul 1"
+                },
+                {
+                    "name": "GA 071a 03b The eternal soul 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 03b The eternal soul 2",
+                    "version": "a2d7f324f3a449de683cdededf320a0987dc35dbe6cb8b49e87c47e15940027b",
+                    "cards": 44,
+                    "tab": "GA 071a 03b The eternal soul 2"
+                },
+                {
+                    "name": "GA 071a 04 Mysteries of man",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 04 Mysteries of man",
+                    "version": "f077af741eed3f68c467eb91ab83205c6acbee3c36991f2d62f5f43e890bc9a5",
+                    "cards": 49,
+                    "tab": "GA 071a 04 Mysteries of man"
+                },
+                {
+                    "name": "GA 071a 05 Soul and destiny 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 05 Soul and destiny 1",
+                    "version": "9f3e748c2f3dad273c3266fa75f8059f60689855319c9700a5d9a6b18f2d407c",
+                    "cards": 60,
+                    "tab": "GA 071a 05 Soul and destiny 1"
+                },
+                {
+                    "name": "GA 071a 06a Mystery of man 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 06a Mystery of man 1",
+                    "version": "95879c4df54ae3d70108b9e9d578a961c39a08471809d51b18d96e2b7d87aaaa",
+                    "cards": 47,
+                    "tab": "GA 071a 06a Mystery of man 1"
+                },
+                {
+                    "name": "GA 071a 06b Mystery of man 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 06b Mystery of man 2",
+                    "version": "3614e11265e4f16af3bb387ca327a3cba0a3a7a1d52ccac2f46523d1507174ce",
+                    "cards": 43,
+                    "tab": "GA 071a 06b Mystery of man 2"
+                },
+                {
+                    "name": "GA 071a 07 Soul and body 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 07 Soul and body 1",
+                    "version": "65257719e64ef566eebaa7540efbcad8f0abecf92885dc9d1d5f0db2195da3d5",
+                    "cards": 53,
+                    "tab": "GA 071a 07 Soul and body 1"
+                },
+                {
+                    "name": "GA 071a 08 Soul and destiny 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 08 Soul and destiny 2",
+                    "version": "9f88825c957ad7ee8e58eebb78baba502ed445f95a044d7988ac0f55e48e48db",
+                    "cards": 54,
+                    "tab": "GA 071a 08 Soul and destiny 2"
+                },
+                {
+                    "name": "GA 071a 09 Mysteries of life",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 09 Mysteries of life",
+                    "version": "472e3569b870465edd5656da5a5eeb0048ea636e9f24d06a6284061428de70d5",
+                    "cards": 55,
+                    "tab": "GA 071a 09 Mysteries of life"
+                },
+                {
+                    "name": "GA 071a 10a Soul mysteries 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 10a Soul mysteries 1",
+                    "version": "0edd3c378cb3c1006fc54fdde7f719be6973af9217c13f9201770acf8e52c246",
+                    "cards": 41,
+                    "tab": "GA 071a 10a Soul mysteries 1"
+                },
+                {
+                    "name": "GA 071a 10b Soul mysteries 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 10b Soul mysteries 2",
+                    "version": "53b254d0c5c9bd24bfc0c358eb1b47917a589f10d7460109e56c7dcb8a2a6e5a",
+                    "cards": 46,
+                    "tab": "GA 071a 10b Soul mysteries 2"
+                },
+                {
+                    "name": "GA 071a 11 Immortality 1",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 11 Immortality 1",
+                    "version": "50c5556453f801a448b9838ff8082073515a0960088b61a34d31b89bbb8e9592",
+                    "cards": 42,
+                    "tab": "GA 071a 11 Immortality 1"
+                },
+                {
+                    "name": "GA 071a 12a Soul and body 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 12a Soul and body 2",
+                    "version": "6ad37f2f38b7c3ce56171339885c53412d18bbbf920b48e1c47900bc65793463",
+                    "cards": 29,
+                    "tab": "GA 071a 12a Soul and body 2"
+                },
+                {
+                    "name": "GA 071a 12b Soul and body 3",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 12b Soul and body 3",
+                    "version": "469f2c2ded1469a51f7b3c04c922b2b990b9078bd83d11727daac5ac589b5906",
+                    "cards": 35,
+                    "tab": "GA 071a 12b Soul and body 3"
+                },
+                {
+                    "name": "GA 071a 13 Immortality 2",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 13 Immortality 2",
+                    "version": "9a1d5d02428e37bacd29b6e3f0c1f8d12c2d4a0b79fda772b9084c6cea5c0a24",
+                    "cards": 35,
+                    "tab": "GA 071a 13 Immortality 2"
+                },
+                {
+                    "name": "GA 071a 14 Soul and world",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 14 Soul and world",
+                    "version": "801153429bd427a867ec384703c39d08498a7be4a472faf1452edad9cd00852e",
+                    "cards": 46,
+                    "tab": "GA 071a 14 Soul and world"
+                },
+                {
+                    "name": "GA 071a 15 Immortality 3",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 15 Immortality 3",
+                    "version": "f98b13dc744cdfd3191f505aecd5b60826aa0df8858f3fb4f3508b152fd6938e",
+                    "cards": 44,
+                    "tab": "GA 071a 15 Immortality 3"
+                },
+                {
+                    "name": "GA 071a 16a Immortality 4",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 16a Immortality 4",
+                    "version": "bbcbff555066184c83b321c6390f64f7d9d6ff58c8b62099f484bd3d3cbe30b6",
+                    "cards": 38,
+                    "tab": "GA 071a 16a Immortality 4"
+                },
+                {
+                    "name": "GA 071a 16b Immortality 5",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 16b Immortality 5",
+                    "version": "7f27f125ec3b4fdc905b7b427b77e92a255029c4032539709e304cc727dde0b6",
+                    "cards": 40,
+                    "tab": "GA 071a 16b Immortality 5"
+                },
+                {
+                    "name": "GA 071a 17 Immortality 6",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 17 Immortality 6",
+                    "version": "3ce6bb095621a1e85679f776bc6f85f259680b2b2eff63b2ed2fb6c9772246f3",
+                    "cards": 47,
+                    "tab": "GA 071a 17 Immortality 6"
+                },
+                {
+                    "name": "GA 071a 18 Immortality 7",
+                    "source": "GA 071a Soul Immortality, Destiny.xlsx#GA 071a 18 Immortality 7",
+                    "version": "2f0239242ac8f4d7dd552cf2f09934328a5307b2472118e30339f3993462fb62",
+                    "cards": 27,
+                    "tab": "GA 071a 18 Immortality 7"
+                }
+            ]
+        },
+        {
+            "file": "GA 071b Man as Spirit and Soul.xlsx",
+            "bytes": 52426,
+            "sha256": "8f30efdfe4ec64e33a83bb73aeac70dd7021416e2b7e69eead84a558160f753c",
+            "group": [
+                "GA",
+                "GA 071b Man as Spirit and Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 071b 01 Spirit and soul 1",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 01 Spirit and soul 1",
+                    "version": "485349553b1d2bc87795ffc6ca786bcd89dbbc31c97ce854e68f7d80d3b09b93",
+                    "cards": 59,
+                    "tab": "GA 071b 01 Spirit and soul 1"
+                },
+                {
+                    "name": "GA 071b 02 Body, soul, spirit",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 02 Body, soul, spirit",
+                    "version": "3c7ea2e896298db5b13be37d78bd7faa5c0b849ebfc0ab63f6e8b6605193ca79",
+                    "cards": 53,
+                    "tab": "GA 071b 02 Body, soul, spirit"
+                },
+                {
+                    "name": "GA 071b 03 Spirit and soul 2",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 03 Spirit and soul 2",
+                    "version": "6ab7670d06041ee491c1858f0462c5794255e9c431e94bce8199057a676cd83c",
+                    "cards": 45,
+                    "tab": "GA 071b 03 Spirit and soul 2"
+                },
+                {
+                    "name": "GA 071b 04a The unconscious 1",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 04a The unconscious 1",
+                    "version": "39d1c8e65953d98565bfaad985055b775ce139802a1bfcf52bc715a1e184b9c2",
+                    "cards": 41,
+                    "tab": "GA 071b 04a The unconscious 1"
+                },
+                {
+                    "name": "GA 071b 04b The unconscious 2",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 04b The unconscious 2",
+                    "version": "bc58f31ee262276049aedd875b38a72f942a87ce93f82278415411403be93fa6",
+                    "cards": 45,
+                    "tab": "GA 071b 04b The unconscious 2"
+                },
+                {
+                    "name": "GA 071b 05 The unconscious 3",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 05 The unconscious 3",
+                    "version": "18db6c002fd414a4998ab403f87d4d540ba24c096d546c5d70fd57d77751e27b",
+                    "cards": 56,
+                    "tab": "GA 071b 05 The unconscious 3"
+                },
+                {
+                    "name": "GA 071b 06 The unconscious 4",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 06 The unconscious 4",
+                    "version": "80a28ed451b7a78d228933b27a23385330c7769e6c8cd02aedde62f4de964f2d",
+                    "cards": 27,
+                    "tab": "GA 071b 06 The unconscious 4"
+                },
+                {
+                    "name": "GA 071b 07 Art and life",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 07 Art and life",
+                    "version": "cf03a282a35e42bfb73e3332996a700b21c1c8f498171df0f7acaa2e652ec6f2",
+                    "cards": 37,
+                    "tab": "GA 071b 07 Art and life"
+                },
+                {
+                    "name": "GA 071b 08 Free will 1",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 08 Free will 1",
+                    "version": "2fb026affb29ac50934f2703862fd1b99d39641bfd03bc0923b5a577b82f2c1e",
+                    "cards": 59,
+                    "tab": "GA 071b 08 Free will 1"
+                },
+                {
+                    "name": "GA 071b 09a History 1",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 09a History 1",
+                    "version": "7f3599241b74ab1199554d2611360b79cabdd97cf299b2197ae0d69b6ddbcf8e",
+                    "cards": 40,
+                    "tab": "GA 071b 09a History 1"
+                },
+                {
+                    "name": "GA 071b 09b History 2",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 09b History 2",
+                    "version": "e55b47d3a8f5e245f1be047930ab4031084cc8023c68399e958d6592e29f5ffd",
+                    "cards": 41,
+                    "tab": "GA 071b 09b History 2"
+                },
+                {
+                    "name": "GA 071b 10 Free will 2",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 10 Free will 2",
+                    "version": "f2ca6916091f0700fa108618ae644dc5d039f1c61ec8ced30f9cbe6d76fac50f",
+                    "cards": 45,
+                    "tab": "GA 071b 10 Free will 2"
+                },
+                {
+                    "name": "GA 071b 11 History 3",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 11 History 3",
+                    "version": "d647ac951c1bec0ca81f3d898d8b50c55918c8e75cca3587f68ebb8ecf115ec5",
+                    "cards": 43,
+                    "tab": "GA 071b 11 History 3"
+                },
+                {
+                    "name": "GA 071b 12 Supersensible life 1",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 12 Supersensible life 1",
+                    "version": "218015ceb8371121fa0922ae48804a097bb83b28a01d6e4bd2daadec5d97836c",
+                    "cards": 49,
+                    "tab": "GA 071b 12 Supersensible life 1"
+                },
+                {
+                    "name": "GA 071b 13 Supersensible life 2",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 13 Supersensible life 2",
+                    "version": "d01f34b6c57c2a1c34ebdcf671f57232971bfb02321e08581ed7fc236d379657",
+                    "cards": 44,
+                    "tab": "GA 071b 13 Supersensible life 2"
+                },
+                {
+                    "name": "GA 071b 14 Supersensible life 3",
+                    "source": "GA 071b Man as Spirit and Soul.xlsx#GA 071b 14 Supersensible life 3",
+                    "version": "b44bc721cf48bf71c613221d42087e2f83f0d59e8bf1c02e6c6029df5cd4f38b",
+                    "cards": 34,
+                    "tab": "GA 071b 14 Supersensible life 3"
+                }
+            ]
+        },
+        {
             "file": "GA 073 Anthroposophy and the Sciences.xlsx",
             "bytes": 61445,
             "sha256": "56d974b6858250ddb049215471c633e80a81d87e71a533e3365e27a9ce0655dd",

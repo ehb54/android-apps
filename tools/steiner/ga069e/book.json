@@ -1,0 +1,27 @@
+{
+  "file": "GA 069e Future of Humanity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA069e/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 069e 01 Future of humanity", "page": "19101209p01.html 19110130p01.html", "places": "Munich, 9 December 1910, with notes from Cologne, 30 January 1911"},
+    {"id": "02", "name": "GA 069e 02 Against theosophy", "page": "19120108p01.html 19111127p01.html#1-12 19111127p01.html#16-28", "places": "Munich, 8 January 1912, with what Stuttgart, 27 November 1911, adds"},
+    {"id": "03", "name": "GA 069e 03 Defending theosophy", "page": "19120110p01.html 19111129p01.html#1-5 19111129p01.html#16-38", "places": "Munich, 10 January 1912, with what Stuttgart, 29 November 1911, adds"},
+    {"id": "04", "name": "GA 069e 04 Tasks of research", "page": "19120925p01.html", "places": "Basel, 25 September 1912"},
+    {"id": "05", "name": "GA 069e 05 The spirit and life", "page": "19120926p01.html", "places": "Basel, 26 September 1912"},
+    {"id": "06", "name": "GA 069e 06 Research truths", "page": "19130102p01.html", "places": "Cologne, 2 January 1913"},
+    {"id": "07a", "name": "GA 069e 07a Research errors 1", "page": "19130103p01.html#1-28", "places": "Cologne, 3 January 1913"},
+    {"id": "07b", "name": "GA 069e 07b Research errors 2", "page": "19130103p01.html#29-75", "places": "Cologne, 3 January 1913, continued"},
+    {"id": "08", "name": "GA 069e 08 Truths and errors", "page": "19130111p01.html#5-9 19130111p01.html#19-31 19130111p01.html#37-44 19130514p01.html", "places": "Leipzig, 11 January 1913 (what it adds to Cologne), and Strasbourg, 14 May 1913"},
+    {"id": "09", "name": "GA 069e 09 Goals, Nuremberg", "page": "19131108p01.html", "places": "Nuremberg, 8 November 1913"},
+    {"id": "10", "name": "GA 069e 10 Goals, Basel", "page": "19131201p01.html", "places": "Basel, 1 December 1913"},
+    {"id": "11a", "name": "GA 069e 11a Goals, Munich 1", "page": "19131207p01.html#1-10 19131207p01.html#16-31", "places": "Munich, 7 December 1913"},
+    {"id": "11b", "name": "GA 069e 11b Goals, Munich 2", "page": "19131207p01.html#32-66", "places": "Munich, 7 December 1913, continued"},
+    {"id": "12", "name": "GA 069e 12 Goals, Leipzig", "page": "19140103p01.html#1-32 19140103p01.html#38-54", "places": "Leipzig, 3 January 1914 (what it adds to the fuller lectures before it)"},
+    {"id": "13a", "name": "GA 069e 13a Living theosophy 1", "page": "19140104p01.html#1-30", "places": "Leipzig, 4 January 1914"},
+    {"id": "13b", "name": "GA 069e 13b Living theosophy 2", "page": "19140104p01.html#31-78", "places": "Leipzig, 4 January 1914, continued"},
+    {"id": "14", "name": "GA 069e 14 Antisophy, Berlin", "page": "19140127p01.html", "places": "Berlin, 27 January 1914"},
+    {"id": "15", "name": "GA 069e 15 Antisophy, two talks", "page": "19131110p01.html 19131209p01.html#1-8", "places": "Nuremberg, 10 November 1913, and Munich, 9 December 1913 (what it adds to the fuller lectures before it)"},
+    {"id": "16a", "name": "GA 069e 16a Religion, society 1", "page": "19140313p01.html#1-32", "places": "Basel, 13 March 1914"},
+    {"id": "16b", "name": "GA 069e 16b Religion, society 2", "page": "19140313p01.html#33-68", "places": "Basel, 13 March 1914, continued"},
+    {"id": "17", "name": "GA 069e 17 Zarathustra, notes", "page": "19110131p01.html 19120517p01.html 19130218p01.html 19140304p01.html", "places": "notes: Cologne, 31 January 1911 (Zarathustra), Munich, 17 May 1912 (spiritual knowledge), Stuttgart, 18 February 1913 (calculating horses) and 4 March 1914 (questions and answers)"}
+  ]
+}
