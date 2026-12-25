@@ -1,0 +1,18 @@
+{
+  "file": "GA 220 Living Knowledge of Nature.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA220/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 220 01 The need for Christ", "page": "https://rsarchive.org/Lectures/GA220/English/Singles/19230105s01.html", "places": "Dornach, 5 January 1923"},
+    {"id": "02", "name": "GA 220 02 Address to the young", "page": "19230106p01.html", "places": "Dornach, 6 January 1923"},
+    {"id": "03", "name": "GA 220 03 Man, metals and stars", "page": "19230107p01.html", "places": "Dornach, 7 January 1923"},
+    {"id": "04", "name": "GA 220 04 Bruno, Böhme, Bacon", "page": "19230112p01.html", "places": "Dornach, 12 January 1923"},
+    {"id": "05", "name": "GA 220 05 Salt and sulphur", "page": "https://rsarchive.org/Lectures/GA220/English/Singles/19230113p01.html", "places": "Dornach, 13 January 1923"},
+    {"id": "06", "name": "GA 220 06 Learning to wake up", "page": "19230114p01.html", "places": "Dornach, 14 January 1923"},
+    {"id": "07", "name": "GA 220 07 The three ideals", "page": "19230119p01.html", "places": "Dornach, 19 January 1923"},
+    {"id": "08", "name": "GA 220 08 The elemental beings", "page": "19230120p01.html", "places": "Dornach, 20 January 1923"},
+    {"id": "09", "name": "GA 220 09 Rising from the Fall", "page": "19230121p01.html", "places": "Dornach, 21 January 1923"},
+    {"id": "10", "name": "GA 220 10 Thought and the Fall", "page": "19230126p01.html", "places": "Dornach, 26 January 1923"},
+    {"id": "11", "name": "GA 220 11 Realism, Nominalism", "page": "19230127p01.html", "places": "Dornach, 27 January 1923"},
+    {"id": "12", "name": "GA 220 12 Electricity and evil", "page": "19230128p01.html", "places": "Dornach, 28 January 1923"}
+  ]
+}

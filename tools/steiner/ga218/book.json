@@ -1,0 +1,23 @@
+{
+  "file": "GA 218 Spirit and Human Organism.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA218/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 218 01 Experiences in sleep", "page": "19221009p01.html", "places": "Stuttgart, 9 October 1922"},
+    {"id": "02", "name": "GA 218 02 Death to new birth", "page": "19221014p01.html", "places": "Stuttgart, 14 October 1922"},
+    {"id": "03", "name": "GA 218 03 Rhythm, head, kidney", "page": "https://rsarchive.org/Lectures/GA218/English/MSV1975/19221020p01.html", "places": "Dornach, 20 October 1922"},
+    {"id": "04", "name": "GA 218 04 Food, organs, Sälde", "page": "https://rsarchive.org/Lectures/GA218/English/MSV1975/19221022p01.html", "places": "Dornach, 22 October 1922"},
+    {"id": "05", "name": "GA 218 05 Dark and light ages", "page": "https://rsarchive.org/Lectures/GA218/English/MSV1975/19221023p01.html", "places": "Dornach, 23 October 1922"},
+    {"id": "06", "name": "GA 218 06 Sleep and descent", "page": "https://rsarchive.org/Lectures/GA218/English/Singles/19221105p01.html", "places": "The Hague, 5 November 1922"},
+    {"id": "07", "name": "GA 218 07 Return to earth", "page": "https://rsarchive.org/Lectures/PlanSphere/19221112p02.html", "places": "London, 12 November 1922"},
+    {"id": "08", "name": "GA 218 08 Lucifer and Ahriman", "page": "https://rsarchive.org/Lectures/PlanSphere/19221116p02.html", "places": "London, 16 November 1922"},
+    {"id": "09", "name": "GA 218 09 Christ and karma", "page": "https://rsarchive.org/Lectures/PlanSphere/19221119p02.html", "places": "London, 19 November 1922"},
+    {"id": "10", "name": "GA 218 10 First steps", "page": "https://rsarchive.org/Lectures/GA218/English/APL1949/19221117p02.html", "places": "London, 17 November 1922"},
+    {"id": "11", "name": "GA 218 11 Christianity", "page": "https://rsarchive.org/Lectures/GA218/English/APL1949/19221118p01.html", "places": "London, 18 November 1922"},
+    {"id": "12", "name": "GA 218 12 Moral education", "page": "https://rsarchive.org/Lectures/GA304a/English/AP1996/19221119d01.html", "to": 25, "places": "London, 19 November 1922, on education (also counted to GA 304a)"},
+    {"id": "13", "name": "GA 218 13 The art of teaching", "page": "https://rsarchive.org/Lectures/GA304a/English/AP1996/19221120d01.html", "places": "London, 20 November 1922, on education (also counted to GA 304a)"},
+    {"id": "14", "name": "GA 218 14 Memory and love", "page": "19221204p01.html", "places": "Stuttgart, 4 December 1922"},
+    {"id": "15a", "name": "GA 218 15a Between two births", "page": "19221207p01.html", "from": 1, "to": 18, "places": "Berlin, 7 December 1922"},
+    {"id": "15b", "name": "GA 218 15b The descent to birth", "page": "19221207p01.html", "from": 19, "places": "Berlin, 7 December 1922"},
+    {"id": "16", "name": "GA 218 16 The ear and speech", "page": "https://rsarchive.org/Lectures/GA218/English/Singles/19221209p01.html", "places": "Stuttgart, 9 December 1922"}
+  ]
+}

@@ -21640,6 +21640,94 @@
             ]
         },
         {
+            "file": "GA 209 Cosmic Forces in Man.xlsx",
+            "bytes": 34692,
+            "sha256": "8c59b37d0ab21d8500e971798f78f6510a798cbd424281047fce8279cd219a93",
+            "group": [
+                "GA",
+                "GA 209 Cosmic Forces in Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 209 01 Cosmic forces",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 01 Cosmic forces",
+                    "version": "8c14887035c87a1e4d443ff1725c4852858cf706e1c7a4c6a83e9d2d60efb852",
+                    "cards": 49,
+                    "tab": "GA 209 01 Cosmic forces"
+                },
+                {
+                    "name": "GA 209 02 Soul life of man",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 02 Soul life of man",
+                    "version": "91dad4b6b9bcac7776106b6e54385b52eb16fc61d8d7ee09c7141ad3fb08454e",
+                    "cards": 49,
+                    "tab": "GA 209 02 Soul life of man"
+                },
+                {
+                    "name": "GA 209 03 Scandinavia",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 03 Scandinavia",
+                    "version": "c3e4288beeb91372aa3d556dea3855cdf3f5204f7a0e9339af69d799baa15f18",
+                    "cards": 55,
+                    "tab": "GA 209 03 Scandinavia"
+                },
+                {
+                    "name": "GA 209 04 Father and Christ",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 04 Father and Christ",
+                    "version": "121b3b3c19b6f2690a087c3b3a46c93e146d6786dcaf7674e9afa1ecdc833b8f",
+                    "cards": 55,
+                    "tab": "GA 209 04 Father and Christ"
+                },
+                {
+                    "name": "GA 209 05 Earth and heaven",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 05 Earth and heaven",
+                    "version": "b14ec43cf5edbfcf4c1b42c43d3ddae660591da0a2f7861b5ce4a8e852c87767",
+                    "cards": 47,
+                    "tab": "GA 209 05 Earth and heaven"
+                },
+                {
+                    "name": "GA 209 06 The alphabet",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 06 The alphabet",
+                    "version": "419e06fe5b6d031f6d823bde77c6139a209ef5a395bb0e6ab12d82eb6ce3f01b",
+                    "cards": 47,
+                    "tab": "GA 209 06 The alphabet"
+                },
+                {
+                    "name": "GA 209 07 Thinking and willing",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 07 Thinking and willing",
+                    "version": "f554eb938a870c7c15ead901d082529ce7a95aa7e790f7f3544bd8838158d4dc",
+                    "cards": 34,
+                    "tab": "GA 209 07 Thinking and willing"
+                },
+                {
+                    "name": "GA 209 08 Maya East and West",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 08 Maya East and West",
+                    "version": "a4ab8154401819908f10cb3d657a35c9356254302d14e202ec0f9f9ac4731f87",
+                    "cards": 38,
+                    "tab": "GA 209 08 Maya East and West"
+                },
+                {
+                    "name": "GA 209 09 Epiphany, Christmas",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 09 Epiphany, Christmas",
+                    "version": "efdb82fafdd823e1676bffdc5a8c07fa194e9d261209e640a6f76cd3c8f970f5",
+                    "cards": 42,
+                    "tab": "GA 209 09 Epiphany, Christmas"
+                },
+                {
+                    "name": "GA 209 10 The cosmic Christ",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 10 The cosmic Christ",
+                    "version": "6c3ec129d3a8dc9a5be4b564ac61ab61a777cecb1deee63210cf4e93b3565708",
+                    "cards": 46,
+                    "tab": "GA 209 10 The cosmic Christ"
+                },
+                {
+                    "name": "GA 209 11 Initiation, freedom",
+                    "source": "GA 209 Cosmic Forces in Man.xlsx#GA 209 11 Initiation, freedom",
+                    "version": "3b290fa6fd85280aace66b6fa08946b260fa585c1f5554e678caaa491585bdb8",
+                    "cards": 38,
+                    "tab": "GA 209 11 Initiation, freedom"
+                }
+            ]
+        },
+        {
             "file": "GA 210 Old and New Methods of Initiation.xlsx",
             "bytes": 46876,
             "sha256": "d9ef472e867bad3fb8ffbcab1e5c68c30ad11ba5809042483e23fdd90f518fa0",
@@ -21749,6 +21837,101 @@
             ]
         },
         {
+            "file": "GA 211 The Mystery of the Sun.xlsx",
+            "bytes": 40669,
+            "sha256": "7adcced6210320d5006ce91479eb5a3c6145951a1ed21da1c6de287ad1c238ad",
+            "group": [
+                "GA",
+                "GA 211 The Mystery of the Sun"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 211 01 Sleep, waking, dream",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 01 Sleep, waking, dream",
+                    "version": "b8806bf62d1024a24f4e947afc41482592f872b4605ba7e602afcec5bd19d797",
+                    "cards": 55,
+                    "tab": "GA 211 01 Sleep, waking, dream"
+                },
+                {
+                    "name": "GA 211 02 Night consciousness",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 02 Night consciousness",
+                    "version": "0dc9da9a0e5b88db01285eff46485e8877e509de4aa438c2a71e357d01b4577b",
+                    "cards": 47,
+                    "tab": "GA 211 02 Night consciousness"
+                },
+                {
+                    "name": "GA 211 03 Changing worldviews",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 03 Changing worldviews",
+                    "version": "31b2236bb130cd6f3ea9dcdcc989024ea67098891b15cdae1fd2f0e089a83e40",
+                    "cards": 45,
+                    "tab": "GA 211 03 Changing worldviews"
+                },
+                {
+                    "name": "GA 211 04 Breathing in history",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 04 Breathing in history",
+                    "version": "46bb2227268ef0e5488c866c7a1096d6062ee7af582d37b386dcbefa376844a3",
+                    "cards": 47,
+                    "tab": "GA 211 04 Breathing in history"
+                },
+                {
+                    "name": "GA 211 05 Greek art",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 05 Greek art",
+                    "version": "63e37731e8331c595d9b48361792d68fd0c574fe85a92cc4858a0e121c7d7e3a",
+                    "cards": 44,
+                    "tab": "GA 211 05 Greek art"
+                },
+                {
+                    "name": "GA 211 06 Word of the world",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 06 Word of the world",
+                    "version": "0f36e308cac8276d1187b5b901a89ee5fde2578244a2dc058a6a28288a0d7ca4",
+                    "cards": 35,
+                    "tab": "GA 211 06 Word of the world"
+                },
+                {
+                    "name": "GA 211 07 Esoteric Christianity",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 07 Esoteric Christianity",
+                    "version": "32f013adf97e1047cc1e9c2a4d2af4e7aa10908ea92a521c9112c5c822ad2134",
+                    "cards": 53,
+                    "tab": "GA 211 07 Esoteric Christianity"
+                },
+                {
+                    "name": "GA 211 08 The risen Christ",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 08 The risen Christ",
+                    "version": "49a4d248c3f6307d8e427625770c67a2fbd2b3d9398e97ab16882b8e07774191",
+                    "cards": 55,
+                    "tab": "GA 211 08 The risen Christ"
+                },
+                {
+                    "name": "GA 211 09 Insight, initiation",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 09 Insight, initiation",
+                    "version": "2dfd3843a5d738aae09845b33d2a4eae606b00271fba4cb3134fcddf9c0f341e",
+                    "cards": 56,
+                    "tab": "GA 211 09 Insight, initiation"
+                },
+                {
+                    "name": "GA 211 10 Knowledge of Christ",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 10 Knowledge of Christ",
+                    "version": "0c614589878a8a8fb7ab1673a37d5d7b3f03655f6eab30354811d3ddef5fec7c",
+                    "cards": 56,
+                    "tab": "GA 211 10 Knowledge of Christ"
+                },
+                {
+                    "name": "GA 211 11 The threefold sun",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 11 The threefold sun",
+                    "version": "c299b3c153e05e60358c3ea03583aa0f01f86818761f9836b8e38e3f7dff0e14",
+                    "cards": 55,
+                    "tab": "GA 211 11 The threefold sun"
+                },
+                {
+                    "name": "GA 211 12 Spirit of Christ",
+                    "source": "GA 211 The Mystery of the Sun.xlsx#GA 211 12 Spirit of Christ",
+                    "version": "0b808be1d0b98fba717f915cf5b84b2f2d86c3205808e169f3e397faf7bb8f15",
+                    "cards": 54,
+                    "tab": "GA 211 12 Spirit of Christ"
+                }
+            ]
+        },
+        {
             "file": "GA 212 Human Soul and World Evolution.xlsx",
             "bytes": 32234,
             "sha256": "b9fa60f22f549e8f4146ccd39ce37fd3a4ebb0c54a58ec97dbcab7463b77fd61",
@@ -21826,6 +22009,108 @@
                     "version": "350c02022bacba7b5b84cccd720e7f03e0ddf6f2374d64ee9a6e8f59f706950d",
                     "cards": 41,
                     "tab": "GA 212 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 213 Human Questions, Cosmic Answers.xlsx",
+            "bytes": 43555,
+            "sha256": "adb5532d987e86bb1cb2516a19832127d36b15b12cc87ef862534cfe803b55ad",
+            "group": [
+                "GA",
+                "GA 213 Human Questions, Cosmic Answers"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 213 01 Soul and dimensions",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 01 Soul and dimensions",
+                    "version": "406e9c516d41265bca82f76534c25b02f7546f8e34e2747cd27446fd480806f9",
+                    "cards": 49,
+                    "tab": "GA 213 01 Soul and dimensions"
+                },
+                {
+                    "name": "GA 213 02 Sun, moon and riddles",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 02 Sun, moon and riddles",
+                    "version": "beeefe10a1da915f4ad5dcaa47da53d31f3f6123aa9ddc72b570b45b3750615c",
+                    "cards": 52,
+                    "tab": "GA 213 02 Sun, moon and riddles"
+                },
+                {
+                    "name": "GA 213 03 Planets and man",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 03 Planets and man",
+                    "version": "df55ecb249ae4f488709957da7740daaceffd0f745208a14ccd7f0550db43553",
+                    "cards": 45,
+                    "tab": "GA 213 03 Planets and man"
+                },
+                {
+                    "name": "GA 213 04 Cosmos from outside",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 04 Cosmos from outside",
+                    "version": "16037fa27604f90c79da78ae461b1e3a7065f4ac79144d032567de9f449e8ee5",
+                    "cards": 41,
+                    "tab": "GA 213 04 Cosmos from outside"
+                },
+                {
+                    "name": "GA 213 05 Slate and limestone",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 05 Slate and limestone",
+                    "version": "5ae3e002e900f204ef93f6b85b17f65c9b4b548dad6d0a9960ccde1bbdaae340",
+                    "cards": 55,
+                    "tab": "GA 213 05 Slate and limestone"
+                },
+                {
+                    "name": "GA 213 06 Brentano's tragedy",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 06 Brentano's tragedy",
+                    "version": "562cacccc1dd3650bb6b70cbf5cd515b2164313afcf69e9759d2ee51c924224c",
+                    "cards": 55,
+                    "tab": "GA 213 06 Brentano's tragedy"
+                },
+                {
+                    "name": "GA 213 07 Dead thought",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 07 Dead thought",
+                    "version": "548cc43c0d9a3633d265030d044966e0653751d4eccded91c1b6f850cd814d64",
+                    "cards": 55,
+                    "tab": "GA 213 07 Dead thought"
+                },
+                {
+                    "name": "GA 213 08 Brentano, Fick, Wahle",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 08 Brentano, Fick, Wahle",
+                    "version": "d5e4183629c1ee2771b014eacee6b8ea73855a60a46f14770234399fd597863a",
+                    "cards": 54,
+                    "tab": "GA 213 08 Brentano, Fick, Wahle"
+                },
+                {
+                    "name": "GA 213 09 Doubt and conviction",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 09 Doubt and conviction",
+                    "version": "3dc1db043ea3f23a5ce29f5977478f9994e7328c9b9f42abd4a9489c32320306",
+                    "cards": 47,
+                    "tab": "GA 213 09 Doubt and conviction"
+                },
+                {
+                    "name": "GA 213 10 Scholastics, Ahriman",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 10 Scholastics, Ahriman",
+                    "version": "495c7f2e3880353481735cdf11c85546a00dbb290ec1caa69913b2ad3f0301e5",
+                    "cards": 42,
+                    "tab": "GA 213 10 Scholastics, Ahriman"
+                },
+                {
+                    "name": "GA 213 11 Iamblichus and Julian",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 11 Iamblichus and Julian",
+                    "version": "fb21ef53f27e377b2b3a6e26e2b7efacfe9816ddad164f29f18bad08c094d3ad",
+                    "cards": 47,
+                    "tab": "GA 213 11 Iamblichus and Julian"
+                },
+                {
+                    "name": "GA 213 12 Werfel's Mirror Man",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 12 Werfel's Mirror Man",
+                    "version": "4b24ada5a8a51344d6db5ae4dcd0b3f1cab7e3d5c8ed6bdc62aaa7cdde75b885",
+                    "cards": 52,
+                    "tab": "GA 213 12 Werfel's Mirror Man"
+                },
+                {
+                    "name": "GA 213 13 Cosmos and Mendel",
+                    "source": "GA 213 Human Questions, Cosmic Answers.xlsx#GA 213 13 Cosmos and Mendel",
+                    "version": "2c4c7ea2a1b5b7a79667d5b229a7c93b342d6289c67a47fae00bdc27c5c5d71d",
+                    "cards": 53,
+                    "tab": "GA 213 13 Cosmos and Mendel"
                 }
             ]
         },
@@ -22168,6 +22453,217 @@
             ]
         },
         {
+            "file": "GA 217a The Task of Youth.xlsx",
+            "bytes": 32985,
+            "sha256": "72873844a8e0f6325a4107c3470d786c43fdad98e44d8576c888799dd7b63f5b",
+            "group": [
+                "GA",
+                "GA 217a The Task of Youth"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 217a 01 Open research",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 01 Open research",
+                    "version": "02b2b59e5758ab6386d56182bb379d51fb1f39ff40887590e75d72ab8086a2cf",
+                    "cards": 36,
+                    "tab": "GA 217a 01 Open research"
+                },
+                {
+                    "name": "GA 217a 02 Scientific life",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 02 Scientific life",
+                    "version": "0a1cf71e1fc4697c050be35ba7266ef0df82a925ff210fc61b9b71a91cf207fa",
+                    "cards": 40,
+                    "tab": "GA 217a 02 Scientific life"
+                },
+                {
+                    "name": "GA 217a 03 The youth movement",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 03 The youth movement",
+                    "version": "7cf494186210a3722995661aff97e80ce3e2986a4aef35cffaa7289bb6060f46",
+                    "cards": 32,
+                    "tab": "GA 217a 03 The youth movement"
+                },
+                {
+                    "name": "GA 217a 04 University work",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 04 University work",
+                    "version": "207ca7a3c0addc073a57dbb0646aba068153f3e7ad9357e40634a30d969f38a9",
+                    "cards": 38,
+                    "tab": "GA 217a 04 University work"
+                },
+                {
+                    "name": "GA 217a 05 Youth movement 1921",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 05 Youth movement 1921",
+                    "version": "9dca8a9cf00d714c74aa676b650b547d467856d2d8ef57dc38d9b235e49364d2",
+                    "cards": 55,
+                    "tab": "GA 217a 05 Youth movement 1921"
+                },
+                {
+                    "name": "GA 217a 06 Society and youth",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 06 Society and youth",
+                    "version": "7cc21d2dfc32c3657333cc9f49ef98452414193a81cbe2548e696a42eb0bbf17",
+                    "cards": 56,
+                    "tab": "GA 217a 06 Society and youth"
+                },
+                {
+                    "name": "GA 217a 07 The Youth Section",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 07 The Youth Section",
+                    "version": "63d6069b99f42d4f004bfdd529540d0c899174875638d12df52d2722d0f42dd0",
+                    "cards": 48,
+                    "tab": "GA 217a 07 The Youth Section"
+                },
+                {
+                    "name": "GA 217a 08 Breslau, answers",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 08 Breslau, answers",
+                    "version": "84c9f6ad38bb4338c40e7d7c08f03e5b05dc51e6ff926cbdac094560be816b5f",
+                    "cards": 55,
+                    "tab": "GA 217a 08 Breslau, answers"
+                },
+                {
+                    "name": "GA 217a 09 Search in nature",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 09 Search in nature",
+                    "version": "3e380a7ec3cd8bc191496d170e5e464ac0e2778d61f2853b90a396c5a8c2d7c8",
+                    "cards": 53,
+                    "tab": "GA 217a 09 Search in nature"
+                },
+                {
+                    "name": "GA 217a 10 A talk to the young",
+                    "source": "GA 217a The Task of Youth.xlsx#GA 217a 10 A talk to the young",
+                    "version": "613bb37f6381caaedd116abe14d5e4655595b37ea1b39bd731ddefb6df3f5465",
+                    "cards": 36,
+                    "tab": "GA 217a 10 A talk to the young"
+                }
+            ]
+        },
+        {
+            "file": "GA 218 Spirit and Human Organism.xlsx",
+            "bytes": 58554,
+            "sha256": "dc374c9a7ffa9cd6d2f55c47e47cfae60924ad87c0876b2ed6e65aaca95bc182",
+            "group": [
+                "GA",
+                "GA 218 Spirit and Human Organism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 218 01 Experiences in sleep",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 01 Experiences in sleep",
+                    "version": "cfc274ed8e3a66f1286d5316b0405362f57195f88b6f03e3e8d734a2c51d346e",
+                    "cards": 55,
+                    "tab": "GA 218 01 Experiences in sleep"
+                },
+                {
+                    "name": "GA 218 02 Death to new birth",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 02 Death to new birth",
+                    "version": "612ed0f0640b2692e4e986f688dc62b0e1303cf051a3c6f0f59a1cbb76d956c3",
+                    "cards": 55,
+                    "tab": "GA 218 02 Death to new birth"
+                },
+                {
+                    "name": "GA 218 03 Rhythm, head, kidney",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 03 Rhythm, head, kidney",
+                    "version": "e6b46735bfcae27ecf935900f43f6d991798d93e266230556015f87a0d966e0c",
+                    "cards": 47,
+                    "tab": "GA 218 03 Rhythm, head, kidney"
+                },
+                {
+                    "name": "GA 218 04 Food, organs, Sälde",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 04 Food, organs, Sälde",
+                    "version": "9da2718ccce3e3f662be5433723874d85dfc3dbf9c1f9d310b99523ae65b43d7",
+                    "cards": 55,
+                    "tab": "GA 218 04 Food, organs, Sälde"
+                },
+                {
+                    "name": "GA 218 05 Dark and light ages",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 05 Dark and light ages",
+                    "version": "dbbfc310f1d2d251dc3c153b7198f8830c8602a755b2fe406fd4af465a9bc6fd",
+                    "cards": 51,
+                    "tab": "GA 218 05 Dark and light ages"
+                },
+                {
+                    "name": "GA 218 06 Sleep and descent",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 06 Sleep and descent",
+                    "version": "aea0458baa24d273609d04102af711aa1a99a132ba4a007e09c5c1ae1f444496",
+                    "cards": 55,
+                    "tab": "GA 218 06 Sleep and descent"
+                },
+                {
+                    "name": "GA 218 07 Return to earth",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 07 Return to earth",
+                    "version": "941c960bf3c42341b57a425846c25594932293e3e419111c03ff4805c5a44cc3",
+                    "cards": 41,
+                    "tab": "GA 218 07 Return to earth"
+                },
+                {
+                    "name": "GA 218 08 Lucifer and Ahriman",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 08 Lucifer and Ahriman",
+                    "version": "65dd4287e873a32d1b09e6cfd6cff120790d1f56fbf705619abe53dd320b0308",
+                    "cards": 55,
+                    "tab": "GA 218 08 Lucifer and Ahriman"
+                },
+                {
+                    "name": "GA 218 09 Christ and karma",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 09 Christ and karma",
+                    "version": "82d8709d3e89475ea5908333a120610f385332d677b07162c44c9e5284ccbd19",
+                    "cards": 56,
+                    "tab": "GA 218 09 Christ and karma"
+                },
+                {
+                    "name": "GA 218 10 First steps",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 10 First steps",
+                    "version": "6b2d30586b1f6cbc83fb71ca0d18b7132584f53b9fbc3e9f3d6d04a86937c537",
+                    "cards": 55,
+                    "tab": "GA 218 10 First steps"
+                },
+                {
+                    "name": "GA 218 11 Christianity",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 11 Christianity",
+                    "version": "cd00415a7d01b101077b10160fd58b5359a7817e26dbb4b303e0aa0e441b6fc6",
+                    "cards": 55,
+                    "tab": "GA 218 11 Christianity"
+                },
+                {
+                    "name": "GA 218 12 Moral education",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 12 Moral education",
+                    "version": "3e6e40649e5bee2499486392d6643a76ab7b1e2be117b0406fcc6a81ea7ab050",
+                    "cards": 52,
+                    "tab": "GA 218 12 Moral education"
+                },
+                {
+                    "name": "GA 218 13 The art of teaching",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 13 The art of teaching",
+                    "version": "9425237d1e52e2b9936318f136425ae55e7624309c201aa27831597c9a3b7cf2",
+                    "cards": 56,
+                    "tab": "GA 218 13 The art of teaching"
+                },
+                {
+                    "name": "GA 218 14 Memory and love",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 14 Memory and love",
+                    "version": "a8f15973d6c7cedae4e978f3465a0425126c3a3e6aea1f973a9e55d47fd655ad",
+                    "cards": 52,
+                    "tab": "GA 218 14 Memory and love"
+                },
+                {
+                    "name": "GA 218 15a Between two births",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 15a Between two births",
+                    "version": "43920ef240e88b1099aed44751d84f2136bf6fccacb1ed2526f456925967dd36",
+                    "cards": 34,
+                    "tab": "GA 218 15a Between two births"
+                },
+                {
+                    "name": "GA 218 15b The descent to birth",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 15b The descent to birth",
+                    "version": "18d486ac66ff890420c2b360918299aef0b36b7bbe6734b6d7d7448c8fe85821",
+                    "cards": 46,
+                    "tab": "GA 218 15b The descent to birth"
+                },
+                {
+                    "name": "GA 218 16 The ear and speech",
+                    "source": "GA 218 Spirit and Human Organism.xlsx#GA 218 16 The ear and speech",
+                    "version": "c9815572ad492cc94b50983ae881b895b3c15655bec05fa3fc126ac062e20e91",
+                    "cards": 56,
+                    "tab": "GA 218 16 The ear and speech"
+                }
+            ]
+        },
+        {
             "file": "GA 219 Man and the World of Stars.xlsx",
             "bytes": 40808,
             "sha256": "d99d914e14f1b7d932bc907a84d6f82c61899fcd4d84a11a7e65f533367ad36d",
@@ -22259,6 +22755,175 @@
                     "version": "42c73248f17eb3de71abcb5ff8fae736bf168256a70fcc72c674273d07fd49fe",
                     "cards": 55,
                     "tab": "GA 219 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 220 Living Knowledge of Nature.xlsx",
+            "bytes": 38302,
+            "sha256": "eb034217bdaf134e523eee8a2046f8cc69da9c7105f6861cfbb0272079a0b0dd",
+            "group": [
+                "GA",
+                "GA 220 Living Knowledge of Nature"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 220 01 The need for Christ",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 01 The need for Christ",
+                    "version": "2965d4f8462bcbed14d24447cbbba91a78f97c2c700dd8afb91da458a7783000",
+                    "cards": 49,
+                    "tab": "GA 220 01 The need for Christ"
+                },
+                {
+                    "name": "GA 220 02 Address to the young",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 02 Address to the young",
+                    "version": "3b5fa6ed49108ffa70181dcca5460f5c47248c587d4939ac6fbbd0bf34d5eb4a",
+                    "cards": 36,
+                    "tab": "GA 220 02 Address to the young"
+                },
+                {
+                    "name": "GA 220 03 Man, metals and stars",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 03 Man, metals and stars",
+                    "version": "b12156497a96cf36a2e0bf1bd02e8da04178068077b1fb0cb2b4fd0bb0901267",
+                    "cards": 50,
+                    "tab": "GA 220 03 Man, metals and stars"
+                },
+                {
+                    "name": "GA 220 04 Bruno, Böhme, Bacon",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 04 Bruno, Böhme, Bacon",
+                    "version": "c58ada6073036cfd0482247f78e2e09d1cff23acfec7c041543915edbe3b75fd",
+                    "cards": 50,
+                    "tab": "GA 220 04 Bruno, Böhme, Bacon"
+                },
+                {
+                    "name": "GA 220 05 Salt and sulphur",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 05 Salt and sulphur",
+                    "version": "8401b01788bc2532e1f334beb9583aec46c57698eb3ae6074b6caaeabbf30eda",
+                    "cards": 48,
+                    "tab": "GA 220 05 Salt and sulphur"
+                },
+                {
+                    "name": "GA 220 06 Learning to wake up",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 06 Learning to wake up",
+                    "version": "bcec700066ec34601f4e3c5c2104fd6f4e61ca25686bbf5c341dedec9861a1ec",
+                    "cards": 44,
+                    "tab": "GA 220 06 Learning to wake up"
+                },
+                {
+                    "name": "GA 220 07 The three ideals",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 07 The three ideals",
+                    "version": "a6a7655c278ebbdde43330c96a1aa548363c5333bd7251c54313ce0f12ee1e45",
+                    "cards": 36,
+                    "tab": "GA 220 07 The three ideals"
+                },
+                {
+                    "name": "GA 220 08 The elemental beings",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 08 The elemental beings",
+                    "version": "89e4964b0e0f9fbbea69f85ef0ed79aa26a0bff68f884755ef05965b4fc4fa37",
+                    "cards": 51,
+                    "tab": "GA 220 08 The elemental beings"
+                },
+                {
+                    "name": "GA 220 09 Rising from the Fall",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 09 Rising from the Fall",
+                    "version": "edfc678c1fab898b55184514bb3aa69c2b2d2298fc23794fa887f58a1dce17e4",
+                    "cards": 51,
+                    "tab": "GA 220 09 Rising from the Fall"
+                },
+                {
+                    "name": "GA 220 10 Thought and the Fall",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 10 Thought and the Fall",
+                    "version": "990c0d2053b9592f73e234eeebde2b724bcf79ea2b9ccfbe0033caeaf619fdd0",
+                    "cards": 45,
+                    "tab": "GA 220 10 Thought and the Fall"
+                },
+                {
+                    "name": "GA 220 11 Realism, Nominalism",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 11 Realism, Nominalism",
+                    "version": "4c4f0521bc0711e2d682207a2b0f9df5c2b72a08803fa85f3b552a8d056f4eec",
+                    "cards": 42,
+                    "tab": "GA 220 11 Realism, Nominalism"
+                },
+                {
+                    "name": "GA 220 12 Electricity and evil",
+                    "source": "GA 220 Living Knowledge of Nature.xlsx#GA 220 12 Electricity and evil",
+                    "version": "53b51041801e12ba9e876272a0de79e7188627bc2a2140884b53eb456a0bd174",
+                    "cards": 46,
+                    "tab": "GA 220 12 Electricity and evil"
+                }
+            ]
+        },
+        {
+            "file": "GA 221 Earthly and Heavenly Knowledge.xlsx",
+            "bytes": 31320,
+            "sha256": "2daadbe9e520d68d9facd48235af7e715891cf433cf755687afd6b8119b5fabc",
+            "group": [
+                "GA",
+                "GA 221 Earthly and Heavenly Knowledge"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 221 01 Know Thyself",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 01 Know Thyself",
+                    "version": "2ede3f37e0cef06f3777aea27d594beb07efea032d2f3f3efa42d88b5c344032",
+                    "cards": 44,
+                    "tab": "GA 221 01 Know Thyself"
+                },
+                {
+                    "name": "GA 221 02 Sleep and thinking",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 02 Sleep and thinking",
+                    "version": "2cd9bcf6bdc9a523f2adf05c9d9450e871c33257ebee866d612eceb1e334e75c",
+                    "cards": 49,
+                    "tab": "GA 221 02 Sleep and thinking"
+                },
+                {
+                    "name": "GA 221 03 Dead thought, Society",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 03 Dead thought, Society",
+                    "version": "2d33624977cdb08662d7161c7e7b444c0fdcea94e1c28ff51975df1ae63568da",
+                    "cards": 56,
+                    "tab": "GA 221 03 Dead thought, Society"
+                },
+                {
+                    "name": "GA 221 04 Faust, Earth Spirit",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 04 Faust, Earth Spirit",
+                    "version": "7c89bf8794e07f04cfee16568d5078fe6ec8fc0fe493bcaa65b4de3d7fd187aa",
+                    "cards": 51,
+                    "tab": "GA 221 04 Faust, Earth Spirit"
+                },
+                {
+                    "name": "GA 221 05 From stars to man",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 05 From stars to man",
+                    "version": "64c536a72b6c68dff24b2b629ba4ad10331d3e41aa769d153edef187f6c71061",
+                    "cards": 44,
+                    "tab": "GA 221 05 From stars to man"
+                },
+                {
+                    "name": "GA 221 06 The invisible man",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 06 The invisible man",
+                    "version": "49839db855efc9b23d24da4b79211b505116ad796fce02126e42bd4c8b052c8e",
+                    "cards": 52,
+                    "tab": "GA 221 06 The invisible man"
+                },
+                {
+                    "name": "GA 221 07 Nietzsche's honesty",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 07 Nietzsche's honesty",
+                    "version": "6cf63f600bb414089e66143651f145caf3199cef0833b9425e2427ed6c671b40",
+                    "cards": 52,
+                    "tab": "GA 221 07 Nietzsche's honesty"
+                },
+                {
+                    "name": "GA 221 08 Morals and the body",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 08 Morals and the body",
+                    "version": "ed2516a31e6dedb221cb35fc41e2cd519c14278d260a65675fa7d360462b84b9",
+                    "cards": 45,
+                    "tab": "GA 221 08 Morals and the body"
+                },
+                {
+                    "name": "GA 221 09 Knowledge with love",
+                    "source": "GA 221 Earthly and Heavenly Knowledge.xlsx#GA 221 09 Knowledge with love",
+                    "version": "8faa32bb1a9ae5ba2113e202f9804a08a304b3a5089a060523642975b80c70a6",
+                    "cards": 54,
+                    "tab": "GA 221 09 Knowledge with love"
                 }
             ]
         },

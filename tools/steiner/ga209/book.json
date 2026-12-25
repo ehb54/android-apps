@@ -1,0 +1,17 @@
+{
+  "file": "GA 209 Cosmic Forces in Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA209/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 209 01 Cosmic forces", "page": "https://rsarchive.org/Lectures/GA209/English/APC1948/19211124p01.html", "places": "Oslo, 24 November 1921"},
+    {"id": "02", "name": "GA 209 02 Soul life of man", "page": "https://rsarchive.org/Lectures/GA209/English/APC1948/19211127p01.html", "places": "Oslo, 27 November 1921"},
+    {"id": "03", "name": "GA 209 03 Scandinavia", "page": "https://rsarchive.org/Lectures/GA209/English/APC1948/19211204p01.html", "places": "Oslo, 4 December 1921"},
+    {"id": "04", "name": "GA 209 04 Father and Christ", "page": "19211207p01.html", "places": "Berlin, 7 December 1921"},
+    {"id": "05", "name": "GA 209 05 Earth and heaven", "page": "19211212p01.html", "places": "Dornach, 12 December 1921"},
+    {"id": "06", "name": "GA 209 06 The alphabet", "page": "https://rsarchive.org/Lectures/GA209/English/Singles/19211218p01.html", "places": "Dornach, 18 December 1921"},
+    {"id": "07", "name": "GA 209 07 Thinking and willing", "page": "https://rsarchive.org/Lectures/GA209/English/Singles/19211223p01.html", "places": "Dornach, 23 December 1921"},
+    {"id": "08", "name": "GA 209 08 Maya East and West", "page": "19211224p01.html", "places": "Dornach, 24 December 1921"},
+    {"id": "09", "name": "GA 209 09 Epiphany, Christmas", "page": "19211225p01.html", "places": "Dornach, 25 December 1921"},
+    {"id": "10", "name": "GA 209 10 The cosmic Christ", "page": "https://rsarchive.org/Lectures/Christmas/19211226a01.html", "places": "Basel, 26 December 1921"},
+    {"id": "11", "name": "GA 209 11 Initiation, freedom", "page": "19211231p01.html", "places": "Dornach, 31 December 1921"}
+  ]
+}

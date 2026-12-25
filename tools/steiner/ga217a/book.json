@@ -1,0 +1,16 @@
+{
+  "file": "GA 217a The Task of Youth.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA217a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 217a 01 Open research", "page": "19201001p01.html", "from": 2, "places": "Dornach, 1 October 1920"},
+    {"id": "02", "name": "GA 217a 02 Scientific life", "page": "19201016p01.html", "places": "Dornach, 16 October 1920"},
+    {"id": "03", "name": "GA 217a 03 The youth movement", "page": "19210320p01.html", "places": "Stuttgart, 20 March 1921"},
+    {"id": "04", "name": "GA 217a 04 University work", "page": "19210409p01.html", "places": "Dornach, 9 April 1921"},
+    {"id": "05", "name": "GA 217a 05 Youth movement 1921", "page": "19210908p01.html", "places": "Stuttgart, 8 September 1921"},
+    {"id": "06", "name": "GA 217a 06 Society and youth", "page": "19230208p01.html 19230214p01.html", "places": "Stuttgart, 8 and 14 February 1923"},
+    {"id": "07", "name": "GA 217a 07 The Youth Section", "page": "19240224p01.html 19240309p01.html 19240316p01.html 19240323p01.html 19240330p01.html 19240406p01.html", "places": "Dornach, six letters and notices to the members, 24 February to 6 April 1924"},
+    {"id": "08", "name": "GA 217a 08 Breslau, answers", "page": "19240609p01.html", "places": "Wrocław (Breslau), 9 June 1924"},
+    {"id": "09", "name": "GA 217a 09 Search in nature", "page": "https://rsarchive.org/Lectures/GA217a/English/MP1984/19240617p01.html", "places": "Koberwitz, 17 June 1924"},
+    {"id": "10", "name": "GA 217a 10 A talk to the young", "page": "https://rsarchive.org/Lectures/GA217a/English/MP1992/19240720v01.html", "places": "Arnhem, 20 July 1924"}
+  ]
+}
