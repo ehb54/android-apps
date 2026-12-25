@@ -1,0 +1,12 @@
+{
+  "file": "GA 296 Education as a Social Problem.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA296/English/AP1969/",
+  "tabs": [
+    {"id": "01", "name": "GA 296 Lecture 01", "page": "19190809p01.html"},
+    {"id": "02", "name": "GA 296 Lecture 02", "page": "19190810p01.html"},
+    {"id": "03", "name": "GA 296 Lecture 03", "page": "19190811p01.html"},
+    {"id": "04", "name": "GA 296 Lecture 04", "page": "19190815p01.html"},
+    {"id": "05", "name": "GA 296 Lecture 05", "page": "19190816p01.html"},
+    {"id": "06", "name": "GA 296 Lecture 06", "page": "19190817p02.html"}
+  ]
+}

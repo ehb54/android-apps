@@ -1,0 +1,12 @@
+{
+  "file": "GA 299 The Genius of Language.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA299/English/AP1995/",
+  "tabs": [
+    {"id": "01", "name": "GA 299 Lecture 01", "page": "19191226d01.html"},
+    {"id": "02", "name": "GA 299 Lecture 02", "page": "19191228d01.html"},
+    {"id": "03", "name": "GA 299 Lecture 03", "page": "19191229d01.html"},
+    {"id": "04", "name": "GA 299 Lecture 04", "page": "19191231d01.html"},
+    {"id": "05", "name": "GA 299 Lecture 05", "page": "19200102d01.html"},
+    {"id": "06", "name": "GA 299 Lecture 06", "page": "19200103d01.html"}
+  ]
+}

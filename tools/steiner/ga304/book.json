@@ -1,0 +1,22 @@
+{
+  "file": "GA 304 Waldorf Education, Anthroposophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA304/English/AP1995/",
+  "tabs": [
+    {"id": "01a", "name": "GA 304 Lecture 01a", "page": "19210223d01.html", "from": 1, "to": 24},
+    {"id": "01b", "name": "GA 304 Lecture 01b", "page": "19210223d01.html", "from": 25, "to": 44},
+    {"id": "02a", "name": "GA 304 Lecture 02a", "page": "19210227d01.html", "from": 1, "to": 27},
+    {"id": "02b", "name": "GA 304 Lecture 02b", "page": "19210227d01.html", "from": 28, "to": 55},
+    {"id": "03a", "name": "GA 304 Lecture 03a", "page": "19210926d01.html", "from": 1, "to": 28},
+    {"id": "03b", "name": "GA 304 Lecture 03b", "page": "19210926d01.html", "from": 29, "to": 57},
+    {"id": "04a", "name": "GA 304 Lecture 04a", "page": "19211111d01.html", "from": 1, "to": 32},
+    {"id": "04b", "name": "GA 304 Lecture 04b", "page": "19211111d01.html", "from": 33, "to": 63},
+    {"id": "04c", "name": "GA 304 Lecture 04c", "page": "19211111d01.html", "from": 64, "to": 84},
+    {"id": "05a", "name": "GA 304 Lecture 05a", "page": "19211123d01.html", "from": 1, "to": 45},
+    {"id": "05b", "name": "GA 304 Lecture 05b", "page": "19211123d01.html", "from": 46, "to": 78},
+    {"id": "06a", "name": "GA 304 Lecture 06a", "page": "19211124d01.html", "from": 1, "to": 39},
+    {"id": "06b", "name": "GA 304 Lecture 06b", "page": "19211124d01.html", "from": 40, "to": 74},
+    {"id": "07", "name": "GA 304 Lecture 07", "page": "19220419d01.html"},
+    {"id": "08", "name": "GA 304 Lecture 08", "page": "19220423d01.html"},
+    {"id": "09", "name": "GA 304 Lecture 09", "page": "19220916d01.html"}
+  ]
+}

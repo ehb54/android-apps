@@ -14760,6 +14760,798 @@
             ]
         },
         {
+            "file": "GA 296 Education as a Social Problem.xlsx",
+            "bytes": 19956,
+            "sha256": "e755d0a88315fbefd3582e69a2e394ef579a5c0cd96ef83f877be9a59ee07f8b",
+            "group": [
+                "GA",
+                "GA 296 Education as a Social Problem"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 296 Lecture 01",
+                    "source": "GA 296 Education as a Social Problem.xlsx#GA 296 Lecture 01",
+                    "version": "898d308b562d67d22d4dafbcad599d5251866f528796ec2a26e853b153c4dee5",
+                    "cards": 60,
+                    "tab": "GA 296 Lecture 01"
+                },
+                {
+                    "name": "GA 296 Lecture 02",
+                    "source": "GA 296 Education as a Social Problem.xlsx#GA 296 Lecture 02",
+                    "version": "7c09c314e23ed184d558b881c67d10379162a558f038a3952d5d7610e2e8f761",
+                    "cards": 50,
+                    "tab": "GA 296 Lecture 02"
+                },
+                {
+                    "name": "GA 296 Lecture 03",
+                    "source": "GA 296 Education as a Social Problem.xlsx#GA 296 Lecture 03",
+                    "version": "7a13b6d29673ec1eb964ed0ac146ea0115831ce32b89f9afca65fbc5d506771f",
+                    "cards": 34,
+                    "tab": "GA 296 Lecture 03"
+                },
+                {
+                    "name": "GA 296 Lecture 04",
+                    "source": "GA 296 Education as a Social Problem.xlsx#GA 296 Lecture 04",
+                    "version": "6e870e3f41c3caa48786ba5d647686157f16ed9851f8a69e064ba42de18bd683",
+                    "cards": 47,
+                    "tab": "GA 296 Lecture 04"
+                },
+                {
+                    "name": "GA 296 Lecture 05",
+                    "source": "GA 296 Education as a Social Problem.xlsx#GA 296 Lecture 05",
+                    "version": "20cc0c717232eb90a03a2995a8934cbea6a7c6e68ce51d0984bef872fd84ca9c",
+                    "cards": 34,
+                    "tab": "GA 296 Lecture 05"
+                },
+                {
+                    "name": "GA 296 Lecture 06",
+                    "source": "GA 296 Education as a Social Problem.xlsx#GA 296 Lecture 06",
+                    "version": "fbac16bba4979c8cd96920685a478fee46a1f7c418fda2eaf1c03abac216e328",
+                    "cards": 53,
+                    "tab": "GA 296 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 297 Spirit of the Waldorf School.xlsx",
+            "bytes": 45130,
+            "sha256": "ba5d8a6fcf26dac10215629730f237d038d0674463d50e47d6088c0eac12dd5f",
+            "group": [
+                "GA",
+                "GA 297 Spirit of the Waldorf School"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 297 Lecture 01",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 01",
+                    "version": "f104bed7b7d4d4127d56da34e24655f0608925949340cc23b980039f45a94293",
+                    "cards": 61,
+                    "tab": "GA 297 Lecture 01"
+                },
+                {
+                    "name": "GA 297 Lecture 02",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 02",
+                    "version": "7d91156e3bf80bc57d9951684ab99602b66c0800697231bced73d5889fa46f18",
+                    "cards": 56,
+                    "tab": "GA 297 Lecture 02"
+                },
+                {
+                    "name": "GA 297 Lecture 03",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 03",
+                    "version": "c395cf17af42231168e457e7e47efb88068ed1ca037ae8a4054d552d315bf59a",
+                    "cards": 57,
+                    "tab": "GA 297 Lecture 03"
+                },
+                {
+                    "name": "GA 297 Lecture 04",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 04",
+                    "version": "080ad11f62e477afad6e839b68da4791e59793362baaa5d50b3defde342b6766",
+                    "cards": 60,
+                    "tab": "GA 297 Lecture 04"
+                },
+                {
+                    "name": "GA 297 Lecture 05a",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 05a",
+                    "version": "2e45c46282dc40ffcc49d6553f24fa304580fec6b36fdff9b7efb9a1e1656a94",
+                    "cards": 47,
+                    "tab": "GA 297 Lecture 05a"
+                },
+                {
+                    "name": "GA 297 Lecture 05b",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 05b",
+                    "version": "934eec3ca4e08b78555a34171cdd0fbfdf9a3821f751d4c107ea4dad22b97b3f",
+                    "cards": 45,
+                    "tab": "GA 297 Lecture 05b"
+                },
+                {
+                    "name": "GA 297 Lecture 06a",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 06a",
+                    "version": "35b71d9b7a1ea6c3f1503d757c0221939baeac21dc319752bed026d2d3551229",
+                    "cards": 40,
+                    "tab": "GA 297 Lecture 06a"
+                },
+                {
+                    "name": "GA 297 Lecture 06b",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 06b",
+                    "version": "cf0eb9e744e75390de4d3dfb8f3cdfaae8ed5f8fca2fb193b26aa229348c5134",
+                    "cards": 44,
+                    "tab": "GA 297 Lecture 06b"
+                },
+                {
+                    "name": "GA 297 Lecture 07",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 07",
+                    "version": "b74812e31224d39e1951c632218dddc5598e3c4e9e4863c8cc9607e6112556ac",
+                    "cards": 28,
+                    "tab": "GA 297 Lecture 07"
+                },
+                {
+                    "name": "GA 297 Lecture 08",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 08",
+                    "version": "c2456d79e23ec5431807ea4332346cb28356de89201b3fe3fb9f79b05365d882",
+                    "cards": 57,
+                    "tab": "GA 297 Lecture 08"
+                },
+                {
+                    "name": "GA 297 Lecture 09",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 09",
+                    "version": "7746b0f3f5f87fcec7242bc98b94dbdab6eca707315dc243298ceb0bc11f3d59",
+                    "cards": 48,
+                    "tab": "GA 297 Lecture 09"
+                },
+                {
+                    "name": "GA 297 Lecture 10a",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 10a",
+                    "version": "6d42d3b42d53cd5c275ef7a7eb99bd48833d348d4d76c6724b35a74efd270e88",
+                    "cards": 50,
+                    "tab": "GA 297 Lecture 10a"
+                },
+                {
+                    "name": "GA 297 Lecture 10b",
+                    "source": "GA 297 Spirit of the Waldorf School.xlsx#GA 297 Lecture 10b",
+                    "version": "58c897f25c776e53dfa9d7e41da0eef363fcb5fe8fdf886ee972c5316d9acf7d",
+                    "cards": 57,
+                    "tab": "GA 297 Lecture 10b"
+                }
+            ]
+        },
+        {
+            "file": "GA 298 Steiner in the Waldorf School.xlsx",
+            "bytes": 43118,
+            "sha256": "7c4d08bbd8a32e37537013d889cf8db9e6ea38845b9c64fe3b1bc91133b814bf",
+            "group": [
+                "GA",
+                "GA 298 Steiner in the Waldorf School"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 298 01 School Opening",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 01 School Opening",
+                    "version": "2e8faa4c36d6fdb7fcaaf8aec0b046c03e4b78e0b020b008f7af55f2341ccbaf",
+                    "cards": 44,
+                    "tab": "GA 298 01 School Opening"
+                },
+                {
+                    "name": "GA 298 02-03 First Assemblies",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 02-03 First Assemblies",
+                    "version": "1ee8b0c91bb7a9c7610441cb0c57fe329941dc62eb119eb0fe1dbed1b7088216",
+                    "cards": 28,
+                    "tab": "GA 298 02-03 First Assemblies"
+                },
+                {
+                    "name": "GA 298 04 Educational Practices",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 04 Educational Practices",
+                    "version": "1878cbbd81848da4e1bfdac82876add014b23d38f0baaedc4fb9df47848303f4",
+                    "cards": 43,
+                    "tab": "GA 298 04 Educational Practices"
+                },
+                {
+                    "name": "GA 298 05-06 Year One Ends",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 05-06 Year One Ends",
+                    "version": "287d70f3f2b49ea65f090d3d6acc560dbad3ee011b476bb1293bfecadc6981a0",
+                    "cards": 35,
+                    "tab": "GA 298 05-06 Year One Ends"
+                },
+                {
+                    "name": "GA 298 07 Parents' Evening 1921",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 07 Parents' Evening 1921",
+                    "version": "f2a3868bcdcd6c4c8ab0df763c5f34471cb09da5d26be4af43daeca1458561ca",
+                    "cards": 57,
+                    "tab": "GA 298 07 Parents' Evening 1921"
+                },
+                {
+                    "name": "GA 298 08-09 Year Two Ends",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 08-09 Year Two Ends",
+                    "version": "b9c2d3df241497e82332ca14a5290a9b283673362f8d1d959be7e80512abd5cc",
+                    "cards": 41,
+                    "tab": "GA 298 08-09 Year Two Ends"
+                },
+                {
+                    "name": "GA 298 10-11 Year Three Begins",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 10-11 Year Three Begins",
+                    "version": "70ba9847b5dbfe9d2b5b95f33f1cdcb34445e2049b6f5eab06154dc6c44988f8",
+                    "cards": 55,
+                    "tab": "GA 298 10-11 Year Three Begins"
+                },
+                {
+                    "name": "GA 298 12 Parents' Evening 1922",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 12 Parents' Evening 1922",
+                    "version": "94af5c4a8bfa506112f8564a5081b83496cbd775e6ddb36508c2f6ff7de7edc3",
+                    "cards": 64,
+                    "tab": "GA 298 12 Parents' Evening 1922"
+                },
+                {
+                    "name": "GA 298 13-14 Year Four Begins",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 13-14 Year Four Begins",
+                    "version": "0d683497a58463c2cae6078cc231862b0cc5b96fc0861888e6cea1f19aab86ea",
+                    "cards": 52,
+                    "tab": "GA 298 13-14 Year Four Begins"
+                },
+                {
+                    "name": "GA 298 15-17 Assemblies 1923",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 15-17 Assemblies 1923",
+                    "version": "6d7e71e05eef470b55ec6bcce6604d6d20e502efad447d95b56f1444fd3d2516",
+                    "cards": 31,
+                    "tab": "GA 298 15-17 Assemblies 1923"
+                },
+                {
+                    "name": "GA 298 18 Members' Meeting 1923",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 18 Members' Meeting 1923",
+                    "version": "612b3ba307eee22b268431ce47bfed6ea9863f28c3407f0581c32c353ff97876",
+                    "cards": 41,
+                    "tab": "GA 298 18 Members' Meeting 1923"
+                },
+                {
+                    "name": "GA 298 19 School and Home",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 19 School and Home",
+                    "version": "36b58126464b1e344ff557275e3d09d129f599c5ef88f63b316c86e2c1d4adc6",
+                    "cards": 36,
+                    "tab": "GA 298 19 School and Home"
+                },
+                {
+                    "name": "GA 298 20-21 Assemblies 1924",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 20-21 Assemblies 1924",
+                    "version": "a76f89151512172f73bd1abc8cabdb8cc7e6fc404709e9a17c395209d90d0617",
+                    "cards": 24,
+                    "tab": "GA 298 20-21 Assemblies 1924"
+                },
+                {
+                    "name": "GA 298 22 Teachers and the Home",
+                    "source": "GA 298 Steiner in the Waldorf School.xlsx#GA 298 22 Teachers and the Home",
+                    "version": "0434adf4bd9b13306713c935c71e5c0642e8842386969039ade1ad5ced596ad5",
+                    "cards": 46,
+                    "tab": "GA 298 22 Teachers and the Home"
+                }
+            ]
+        },
+        {
+            "file": "GA 299 The Genius of Language.xlsx",
+            "bytes": 19565,
+            "sha256": "66c60ada67ea685934f6c439afc6c6d5acca2609823b300d42bb0d54b0e5e533",
+            "group": [
+                "GA",
+                "GA 299 The Genius of Language"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 299 Lecture 01",
+                    "source": "GA 299 The Genius of Language.xlsx#GA 299 Lecture 01",
+                    "version": "220d09b4bc0454b0d62a6809b90832d4cd27b36ebfe0bdacc977828f39ad19b4",
+                    "cards": 36,
+                    "tab": "GA 299 Lecture 01"
+                },
+                {
+                    "name": "GA 299 Lecture 02",
+                    "source": "GA 299 The Genius of Language.xlsx#GA 299 Lecture 02",
+                    "version": "0b0ebea70b7ab06279f4d1cc52c918ab4afe995e574734236a2366861560b78d",
+                    "cards": 40,
+                    "tab": "GA 299 Lecture 02"
+                },
+                {
+                    "name": "GA 299 Lecture 03",
+                    "source": "GA 299 The Genius of Language.xlsx#GA 299 Lecture 03",
+                    "version": "d4a5568fa7a1eb1840c08b52c0c20edd9d4b3beaf820cba647fe46c082549a80",
+                    "cards": 39,
+                    "tab": "GA 299 Lecture 03"
+                },
+                {
+                    "name": "GA 299 Lecture 04",
+                    "source": "GA 299 The Genius of Language.xlsx#GA 299 Lecture 04",
+                    "version": "c72c310b241cce789158288c79e9e01c0543477c5cc13e278e117d6c877d54f5",
+                    "cards": 48,
+                    "tab": "GA 299 Lecture 04"
+                },
+                {
+                    "name": "GA 299 Lecture 05",
+                    "source": "GA 299 The Genius of Language.xlsx#GA 299 Lecture 05",
+                    "version": "e67490b9864382ac6cd52ab58f20e6f77c719f9b8b91e8e9c305cd9188d1cbd9",
+                    "cards": 48,
+                    "tab": "GA 299 Lecture 05"
+                },
+                {
+                    "name": "GA 299 Lecture 06",
+                    "source": "GA 299 The Genius of Language.xlsx#GA 299 Lecture 06",
+                    "version": "316809380e971bee8c4da74be4569a4bc3b9ad51a2a6a07f5cece02fd0a0fdd3",
+                    "cards": 49,
+                    "tab": "GA 299 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 301 The Renewal of Education.xlsx",
+            "bytes": 47515,
+            "sha256": "77d49bb73b05bc53a358a2c67a464a26656728033c042cb5a4943060afd1f2cc",
+            "group": [
+                "GA",
+                "GA 301 The Renewal of Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 301 Lecture 01",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 01",
+                    "version": "5a10daeea775c81b68e9111169e09558f406ae53a2a5f5f82b7eb1ba9c5a8729",
+                    "cards": 54,
+                    "tab": "GA 301 Lecture 01"
+                },
+                {
+                    "name": "GA 301 Lecture 02",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 02",
+                    "version": "a4dc4846116deaf9d5706ea60ccb4f5ab2b9d91be10b8860359ddce63e3333d4",
+                    "cards": 50,
+                    "tab": "GA 301 Lecture 02"
+                },
+                {
+                    "name": "GA 301 Lecture 03",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 03",
+                    "version": "1c8b83527f98e0d49614d014dd8abb427a4e1358e9cfd98941c75337ae56364c",
+                    "cards": 47,
+                    "tab": "GA 301 Lecture 03"
+                },
+                {
+                    "name": "GA 301 Lecture 04",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 04",
+                    "version": "961eb4b471714e2bce44a81542970a8c6d0f32e72a44c1dcccf74b15bda1ff02",
+                    "cards": 49,
+                    "tab": "GA 301 Lecture 04"
+                },
+                {
+                    "name": "GA 301 Lecture 05",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 05",
+                    "version": "545c87b4d544bdcf34660763da5bc041191c3cc79f68c199b9f8b2d419cec7bb",
+                    "cards": 45,
+                    "tab": "GA 301 Lecture 05"
+                },
+                {
+                    "name": "GA 301 Lecture 06",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 06",
+                    "version": "2e9bd08e9cf827134de7357811974e4a8d083672c8bc510b0975ee639dcd083d",
+                    "cards": 58,
+                    "tab": "GA 301 Lecture 06"
+                },
+                {
+                    "name": "GA 301 Lecture 07",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 07",
+                    "version": "af2a1de14d63de746929bd663f52b3acfd5c6e79d873b81e818c0d6793357a8f",
+                    "cards": 43,
+                    "tab": "GA 301 Lecture 07"
+                },
+                {
+                    "name": "GA 301 Lecture 08",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 08",
+                    "version": "c3851854345c1c99e97f1d8f9b1e9b2eb7363e642e2c5465c86ee907609633ce",
+                    "cards": 49,
+                    "tab": "GA 301 Lecture 08"
+                },
+                {
+                    "name": "GA 301 Lecture 09",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 09",
+                    "version": "76c11d2a749129258cf6b776e77255aa88314349cdd9972207179b514ab99129",
+                    "cards": 55,
+                    "tab": "GA 301 Lecture 09"
+                },
+                {
+                    "name": "GA 301 Lecture 10",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 10",
+                    "version": "aa56d9900b0cd3cb3b439968f5d0d303109688d82ab69f284aef5dd0bf6040f2",
+                    "cards": 47,
+                    "tab": "GA 301 Lecture 10"
+                },
+                {
+                    "name": "GA 301 Lecture 11",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 11",
+                    "version": "9cdfbe45611c74bf84ef8059a62f844c3d9a30e6a62308961a11ca92dff11fb6",
+                    "cards": 48,
+                    "tab": "GA 301 Lecture 11"
+                },
+                {
+                    "name": "GA 301 Lecture 12",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 12",
+                    "version": "e84f908f727d026fe2b8779ca5fa3eaf048f944da310d9f49982bb54c690f906",
+                    "cards": 50,
+                    "tab": "GA 301 Lecture 12"
+                },
+                {
+                    "name": "GA 301 Lecture 13",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 13",
+                    "version": "4f14572596caa2aef9ad0c79c3350ebcdf4fe3d20c456e691f92c94c2658a9f3",
+                    "cards": 47,
+                    "tab": "GA 301 Lecture 13"
+                },
+                {
+                    "name": "GA 301 Lecture 14",
+                    "source": "GA 301 The Renewal of Education.xlsx#GA 301 Lecture 14",
+                    "version": "ffa72cfdbde2f6e766a198def53456b1c4fa357367b78581f5240bff35afb403",
+                    "cards": 48,
+                    "tab": "GA 301 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 302 Education for Adolescents.xlsx",
+            "bytes": 26139,
+            "sha256": "a03002df9b4e137db9a244dc37cda39be028ee15f416336c1c8af7300d65e032",
+            "group": [
+                "GA",
+                "GA 302 Education for Adolescents"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 302 Lecture 01",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 01",
+                    "version": "cb0de6aca85f79dcb742cae773cf8d0a8beb4fea4768f71f36d870daa4fd3244",
+                    "cards": 43,
+                    "tab": "GA 302 Lecture 01"
+                },
+                {
+                    "name": "GA 302 Lecture 02",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 02",
+                    "version": "8041f383d5105c87eeaf1b2dfbb59f1e9390b7b0c7638c7cbca41e5f8cb288e5",
+                    "cards": 42,
+                    "tab": "GA 302 Lecture 02"
+                },
+                {
+                    "name": "GA 302 Lecture 03",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 03",
+                    "version": "ebf459f060ec08e13a0010bd35154ee975c178e5510cd71b53576de9a530f7c5",
+                    "cards": 40,
+                    "tab": "GA 302 Lecture 03"
+                },
+                {
+                    "name": "GA 302 Lecture 04",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 04",
+                    "version": "507ad63cfd8b4b3642a035e05c77a6c0192379e3f9a934eaa9799fdb444e7dde",
+                    "cards": 43,
+                    "tab": "GA 302 Lecture 04"
+                },
+                {
+                    "name": "GA 302 Lecture 05",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 05",
+                    "version": "33fb8f7c00d7cfc7bb9388bc1a08938463d331da991e247e6f0c5c6ed4224ec6",
+                    "cards": 49,
+                    "tab": "GA 302 Lecture 05"
+                },
+                {
+                    "name": "GA 302 Lecture 06",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 06",
+                    "version": "80dad4db22c07266991db79a523b04d2e6f8984830e2e7cb9234565f4ba666fc",
+                    "cards": 50,
+                    "tab": "GA 302 Lecture 06"
+                },
+                {
+                    "name": "GA 302 Lecture 07",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 07",
+                    "version": "c6906d732ae90e16f7e0681aa18c3c330021a35d57fc068d84899570ad3e5940",
+                    "cards": 47,
+                    "tab": "GA 302 Lecture 07"
+                },
+                {
+                    "name": "GA 302 Lecture 08",
+                    "source": "GA 302 Education for Adolescents.xlsx#GA 302 Lecture 08",
+                    "version": "7e33056bfde7d0470e79cd882eaada2e2779335aee52ff6ad9f03cdb8ce55660",
+                    "cards": 49,
+                    "tab": "GA 302 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 304 Waldorf Education, Anthroposophy.xlsx",
+            "bytes": 49999,
+            "sha256": "ab41b1fd35804cdc3dd518b687352ec0ea13743ba191eb2f6ef5aeb8450b7e4d",
+            "group": [
+                "GA",
+                "GA 304 Waldorf Education, Anthroposophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 304 Lecture 01a",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 01a",
+                    "version": "63a91bdb88adfa2f7376b106c7eeb7e5a40d389087b772c8cc723a7a81cd5577",
+                    "cards": 36,
+                    "tab": "GA 304 Lecture 01a"
+                },
+                {
+                    "name": "GA 304 Lecture 01b",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 01b",
+                    "version": "c066826773524686d12a33eea76abf5f44fdde3967174d57467d611e724f15c0",
+                    "cards": 48,
+                    "tab": "GA 304 Lecture 01b"
+                },
+                {
+                    "name": "GA 304 Lecture 02a",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 02a",
+                    "version": "9e5e51d64fc496b794132e97c5ad8666c67a3c2b9ba021ef79dee812914852ac",
+                    "cards": 48,
+                    "tab": "GA 304 Lecture 02a"
+                },
+                {
+                    "name": "GA 304 Lecture 02b",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 02b",
+                    "version": "c214cbb78330db5743ab88676bb06bbb0c0fbc8928270b5c92ccf5faa1029f28",
+                    "cards": 49,
+                    "tab": "GA 304 Lecture 02b"
+                },
+                {
+                    "name": "GA 304 Lecture 03a",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 03a",
+                    "version": "ff46365835e59f12517541cca7903f007576a06803ecaee5ecb98cc38ccffebb",
+                    "cards": 43,
+                    "tab": "GA 304 Lecture 03a"
+                },
+                {
+                    "name": "GA 304 Lecture 03b",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 03b",
+                    "version": "a8d58bc84fc06ce7ea35b8769940f132070fefe52eb8fddd4e87891e19a3e1bc",
+                    "cards": 43,
+                    "tab": "GA 304 Lecture 03b"
+                },
+                {
+                    "name": "GA 304 Lecture 04a",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 04a",
+                    "version": "9772f5f28fe3437e2f5c8062256c9f4dba59e694d4d8eff9ebbc07df136d234a",
+                    "cards": 43,
+                    "tab": "GA 304 Lecture 04a"
+                },
+                {
+                    "name": "GA 304 Lecture 04b",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 04b",
+                    "version": "c0e7da72f46a318fad611e01d836c99c166b00444b8b63557cb89474b6bca402",
+                    "cards": 47,
+                    "tab": "GA 304 Lecture 04b"
+                },
+                {
+                    "name": "GA 304 Lecture 04c",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 04c",
+                    "version": "9f775ea18e78f9fb6a8d22dd22b6778d0e5e62700d0fe23af997c5fcf582264b",
+                    "cards": 48,
+                    "tab": "GA 304 Lecture 04c"
+                },
+                {
+                    "name": "GA 304 Lecture 05a",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 05a",
+                    "version": "5ef8cfb05c381885bac9dd50c65abaa835e56477057b11fc60b1173bc71887dc",
+                    "cards": 46,
+                    "tab": "GA 304 Lecture 05a"
+                },
+                {
+                    "name": "GA 304 Lecture 05b",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 05b",
+                    "version": "7c9d4920b9cf6807dc9cf04b30579f7084fb6ac472c93da546eceeb1a9ad5bae",
+                    "cards": 44,
+                    "tab": "GA 304 Lecture 05b"
+                },
+                {
+                    "name": "GA 304 Lecture 06a",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 06a",
+                    "version": "217e36b324bc73375e17804f3ebd26aa7c37c574af000b828c217b9f0d061e6f",
+                    "cards": 47,
+                    "tab": "GA 304 Lecture 06a"
+                },
+                {
+                    "name": "GA 304 Lecture 06b",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 06b",
+                    "version": "7db1174dc18fe0e62a0a448fe2581ec891797c8fcc107c1e05afa70466d3b278",
+                    "cards": 47,
+                    "tab": "GA 304 Lecture 06b"
+                },
+                {
+                    "name": "GA 304 Lecture 07",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 07",
+                    "version": "ebde128f3647114655b746c9067eb1f600cef76cfb9b0ce878d22d93ad2989e8",
+                    "cards": 43,
+                    "tab": "GA 304 Lecture 07"
+                },
+                {
+                    "name": "GA 304 Lecture 08",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 08",
+                    "version": "2ebe69651195a08db319dbc7feca6f90964a61cabebf3ed606d86e1accf2efe2",
+                    "cards": 45,
+                    "tab": "GA 304 Lecture 08"
+                },
+                {
+                    "name": "GA 304 Lecture 09",
+                    "source": "GA 304 Waldorf Education, Anthroposophy.xlsx#GA 304 Lecture 09",
+                    "version": "789eae503f9979ccbe20129fce9a20e1bfe9b4e20b567f74a19a98e6b981a394",
+                    "cards": 28,
+                    "tab": "GA 304 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 305 Spiritual Ground of Education.xlsx",
+            "bytes": 43649,
+            "sha256": "a469f9271519c383264e0b15fe6a08a814e902b8405104afe8b98ba0e2c39bfc",
+            "group": [
+                "GA",
+                "GA 305 Spiritual Ground of Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 305 Lecture 01",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 01",
+                    "version": "c24e8e5e451b1107a323583138f7854737550255a0730349ed39fcb580c40b40",
+                    "cards": 46,
+                    "tab": "GA 305 Lecture 01"
+                },
+                {
+                    "name": "GA 305 Lecture 02",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 02",
+                    "version": "4dff0b584f1cb4765b8fb63a1cf4b762a8ef16ee8903123384d5426fc9d61584",
+                    "cards": 42,
+                    "tab": "GA 305 Lecture 02"
+                },
+                {
+                    "name": "GA 305 Lecture 03",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 03",
+                    "version": "5999c4f23c689458ad57a31d88982c84e9b8aac4f3bc5e30820286c3d4c3e8a5",
+                    "cards": 51,
+                    "tab": "GA 305 Lecture 03"
+                },
+                {
+                    "name": "GA 305 Lecture 04",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 04",
+                    "version": "047daa70dacbb7999e52e415e8c10679e6a406582e8fe7cd0419d51be3a0642b",
+                    "cards": 51,
+                    "tab": "GA 305 Lecture 04"
+                },
+                {
+                    "name": "GA 305 Lecture 05",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 05",
+                    "version": "1c9a70a7ada313c355a62cb42d1690e0f1cd8d3af5c29e3eab95914823d839ce",
+                    "cards": 52,
+                    "tab": "GA 305 Lecture 05"
+                },
+                {
+                    "name": "GA 305 Lecture 06",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 06",
+                    "version": "172f3988de34440132dfd2c4b773767c15ce7287fc4d7a6d2dcdfcca349580f2",
+                    "cards": 47,
+                    "tab": "GA 305 Lecture 06"
+                },
+                {
+                    "name": "GA 305 Lecture 07",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 07",
+                    "version": "948c647c3a8e08bdc67c2eeedbda02988f462105d9eab148ffd97f6332c60e1d",
+                    "cards": 56,
+                    "tab": "GA 305 Lecture 07"
+                },
+                {
+                    "name": "GA 305 Lecture 08",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 08",
+                    "version": "6786e1379d4f11dd552e0909dba8b3bb9daeef69a95e0c14d764736c63cc11d5",
+                    "cards": 55,
+                    "tab": "GA 305 Lecture 08"
+                },
+                {
+                    "name": "GA 305 Lecture 09",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 09",
+                    "version": "862bf94db98381312b2c37f4b501fc33033bf41de79d16cb487e46a009e967b9",
+                    "cards": 53,
+                    "tab": "GA 305 Lecture 09"
+                },
+                {
+                    "name": "GA 305 Lecture 10",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 10",
+                    "version": "10ebe3d8a97996b2842b75568149bead6ea684f6d95913bc34a85095ea9ab68b",
+                    "cards": 56,
+                    "tab": "GA 305 Lecture 10"
+                },
+                {
+                    "name": "GA 305 Lecture 11",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 11",
+                    "version": "59a52d034962629382e5df9a0b0c787a2c2afe8373fbc1cc13350237446037f8",
+                    "cards": 59,
+                    "tab": "GA 305 Lecture 11"
+                },
+                {
+                    "name": "GA 305 Lecture 12",
+                    "source": "GA 305 Spiritual Ground of Education.xlsx#GA 305 Lecture 12",
+                    "version": "d863bb0893bc653d00779a72d1e7c53f453128e00bfe744128fdfcfb77e75bcc",
+                    "cards": 59,
+                    "tab": "GA 305 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 306 Child's Changing Consciousness.xlsx",
+            "bytes": 37199,
+            "sha256": "37d1758c64460ca41f6047036cd219927dcfc21f897ded29db61c9620e06fa40",
+            "group": [
+                "GA",
+                "GA 306 Child's Changing Consciousness"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 306 Lecture 01",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 01",
+                    "version": "b8bb4f0e46d86275952fd95f5fee91681664b9d10a9f14b7eec66dadde44ab1a",
+                    "cards": 56,
+                    "tab": "GA 306 Lecture 01"
+                },
+                {
+                    "name": "GA 306 Lecture 02",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 02",
+                    "version": "9533da68c8b5e511a56df0fe0cb5db9f2ad22401a6a6c68893bd16427f21ca26",
+                    "cards": 55,
+                    "tab": "GA 306 Lecture 02"
+                },
+                {
+                    "name": "GA 306 Lecture 03",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 03",
+                    "version": "5e2f2f5801d807d87c50b800ec14929904540c123312ae820a86ca15fc434104",
+                    "cards": 58,
+                    "tab": "GA 306 Lecture 03"
+                },
+                {
+                    "name": "GA 306 Lecture 04a",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 04a",
+                    "version": "fdc5c86936e748660a65defe14ec0b7c917bd398e956313f1cd1dd71bd828bcb",
+                    "cards": 47,
+                    "tab": "GA 306 Lecture 04a"
+                },
+                {
+                    "name": "GA 306 Lecture 04b",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 04b",
+                    "version": "677d23d9de6a2a6bdbd333b0b1fca5adcd5e5332a2a34e696a3d4cfb24484e70",
+                    "cards": 54,
+                    "tab": "GA 306 Lecture 04b"
+                },
+                {
+                    "name": "GA 306 Lecture 05",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 05",
+                    "version": "417f10a96e0d9483cd375b3de9d8e87d8c927561b103aa9e08c0c791a9cf6af9",
+                    "cards": 60,
+                    "tab": "GA 306 Lecture 05"
+                },
+                {
+                    "name": "GA 306 Lecture 06",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 06",
+                    "version": "fa881fd7114471b3026aca25afb00d1e2d6c68f248d0913b010f75ddcc506ac5",
+                    "cards": 56,
+                    "tab": "GA 306 Lecture 06"
+                },
+                {
+                    "name": "GA 306 Lecture 07",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 07",
+                    "version": "37059b36f8845846c5fd6743032790b90d42564b8dd2d943f1671b203d9ded3c",
+                    "cards": 56,
+                    "tab": "GA 306 Lecture 07"
+                },
+                {
+                    "name": "GA 306 Lecture 08",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Lecture 08",
+                    "version": "72e5419b74485314c9b6d9e303fc3759c3230779817e136770ab603e8c29d539",
+                    "cards": 57,
+                    "tab": "GA 306 Lecture 08"
+                },
+                {
+                    "name": "GA 306 Closing Discussion",
+                    "source": "GA 306 Child's Changing Consciousness.xlsx#GA 306 Closing Discussion",
+                    "version": "de254e69ba2588f69c99ff16d00c82bb6659825f7e928ca923d10ebffd4a1161",
+                    "cards": 38,
+                    "tab": "GA 306 Closing Discussion"
+                }
+            ]
+        },
+        {
             "file": "GA 312 Spiritual Science and Medicine.xlsx",
             "bytes": 64213,
             "sha256": "334a81a241b0aa10615eea1cc4355101b36f7136f605968e7563697451912a99",

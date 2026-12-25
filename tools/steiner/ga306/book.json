@@ -1,0 +1,16 @@
+{
+  "file": "GA 306 Child's Changing Consciousness.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA306/English/RSP1988/",
+  "tabs": [
+    {"id": "01", "name": "GA 306 Lecture 01", "page": "19230415p01.html"},
+    {"id": "02", "name": "GA 306 Lecture 02", "page": "19230416p01.html"},
+    {"id": "03", "name": "GA 306 Lecture 03", "page": "19230417p01.html"},
+    {"id": "04a", "name": "GA 306 Lecture 04a", "page": "19230418p01.html", "from": 1, "to": 18},
+    {"id": "04b", "name": "GA 306 Lecture 04b", "page": "19230418p01.html", "from": 19, "to": 27},
+    {"id": "05", "name": "GA 306 Lecture 05", "page": "19230419p01.html"},
+    {"id": "06", "name": "GA 306 Lecture 06", "page": "19230420a01.html"},
+    {"id": "07", "name": "GA 306 Lecture 07", "page": "19230421a01.html"},
+    {"id": "08", "name": "GA 306 Lecture 08", "page": "19230422a01.html"},
+    {"id": "09", "name": "GA 306 Closing Discussion", "page": "../SOL/19230422.html#33-50"}
+  ]
+}
