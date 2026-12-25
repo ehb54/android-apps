@@ -1,0 +1,23 @@
+{
+  "file": "GA 108 Answers to Universal Questions.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA108/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 108 01 Higher Worlds", "page": "19081121p01.html", "places": "Vienna, 21 November 1908"},
+    {"id": "02", "name": "GA 108 02 Self-Knowledge", "page": "19081123p01.html", "places": "Vienna, 23 November 1908"},
+    {"id": "03", "name": "GA 108 03 Between Two Lives", "page": "19081202p01.html", "places": "Wrocław, 2 December 1908"},
+    {"id": "04", "name": "GA 108 04 Ten Commandments", "page": "19081214p01.html", "places": "Stuttgart, 14 December 1908"},
+    {"id": "05", "name": "GA 108 05 Path of Knowledge", "page": "19090117p01.html", "places": "Pforzheim, 17 January 1909"},
+    {"id": "06", "name": "GA 108 06 The Law of Karma", "page": "19091121p01.html", "places": "St. Gallen, 21 November 1909"},
+    {"id": "07", "name": "GA 108 07 Novalis, Savonarola", "page": "19081026p01.html#1-14 19081026p01.html#19-22 19081026p01.html#28-31 19081027p01.html", "places": "Berlin, 26 and 27 October 1908 (without Novalis's hymns, recited in the first)"},
+    {"id": "08", "name": "GA 108 08 Christmas and Novalis", "page": "https://rsarchive.org/Lectures/GA108/English/Singles/19081222p01.html", "places": "Berlin, 22 December 1908, in the printed translation (The Christmas Mystery, Novalis, the Seer)"},
+    {"id": "09a", "name": "GA 108 09a Fairy Tales 1", "page": "https://rsarchive.org/Lectures/PoeTales/19081226p01.html#1-17", "places": "Berlin, 26 December 1908, in the printed translation (The Poetry and Meaning of Fairy Tales)"},
+    {"id": "09b", "name": "GA 108 09b Fairy Tales 2", "page": "https://rsarchive.org/Lectures/PoeTales/19081226p01.html#18-38", "places": "Berlin, 26 December 1908, continued"},
+    {"id": "10", "name": "GA 108 10 Place in Philosophy", "page": "19080314p01.html 19080320p01.html", "places": "Berlin, 14 March 1908, and Munich, 20 March 1908"},
+    {"id": "11", "name": "GA 108 11 Formal Logic", "page": "19081020p01.html 19081028p01.html", "places": "Berlin, 20 and 28 October 1908"},
+    {"id": "12", "name": "GA 108 12 Philosophy and Logic", "page": "19081108p01.html", "places": "Munich, 8 November 1908 (what it adds to the two lectures on formal logic)"},
+    {"id": "13", "name": "GA 108 13 Concepts, Categories", "page": "19081113p01.html", "places": "Berlin, 13 November 1908"},
+    {"id": "14", "name": "GA 108 14 Practical Thinking", "page": "https://rsarchive.org/Lectures/GA108/English/Singles/19090118p02.html 19090118p01.html#49", "places": "Karlsruhe, 18 January 1909, in the printed translation (Practical Training in Thought), its last paragraph from the SOL translation"},
+    {"id": "15", "name": "GA 108 15 Friedrich Nietzsche", "page": "19080610p01.html", "places": "Düsseldorf, 10 June 1908"},
+    {"id": "16", "name": "GA 108 16 Occult History", "page": "19081213p01.html https://rsarchive.org/Lectures/GA108/English/Singles/19081216p02.html 19090214p01.html", "places": "Stuttgart, 13 December 1908, Nuremberg, 16 December 1908, in the printed translation (A Chapter of Occult History), and Nuremberg, 14 February 1909"}
+  ]
+}

@@ -13215,6 +13215,266 @@
             ]
         },
         {
+            "file": "GA 108 Answers to Universal Questions.xlsx",
+            "bytes": 56658,
+            "sha256": "ffb31135ee2611ab02b3f57b603bb88880648e9a8f33e7883b789b9f42151430",
+            "group": [
+                "GA",
+                "GA 108 Answers to Universal Questions"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 108 01 Higher Worlds",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 01 Higher Worlds",
+                    "version": "a44915845991b5ac7e08d89ca9a31404786f1b54172d056d6a39d5f7c7248572",
+                    "cards": 51,
+                    "tab": "GA 108 01 Higher Worlds"
+                },
+                {
+                    "name": "GA 108 02 Self-Knowledge",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 02 Self-Knowledge",
+                    "version": "879e82e629fe7a8488d247907d80a72aefaa4d5b5eb1e624cfb9210c656fc983",
+                    "cards": 48,
+                    "tab": "GA 108 02 Self-Knowledge"
+                },
+                {
+                    "name": "GA 108 03 Between Two Lives",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 03 Between Two Lives",
+                    "version": "f83334f0281281f1242b4b1697c56098d96e116dd877812b639ed8d3a6defed1",
+                    "cards": 46,
+                    "tab": "GA 108 03 Between Two Lives"
+                },
+                {
+                    "name": "GA 108 04 Ten Commandments",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 04 Ten Commandments",
+                    "version": "c5b012ffbfe98eaf7331e21caf01ca9e4d250dbd11131d58534be657f563f378",
+                    "cards": 53,
+                    "tab": "GA 108 04 Ten Commandments"
+                },
+                {
+                    "name": "GA 108 05 Path of Knowledge",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 05 Path of Knowledge",
+                    "version": "8ae0490cfa232e769c2f2df004c474bdb404ef75122c2f1b95332fea24dfd1bc",
+                    "cards": 47,
+                    "tab": "GA 108 05 Path of Knowledge"
+                },
+                {
+                    "name": "GA 108 06 The Law of Karma",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 06 The Law of Karma",
+                    "version": "b379db90bf15222c0065c6e95da73b67dcba1600d7e583302601772e895339de",
+                    "cards": 52,
+                    "tab": "GA 108 06 The Law of Karma"
+                },
+                {
+                    "name": "GA 108 07 Novalis, Savonarola",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 07 Novalis, Savonarola",
+                    "version": "295a1e7f0767920bc03787b59608b7303891f7ba2d1577e1a3504da402a49c17",
+                    "cards": 37,
+                    "tab": "GA 108 07 Novalis, Savonarola"
+                },
+                {
+                    "name": "GA 108 08 Christmas and Novalis",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 08 Christmas and Novalis",
+                    "version": "700c82e54f038c1050e4d69d7e0d0eb35f19ca805ef0ecae8524e7ffe02d0dfc",
+                    "cards": 52,
+                    "tab": "GA 108 08 Christmas and Novalis"
+                },
+                {
+                    "name": "GA 108 09a Fairy Tales 1",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 09a Fairy Tales 1",
+                    "version": "7b6edb4362e99dc72f850c3f82727db32e0248cfb9a1c0ae671bf598bf5e604b",
+                    "cards": 34,
+                    "tab": "GA 108 09a Fairy Tales 1"
+                },
+                {
+                    "name": "GA 108 09b Fairy Tales 2",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 09b Fairy Tales 2",
+                    "version": "37dbe2977a010aa96a618515d5ab58e7a3b6aacc7c689a3b7875f00fc5227c44",
+                    "cards": 35,
+                    "tab": "GA 108 09b Fairy Tales 2"
+                },
+                {
+                    "name": "GA 108 10 Place in Philosophy",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 10 Place in Philosophy",
+                    "version": "77ac780447c05f1ddc4f50fed8afd332989930905bb22367b53380159589c486",
+                    "cards": 56,
+                    "tab": "GA 108 10 Place in Philosophy"
+                },
+                {
+                    "name": "GA 108 11 Formal Logic",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 11 Formal Logic",
+                    "version": "85f44abc06f65c6bf56d8a73d4afb4373c5bd4d12ed6ac43610c4ddeb27fa056",
+                    "cards": 55,
+                    "tab": "GA 108 11 Formal Logic"
+                },
+                {
+                    "name": "GA 108 12 Philosophy and Logic",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 12 Philosophy and Logic",
+                    "version": "0aa624fdcfc28afc36a136e79a7d5700ef711ac9cba58a04c5707cb8862e2140",
+                    "cards": 41,
+                    "tab": "GA 108 12 Philosophy and Logic"
+                },
+                {
+                    "name": "GA 108 13 Concepts, Categories",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 13 Concepts, Categories",
+                    "version": "9f37dcfff1ac3698602e63c14ee7440b51b144cc815e21e98913d6aedea48bfc",
+                    "cards": 48,
+                    "tab": "GA 108 13 Concepts, Categories"
+                },
+                {
+                    "name": "GA 108 14 Practical Thinking",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 14 Practical Thinking",
+                    "version": "98fd9ce231d0ec7e3df77f1463c9cf38ad6f509797c517cde233f86072fb5fc2",
+                    "cards": 53,
+                    "tab": "GA 108 14 Practical Thinking"
+                },
+                {
+                    "name": "GA 108 15 Friedrich Nietzsche",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 15 Friedrich Nietzsche",
+                    "version": "fb39f3e4fabbfe78dc034021667190b395b142ee8c06a8f4ae0a05c75aabc38a",
+                    "cards": 46,
+                    "tab": "GA 108 15 Friedrich Nietzsche"
+                },
+                {
+                    "name": "GA 108 16 Occult History",
+                    "source": "GA 108 Answers to Universal Questions.xlsx#GA 108 16 Occult History",
+                    "version": "612de6207ec26a21ee7c054f2721ac9f437a9f1f3e36ce39cb1042d28eeee3b9",
+                    "cards": 56,
+                    "tab": "GA 108 16 Occult History"
+                }
+            ]
+        },
+        {
+            "file": "GA 109 Spiritual Economy.xlsx",
+            "bytes": 50754,
+            "sha256": "eda5044ce043204db2cd60a5947e061a0dcf3ae31dc406d3f0f8ad7736da512f",
+            "group": [
+                "GA",
+                "GA 109 Spiritual Economy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 109 01 Spiritual Economy",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 01 Spiritual Economy",
+                    "version": "3da0ac6c3ddde52e80d1746b1d93a1098e7648c6f21806db90cb53eba3c94de4",
+                    "cards": 39,
+                    "tab": "GA 109 01 Spiritual Economy"
+                },
+                {
+                    "name": "GA 109 02 Reincarnation",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 02 Reincarnation",
+                    "version": "c923d99ae4e0a567f70affe51aa3c3925bf19326ad108f53200093f780e6b1d3",
+                    "cards": 60,
+                    "tab": "GA 109 02 Reincarnation"
+                },
+                {
+                    "name": "GA 109 03 Malsch",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 03 Malsch",
+                    "version": "71af4cdd4ac5182fbf652e1558eb35e5b5313cb4e3b439b45e5773712b761524",
+                    "cards": 47,
+                    "tab": "GA 109 03 Malsch"
+                },
+                {
+                    "name": "GA 109 04 Easter 1",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 04 Easter 1",
+                    "version": "cb8528d3eb16050319d1464930cbbf11fa71183d75056d48e6d67c416fb85a89",
+                    "cards": 33,
+                    "tab": "GA 109 04 Easter 1"
+                },
+                {
+                    "name": "GA 109 05 Easter 2",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 05 Easter 2",
+                    "version": "4b236cbd74968d2706de65ce396fc8b0d76c8219b572621c08c4c2b24f03275b",
+                    "cards": 49,
+                    "tab": "GA 109 05 Easter 2"
+                },
+                {
+                    "name": "GA 109 06 Alpha and Omega",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 06 Alpha and Omega",
+                    "version": "469a1f377a3f3f9937b2242b4460fc8b42ef7749afa1540041fc0d8e29960efc",
+                    "cards": 51,
+                    "tab": "GA 109 06 Alpha and Omega"
+                },
+                {
+                    "name": "GA 109 07 Buddha and Christ",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 07 Buddha and Christ",
+                    "version": "4071c28bdf388837823934451873f584c0a3b88156a6a84e7d6a97f1693a0508",
+                    "cards": 53,
+                    "tab": "GA 109 07 Buddha and Christ"
+                },
+                {
+                    "name": "GA 109 08 Breslau",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 08 Breslau",
+                    "version": "f785a2c532edc0ac079842074f2aa2f6f018db9d9fe12c645ca9e2878a039c00",
+                    "cards": 28,
+                    "tab": "GA 109 08 Breslau"
+                },
+                {
+                    "name": "GA 109 09 Rosicrucians 1",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 09 Rosicrucians 1",
+                    "version": "5a2461f773906f855977c947ed6fa2c00c72dfffc241922f3ab075eed797e654",
+                    "cards": 37,
+                    "tab": "GA 109 09 Rosicrucians 1"
+                },
+                {
+                    "name": "GA 109 10 Rosicrucians 2",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 10 Rosicrucians 2",
+                    "version": "120ab69c12c10ebd3d3888622c5b138bdfe0504f2afef7945a46020deb604d45",
+                    "cards": 34,
+                    "tab": "GA 109 10 Rosicrucians 2"
+                },
+                {
+                    "name": "GA 109 11 Rosicrucians 3",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 11 Rosicrucians 3",
+                    "version": "920135fe7d79a8e1930175310828a0d74ebbc185430c04016a2de0d521e7cb28",
+                    "cards": 38,
+                    "tab": "GA 109 11 Rosicrucians 3"
+                },
+                {
+                    "name": "GA 109 12 Rosicrucians 4",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 12 Rosicrucians 4",
+                    "version": "5c316b92af48e400513721bf4223f8d322f9af33ffbf99b1a2378aea8ed87044",
+                    "cards": 39,
+                    "tab": "GA 109 12 Rosicrucians 4"
+                },
+                {
+                    "name": "GA 109 13 Rosicrucians 5",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 13 Rosicrucians 5",
+                    "version": "95914daff74a168e4d1040889aa6c7e41bc852f09580ebff800321f6c14b4282",
+                    "cards": 46,
+                    "tab": "GA 109 13 Rosicrucians 5"
+                },
+                {
+                    "name": "GA 109 14 Rosicrucians 6",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 14 Rosicrucians 6",
+                    "version": "39a41b7989b79560462c0e982f848ed7b9b2757c28ae3e39c5c6fe0d94b1f48d",
+                    "cards": 38,
+                    "tab": "GA 109 14 Rosicrucians 6"
+                },
+                {
+                    "name": "GA 109 15 Rosicrucians 7",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 15 Rosicrucians 7",
+                    "version": "1d402d5c45ca4174774a95f03d2f0088a3cc8b25a108b2416d0c0b3d4fc6d061",
+                    "cards": 41,
+                    "tab": "GA 109 15 Rosicrucians 7"
+                },
+                {
+                    "name": "GA 109 16 Rosicrucians 8",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 16 Rosicrucians 8",
+                    "version": "2e4c4f6be6f0f2ae3e54d6347abbebbc6c60e993d2b79202d59d92f7835e1964",
+                    "cards": 48,
+                    "tab": "GA 109 16 Rosicrucians 8"
+                },
+                {
+                    "name": "GA 109 17 Rosicrucians 9, 10",
+                    "source": "GA 109 Spiritual Economy.xlsx#GA 109 17 Rosicrucians 9, 10",
+                    "version": "2cf973d43a50833a8aaa3946ceea1e68438af5c11f9d8f03122011ae97305173",
+                    "cards": 52,
+                    "tab": "GA 109 17 Rosicrucians 9, 10"
+                }
+            ]
+        },
+        {
             "file": "GA 110 Spiritual Hierarchies.xlsx",
             "bytes": 36065,
             "sha256": "6e2adaaa994fecc31ad4febd48649b64f76932f9000a1d92202f749c15effcd3",
@@ -13299,6 +13559,87 @@
                     "version": "bf6c64270f5df8c2a0eb303cd9666ba86ef5e7fd2e05c589580a4eb31b97da7b",
                     "cards": 45,
                     "tab": "GA 110 Questions and Answers"
+                }
+            ]
+        },
+        {
+            "file": "GA 111 Basics of Theosophy.xlsx",
+            "bytes": 33784,
+            "sha256": "58ebbbbcbf7845d0b662b49b3b05e2aa1cb7888f37f57d030ede8f9cdc703416",
+            "group": [
+                "GA",
+                "GA 111 Basics of Theosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 111 01 Nature of Man",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 01 Nature of Man",
+                    "version": "666b1f42b1d0c8e7b9aa30adbb6259001f2aea081855ca75a8edf38ec219385d",
+                    "cards": 52,
+                    "tab": "GA 111 01 Nature of Man"
+                },
+                {
+                    "name": "GA 111 02 Devachan and Planets",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 02 Devachan and Planets",
+                    "version": "f8ee503456f5bd52272636b507e1dfbf233493355e2934ca9220c132b3e335f9",
+                    "cards": 53,
+                    "tab": "GA 111 02 Devachan and Planets"
+                },
+                {
+                    "name": "GA 111 03 Reincarnation, Karma",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 03 Reincarnation, Karma",
+                    "version": "ab61ca41b6314893884091ddc4950377cee9f481831593591800461a9bbfdd3c",
+                    "cards": 46,
+                    "tab": "GA 111 03 Reincarnation, Karma"
+                },
+                {
+                    "name": "GA 111 04 Training",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 04 Training",
+                    "version": "2a40babed98306eb9cfdd3a79c28bec703e6ba7dde3ac7ba27ef08f5c0dd0feb",
+                    "cards": 54,
+                    "tab": "GA 111 04 Training"
+                },
+                {
+                    "name": "GA 111 05 Initiation",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 05 Initiation",
+                    "version": "338754f3a309c7aae236d2354d779bd484e67f86293f31b4c2ae2b0cd611dd57",
+                    "cards": 52,
+                    "tab": "GA 111 05 Initiation"
+                },
+                {
+                    "name": "GA 111 06 Mysticism, Occultism",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 06 Mysticism, Occultism",
+                    "version": "482e58ffaf97745630f5e5bd65f75d1521aded5ed6c7058bfa13dfd6272a9193",
+                    "cards": 38,
+                    "tab": "GA 111 06 Mysticism, Occultism"
+                },
+                {
+                    "name": "GA 111 07 Astral World, Cosmos",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 07 Astral World, Cosmos",
+                    "version": "98ca687ba8d88d21be101602da127474e6b1bab0bf01dabd2ede6d54e121ec66",
+                    "cards": 51,
+                    "tab": "GA 111 07 Astral World, Cosmos"
+                },
+                {
+                    "name": "GA 111 08 Human Life",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 08 Human Life",
+                    "version": "1128b19e5dfb7ca30636fad0fde4adaf260d9938e9930e4f4acb845daa08ac2e",
+                    "cards": 52,
+                    "tab": "GA 111 08 Human Life"
+                },
+                {
+                    "name": "GA 111 09 Rome 1",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 09 Rome 1",
+                    "version": "d2873fdd78db8f68a813e30b2693be60c36894bcd19db45386dd383805a5ee0c",
+                    "cards": 56,
+                    "tab": "GA 111 09 Rome 1"
+                },
+                {
+                    "name": "GA 111 10 Rome 2",
+                    "source": "GA 111 Basics of Theosophy.xlsx#GA 111 10 Rome 2",
+                    "version": "ecdddace789c5093e2b8e5b1e4e3c4077ec1df38466e353b9dde2200b85e4de2",
+                    "cards": 55,
+                    "tab": "GA 111 10 Rome 2"
                 }
             ]
         },
@@ -13412,6 +13753,94 @@
             ]
         },
         {
+            "file": "GA 113 East in the Light of the West.xlsx",
+            "bytes": 38598,
+            "sha256": "545c5ebd19579d9912e9041922b32dfa96c3c1e826652ccf092351185a1ce752",
+            "group": [
+                "GA",
+                "GA 113 East in the Light of the West"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 113 Lecture 01",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 01",
+                    "version": "572201af9661dcc7f98482562a999c63a1b5c38bbb2ed0dd0f1ae4ed2f5d2300",
+                    "cards": 53,
+                    "tab": "GA 113 Lecture 01"
+                },
+                {
+                    "name": "GA 113 Lecture 02",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 02",
+                    "version": "950d7cf4af2ae09e04d9241825e021631ab26029605ef1982349db81a8e9c9fb",
+                    "cards": 55,
+                    "tab": "GA 113 Lecture 02"
+                },
+                {
+                    "name": "GA 113 Lecture 03",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 03",
+                    "version": "62f01ffa61dd893863ea6eeda0e4714815fb0b08868538d19b9f3e2737693083",
+                    "cards": 55,
+                    "tab": "GA 113 Lecture 03"
+                },
+                {
+                    "name": "GA 113 Lecture 04",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 04",
+                    "version": "51249d7b34cbba697051b837217e819891c3a8b799df5f86a5d64f0fc755ec4c",
+                    "cards": 55,
+                    "tab": "GA 113 Lecture 04"
+                },
+                {
+                    "name": "GA 113 Lecture 05",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 05",
+                    "version": "930717358458d0e7985e515c40a61e1e1b5ac61dc21452485bba8f61b77f645b",
+                    "cards": 48,
+                    "tab": "GA 113 Lecture 05"
+                },
+                {
+                    "name": "GA 113 Lecture 06",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 06",
+                    "version": "43672dc906fbbe5f5775a80fc800635077a28d086e0a29e4061d7cf059229ae8",
+                    "cards": 52,
+                    "tab": "GA 113 Lecture 06"
+                },
+                {
+                    "name": "GA 113 Lecture 07",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 07",
+                    "version": "cf72f147c639524a44003c3edd2256e8c69418b7dd9bd700d39c2f05f8523b1f",
+                    "cards": 53,
+                    "tab": "GA 113 Lecture 07"
+                },
+                {
+                    "name": "GA 113 Lecture 08a",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 08a",
+                    "version": "303f9e3370301b5a50182a8ce939eae2b59fade2bee22442ca0a7ec30dded727",
+                    "cards": 29,
+                    "tab": "GA 113 Lecture 08a"
+                },
+                {
+                    "name": "GA 113 Lecture 08b",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 08b",
+                    "version": "3ba856e5efc23c3ace510c6a8e0c7eff6a8753c322c001f02f234992ead5f6a5",
+                    "cards": 49,
+                    "tab": "GA 113 Lecture 08b"
+                },
+                {
+                    "name": "GA 113 Lecture 09",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Lecture 09",
+                    "version": "11d0c1e5c7d36e615b6a5eb6c0d783be72dc219475d0c028689cbd2748191e02",
+                    "cards": 58,
+                    "tab": "GA 113 Lecture 09"
+                },
+                {
+                    "name": "GA 113 Goethe Celebration",
+                    "source": "GA 113 East in the Light of the West.xlsx#GA 113 Goethe Celebration",
+                    "version": "a77e427ab45d233ad622809474a1ddf2f82302117e9f1db04ae045471ee75bd9",
+                    "cards": 54,
+                    "tab": "GA 113 Goethe Celebration"
+                }
+            ]
+        },
+        {
             "file": "GA 114 Gospel of St. Luke.xlsx",
             "bytes": 39867,
             "sha256": "eddc7eca6ac1052a337a8b0c386c204e1897d1a07fe2da401516adfa99e92942",
@@ -13489,6 +13918,108 @@
                     "version": "c6f395952d5226f4b09f7996639c80a5230b5aff5bc82b9eaebbed1cdc015bff",
                     "cards": 57,
                     "tab": "GA 114 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 115 Anthroposophy, Psychosophy.xlsx",
+            "bytes": 43568,
+            "sha256": "8e43d792cbf956bc8ecda4fc7c1d3fda912e4c7e2b5ccd5ea7de297e686a4952",
+            "group": [
+                "GA",
+                "GA 115 Anthroposophy, Psychosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 115 Anthroposophy 1",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Anthroposophy 1",
+                    "version": "fceaf3e91a7309f5290dab0b28a1cc6c89d82db1479da0befb750e39bedcc88b",
+                    "cards": 54,
+                    "tab": "GA 115 Anthroposophy 1"
+                },
+                {
+                    "name": "GA 115 Anthroposophy 2",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Anthroposophy 2",
+                    "version": "52ec9aef506ee648ba6aec919f912fd8c84ffa3a6cfa98ced43b55f6987cbfa7",
+                    "cards": 43,
+                    "tab": "GA 115 Anthroposophy 2"
+                },
+                {
+                    "name": "GA 115 Anthroposophy 3",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Anthroposophy 3",
+                    "version": "0b5e42578529b79a35f8ae2a1934a29aeccb5330aa921eeffcc3f4cd3e2d61f5",
+                    "cards": 55,
+                    "tab": "GA 115 Anthroposophy 3"
+                },
+                {
+                    "name": "GA 115 Anthroposophy 4",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Anthroposophy 4",
+                    "version": "e24035783b71aa6e4ec150bd9c0b768b3b618087ce37557ebd215d0863d2850f",
+                    "cards": 55,
+                    "tab": "GA 115 Anthroposophy 4"
+                },
+                {
+                    "name": "GA 115 Psychosophy 1",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Psychosophy 1",
+                    "version": "8a5e7a811d9f3ceebf978ac9bda4178931a9a9eb9ff7e0fd080fadb596c2aae2",
+                    "cards": 49,
+                    "tab": "GA 115 Psychosophy 1"
+                },
+                {
+                    "name": "GA 115 Psychosophy 2",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Psychosophy 2",
+                    "version": "819c0ed63b9a45a0ac21f0b77041ed8b79ebb7833d5ae834e0db24940e32a22a",
+                    "cards": 50,
+                    "tab": "GA 115 Psychosophy 2"
+                },
+                {
+                    "name": "GA 115 Psychosophy 3",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Psychosophy 3",
+                    "version": "0afe38b1de259fe7a290c8c9a57c1e578055fdfe1ff327d8a9e0b0b9ba220b10",
+                    "cards": 55,
+                    "tab": "GA 115 Psychosophy 3"
+                },
+                {
+                    "name": "GA 115 Psychosophy 4a",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Psychosophy 4a",
+                    "version": "f02c300f168e755f12dde9b3a974117ecef37e8fd8365601ff7a1e812ae591bf",
+                    "cards": 36,
+                    "tab": "GA 115 Psychosophy 4a"
+                },
+                {
+                    "name": "GA 115 Psychosophy 4b",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Psychosophy 4b",
+                    "version": "727979489704c91f120d369ce31a508ddf7de762ae50deba580282fc6d3e2ff5",
+                    "cards": 43,
+                    "tab": "GA 115 Psychosophy 4b"
+                },
+                {
+                    "name": "GA 115 Pneumatosophy 1",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Pneumatosophy 1",
+                    "version": "1cb664a88155cc96283f5579057afb9a0ebbedb140f8e2d1dc267087b6a47e06",
+                    "cards": 49,
+                    "tab": "GA 115 Pneumatosophy 1"
+                },
+                {
+                    "name": "GA 115 Pneumatosophy 2",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Pneumatosophy 2",
+                    "version": "95dcac8b8a0c56129db4a73e3e602f28ce31976e120ac0cb33c67dd8f77047e8",
+                    "cards": 55,
+                    "tab": "GA 115 Pneumatosophy 2"
+                },
+                {
+                    "name": "GA 115 Pneumatosophy 3",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Pneumatosophy 3",
+                    "version": "a0ed5e164654746559810ecddede4346ffd2ef0e096fa4deeae6696c073acae9",
+                    "cards": 54,
+                    "tab": "GA 115 Pneumatosophy 3"
+                },
+                {
+                    "name": "GA 115 Pneumatosophy 4",
+                    "source": "GA 115 Anthroposophy, Psychosophy.xlsx#GA 115 Pneumatosophy 4",
+                    "version": "8012f6f01db0206b6d415b6b107705f048e47bb1ce5a4c0181692412cd1d8d7a",
+                    "cards": 55,
+                    "tab": "GA 115 Pneumatosophy 4"
                 }
             ]
         },

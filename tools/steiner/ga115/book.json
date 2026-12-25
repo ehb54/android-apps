@@ -1,0 +1,19 @@
+{
+  "file": "GA 115 Anthroposophy, Psychosophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA115/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 115 Anthroposophy 1", "page": "19091023p01.html", "places": "Berlin, 23 October 1909"},
+    {"id": "02", "name": "GA 115 Anthroposophy 2", "page": "19091025p01.html", "places": "Berlin, 25 October 1909"},
+    {"id": "03", "name": "GA 115 Anthroposophy 3", "page": "19091026p01.html", "places": "Berlin, 26 October 1909"},
+    {"id": "04", "name": "GA 115 Anthroposophy 4", "page": "19091027p01.html", "places": "Berlin, 27 October 1909"},
+    {"id": "05", "name": "GA 115 Psychosophy 1", "page": "19101101p01.html#1 19101101p01.html#21-56", "places": "Berlin, 1 November 1910 (without the poem recited in it)"},
+    {"id": "06", "name": "GA 115 Psychosophy 2", "page": "19101102p01.html", "places": "Berlin, 2 November 1910"},
+    {"id": "07", "name": "GA 115 Psychosophy 3", "page": "19101103p01.html#6-41", "places": "Berlin, 3 November 1910 (without the poem recited in it)"},
+    {"id": "08a", "name": "GA 115 Psychosophy 4a", "page": "19101104p01.html#1 19101104p01.html#18-36", "places": "Berlin, 4 November 1910 (without the poem recited in it)"},
+    {"id": "08b", "name": "GA 115 Psychosophy 4b", "page": "19101104p01.html#37-60", "places": "Berlin, 4 November 1910, continued"},
+    {"id": "09", "name": "GA 115 Pneumatosophy 1", "page": "19111212p01.html", "places": "Berlin, 12 December 1911"},
+    {"id": "10", "name": "GA 115 Pneumatosophy 2", "page": "19111213p01.html", "places": "Berlin, 13 December 1911"},
+    {"id": "11", "name": "GA 115 Pneumatosophy 3", "page": "19111215p01.html", "places": "Berlin, 15 December 1911"},
+    {"id": "12", "name": "GA 115 Pneumatosophy 4", "page": "19111216p01.html", "places": "Berlin, 16 December 1911"}
+  ]
+}
