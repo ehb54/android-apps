@@ -1,0 +1,14 @@
+{
+  "file": "GA 082 Becoming Fully Human.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA082/English/SOL2025/",
+  "tabs": [
+    {"id": "01", "name": "GA 082 01 Intellectual life", "page": "19220407p01.html", "places": "The Hague, 7 April 1922"},
+    {"id": "02", "name": "GA 082 02 Among the sciences", "page": "https://rsarchive.org/Lectures/GA082/English/Singles/19220408p01.html", "places": "The Hague, 8 April 1922, in an older translation"},
+    {"id": "03", "name": "GA 082 03 The visual arts", "page": "https://rsarchive.org/Lectures/GA082/English/Singles/19220409p01.html", "places": "The Hague, 9 April 1922, in an older translation"},
+    {"id": "04", "name": "GA 082 04 Method of research", "page": "19220410p01.html", "places": "The Hague, 10 April 1922"},
+    {"id": "05a", "name": "GA 082 05a Results 1", "page": "19220411p01.html", "from": 1, "to": 24, "places": "The Hague, 11 April 1922"},
+    {"id": "05b", "name": "GA 082 05b Results 2", "page": "19220411p01.html", "from": 25, "to": 48, "places": "The Hague, 11 April 1922, continued"},
+    {"id": "06a", "name": "GA 082 06a Agnosticism 1", "page": "19220412p01.html", "from": 1, "to": 26, "places": "The Hague, 12 April 1922"},
+    {"id": "06b", "name": "GA 082 06b Agnosticism 2", "page": "19220412p01.html", "from": 27, "to": 52, "places": "The Hague, 12 April 1922, continued, with the questions"}
+  ]
+}

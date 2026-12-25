@@ -1,0 +1,24 @@
+{
+  "file": "GA 080b Essence of the Human Soul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA080b/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 080b 01a Art and religion 1", "page": "19201213p01.html", "from": 1, "to": 48, "places": "Bern, 13 December 1920"},
+    {"id": "01b", "name": "GA 080b 01b Art and religion 2", "page": "19201213p01.html", "from": 49, "to": 92, "places": "Bern, 13 December 1920, continued"},
+    {"id": "02a", "name": "GA 080b 02a Knowledge, life 1", "page": "19210128p01.html", "from": 1, "to": 38, "places": "Solothurn, 28 January 1921"},
+    {"id": "02b", "name": "GA 080b 02b Knowledge, life 2", "page": "19210128p01.html", "from": 39, "to": 70, "places": "Solothurn, 28 January 1921, continued"},
+    {"id": "02c", "name": "GA 080b 02c Knowledge, life 3", "page": "19210128p01.html", "from": 71, "to": 116, "places": "Solothurn, 28 January 1921, the discussion"},
+    {"id": "03", "name": "GA 080b 03 Goetheanum's tasks", "page": "19210131p01.html", "places": "Basel, 31 January 1921"},
+    {"id": "04", "name": "GA 080b 04 Threshold in nature", "page": "https://rsarchive.org/Lectures/19210201p01.html#2-58", "places": "Basel, 1 February 1921, in the printed translation (The Threshold in Nature and in Man)"},
+    {"id": "05", "name": "GA 080b 05 Natural death", "page": "19220212p01.html", "places": "Stuttgart, 12 January 1922"},
+    {"id": "06", "name": "GA 080b 06 Art, science, faith", "page": "19220305p01.html", "places": "Berlin, 5 March 1922"},
+    {"id": "07", "name": "GA 080b 07 Scientific character", "page": "19220307p01.html", "places": "Berlin, 7 March 1922"},
+    {"id": "08", "name": "GA 080b 08 A way of life", "page": "19220309p01.html", "places": "Berlin, 9 March 1922"},
+    {"id": "09", "name": "GA 080b 09 Demands of the times", "page": "19220312p01.html", "places": "Berlin, 12 March 1922"},
+    {"id": "10a", "name": "GA 080b 10a Soul's riddle 1", "page": "19220320p01.html", "from": 1, "to": 53, "places": "Bern, 20 March 1922"},
+    {"id": "10b", "name": "GA 080b 10b Soul's riddle 2", "page": "19220320p01.html", "from": 54, "to": 100, "places": "Bern, 20 March 1922, continued"},
+    {"id": "11a", "name": "GA 080b 11a The Goetheanum 1", "page": "19230405p01.html", "from": 1, "to": 29, "places": "Bern, 5 April 1923"},
+    {"id": "11b", "name": "GA 080b 11b The Goetheanum 2", "page": "19230405p01.html", "from": 30, "to": 55, "places": "Bern, 5 April 1923, continued"},
+    {"id": "12", "name": "GA 080b 12 The eternal soul", "page": "https://rsarchive.org/Lectures/GA080b/English/Singles/19230514p01.html#1-14 19230514p01.html#15 https://rsarchive.org/Lectures/GA080b/English/Singles/19230514p01.html#15-52", "places": "Oslo, 14 May 1923, in Martha Keltz's translation, with the paragraph it leaves out from the archive's own"},
+    {"id": "13", "name": "GA 080b 13 Education", "page": "19230515p01.html", "places": "Oslo, 15 May 1923"}
+  ]
+}

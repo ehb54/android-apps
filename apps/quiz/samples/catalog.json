@@ -8803,6 +8803,372 @@
             ]
         },
         {
+            "file": "GA 080b Essence of the Human Soul.xlsx",
+            "bytes": 62130,
+            "sha256": "6fa56b31102478e82f60eb0e2738aacb06322a9257d2974fca95f405de9c7ef9",
+            "group": [
+                "GA",
+                "GA 080b Essence of the Human Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 080b 01a Art and religion 1",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 01a Art and religion 1",
+                    "version": "e169c6f2aa3318c019391f358c3f4aa41fb821a7b91735d4a2f88a53d30ed0c2",
+                    "cards": 47,
+                    "tab": "GA 080b 01a Art and religion 1"
+                },
+                {
+                    "name": "GA 080b 01b Art and religion 2",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 01b Art and religion 2",
+                    "version": "85e2f141a3c0b68978bc85e7effaf20397d910e8f7f83e9712aa036862a22192",
+                    "cards": 48,
+                    "tab": "GA 080b 01b Art and religion 2"
+                },
+                {
+                    "name": "GA 080b 02a Knowledge, life 1",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 02a Knowledge, life 1",
+                    "version": "d7376b79692307f2465fb9eb15531ce02ffeaf1b12e22da333e845601b7a793c",
+                    "cards": 49,
+                    "tab": "GA 080b 02a Knowledge, life 1"
+                },
+                {
+                    "name": "GA 080b 02b Knowledge, life 2",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 02b Knowledge, life 2",
+                    "version": "62f97f2d97b95d0e88ae762b1f6cc6b0f12818ab8fca8ea90bbf0fc4817a166a",
+                    "cards": 41,
+                    "tab": "GA 080b 02b Knowledge, life 2"
+                },
+                {
+                    "name": "GA 080b 02c Knowledge, life 3",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 02c Knowledge, life 3",
+                    "version": "1464164ab40418c7ad56cf78c9938f59eb14482f9568090ceb8bca625049f79d",
+                    "cards": 43,
+                    "tab": "GA 080b 02c Knowledge, life 3"
+                },
+                {
+                    "name": "GA 080b 03 Goetheanum's tasks",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 03 Goetheanum's tasks",
+                    "version": "69df569b89c598788de7bde645f02e0ac92bf43ef9c22db695f42a63714ba1bf",
+                    "cards": 55,
+                    "tab": "GA 080b 03 Goetheanum's tasks"
+                },
+                {
+                    "name": "GA 080b 04 Threshold in nature",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 04 Threshold in nature",
+                    "version": "8d8d610b7647b7a6d5ce7c5a761cb8f70ffd046bebf9dcd39e3071286c2e5207",
+                    "cards": 52,
+                    "tab": "GA 080b 04 Threshold in nature"
+                },
+                {
+                    "name": "GA 080b 05 Natural death",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 05 Natural death",
+                    "version": "36918c23bcbb6f94ca26ba8e38ee58223093fc7fcea2b49883708d8d5200b553",
+                    "cards": 54,
+                    "tab": "GA 080b 05 Natural death"
+                },
+                {
+                    "name": "GA 080b 06 Art, science, faith",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 06 Art, science, faith",
+                    "version": "f9844d4d26b49fcd7102dbb6db92f97d2fc5afdcfa106213c932fb1f16de605a",
+                    "cards": 53,
+                    "tab": "GA 080b 06 Art, science, faith"
+                },
+                {
+                    "name": "GA 080b 07 Scientific character",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 07 Scientific character",
+                    "version": "181dd67dc3d10b7af10cfabec314bb4d00b4c5ba79c9669e95530240ab8b9f7b",
+                    "cards": 54,
+                    "tab": "GA 080b 07 Scientific character"
+                },
+                {
+                    "name": "GA 080b 08 A way of life",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 08 A way of life",
+                    "version": "9d1cecd0304408d8abe7573e039eef5efa1b9381cfa3e479bb1f9ec6238372de",
+                    "cards": 55,
+                    "tab": "GA 080b 08 A way of life"
+                },
+                {
+                    "name": "GA 080b 09 Demands of the times",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 09 Demands of the times",
+                    "version": "aa5d7126af33dd47c626f96313fc38a2ac8d8f738a2f1ff45d854d955cda7713",
+                    "cards": 54,
+                    "tab": "GA 080b 09 Demands of the times"
+                },
+                {
+                    "name": "GA 080b 10a Soul's riddle 1",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 10a Soul's riddle 1",
+                    "version": "ec573d9ee985e019b0766b7619dbb3fe02f5e6cc2d0c35bc811a0a0af145211c",
+                    "cards": 40,
+                    "tab": "GA 080b 10a Soul's riddle 1"
+                },
+                {
+                    "name": "GA 080b 10b Soul's riddle 2",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 10b Soul's riddle 2",
+                    "version": "8639ba3748443cc9025faac96de1c7f3a9dd68c1bc49f3c0b0d3216cd11c8ab8",
+                    "cards": 42,
+                    "tab": "GA 080b 10b Soul's riddle 2"
+                },
+                {
+                    "name": "GA 080b 11a The Goetheanum 1",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 11a The Goetheanum 1",
+                    "version": "d19c26dee003b0b669c26b38e0c3814f02920166f14700e1b12993335cd48bd8",
+                    "cards": 36,
+                    "tab": "GA 080b 11a The Goetheanum 1"
+                },
+                {
+                    "name": "GA 080b 11b The Goetheanum 2",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 11b The Goetheanum 2",
+                    "version": "9963141f3cd7bd54728ccd35ac8671030b7cc317b9a8d683cc5ad3dcca3defb1",
+                    "cards": 37,
+                    "tab": "GA 080b 11b The Goetheanum 2"
+                },
+                {
+                    "name": "GA 080b 12 The eternal soul",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 12 The eternal soul",
+                    "version": "4f1e3441f4b26ffd42a7db275385423eb95f66778b200a5c2405549ef013702b",
+                    "cards": 56,
+                    "tab": "GA 080b 12 The eternal soul"
+                },
+                {
+                    "name": "GA 080b 13 Education",
+                    "source": "GA 080b Essence of the Human Soul.xlsx#GA 080b 13 Education",
+                    "version": "76172f2192502f4ebac843582d55ce289c3ce9e7e67e2b858a696468bb1894db",
+                    "cards": 55,
+                    "tab": "GA 080b 13 Education"
+                }
+            ]
+        },
+        {
+            "file": "GA 080c Questions of Civilization.xlsx",
+            "bytes": 40693,
+            "sha256": "ac5928e72c84f289624555a2de3a38b74c157786c7644564c83883ca843f0a25",
+            "group": [
+                "GA",
+                "GA 080c Questions of Civilization"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 080c 01a Modern questions 1",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 01a Modern questions 1",
+                    "version": "ad0cdd074fb973d2676899a2997568f431f04799d22f92073df420156c16a882",
+                    "cards": 33,
+                    "tab": "GA 080c 01a Modern questions 1"
+                },
+                {
+                    "name": "GA 080c 01b Modern questions 2",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 01b Modern questions 2",
+                    "version": "e78ece0499fcfe561c836f71e7d147d92030f5389c839b29c3a68e29e370af31",
+                    "cards": 55,
+                    "tab": "GA 080c 01b Modern questions 2"
+                },
+                {
+                    "name": "GA 080c 02 Modern questions 3",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 02 Modern questions 3",
+                    "version": "3bed6a78832a053a4b041884bf4958e2ba26898c247612058c1205bf4912006d",
+                    "cards": 27,
+                    "tab": "GA 080c 02 Modern questions 3"
+                },
+                {
+                    "name": "GA 080c 03 Modern questions 4",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 03 Modern questions 4",
+                    "version": "d4cac14a10d5ec786a3bbe17ca99e1c7e056506cfa01e785ba59efb52e4787c2",
+                    "cards": 35,
+                    "tab": "GA 080c 03 Modern questions 4"
+                },
+                {
+                    "name": "GA 080c 05a Economic life 1",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 05a Economic life 1",
+                    "version": "a819ef47f0e279431b1b393afda3e24e33e93489a4a1afc2180307ddd6139374",
+                    "cards": 44,
+                    "tab": "GA 080c 05a Economic life 1"
+                },
+                {
+                    "name": "GA 080c 05b Economic life 2",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 05b Economic life 2",
+                    "version": "a47927b3291366bdd6c17a8b292152e122f6bfeb6b02eea7258c617742c8c592",
+                    "cards": 42,
+                    "tab": "GA 080c 05b Economic life 2"
+                },
+                {
+                    "name": "GA 080c 06a Philosophy 1",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 06a Philosophy 1",
+                    "version": "76878faf70007961d63b84a5ce81d21574744d74a0ea39eef9df719935cd7e9a",
+                    "cards": 50,
+                    "tab": "GA 080c 06a Philosophy 1"
+                },
+                {
+                    "name": "GA 080c 06b Philosophy 2",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 06b Philosophy 2",
+                    "version": "7f6e16a1bd0c131a2b816bc4b8710e8d807bf60a17fef84425215dbeff34eb82",
+                    "cards": 50,
+                    "tab": "GA 080c 06b Philosophy 2"
+                },
+                {
+                    "name": "GA 080c 07a Spirit of man 1",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 07a Spirit of man 1",
+                    "version": "01663fe38536a0bcd4dec83c197bbe9f4b6ca3c345822996d0f0ed7edc82a601",
+                    "cards": 41,
+                    "tab": "GA 080c 07a Spirit of man 1"
+                },
+                {
+                    "name": "GA 080c 07b Spirit of man 2",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 07b Spirit of man 2",
+                    "version": "6e17f2e3da5eec8a44718734890765a9d9ec6d6da0d92860037dbebaa1f4aa26",
+                    "cards": 37,
+                    "tab": "GA 080c 07b Spirit of man 2"
+                },
+                {
+                    "name": "GA 080c 08a World's spirit 1",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 08a World's spirit 1",
+                    "version": "322a258c3ff96a4b32b5e2e1c8eac85a8d3032df741825afebb0e463f42d9e69",
+                    "cards": 40,
+                    "tab": "GA 080c 08a World's spirit 1"
+                },
+                {
+                    "name": "GA 080c 08b World's spirit 2",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 08b World's spirit 2",
+                    "version": "9d556ddb2459a52878f03c423ea2e10e3ed4d652b4e7c3459bac4fb320ad420a",
+                    "cards": 40,
+                    "tab": "GA 080c 08b World's spirit 2"
+                },
+                {
+                    "name": "GA 080c 09 Modern science",
+                    "source": "GA 080c Questions of Civilization.xlsx#GA 080c 09 Modern science",
+                    "version": "eed44af2a79fa2ae022652afa4914b0c84be544b01fda5eb0cc175ab0013f116",
+                    "cards": 56,
+                    "tab": "GA 080c 09 Modern science"
+                }
+            ]
+        },
+        {
+            "file": "GA 081 Renewal of Science.xlsx",
+            "bytes": 22506,
+            "sha256": "7f746d5db64b1f81fe12adedd07b9bbb18b9db8a282fe007a3a039be34a2f667",
+            "group": [
+                "GA",
+                "GA 081 Renewal of Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 081 01 Natural science",
+                    "source": "GA 081 Renewal of Science.xlsx#GA 081 01 Natural science",
+                    "version": "46a3c26215f0ccf67d27eac7a27a4d5e6831f7e63443567b176c346e77c92bf4",
+                    "cards": 46,
+                    "tab": "GA 081 01 Natural science"
+                },
+                {
+                    "name": "GA 081 02 Human and animal",
+                    "source": "GA 081 Renewal of Science.xlsx#GA 081 02 Human and animal",
+                    "version": "00a2ffebbb4823a257f10260f65cddab57a2c5182c001f4381742c86efcb91ee",
+                    "cards": 37,
+                    "tab": "GA 081 02 Human and animal"
+                },
+                {
+                    "name": "GA 081 03 Philosophy",
+                    "source": "GA 081 Renewal of Science.xlsx#GA 081 03 Philosophy",
+                    "version": "4ac080b4b7f3e5f7f7a2130138d761df34adb82e962645331583ed8fed60c698",
+                    "cards": 44,
+                    "tab": "GA 081 03 Philosophy"
+                },
+                {
+                    "name": "GA 081 04 Pedagogy",
+                    "source": "GA 081 Renewal of Science.xlsx#GA 081 04 Pedagogy",
+                    "version": "7d0d58627b1d3d6d26cd03403a82a87106d79903fdcef66ca71f0ab61dea385c",
+                    "cards": 44,
+                    "tab": "GA 081 04 Pedagogy"
+                },
+                {
+                    "name": "GA 081 05 Social science",
+                    "source": "GA 081 Renewal of Science.xlsx#GA 081 05 Social science",
+                    "version": "6e06db80a427e7ae7aecf1c69b3ffc75fcd87fa0cbeaca4b950014cc036351c1",
+                    "cards": 43,
+                    "tab": "GA 081 05 Social science"
+                },
+                {
+                    "name": "GA 081 06 Theology",
+                    "source": "GA 081 Renewal of Science.xlsx#GA 081 06 Theology",
+                    "version": "17dbb8c1b8896f77881d292132a57a76ca8793287973d889fd14e31723750448",
+                    "cards": 44,
+                    "tab": "GA 081 06 Theology"
+                },
+                {
+                    "name": "GA 081 07 Linguistics",
+                    "source": "GA 081 Renewal of Science.xlsx#GA 081 07 Linguistics",
+                    "version": "20f4fd3a9b013b0b422029f9ce505d9a0dc33bfffee2599dc30bfadf15fedf52",
+                    "cards": 40,
+                    "tab": "GA 081 07 Linguistics"
+                }
+            ]
+        },
+        {
+            "file": "GA 082 Becoming Fully Human.xlsx",
+            "bytes": 28469,
+            "sha256": "e9f8dab1bc8a8881fd3e7bc58771521fd02a2a51fc0090b6173940595af7cda5",
+            "group": [
+                "GA",
+                "GA 082 Becoming Fully Human"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 082 01 Intellectual life",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 01 Intellectual life",
+                    "version": "8b9eedd80427eb75ed38b90fcd93f34a65177e35e301fa0ce9a4947205f9e380",
+                    "cards": 55,
+                    "tab": "GA 082 01 Intellectual life"
+                },
+                {
+                    "name": "GA 082 02 Among the sciences",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 02 Among the sciences",
+                    "version": "333c248a14cae88081894e45adde3bf79575b52da8f231e2c9a78c63e216cfad",
+                    "cards": 51,
+                    "tab": "GA 082 02 Among the sciences"
+                },
+                {
+                    "name": "GA 082 03 The visual arts",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 03 The visual arts",
+                    "version": "68f319d61afa71fe319b03d49005de21bb520f42a86a042ee9538dc523f5e633",
+                    "cards": 55,
+                    "tab": "GA 082 03 The visual arts"
+                },
+                {
+                    "name": "GA 082 04 Method of research",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 04 Method of research",
+                    "version": "2a9249b768aa9a177d956caf5a8e49386b85b58fca9074bb8995ace2e45c5dd1",
+                    "cards": 56,
+                    "tab": "GA 082 04 Method of research"
+                },
+                {
+                    "name": "GA 082 05a Results 1",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 05a Results 1",
+                    "version": "75d1e1d02fed2b296205110ec3eaeb5fbbd42e2967c316284af5f97a2fe0bc1e",
+                    "cards": 43,
+                    "tab": "GA 082 05a Results 1"
+                },
+                {
+                    "name": "GA 082 05b Results 2",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 05b Results 2",
+                    "version": "2e1ce45e33d8d4f682fad3d94c47aa1c49bd89b3549c7d085d34c5f783b4dd96",
+                    "cards": 43,
+                    "tab": "GA 082 05b Results 2"
+                },
+                {
+                    "name": "GA 082 06a Agnosticism 1",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 06a Agnosticism 1",
+                    "version": "0b73a8c060896e68f8806a493f71a5ca12255093d3260d45ca5d8e498b792112",
+                    "cards": 52,
+                    "tab": "GA 082 06a Agnosticism 1"
+                },
+                {
+                    "name": "GA 082 06b Agnosticism 2",
+                    "source": "GA 082 Becoming Fully Human.xlsx#GA 082 06b Agnosticism 2",
+                    "version": "fe42b2d8affa084ccc5502f49d92d6bbf1c241aa0ed94ea5b967be2895795902",
+                    "cards": 53,
+                    "tab": "GA 082 06b Agnosticism 2"
+                }
+            ]
+        },
+        {
             "file": "GA 083 Tension Between East and West.xlsx",
             "bytes": 42301,
             "sha256": "800e50de6dbfb08399e4da1bf2c65f3acf10d1f55f899e0ab2498f311cf40d06",
@@ -8880,6 +9246,410 @@
                     "version": "2b8bca72b3678f9347d3ef5ac3e3df978e6cdffbbe389fb9fcfe1329fb2bd18f",
                     "cards": 60,
                     "tab": "GA 083 10 Threefold Unity"
+                }
+            ]
+        },
+        {
+            "file": "GA 084 Purpose of the Goetheanum.xlsx",
+            "bytes": 41579,
+            "sha256": "0189782db6d14871ef376f88db5c005c1e6e70e63afd9ec3a0a0c450b0e1c548",
+            "group": [
+                "GA",
+                "GA 084 Purpose of the Goetheanum"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 084 01a The Goetheanum 1",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 01a The Goetheanum 1",
+                    "version": "cf82cf44446c5dd53cafa4849e1c2ecafb434662fcd1f0471ea314d89820e7d7",
+                    "cards": 35,
+                    "tab": "GA 084 01a The Goetheanum 1"
+                },
+                {
+                    "name": "GA 084 01b The Goetheanum 2",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 01b The Goetheanum 2",
+                    "version": "52d15f52874ae3c85e8326b1ebec4fbafc372366d57ce70541402be1cc3b607a",
+                    "cards": 45,
+                    "tab": "GA 084 01b The Goetheanum 2"
+                },
+                {
+                    "name": "GA 084 02 Enhanced knowledge",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 02 Enhanced knowledge",
+                    "version": "84de16906adbbbc3a691bf921a8b443cd8f35fe57c4b92f1e4755aa2c6bb82e8",
+                    "cards": 42,
+                    "tab": "GA 084 02 Enhanced knowledge"
+                },
+                {
+                    "name": "GA 084 03 Life of the soul",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 03 Life of the soul",
+                    "version": "4276bd61085a0150b0005516fe35e7e8555cc6dbaafe3a08c4b012d8bc84c395",
+                    "cards": 47,
+                    "tab": "GA 084 03 Life of the soul"
+                },
+                {
+                    "name": "GA 084 04 Living thinking",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 04 Living thinking",
+                    "version": "9d9d39fee1886a71f2859109ee30656759993fcf899d946cd5b671cfa3ea59c6",
+                    "cards": 42,
+                    "tab": "GA 084 04 Living thinking"
+                },
+                {
+                    "name": "GA 084 05 Moral impulses",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 05 Moral impulses",
+                    "version": "ac4d5a245577d2b8c394c9e91390d6abe097af6b5fa4fdd3d449dfba872366a5",
+                    "cards": 40,
+                    "tab": "GA 084 05 Moral impulses"
+                },
+                {
+                    "name": "GA 084 06 The etheric world",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 06 The etheric world",
+                    "version": "508013afad91aa1e907dca0079c289c65d3848dc44878eee0ae56dbc0fdafee0",
+                    "cards": 42,
+                    "tab": "GA 084 06 The etheric world"
+                },
+                {
+                    "name": "GA 084 07 The soul's eternity",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 07 The soul's eternity",
+                    "version": "ee7ea69d060383bc54f2d2afec43d0cd1158102f1d4625804df3ccfc5338c64e",
+                    "cards": 49,
+                    "tab": "GA 084 07 The soul's eternity"
+                },
+                {
+                    "name": "GA 084 08 Education",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 08 Education",
+                    "version": "e2d175a87842c9fc0234848735dba177a2ceae900262561a4225857d6ed349d4",
+                    "cards": 55,
+                    "tab": "GA 084 08 Education"
+                },
+                {
+                    "name": "GA 084 09 A demand of the age",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 09 A demand of the age",
+                    "version": "619a33e83db787203fd0a9ab8cae6db1b27f5c67584af68a6b373270203e1556",
+                    "cards": 56,
+                    "tab": "GA 084 09 A demand of the age"
+                },
+                {
+                    "name": "GA 084 10a Ethics, religion 1",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 10a Ethics, religion 1",
+                    "version": "2758b3a5c537a99509bc3d4ad0b0a6590f2c02330340cdbdf1556ccf8127f315",
+                    "cards": 38,
+                    "tab": "GA 084 10a Ethics, religion 1"
+                },
+                {
+                    "name": "GA 084 10b Ethics, religion 2",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 10b Ethics, religion 2",
+                    "version": "14d3697bf287488c487bf0a5395ce4fccb166e235cb79019f091fe7a7fcf5145",
+                    "cards": 41,
+                    "tab": "GA 084 10b Ethics, religion 2"
+                },
+                {
+                    "name": "GA 084 11 Insight, how gained",
+                    "source": "GA 084 Purpose of the Goetheanum.xlsx#GA 084 11 Insight, how gained",
+                    "version": "d979a4d6e59c568431347a0b23e302e22f133736f584b43a7803cdc9237f4542",
+                    "cards": 44,
+                    "tab": "GA 084 11 Insight, how gained"
+                }
+            ]
+        },
+        {
+            "file": "GA 087 Ancient Mysteries.xlsx",
+            "bytes": 66865,
+            "sha256": "de9c9116cedf9111c5cb862d49242ad2e6bb282e7f7afe5b7310ff6a26a2e48c",
+            "group": [
+                "GA",
+                "GA 087 Ancient Mysteries"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 087 01 Heraclitus",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 01 Heraclitus",
+                    "version": "1975dc8b242e48e863992b2fcd608e1fba17da2a8064742262c96c083f1f98e3",
+                    "cards": 40,
+                    "tab": "GA 087 01 Heraclitus"
+                },
+                {
+                    "name": "GA 087 02 Greek mythology",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 02 Greek mythology",
+                    "version": "b18dc1b0ce2f225cf7a996530a22034e2718966c9854037a22d0f2018612997d",
+                    "cards": 40,
+                    "tab": "GA 087 02 Greek mythology"
+                },
+                {
+                    "name": "GA 087 03 Toward Pythagoras",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 03 Toward Pythagoras",
+                    "version": "54f97e4d2e0dd589683b0f89579e353fdb3db17245cb74489c651cc7a0041cfb",
+                    "cards": 40,
+                    "tab": "GA 087 03 Toward Pythagoras"
+                },
+                {
+                    "name": "GA 087 04 Pythagorean doctrine",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 04 Pythagorean doctrine",
+                    "version": "c0d0bf18668416c513f60ca26ceafeec1a1cde8bd964ee71450404ab07021dc6",
+                    "cards": 48,
+                    "tab": "GA 087 04 Pythagorean doctrine"
+                },
+                {
+                    "name": "GA 087 05 The Pythagoreans",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 05 The Pythagoreans",
+                    "version": "af54e2b7fcb5a17079e01e17947e82986284cb096559d6e0879dca354c94fca5",
+                    "cards": 40,
+                    "tab": "GA 087 05 The Pythagoreans"
+                },
+                {
+                    "name": "GA 087 06 Spirit and world",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 06 Spirit and world",
+                    "version": "20eea46998ad70f4fee5388f763b0dc1e57576ce6ce00376146e522d62fff44c",
+                    "cards": 45,
+                    "tab": "GA 087 06 Spirit and world"
+                },
+                {
+                    "name": "GA 087 07 Book of the Dead",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 07 Book of the Dead",
+                    "version": "87cfba150cee0df3bafc8994ca73750d46e30f96da03e6a09bd701e1878137b5",
+                    "cards": 45,
+                    "tab": "GA 087 07 Book of the Dead"
+                },
+                {
+                    "name": "GA 087 08 Heracles",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 08 Heracles",
+                    "version": "87c38890f577b8b558fe771855f9fd0f7eaf27be7730b44fdb76e9a643f7f949",
+                    "cards": 42,
+                    "tab": "GA 087 08 Heracles"
+                },
+                {
+                    "name": "GA 087 09 Plato and mysticism",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 09 Plato and mysticism",
+                    "version": "80f3073ad27c08583724a572f5e65bd0ca74a14d9d9fa1082d850906c63f217c",
+                    "cards": 44,
+                    "tab": "GA 087 09 Plato and mysticism"
+                },
+                {
+                    "name": "GA 087 10 Phaedo and Timaeus",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 10 Phaedo and Timaeus",
+                    "version": "2f8e7b3c3aa632dfd507069507cf11069c3fe4edf2a6ea9053ab6984ca905589",
+                    "cards": 40,
+                    "tab": "GA 087 10 Phaedo and Timaeus"
+                },
+                {
+                    "name": "GA 087 11 Plato's worldview",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 11 Plato's worldview",
+                    "version": "1be331baf3011866060dd9b0cee28eb3fe08374b32c75fdb56fc53e8d7847a55",
+                    "cards": 43,
+                    "tab": "GA 087 11 Plato's worldview"
+                },
+                {
+                    "name": "GA 087 12 Plato, Christianity",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 12 Plato, Christianity",
+                    "version": "001993ab6c343de0a1674092f412c8f86b91de48068ce0261533332d6e8eb272",
+                    "cards": 36,
+                    "tab": "GA 087 12 Plato, Christianity"
+                },
+                {
+                    "name": "GA 087 13 Philo",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 13 Philo",
+                    "version": "60a179f7780b5dd2019ce66359a7d4af7f58c6c410b7cba297f143b644d951d4",
+                    "cards": 42,
+                    "tab": "GA 087 13 Philo"
+                },
+                {
+                    "name": "GA 087 14 Therapeutae, Essenes",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 14 Therapeutae, Essenes",
+                    "version": "d92b6029eba66508d531af6ef445dfddb675f9f87062c48cb7ba4cbf25865a88",
+                    "cards": 40,
+                    "tab": "GA 087 14 Therapeutae, Essenes"
+                },
+                {
+                    "name": "GA 087 15 The Gospels",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 15 The Gospels",
+                    "version": "acabce0a4f40b2a240585f943824ecf22609cc678328105f820467621d1dc5ce",
+                    "cards": 34,
+                    "tab": "GA 087 15 The Gospels"
+                },
+                {
+                    "name": "GA 087 16 The Christ idea 1",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 16 The Christ idea 1",
+                    "version": "ffb0a40a661f75998d7d586579ebcece72022338f8886c6355e19ba5b105e7a2",
+                    "cards": 39,
+                    "tab": "GA 087 16 The Christ idea 1"
+                },
+                {
+                    "name": "GA 087 17 The Christ idea 2",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 17 The Christ idea 2",
+                    "version": "9035cb451ae6b063d50f68e7bcb78d0cdb95aeb9cafabf687ea5686b46127b5f",
+                    "cards": 38,
+                    "tab": "GA 087 17 The Christ idea 2"
+                },
+                {
+                    "name": "GA 087 18 Gospel of Matthew",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 18 Gospel of Matthew",
+                    "version": "68dd87af5efb25eead317310c6326f188bfa96835018920d22a531accf823ffc",
+                    "cards": 41,
+                    "tab": "GA 087 18 Gospel of Matthew"
+                },
+                {
+                    "name": "GA 087 19 Initiation",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 19 Initiation",
+                    "version": "39516011b51a1abd85976d68d8248b9112e565bf404c9403a9d110ffcb041d5f",
+                    "cards": 31,
+                    "tab": "GA 087 19 Initiation"
+                },
+                {
+                    "name": "GA 087 20 The Apocalypse",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 20 The Apocalypse",
+                    "version": "b998db458c9edceb3e4de9c2d360049ac0a6e1aeb46b4b1f6e6b3c2a28bc679e",
+                    "cards": 36,
+                    "tab": "GA 087 20 The Apocalypse"
+                },
+                {
+                    "name": "GA 087 21 Gnosis",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 21 Gnosis",
+                    "version": "61651d99d6365efd62acdf514f79190820b743a1e897ec297b4b6a75eb4537db",
+                    "cards": 36,
+                    "tab": "GA 087 21 Gnosis"
+                },
+                {
+                    "name": "GA 087 22 Paul and John",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 22 Paul and John",
+                    "version": "823658aa7eb0afea0026f8a4bf71c0404fc5342fc3b938c5f00c4b610107ec9d",
+                    "cards": 27,
+                    "tab": "GA 087 22 Paul and John"
+                },
+                {
+                    "name": "GA 087 23 Augustine",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 23 Augustine",
+                    "version": "aa466e492214cdad80fb1180fc4c33a969d2a2990f6eb0967dd5db712273cfb6",
+                    "cards": 35,
+                    "tab": "GA 087 23 Augustine"
+                },
+                {
+                    "name": "GA 087 24 Scotus Eriugena",
+                    "source": "GA 087 Ancient Mysteries.xlsx#GA 087 24 Scotus Eriugena",
+                    "version": "061eedab91ae37da65217dd8d6afd894541dfb9528fd12b4e1ba1c471eaf8d73",
+                    "cards": 34,
+                    "tab": "GA 087 24 Scotus Eriugena"
+                }
+            ]
+        },
+        {
+            "file": "GA 088 Astral World and Devachan.xlsx",
+            "bytes": 43886,
+            "sha256": "f80349a50137a137f44e95ade641a04de413d4ee9fb9dd460eb5a851d819085b",
+            "group": [
+                "GA",
+                "GA 088 Astral World and Devachan"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 088 01 Birth and death",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 01 Birth and death",
+                    "version": "f92fde12ff9e93be45a708fc23ceb0f29f4792a13da310fecebfca0d3ff1d89a",
+                    "cards": 44,
+                    "tab": "GA 088 01 Birth and death"
+                },
+                {
+                    "name": "GA 088 02 The higher worlds",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 02 The higher worlds",
+                    "version": "77eef878a73643e93608c9332dc66cf458ec4a347630b1d299463e123ae55d0f",
+                    "cards": 37,
+                    "tab": "GA 088 02 The higher worlds"
+                },
+                {
+                    "name": "GA 088 03 Origin of humanity",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 03 Origin of humanity",
+                    "version": "5404f417104254a534058d8f27a64b46ee7a51962cc6224f09139cbc9cc260f5",
+                    "cards": 32,
+                    "tab": "GA 088 03 Origin of humanity"
+                },
+                {
+                    "name": "GA 088 04 Astral beings",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 04 Astral beings",
+                    "version": "510b000407816238c315f53ed53eb531f866482ca0775d3ec015a8d9fbb45538",
+                    "cards": 32,
+                    "tab": "GA 088 04 Astral beings"
+                },
+                {
+                    "name": "GA 088 05 Astral processes",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 05 Astral processes",
+                    "version": "8937c5ef081a1ed743cf9b2c8ec167bd030b581d954f03bd62fff809bd4c389e",
+                    "cards": 30,
+                    "tab": "GA 088 05 Astral processes"
+                },
+                {
+                    "name": "GA 088 06 Kamaloca",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 06 Kamaloca",
+                    "version": "55e75d2fc0a29e6c531dd102a0127bb8ff0be988af7b5797c919b35807ed3379",
+                    "cards": 28,
+                    "tab": "GA 088 06 Kamaloca"
+                },
+                {
+                    "name": "GA 088 07 Devachan I",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 07 Devachan I",
+                    "version": "c18db508a6588f26cebdc5a7063594a2cb32291424e9348f2be3e163f628f22a",
+                    "cards": 37,
+                    "tab": "GA 088 07 Devachan I"
+                },
+                {
+                    "name": "GA 088 08 Devachan II",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 08 Devachan II",
+                    "version": "0b558db3a18d11cb05885191dce89ae05fc8bac57f37851ddf93b8d9d294cfbd",
+                    "cards": 39,
+                    "tab": "GA 088 08 Devachan II"
+                },
+                {
+                    "name": "GA 088 09 Devachan III",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 09 Devachan III",
+                    "version": "8a391887eb1ec7231b57896117b0d7f9360e39fced38b63598e66481477dcb03",
+                    "cards": 38,
+                    "tab": "GA 088 09 Devachan III"
+                },
+                {
+                    "name": "GA 088 10 Devachan IV",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 10 Devachan IV",
+                    "version": "1103b0c5b080a583e73afbb2f4126d01ea32f939937ffe052bdad5c4e77a014c",
+                    "cards": 39,
+                    "tab": "GA 088 10 Devachan IV"
+                },
+                {
+                    "name": "GA 088 11 Avatars and the Gita",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 11 Avatars and the Gita",
+                    "version": "9ce48c655afb87139ffe057594a8cf30a7c2307cf633e42358ce510aa52c078e",
+                    "cards": 40,
+                    "tab": "GA 088 11 Avatars and the Gita"
+                },
+                {
+                    "name": "GA 088 12 Logos, higher man",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 12 Logos, higher man",
+                    "version": "c76df96016d51c92654529c3aab80a3c78892b92f8f956ac9d4402e9e14ab9de",
+                    "cards": 41,
+                    "tab": "GA 088 12 Logos, higher man"
+                },
+                {
+                    "name": "GA 088 13 Rebirth and history",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 13 Rebirth and history",
+                    "version": "51366a13b62ef21b3e7aab542b47e29caf5cc5e1dfa3b0fdb2555df68a440c34",
+                    "cards": 35,
+                    "tab": "GA 088 13 Rebirth and history"
+                },
+                {
+                    "name": "GA 088 14 Illness, ideas of God",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 14 Illness, ideas of God",
+                    "version": "80cee8eca490f7fc7db9c16c71c1662b3babe022d95978c7c590f8bb7b0cb51a",
+                    "cards": 36,
+                    "tab": "GA 088 14 Illness, ideas of God"
+                },
+                {
+                    "name": "GA 088 15 Fall of Man, Genesis",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 15 Fall of Man, Genesis",
+                    "version": "1884548868930cfa55eaf378d93733e0b075fef7887fdefdaad02ffe89c3e41b",
+                    "cards": 41,
+                    "tab": "GA 088 15 Fall of Man, Genesis"
+                },
+                {
+                    "name": "GA 088 16 Law, destiny, stages",
+                    "source": "GA 088 Astral World and Devachan.xlsx#GA 088 16 Law, destiny, stages",
+                    "version": "7eaf8c69848e964269570041bf90b0713eb748b0b40b18a96c672b498cf9f12e",
+                    "cards": 52,
+                    "tab": "GA 088 16 Law, destiny, stages"
                 }
             ]
         },
