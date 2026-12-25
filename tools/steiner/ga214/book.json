@@ -1,0 +1,17 @@
+{
+  "file": "GA 214 Mystery of the Trinity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA214/English/AP1991/",
+  "tabs": [
+    {"id": "01", "name": "GA 214 Lecture 01", "page": "19220723p01.html"},
+    {"id": "02", "name": "GA 214 Lecture 02", "page": "19220728a01.html"},
+    {"id": "03", "name": "GA 214 Lecture 03", "page": "19220729a01.html"},
+    {"id": "04", "name": "GA 214 Lecture 04", "page": "19220730a01.html"},
+    {"id": "05", "name": "GA 214 Lecture 05", "page": "19220820p02.html"},
+    {"id": "06", "name": "GA 214 Lecture 06", "page": "19220822p02.html"},
+    {"id": "07", "name": "GA 214 Lecture 07", "page": "19220827p02.html"},
+    {"id": "08", "name": "GA 214 Lecture 08", "page": "19220830p03.html"},
+    {"id": "09", "name": "GA 214 5 August 1922", "page": "../SOL/19220805p01.html"},
+    {"id": "10", "name": "GA 214 6 August 1922", "page": "../SOL/19220806p01.html"},
+    {"id": "11", "name": "GA 214 9 August 1922", "page": "../SOL/19220809p01.html"}
+  ]
+}

@@ -10941,6 +10941,738 @@
             ]
         },
         {
+            "file": "GA 204 Materialism and Anthroposophy.xlsx",
+            "bytes": 60444,
+            "sha256": "93702a1b865c736a5365eef7c9c3324f66ef8592c337c4401c35a47b720b75d5",
+            "group": [
+                "GA",
+                "GA 204 Materialism and Anthroposophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 204 Lecture 01",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 01",
+                    "version": "2cce20883331090e7367aa54f4a516f9f557caa3c01f4920860f38db096d052b",
+                    "cards": 50,
+                    "tab": "GA 204 Lecture 01"
+                },
+                {
+                    "name": "GA 204 Lecture 02",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 02",
+                    "version": "4dbc9976e642caa783355aa64a878692f19831da17a1a88d6d367bd8d6a9d45e",
+                    "cards": 45,
+                    "tab": "GA 204 Lecture 02"
+                },
+                {
+                    "name": "GA 204 Lecture 03",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 03",
+                    "version": "87d29948ac8fa889f84a5d5ce255ebbde63cb762add1b0e6699893961d1afb99",
+                    "cards": 43,
+                    "tab": "GA 204 Lecture 03"
+                },
+                {
+                    "name": "GA 204 Lecture 04",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 04",
+                    "version": "b8e423b8d72981e5d6f482ae2cbefd68de1c55662075533c5c84e76c1fdf2ecc",
+                    "cards": 52,
+                    "tab": "GA 204 Lecture 04"
+                },
+                {
+                    "name": "GA 204 Lecture 05",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 05",
+                    "version": "626b0358c08e6143940fe296520cb59df70e0356baae2f2149be335daeba2a03",
+                    "cards": 51,
+                    "tab": "GA 204 Lecture 05"
+                },
+                {
+                    "name": "GA 204 Lecture 06",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 06",
+                    "version": "be22b536cf2a92dbbad81d976afc46c1e3d54ad0dea1bcf5372a09ca92dc62ee",
+                    "cards": 51,
+                    "tab": "GA 204 Lecture 06"
+                },
+                {
+                    "name": "GA 204 Lecture 07",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 07",
+                    "version": "5858bcd3e91e05b2225619280cfceb63e2bcef33d48f41331aae5a2f21a7376b",
+                    "cards": 49,
+                    "tab": "GA 204 Lecture 07"
+                },
+                {
+                    "name": "GA 204 Lecture 08",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 08",
+                    "version": "0c1c84cf3ead39872883257db20e60617559c380141985ade609d2b83e70e716",
+                    "cards": 52,
+                    "tab": "GA 204 Lecture 08"
+                },
+                {
+                    "name": "GA 204 Lecture 09",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 09",
+                    "version": "c43eda6ed09f3cb04e53dc1fbb9593fb5d558e72f82fe3cd49ca8be57018e4ef",
+                    "cards": 55,
+                    "tab": "GA 204 Lecture 09"
+                },
+                {
+                    "name": "GA 204 Lecture 10",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 10",
+                    "version": "23b9a0dd70f1d702401563cc08d707419e8a76e1c141ff8c6173060c5447fed7",
+                    "cards": 51,
+                    "tab": "GA 204 Lecture 10"
+                },
+                {
+                    "name": "GA 204 Lecture 11",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 11",
+                    "version": "b2cf518566d089656be4b68eb4225449a2b26163612f3b085b8c12e0ce351bc9",
+                    "cards": 54,
+                    "tab": "GA 204 Lecture 11"
+                },
+                {
+                    "name": "GA 204 Lecture 12",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 12",
+                    "version": "d8ffd324c99eac498e5161ddadb190c24ded7a159dcbd8cdfb6c399626e78885",
+                    "cards": 57,
+                    "tab": "GA 204 Lecture 12"
+                },
+                {
+                    "name": "GA 204 Lecture 13",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 13",
+                    "version": "ecfb4034e8818e60ffd8fcd4deb258dfbd38cc4fed2356c512e3f9911fec98d8",
+                    "cards": 54,
+                    "tab": "GA 204 Lecture 13"
+                },
+                {
+                    "name": "GA 204 Lecture 14",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 14",
+                    "version": "e7def250516c9d60a4198ebd8d8d73ce9baba4bd51b261902be244c719424c5b",
+                    "cards": 51,
+                    "tab": "GA 204 Lecture 14"
+                },
+                {
+                    "name": "GA 204 Lecture 15",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 15",
+                    "version": "71c51b40649e8bd4ac92ac27dff6f08bd917c20df9e918902f39266cd8fb7714",
+                    "cards": 58,
+                    "tab": "GA 204 Lecture 15"
+                },
+                {
+                    "name": "GA 204 Lecture 16",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 16",
+                    "version": "74c83ef3c9dd61ec4c3c5c7d688bf5e8fbb66961915be6aec975d40988723449",
+                    "cards": 49,
+                    "tab": "GA 204 Lecture 16"
+                },
+                {
+                    "name": "GA 204 Lecture 17",
+                    "source": "GA 204 Materialism and Anthroposophy.xlsx#GA 204 Lecture 17",
+                    "version": "4aa41865f5ea5fbdef6cd5a611cacfbcb60b415b6d8ba7628d2e5bef3144e430",
+                    "cards": 56,
+                    "tab": "GA 204 Lecture 17"
+                }
+            ]
+        },
+        {
+            "file": "GA 207 Cosmosophy I.xlsx",
+            "bytes": 34301,
+            "sha256": "dcb0f2a12b714aae5250dcb273df53122ad40bc412339a339b7e8d1c9d0ec56a",
+            "group": [
+                "GA",
+                "GA 207 Cosmosophy I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 207 Lecture 01",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 01",
+                    "version": "8ae27a37dee9ee96229d4734c2a93a78378d59f5330813ef6c82972fa9c246bc",
+                    "cards": 52,
+                    "tab": "GA 207 Lecture 01"
+                },
+                {
+                    "name": "GA 207 Lecture 02",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 02",
+                    "version": "8ba29feb34deb77725c09699a6ec14e7e2630503497f1639a379b9f41a80e77c",
+                    "cards": 54,
+                    "tab": "GA 207 Lecture 02"
+                },
+                {
+                    "name": "GA 207 Lecture 03",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 03",
+                    "version": "5d7ae9486610a016f3660bdba6c729d472dd7ff772016b7aa4d7ab26d02c9c09",
+                    "cards": 45,
+                    "tab": "GA 207 Lecture 03"
+                },
+                {
+                    "name": "GA 207 Lecture 04",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 04",
+                    "version": "242ab11dcda18b0f628137704b99599a50aa28b0fa6fcb9b90ca398e9969b7d5",
+                    "cards": 48,
+                    "tab": "GA 207 Lecture 04"
+                },
+                {
+                    "name": "GA 207 Lecture 05",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 05",
+                    "version": "ba988b901fd49eba44fe4194a7af283727d49a2b13f513b7bfcb1ecac02a1686",
+                    "cards": 47,
+                    "tab": "GA 207 Lecture 05"
+                },
+                {
+                    "name": "GA 207 Lecture 06",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 06",
+                    "version": "01be1ccc3484219c96240d181bc18f4ac8d7330fa0a7b5433df7c14d08a1929a",
+                    "cards": 54,
+                    "tab": "GA 207 Lecture 06"
+                },
+                {
+                    "name": "GA 207 Lecture 07",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 07",
+                    "version": "8883327ff7cacff6aa2dc9ef67356c3da6aac178114e16b4fa867dc459370d8d",
+                    "cards": 39,
+                    "tab": "GA 207 Lecture 07"
+                },
+                {
+                    "name": "GA 207 Lecture 08",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 08",
+                    "version": "aa7e604233593ddad676f464e01ac3f5220daec8953296888cb71023b93e497e",
+                    "cards": 45,
+                    "tab": "GA 207 Lecture 08"
+                },
+                {
+                    "name": "GA 207 Lecture 09",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 09",
+                    "version": "1fd3d46987ac3466cbcff21e5cbce257608674662f2367d659db1d4eadcc5317",
+                    "cards": 26,
+                    "tab": "GA 207 Lecture 09"
+                },
+                {
+                    "name": "GA 207 Lecture 10",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 10",
+                    "version": "a750630a2f0b5aef98b856dba06037d3ae4d6e54352455df35ad32dc9efef5f6",
+                    "cards": 48,
+                    "tab": "GA 207 Lecture 10"
+                },
+                {
+                    "name": "GA 207 Lecture 11",
+                    "source": "GA 207 Cosmosophy I.xlsx#GA 207 Lecture 11",
+                    "version": "8e6deebf9ad29f9824829cd629148a5c2441847be4d2a43d95649b3da94cae86",
+                    "cards": 47,
+                    "tab": "GA 207 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 208 Cosmosophy II.xlsx",
+            "bytes": 35929,
+            "sha256": "1e058d621038645bfb287faa40ad19e5d8df59b7742d33c5c1561811a5754fe9",
+            "group": [
+                "GA",
+                "GA 208 Cosmosophy II"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 208 Lecture 01",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 01",
+                    "version": "1dccf8c12aecc29278d92cbda216a10c6e6bc3cae92bc1623df9c8d008e1043a",
+                    "cards": 47,
+                    "tab": "GA 208 Lecture 01"
+                },
+                {
+                    "name": "GA 208 Lecture 02",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 02",
+                    "version": "b07e32de40e7d72c83fec5333ebfb4227623b27952ab4b2004e870389a5c950b",
+                    "cards": 46,
+                    "tab": "GA 208 Lecture 02"
+                },
+                {
+                    "name": "GA 208 Lecture 03",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 03",
+                    "version": "d8e2392c07cf3b12d4932f53e444b382951b0bb1b5c8a09b309a0ec520ed6a09",
+                    "cards": 51,
+                    "tab": "GA 208 Lecture 03"
+                },
+                {
+                    "name": "GA 208 Lecture 04",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 04",
+                    "version": "21ae93eef992b83b39d588624cc29cbdced3dd7d1f5d25612bc8fb60b0917072",
+                    "cards": 51,
+                    "tab": "GA 208 Lecture 04"
+                },
+                {
+                    "name": "GA 208 Lecture 05",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 05",
+                    "version": "d1634618b87dbccb8ba9b53c8100221edf2a43e7a6348420b05b04598c4323b0",
+                    "cards": 50,
+                    "tab": "GA 208 Lecture 05"
+                },
+                {
+                    "name": "GA 208 Lecture 06",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 06",
+                    "version": "dbc3ea33407668e223406572944556259482468982dc449ba4d9ac57e5a1e757",
+                    "cards": 53,
+                    "tab": "GA 208 Lecture 06"
+                },
+                {
+                    "name": "GA 208 Lecture 07",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 07",
+                    "version": "71be2cec511c8a61bfef042a95797c7f0d359399f615ff4552d487e3b878fda7",
+                    "cards": 50,
+                    "tab": "GA 208 Lecture 07"
+                },
+                {
+                    "name": "GA 208 Lecture 08",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 08",
+                    "version": "9c613efe540fef820ab759d29a1f44d444c458c4a214a9d210d037d8a74b2951",
+                    "cards": 53,
+                    "tab": "GA 208 Lecture 08"
+                },
+                {
+                    "name": "GA 208 Lecture 09",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 09",
+                    "version": "c7b0dece4ffe8b8f0b56c5d6d7e7c79ae150170d0a4750cbf21f3e383605c93f",
+                    "cards": 50,
+                    "tab": "GA 208 Lecture 09"
+                },
+                {
+                    "name": "GA 208 Lecture 10",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 10",
+                    "version": "33ee50f86adf9e5790e0329975594cf0d440d04e2f7cf41deffe70876a679ec3",
+                    "cards": 48,
+                    "tab": "GA 208 Lecture 10"
+                },
+                {
+                    "name": "GA 208 Lecture 11",
+                    "source": "GA 208 Cosmosophy II.xlsx#GA 208 Lecture 11",
+                    "version": "f159c04da41a51e1b0e2c531a1bb819708865c6efdf4652a9e5986bdecc6cd6e",
+                    "cards": 56,
+                    "tab": "GA 208 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 210 Old and New Methods of Initiation.xlsx",
+            "bytes": 46876,
+            "sha256": "d9ef472e867bad3fb8ffbcab1e5c68c30ad11ba5809042483e23fdd90f518fa0",
+            "group": [
+                "GA",
+                "GA 210 Old and New Methods of Initiation"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 210 Lecture 01",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 01",
+                    "version": "f29755bce3121678c31cda050b2db6d8409f4246800aab831e31db9c096c4316",
+                    "cards": 50,
+                    "tab": "GA 210 Lecture 01"
+                },
+                {
+                    "name": "GA 210 Lecture 02",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 02",
+                    "version": "f2bc55fb0c2d60caef0d2d8efeea807c8349e8461bc9be5ab74e9a74ea35843e",
+                    "cards": 40,
+                    "tab": "GA 210 Lecture 02"
+                },
+                {
+                    "name": "GA 210 Lecture 03",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 03",
+                    "version": "01cb2a7bb8f84007928fb74de54dcaf413479c546fb1ac7be4f5920da55c4fae",
+                    "cards": 42,
+                    "tab": "GA 210 Lecture 03"
+                },
+                {
+                    "name": "GA 210 Lecture 04",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 04",
+                    "version": "9c7e30fb89425ec12d063b6dd6eb9685dc1bcbafb57bc0519003ddfe49521f1f",
+                    "cards": 55,
+                    "tab": "GA 210 Lecture 04"
+                },
+                {
+                    "name": "GA 210 Lecture 05",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 05",
+                    "version": "3c1aefb661c5f9b419903de91a1cce758fc8da79a431536bd280bb59d62c03e3",
+                    "cards": 32,
+                    "tab": "GA 210 Lecture 05"
+                },
+                {
+                    "name": "GA 210 Lecture 06",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 06",
+                    "version": "e0af4b742412621566f94aec561c19b941916a0d21df49dc45f6d445b04e6ebe",
+                    "cards": 44,
+                    "tab": "GA 210 Lecture 06"
+                },
+                {
+                    "name": "GA 210 Lecture 07",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 07",
+                    "version": "a61908f648f5eafc82576db20126cfbd273dc3dd494d13a1d99a014ad26af034",
+                    "cards": 48,
+                    "tab": "GA 210 Lecture 07"
+                },
+                {
+                    "name": "GA 210 Lecture 08",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 08",
+                    "version": "4512436a3ab8c1b48ddefa8cd4d2c72738c42a6027f7f2585f36920404fd424f",
+                    "cards": 47,
+                    "tab": "GA 210 Lecture 08"
+                },
+                {
+                    "name": "GA 210 Lecture 09",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 09",
+                    "version": "5ddadaa5188f4b752dbdcda61193180e838dd4cd2b10a6c6e19112262840984b",
+                    "cards": 49,
+                    "tab": "GA 210 Lecture 09"
+                },
+                {
+                    "name": "GA 210 Lecture 10",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 10",
+                    "version": "ae8246c9f517aee2ea2a62a17be4f552d9bbf6676ab8921c02ac61fe7e7c7000",
+                    "cards": 57,
+                    "tab": "GA 210 Lecture 10"
+                },
+                {
+                    "name": "GA 210 Lecture 11",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 11",
+                    "version": "ca77d15bcfdcd233b74b92d4d61de2cf618deccba3a5c50285a777efbd050258",
+                    "cards": 51,
+                    "tab": "GA 210 Lecture 11"
+                },
+                {
+                    "name": "GA 210 Lecture 12",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 12",
+                    "version": "30f92ad6b6e1dff5f82bdea601d99fb1312adc528103b7c1034737fbc22a181c",
+                    "cards": 52,
+                    "tab": "GA 210 Lecture 12"
+                },
+                {
+                    "name": "GA 210 Lecture 13",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 13",
+                    "version": "c2c02499bd613a6000d424acded37fa42fa5cbc8a44bed1b5b3e7ae1915afcaf",
+                    "cards": 56,
+                    "tab": "GA 210 Lecture 13"
+                },
+                {
+                    "name": "GA 210 Lecture 14",
+                    "source": "GA 210 Old and New Methods of Initiation.xlsx#GA 210 Lecture 14",
+                    "version": "4f902597c92b6969139c06c2f332a73d1b23ffc125f4e2d57202bb1dfeb39bc7",
+                    "cards": 45,
+                    "tab": "GA 210 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 212 Human Soul and World Evolution.xlsx",
+            "bytes": 32234,
+            "sha256": "b9fa60f22f549e8f4146ccd39ce37fd3a4ebb0c54a58ec97dbcab7463b77fd61",
+            "group": [
+                "GA",
+                "GA 212 Human Soul and World Evolution"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 212 Lecture 01",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 01",
+                    "version": "e91cac7366993f3b0af4da49f72e68d0641412feca464836dc610f8530427e74",
+                    "cards": 48,
+                    "tab": "GA 212 Lecture 01"
+                },
+                {
+                    "name": "GA 212 Lecture 02",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 02",
+                    "version": "3e6f99c61973386e2f5bb7aa9f9a795e1890d602ab7537ef425cf6247e3071c0",
+                    "cards": 46,
+                    "tab": "GA 212 Lecture 02"
+                },
+                {
+                    "name": "GA 212 Lecture 03",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 03",
+                    "version": "49f71b14052dec14a40d462259a9fdaf97427ea3a8ad355c00dc7fe9efcf6f4f",
+                    "cards": 49,
+                    "tab": "GA 212 Lecture 03"
+                },
+                {
+                    "name": "GA 212 Lecture 04",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 04",
+                    "version": "20cb7067a8a9e055bcf52093de07a7ca60570f6fea6341dbfcf4fa59ecf4035b",
+                    "cards": 47,
+                    "tab": "GA 212 Lecture 04"
+                },
+                {
+                    "name": "GA 212 Lecture 05",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 05",
+                    "version": "217d79fcc866b7488aaa98fba4a81e47d245277875aa813fb1b254da67d30340",
+                    "cards": 55,
+                    "tab": "GA 212 Lecture 05"
+                },
+                {
+                    "name": "GA 212 Lecture 06",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 06",
+                    "version": "d1bcd8ce665e533146d169aa9e5267c04036979e6a3b2c445c403bb6f86760a7",
+                    "cards": 43,
+                    "tab": "GA 212 Lecture 06"
+                },
+                {
+                    "name": "GA 212 Lecture 07",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 07",
+                    "version": "e0caccd4afd4fff52c0d2e9cd9ba3608e1fc6ac39720617c42a42615122359c7",
+                    "cards": 45,
+                    "tab": "GA 212 Lecture 07"
+                },
+                {
+                    "name": "GA 212 Lecture 08",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 08",
+                    "version": "5d68dd25cfc62710322a1c9ba362f9f0b6e862f90d4685f3fe4a4096d0867274",
+                    "cards": 32,
+                    "tab": "GA 212 Lecture 08"
+                },
+                {
+                    "name": "GA 212 Lecture 08 conclusion",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 08 conclusion",
+                    "version": "ca10bf696a975c991e3157e423560374163b9cb8cfec72737d9dc157a85ca068",
+                    "cards": 37,
+                    "tab": "GA 212 Lecture 08 conclusion"
+                },
+                {
+                    "name": "GA 212 Lecture 09",
+                    "source": "GA 212 Human Soul and World Evolution.xlsx#GA 212 Lecture 09",
+                    "version": "350c02022bacba7b5b84cccd720e7f03e0ddf6f2374d64ee9a6e8f59f706950d",
+                    "cards": 41,
+                    "tab": "GA 212 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 214 Mystery of the Trinity.xlsx",
+            "bytes": 39228,
+            "sha256": "4e1686ed903e3aa4f1dab8e76c14d5f0355263bccfc7578cedcccb9207800131",
+            "group": [
+                "GA",
+                "GA 214 Mystery of the Trinity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 214 Lecture 01",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 01",
+                    "version": "547c46ed2b9fbf106eee2a4ee7c6df1e98fb64b5baad86b4f99217481f3be382",
+                    "cards": 56,
+                    "tab": "GA 214 Lecture 01"
+                },
+                {
+                    "name": "GA 214 Lecture 02",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 02",
+                    "version": "aacc23b0e6f2625212626260d12c57f74a4be5b6e44b5e8c592360745ed3a9ce",
+                    "cards": 40,
+                    "tab": "GA 214 Lecture 02"
+                },
+                {
+                    "name": "GA 214 Lecture 03",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 03",
+                    "version": "c2ae827cdd82b71d8386a5ae0fbe37c1f43dcbae391ae765d52c679bf8810bc8",
+                    "cards": 49,
+                    "tab": "GA 214 Lecture 03"
+                },
+                {
+                    "name": "GA 214 Lecture 04",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 04",
+                    "version": "55cdc756a7e9d40b8dc216c6b47a9681565201d5374584b0dbad91499d8e716d",
+                    "cards": 48,
+                    "tab": "GA 214 Lecture 04"
+                },
+                {
+                    "name": "GA 214 Lecture 05",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 05",
+                    "version": "cf95914efb7f4f6b4151390b6be368d875418ccec4db5ad194a604b74f4066ca",
+                    "cards": 57,
+                    "tab": "GA 214 Lecture 05"
+                },
+                {
+                    "name": "GA 214 Lecture 06",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 06",
+                    "version": "808bd1651f280dfc83c7262e0f4ff8d16682172f650a80f01ed5ea27cfd9e23f",
+                    "cards": 53,
+                    "tab": "GA 214 Lecture 06"
+                },
+                {
+                    "name": "GA 214 Lecture 07",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 07",
+                    "version": "8c27520350aa07751a654d96f776c0fb1cdfe87e628aebb5881e94fc15ae7867",
+                    "cards": 51,
+                    "tab": "GA 214 Lecture 07"
+                },
+                {
+                    "name": "GA 214 Lecture 08",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 Lecture 08",
+                    "version": "7fbe24d63e2e68aad1ec0518828cafc37a238c61250b5c23e5d23815d3847061",
+                    "cards": 60,
+                    "tab": "GA 214 Lecture 08"
+                },
+                {
+                    "name": "GA 214 5 August 1922",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 5 August 1922",
+                    "version": "88be083a4addb09385ebee122dbaee1c9046b795b983ce76cdbfa90daaf8caa5",
+                    "cards": 46,
+                    "tab": "GA 214 5 August 1922"
+                },
+                {
+                    "name": "GA 214 6 August 1922",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 6 August 1922",
+                    "version": "4928a993528bb7d4f09340b8dc513bbff8bbc54e510cfaa6f7f6d730223248a2",
+                    "cards": 58,
+                    "tab": "GA 214 6 August 1922"
+                },
+                {
+                    "name": "GA 214 9 August 1922",
+                    "source": "GA 214 Mystery of the Trinity.xlsx#GA 214 9 August 1922",
+                    "version": "48d54e866445da546e7bc2392fe6d666fef07baa4cb2a51653a67527839c4bd3",
+                    "cards": 50,
+                    "tab": "GA 214 9 August 1922"
+                }
+            ]
+        },
+        {
+            "file": "GA 215 Philosophy Cosmology and Religion.xlsx",
+            "bytes": 34129,
+            "sha256": "c296b6debe0cae695d30a3e8353db5478965d5eb32a370a6ea87190610f48e99",
+            "group": [
+                "GA",
+                "GA 215 Philosophy Cosmology and Religion"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 215 Lecture 01",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 01",
+                    "version": "1849f0eb48bcca02a4609a505a5b245bbd01b01b765b11844499e880bd574ee8",
+                    "cards": 50,
+                    "tab": "GA 215 Lecture 01"
+                },
+                {
+                    "name": "GA 215 Lecture 02",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 02",
+                    "version": "93f591b04e51a9ce5016e6cd6a16c9552f69018d7e7be5f9ae9052ecadf3f91c",
+                    "cards": 48,
+                    "tab": "GA 215 Lecture 02"
+                },
+                {
+                    "name": "GA 215 Lecture 03",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 03",
+                    "version": "9535f287fcdf72e44f7153b92b36b9dede0eeb4a8f154905677832d748b3af3b",
+                    "cards": 45,
+                    "tab": "GA 215 Lecture 03"
+                },
+                {
+                    "name": "GA 215 Lecture 04",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 04",
+                    "version": "8c400eb94d759a90e779c25a6d27b8d06a7772c02e19f41bd552d72bc93e21f2",
+                    "cards": 46,
+                    "tab": "GA 215 Lecture 04"
+                },
+                {
+                    "name": "GA 215 Lecture 05",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 05",
+                    "version": "4bf4b3fd82805a11547178a1bd683f74f51073de7fdf829d7b52320f305f105b",
+                    "cards": 47,
+                    "tab": "GA 215 Lecture 05"
+                },
+                {
+                    "name": "GA 215 Lecture 06",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 06",
+                    "version": "d74f390d63a7c6ec3092d072ecfeda523a1fd53ed22a66d4256cfe569234cb6d",
+                    "cards": 44,
+                    "tab": "GA 215 Lecture 06"
+                },
+                {
+                    "name": "GA 215 Lecture 07",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 07",
+                    "version": "f56e2cd597bcbec36d684d2f530be879d215db83daa933f37c46f27c92f0fb33",
+                    "cards": 47,
+                    "tab": "GA 215 Lecture 07"
+                },
+                {
+                    "name": "GA 215 Lecture 08",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 08",
+                    "version": "0b9d205d2eea03c5fda40afd5b455b2b0bd2d78b0eaaa5eb7727bd130eae63f9",
+                    "cards": 50,
+                    "tab": "GA 215 Lecture 08"
+                },
+                {
+                    "name": "GA 215 Lecture 09",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 09",
+                    "version": "9bbab0d135b0b386bb160b5b3f41716a8cd7cbac3d39b47f6e928dae7adf073d",
+                    "cards": 51,
+                    "tab": "GA 215 Lecture 09"
+                },
+                {
+                    "name": "GA 215 Lecture 10",
+                    "source": "GA 215 Philosophy Cosmology and Religion.xlsx#GA 215 Lecture 10",
+                    "version": "6ad6239b515d4b63c2a3e923dc7080b37ecade2e129848be5ad150772d8c3afa",
+                    "cards": 56,
+                    "tab": "GA 215 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 216 Supersensible Influences.xlsx",
+            "bytes": 27589,
+            "sha256": "984a7de32d417155b3ac8d63955c97c2d58ac2b21fe2764d6c9b8beda2653364",
+            "group": [
+                "GA",
+                "GA 216 Supersensible Influences"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 216 Lecture 01",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 Lecture 01",
+                    "version": "b1354cdf79881efd6093a24a43c697f0946ab114e45a36620bd20b437576e2fd",
+                    "cards": 41,
+                    "tab": "GA 216 Lecture 01"
+                },
+                {
+                    "name": "GA 216 Lecture 02",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 Lecture 02",
+                    "version": "0ff7119c63c1fb56cce16ca0bad06468915b79c64db788f1f68181ae471da6d1",
+                    "cards": 51,
+                    "tab": "GA 216 Lecture 02"
+                },
+                {
+                    "name": "GA 216 Lecture 03",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 Lecture 03",
+                    "version": "714c22aef166b27bba9eed4fbae6d6f5c5e1d50b81c112a3e3a6d2629de872e7",
+                    "cards": 51,
+                    "tab": "GA 216 Lecture 03"
+                },
+                {
+                    "name": "GA 216 Lecture 04",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 Lecture 04",
+                    "version": "c2c3b68a22a32afd671b9db75418b758b782ca31470a32bef0765307558a5a0a",
+                    "cards": 50,
+                    "tab": "GA 216 Lecture 04"
+                },
+                {
+                    "name": "GA 216 Lecture 05",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 Lecture 05",
+                    "version": "285051603015a1535c27c2ab270b51317124a55f3966b1fcb1c9e7ffa879ef4f",
+                    "cards": 52,
+                    "tab": "GA 216 Lecture 05"
+                },
+                {
+                    "name": "GA 216 Lecture 06",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 Lecture 06",
+                    "version": "3047bba35bb7deca807be1b6f3d5f2e73211025cc88ce31f3430e8004a5cfaab",
+                    "cards": 56,
+                    "tab": "GA 216 Lecture 06"
+                },
+                {
+                    "name": "GA 216 16 September 1922",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 16 September 1922",
+                    "version": "06365bd0ed515aa4f4f53f419cf9e34c83c0c0e4c56b10f38235f34f89fd9e38",
+                    "cards": 47,
+                    "tab": "GA 216 16 September 1922"
+                },
+                {
+                    "name": "GA 216 17 September 1922",
+                    "source": "GA 216 Supersensible Influences.xlsx#GA 216 17 September 1922",
+                    "version": "0b216b219dba3c45abbd22ceb46e379c8d0eb120b72777f7852b790d5af9ab48",
+                    "cards": 44,
+                    "tab": "GA 216 17 September 1922"
+                }
+            ]
+        },
+        {
             "file": "GA 232 Mystery Knowledge.xlsx",
             "bytes": 45247,
             "sha256": "1c912c4cd52a16f0aa3cfbc1b55e09857bcf2484212605bbc1eeaba7b52cfc5d",

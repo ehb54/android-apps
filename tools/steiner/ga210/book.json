@@ -1,0 +1,20 @@
+{
+  "file": "GA 210 Old and New Methods of Initiation.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA210/English/RSP1991/",
+  "tabs": [
+    {"id": "01", "name": "GA 210 Lecture 01", "page": "19220101p01.html"},
+    {"id": "02", "name": "GA 210 Lecture 02", "page": "19220107p01.html"},
+    {"id": "03", "name": "GA 210 Lecture 03", "page": "19220108p01.html"},
+    {"id": "04", "name": "GA 210 Lecture 04", "page": "19220119p01.html"},
+    {"id": "05", "name": "GA 210 Lecture 05", "page": "19220201p01.html"},
+    {"id": "06", "name": "GA 210 Lecture 06", "page": "19220211p01.html"},
+    {"id": "07", "name": "GA 210 Lecture 07", "page": "19220212p01.html"},
+    {"id": "08", "name": "GA 210 Lecture 08", "page": "19220217p01.html"},
+    {"id": "09", "name": "GA 210 Lecture 09", "page": "19220218p01.html"},
+    {"id": "10", "name": "GA 210 Lecture 10", "page": "19220219p01.html"},
+    {"id": "11", "name": "GA 210 Lecture 11", "page": "19220224p01.html"},
+    {"id": "12", "name": "GA 210 Lecture 12", "page": "19220225p01.html"},
+    {"id": "13", "name": "GA 210 Lecture 13", "page": "19220226p01.html"},
+    {"id": "14", "name": "GA 210 Lecture 14", "page": "19220319p01.html"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "file": "GA 204 Materialism and Anthroposophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA204/English/AP1987/",
+  "tabs": [
+    {"id": "01", "name": "GA 204 Lecture 01", "page": "19210402p01.html"},
+    {"id": "02", "name": "GA 204 Lecture 02", "page": "19210403p01.html"},
+    {"id": "03", "name": "GA 204 Lecture 03", "page": "19210409p01.html"},
+    {"id": "04", "name": "GA 204 Lecture 04", "page": "19210415m01.html"},
+    {"id": "05", "name": "GA 204 Lecture 05", "page": "19210416m01.html"},
+    {"id": "06", "name": "GA 204 Lecture 06", "page": "19210417m01.html"},
+    {"id": "07", "name": "GA 204 Lecture 07", "page": "19210422p01.html"},
+    {"id": "08", "name": "GA 204 Lecture 08", "page": "19210423p01.html"},
+    {"id": "09", "name": "GA 204 Lecture 09", "page": "19210424p01.html"},
+    {"id": "10", "name": "GA 204 Lecture 10", "page": "19210429p01.html"},
+    {"id": "11", "name": "GA 204 Lecture 11", "page": "19210430p01.html"},
+    {"id": "12", "name": "GA 204 Lecture 12", "page": "19210501p01.html"},
+    {"id": "13", "name": "GA 204 Lecture 13", "page": "19210505p02.html"},
+    {"id": "14", "name": "GA 204 Lecture 14", "page": "19210513p02.html"},
+    {"id": "15", "name": "GA 204 Lecture 15", "page": "19210602p01.html"},
+    {"id": "16", "name": "GA 204 Lecture 16", "page": "19210603p01.html"},
+    {"id": "17", "name": "GA 204 Lecture 17", "page": "19210605p01.html"}
+  ]
+}
