@@ -1,0 +1,30 @@
+{
+  "file": "GA 051 Philosophy, History, Literature.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA051/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 051 Greek Worldviews 1", "page": "Worldviews.html", "from": 1, "to": 16},
+    {"id": "02", "name": "GA 051 Greek Worldviews 2", "page": "Worldviews.html", "from": 17, "to": 37},
+    {"id": "03", "name": "GA 051 Later Worldviews", "page": "Worldviews.html", "from": 38, "to": 57},
+    {"id": "04", "name": "GA 051 Shakespeare", "page": "https://rsarchive.org/Lectures/GA051/English/Singles/19020506p02.html"},
+    {"id": "05", "name": "GA 051 Roman History", "page": "19040719p01.html"},
+    {"id": "06", "name": "GA 051 Middle Ages 01", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041018p01.html"},
+    {"id": "07", "name": "GA 051 Middle Ages 02", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041025p01.html"},
+    {"id": "08", "name": "GA 051 Middle Ages 03", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041101p01.html"},
+    {"id": "09", "name": "GA 051 Middle Ages 04", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041108p01.html"},
+    {"id": "10", "name": "GA 051 Middle Ages 05", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041115p01.html"},
+    {"id": "11", "name": "GA 051 Middle Ages 06", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041206p01.html"},
+    {"id": "12", "name": "GA 051 Middle Ages 07", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041213p01.html"},
+    {"id": "13", "name": "GA 051 Middle Ages 08", "page": "https://rsarchive.org/Lectures/GA051/English/UNK1970/19041220p01.html"},
+    {"id": "14", "name": "GA 051 Middle Ages 09", "page": "19041228p01.html"},
+    {"id": "15", "name": "GA 051 Middle Ages 10", "page": "19041229p01.html"},
+    {"id": "16", "name": "GA 051 Platonic Mystics", "page": "19041029p01.html 19041105p01.html 19041112p01.html"},
+    {"id": "17", "name": "GA 051 Schiller 1-2", "page": "https://rsarchive.org/Lectures/GA051/English/HCL1933/Schill_note.html https://rsarchive.org/Lectures/GA051/English/HCL1933/19050121p01.html https://rsarchive.org/Lectures/GA051/English/HCL1933/19050128p01.html"},
+    {"id": "18", "name": "GA 051 Schiller 3-4", "page": "https://rsarchive.org/Lectures/GA051/English/HCL1933/19050204p01.html https://rsarchive.org/Lectures/GA051/English/HCL1933/19050211p01.html"},
+    {"id": "19", "name": "GA 051 Schiller 5-6", "page": "https://rsarchive.org/Lectures/GA051/English/HCL1933/19050218p01.html https://rsarchive.org/Lectures/GA051/English/HCL1933/19050225p01.html"},
+    {"id": "20", "name": "GA 051 Schiller 7-8", "page": "https://rsarchive.org/Lectures/GA051/English/HCL1933/19050304p01.html https://rsarchive.org/Lectures/GA051/English/HCL1933/19050305p01.html"},
+    {"id": "21", "name": "GA 051 Schiller 9", "page": "https://rsarchive.org/Lectures/GA051/English/HCL1933/19050325p01.html"},
+    {"id": "22", "name": "GA 051 Unity of the World", "page": "19020331p01.html"},
+    {"id": "23", "name": "GA 051 Truth and Science", "page": "19020507p01.html"},
+    {"id": "24", "name": "GA 051 Monism and Theosophy", "page": "19021008p01.html 19021015p01.html"}
+  ]
+}

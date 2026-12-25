@@ -4272,6 +4272,659 @@
             ]
         },
         {
+            "file": "GA 051 Philosophy, History, Literature.xlsx",
+            "bytes": 58797,
+            "sha256": "ad54399e4a6da18ee2d772c16ffbfe47e4f25e200c02fb52a0d27f7a1d149527",
+            "group": [
+                "GA",
+                "GA 051 Philosophy, History, Literature"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 051 Greek Worldviews 1",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Greek Worldviews 1",
+                    "version": "cef25cee420b3747da95680a7ed46ffb8b286491b97d268410923d46a8ccb715",
+                    "cards": 35,
+                    "tab": "GA 051 Greek Worldviews 1"
+                },
+                {
+                    "name": "GA 051 Greek Worldviews 2",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Greek Worldviews 2",
+                    "version": "17e0dded9730f42c02b7f45c012b97a7f80fecba3e4dc004c70176604bfacbfb",
+                    "cards": 44,
+                    "tab": "GA 051 Greek Worldviews 2"
+                },
+                {
+                    "name": "GA 051 Later Worldviews",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Later Worldviews",
+                    "version": "7dcfd9ceb653d188c5584b8e2afc9fe851d465b148e76c87f8166ff140545da2",
+                    "cards": 53,
+                    "tab": "GA 051 Later Worldviews"
+                },
+                {
+                    "name": "GA 051 Shakespeare",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Shakespeare",
+                    "version": "3edb3bb27b80d8dd13795d569bf2cdc835113361c3984b5c7c254eb9926acd12",
+                    "cards": 20,
+                    "tab": "GA 051 Shakespeare"
+                },
+                {
+                    "name": "GA 051 Roman History",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Roman History",
+                    "version": "9541518c4819846d2ec7a9a53ee038e09ac037b9f6d6dc335dcd7a370c9cfac1",
+                    "cards": 54,
+                    "tab": "GA 051 Roman History"
+                },
+                {
+                    "name": "GA 051 Middle Ages 01",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 01",
+                    "version": "59b4b7445683ae74251022381555bdf674e866cfac19f4788dbed6a3cf1508e9",
+                    "cards": 30,
+                    "tab": "GA 051 Middle Ages 01"
+                },
+                {
+                    "name": "GA 051 Middle Ages 02",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 02",
+                    "version": "db31f7086fff5c6b388e4d783fa09d3e2cec1b597ff10f78425158399f492f44",
+                    "cards": 28,
+                    "tab": "GA 051 Middle Ages 02"
+                },
+                {
+                    "name": "GA 051 Middle Ages 03",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 03",
+                    "version": "c6e06cf5cc4d6e84a58e26282ecc5ec95c7b1a984dcf49d1d3a4c21d6da47eaa",
+                    "cards": 27,
+                    "tab": "GA 051 Middle Ages 03"
+                },
+                {
+                    "name": "GA 051 Middle Ages 04",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 04",
+                    "version": "e0cf7230cbbc2476c70996a035d4028635ab25fea3d75f77d091f569a2c08740",
+                    "cards": 28,
+                    "tab": "GA 051 Middle Ages 04"
+                },
+                {
+                    "name": "GA 051 Middle Ages 05",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 05",
+                    "version": "b56e3d07d5d78fc12ae2090ac6501656f61822cf90a61b6b1e4eb3c5c56d5f2d",
+                    "cards": 29,
+                    "tab": "GA 051 Middle Ages 05"
+                },
+                {
+                    "name": "GA 051 Middle Ages 06",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 06",
+                    "version": "ad3c545e52bbc910252515c1640aa1a2940079fb0473052e87be3e28fd9acb2e",
+                    "cards": 24,
+                    "tab": "GA 051 Middle Ages 06"
+                },
+                {
+                    "name": "GA 051 Middle Ages 07",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 07",
+                    "version": "89dee55fa41c3cd9e39c344a5336ce6c679ed81b2298fd8dcafca3a85fbb400b",
+                    "cards": 26,
+                    "tab": "GA 051 Middle Ages 07"
+                },
+                {
+                    "name": "GA 051 Middle Ages 08",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 08",
+                    "version": "734ab9ffc2dde4b3f3145106dcc728fa6eacf4a50118a7bcb8c9380164b18a00",
+                    "cards": 26,
+                    "tab": "GA 051 Middle Ages 08"
+                },
+                {
+                    "name": "GA 051 Middle Ages 09",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 09",
+                    "version": "bfb95a278cc972c79a3f2b3a6ff85d70e145a40905c498a9f25378521c963af6",
+                    "cards": 31,
+                    "tab": "GA 051 Middle Ages 09"
+                },
+                {
+                    "name": "GA 051 Middle Ages 10",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Middle Ages 10",
+                    "version": "fbe7f6b80524fda37799a77c6b5a16147db390e918a260172174ffcdb667714b",
+                    "cards": 27,
+                    "tab": "GA 051 Middle Ages 10"
+                },
+                {
+                    "name": "GA 051 Platonic Mystics",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Platonic Mystics",
+                    "version": "7cb073903dbd26faac94e7e70d7acec5dde34e325526843aa211868bc0a72448",
+                    "cards": 50,
+                    "tab": "GA 051 Platonic Mystics"
+                },
+                {
+                    "name": "GA 051 Schiller 1-2",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Schiller 1-2",
+                    "version": "f8e06077a6f421ff917a9165378e358ef10471b413fad5a0f3032df66fcb0114",
+                    "cards": 44,
+                    "tab": "GA 051 Schiller 1-2"
+                },
+                {
+                    "name": "GA 051 Schiller 3-4",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Schiller 3-4",
+                    "version": "dd8373aa2bbf19ac137cec9a831044035db850dd0c1241d0332780bc25cee99b",
+                    "cards": 34,
+                    "tab": "GA 051 Schiller 3-4"
+                },
+                {
+                    "name": "GA 051 Schiller 5-6",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Schiller 5-6",
+                    "version": "0fc49c243e1b3c66ea56586f737764c98b5535feb797a66314ac054b1b5be1ba",
+                    "cards": 38,
+                    "tab": "GA 051 Schiller 5-6"
+                },
+                {
+                    "name": "GA 051 Schiller 7-8",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Schiller 7-8",
+                    "version": "69ea38a6b52ea0e8b8ebe71f5cf5bef0e17caaf64af2ce0d265d7a4f565d5d17",
+                    "cards": 35,
+                    "tab": "GA 051 Schiller 7-8"
+                },
+                {
+                    "name": "GA 051 Schiller 9",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Schiller 9",
+                    "version": "5b3eb39a1f2b835fd9138e01a997b899ec190b43fa1a519bdfb970f04f429401",
+                    "cards": 24,
+                    "tab": "GA 051 Schiller 9"
+                },
+                {
+                    "name": "GA 051 Unity of the World",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Unity of the World",
+                    "version": "63a24dacebf2b5e41c40c9564343ba8a05dd83f65762a5ecde98da422c3b76f0",
+                    "cards": 30,
+                    "tab": "GA 051 Unity of the World"
+                },
+                {
+                    "name": "GA 051 Truth and Science",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Truth and Science",
+                    "version": "288b85c3e5854ae689cd75afb3fffd01d8f7712cb60dfee2c49119372ce3f4ca",
+                    "cards": 34,
+                    "tab": "GA 051 Truth and Science"
+                },
+                {
+                    "name": "GA 051 Monism and Theosophy",
+                    "source": "GA 051 Philosophy, History, Literature.xlsx#GA 051 Monism and Theosophy",
+                    "version": "f9aa4222a19498a47d513bf3dee1067eaff9c459e3a7a087097919a48f9bd644",
+                    "cards": 26,
+                    "tab": "GA 051 Monism and Theosophy"
+                }
+            ]
+        },
+        {
+            "file": "GA 052 Teachings Concerning the Soul.xlsx",
+            "bytes": 64093,
+            "sha256": "6047f360a9099ab01e7d98c2d337dce02d28ff9ebda0db37fecbe9f630bdbfd5",
+            "group": [
+                "GA",
+                "GA 052 Teachings Concerning the Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 052 01 Eternal and Transient",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 01 Eternal and Transient",
+                    "version": "fdd1c87698c6fdb9bd93010947f2670200c6474f26c7021292298626f205a9ac",
+                    "cards": 42,
+                    "tab": "GA 052 01 Eternal and Transient"
+                },
+                {
+                    "name": "GA 052 02 Origin of the Soul",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 02 Origin of the Soul",
+                    "version": "43ff0c83e4336266a881347a4a4a4a8be500dcd25803c1140af5d77e4b3e9ad0",
+                    "cards": 43,
+                    "tab": "GA 052 02 Origin of the Soul"
+                },
+                {
+                    "name": "GA 052 03 Nature of Divinity",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 03 Nature of Divinity",
+                    "version": "fc942c027dcfd2d441480743cf7e4dddfb6579efafbed503dff2a023fec38223",
+                    "cards": 55,
+                    "tab": "GA 052 03 Nature of Divinity"
+                },
+                {
+                    "name": "GA 052 04 Christianity",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 04 Christianity",
+                    "version": "93d8c4ccaf40c93bf8415b36f21e18d50bb4b914a2c7135466fb067f48934acf",
+                    "cards": 57,
+                    "tab": "GA 052 04 Christianity"
+                },
+                {
+                    "name": "GA 052 05 Epistemology I",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 05 Epistemology I",
+                    "version": "6b035f0a8421a37fde36fc5643a3f68f72b5716b90dea789a25b131d0ba56730",
+                    "cards": 40,
+                    "tab": "GA 052 05 Epistemology I"
+                },
+                {
+                    "name": "GA 052 06 Epistemology II",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 06 Epistemology II",
+                    "version": "2786c4e943e8123f8280946c8b7615b50d79b095a2bd7ff3a9a4ce045148e883",
+                    "cards": 41,
+                    "tab": "GA 052 06 Epistemology II"
+                },
+                {
+                    "name": "GA 052 07 Epistemology III",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 07 Epistemology III",
+                    "version": "64890eafb88fd01488f82b60f7aef9c4c537e7d2591ff650e806223738696b2d",
+                    "cards": 42,
+                    "tab": "GA 052 07 Epistemology III"
+                },
+                {
+                    "name": "GA 052 08 Body and Soul",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 08 Body and Soul",
+                    "version": "9237e46472d72da5009eceddd73adfcc04e12f39d9d72545e200df0254a62588",
+                    "cards": 57,
+                    "tab": "GA 052 08 Body and Soul"
+                },
+                {
+                    "name": "GA 052 09 Soul and Destiny",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 09 Soul and Destiny",
+                    "version": "340e325b5ba9560088a6fde8ffb18900ca625e557866ebd61cbe7c17a5d500a4",
+                    "cards": 59,
+                    "tab": "GA 052 09 Soul and Destiny"
+                },
+                {
+                    "name": "GA 052 10 Soul and Spirit",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 10 Soul and Spirit",
+                    "version": "d25f710de0cbc2808668f71da0b6c5e9917c8be26bec738a5bcc4fb245737f73",
+                    "cards": 57,
+                    "tab": "GA 052 10 Soul and Spirit"
+                },
+                {
+                    "name": "GA 052 11 Spiritualism",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 11 Spiritualism",
+                    "version": "e4bffc37f60620d560eaac681393a586804f6578a616eb7c6a14668a0974bda1",
+                    "cards": 57,
+                    "tab": "GA 052 11 Spiritualism"
+                },
+                {
+                    "name": "GA 052 12 Somnambulism",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 12 Somnambulism",
+                    "version": "bd2fdd3b3d1a4fb4f5ba209ab9b2840f081f62a41092a7030c4e53f23248262f",
+                    "cards": 58,
+                    "tab": "GA 052 12 Somnambulism"
+                },
+                {
+                    "name": "GA 052 13 Spiritualism History",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 13 Spiritualism History",
+                    "version": "398d51887c783be38fd40a78a05f89561cfc9348e014ee49e49f5a3a8e01ce0d",
+                    "cards": 59,
+                    "tab": "GA 052 13 Spiritualism History"
+                },
+                {
+                    "name": "GA 052 14 Hypnotism History",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 14 Hypnotism History",
+                    "version": "b8d2ddd487be36281fff7bcd2c174d20c05b272ea12e8a77733eef7e421089de",
+                    "cards": 58,
+                    "tab": "GA 052 14 Hypnotism History"
+                },
+                {
+                    "name": "GA 052 15 What Theosophy Offers",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 15 What Theosophy Offers",
+                    "version": "b1dcdcb2be88419b9abd34cdb660ca3ed398ce967b31955c8946df4c3f9619f1",
+                    "cards": 51,
+                    "tab": "GA 052 15 What Theosophy Offers"
+                },
+                {
+                    "name": "GA 052 16 Scholars on Theosophy",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 16 Scholars on Theosophy",
+                    "version": "9133d3b73dcc74c08fd9a0d34f3bb9ec6a309feff7c865e56295d6c56adbf094",
+                    "cards": 58,
+                    "tab": "GA 052 16 Scholars on Theosophy"
+                },
+                {
+                    "name": "GA 052 17 Theosophy and Science",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 17 Theosophy and Science",
+                    "version": "124c5dc3ebd6e495180c45ebb0f8b66dce21b696750a4e10fa199aecddfd3f16",
+                    "cards": 47,
+                    "tab": "GA 052 17 Theosophy and Science"
+                },
+                {
+                    "name": "GA 052 18 Buddhist Propaganda",
+                    "source": "GA 052 Teachings Concerning the Soul.xlsx#GA 052 18 Buddhist Propaganda",
+                    "version": "d392d0eec167fa3eab8c5096b3afed50e155a6ff96eb981b9ecd7529837f9b96",
+                    "cards": 47,
+                    "tab": "GA 052 18 Buddhist Propaganda"
+                }
+            ]
+        },
+        {
+            "file": "GA 053 Origin and Purpose of Humanity.xlsx",
+            "bytes": 76488,
+            "sha256": "92a6b4f67fdbad124a34b297422e2d0193de2b9ce94bed6459dc528c85db32d2",
+            "group": [
+                "GA",
+                "GA 053 Origin and Purpose of Humanity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 053 01 What Theosophy Offers",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 01 What Theosophy Offers",
+                    "version": "12c0e7397ee67d5064029435ef0a599d1f28662fb2c797d3f719caf33632dad5",
+                    "cards": 58,
+                    "tab": "GA 053 01 What Theosophy Offers"
+                },
+                {
+                    "name": "GA 053 02 The Human Being",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 02 The Human Being",
+                    "version": "bc3557dcb6c1b53adc12e72d41c0b98e4a29acfb0610633850cd5336d60936dd",
+                    "cards": 53,
+                    "tab": "GA 053 02 The Human Being"
+                },
+                {
+                    "name": "GA 053 03 Reincarnation, Karma",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 03 Reincarnation, Karma",
+                    "version": "10db4ae3608a504273211b1c2cdbc44d3a0806e0e3de9b49df56ca8cbaa3f950",
+                    "cards": 58,
+                    "tab": "GA 053 03 Reincarnation, Karma"
+                },
+                {
+                    "name": "GA 053 04 Darwin",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 04 Darwin",
+                    "version": "c4c9198a67b61c7218e2f9197b9ea344a9f94d1c5cc4cc2b435c6281bae8c94e",
+                    "cards": 45,
+                    "tab": "GA 053 04 Darwin"
+                },
+                {
+                    "name": "GA 053 05 Tolstoy",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 05 Tolstoy",
+                    "version": "040db814cf1d67a23633d4fae24f3af48b63b2cb7ee454b0e3522b57933ba247",
+                    "cards": 49,
+                    "tab": "GA 053 05 Tolstoy"
+                },
+                {
+                    "name": "GA 053 06 The World of the Soul",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 06 The World of the Soul",
+                    "version": "ed87134bdba00eeb1c0815320d5082259f4039773aadd1400bed3fc01efd59cb",
+                    "cards": 41,
+                    "tab": "GA 053 06 The World of the Soul"
+                },
+                {
+                    "name": "GA 053 07 The Land of Spirits",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 07 The Land of Spirits",
+                    "version": "8bf9ab62bd2fa31c763f7e8465011acdaa5f7b74d5882e7123a3d10a7455d791",
+                    "cards": 46,
+                    "tab": "GA 053 07 The Land of Spirits"
+                },
+                {
+                    "name": "GA 053 08 Nietzsche",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 08 Nietzsche",
+                    "version": "207f5a3170574158359434d009d31529c6b9bbdb21cbd90f7708a05fbb0b4b86",
+                    "cards": 50,
+                    "tab": "GA 053 08 Nietzsche"
+                },
+                {
+                    "name": "GA 053 09 Inner Development",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 09 Inner Development",
+                    "version": "f63f071e94c0d80200d367150f1005dcbf10c63620014b8eec91561f66228c77",
+                    "cards": 51,
+                    "tab": "GA 053 09 Inner Development"
+                },
+                {
+                    "name": "GA 053 10 Origin and Destiny",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 10 Origin and Destiny",
+                    "version": "a734eafe60e3c1aa154053cb25a538e9f4b28eb1eef401f54dce83efda93f151",
+                    "cards": 58,
+                    "tab": "GA 053 10 Origin and Destiny"
+                },
+                {
+                    "name": "GA 053 11 Forming of the Earth",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 11 Forming of the Earth",
+                    "version": "937db6e56bbee298a7f6484f4eee3f3931a5001ba56e77d2c823d92bc6bceebf",
+                    "cards": 54,
+                    "tab": "GA 053 11 Forming of the Earth"
+                },
+                {
+                    "name": "GA 053 12 The Great Initiates",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 12 The Great Initiates",
+                    "version": "4d02804c43f5370da848452e5d40ae5ab181c7f7f04f3e3bc0288a55c3466644",
+                    "cards": 58,
+                    "tab": "GA 053 12 The Great Initiates"
+                },
+                {
+                    "name": "GA 053 13 Ibsen",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 13 Ibsen",
+                    "version": "a986425e2c76a350f215ede2fb532d13a4131ac75b6ec7b7a98655f60a351249",
+                    "cards": 41,
+                    "tab": "GA 053 13 Ibsen"
+                },
+                {
+                    "name": "GA 053 14 Future of Humanity",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 14 Future of Humanity",
+                    "version": "0a89ae20ba09472e867433a825c96ef656e5b17f04a173c07a3f55dd59eb6818",
+                    "cards": 56,
+                    "tab": "GA 053 14 Future of Humanity"
+                },
+                {
+                    "name": "GA 053 15 Goethe's Gospel",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 15 Goethe's Gospel",
+                    "version": "be387ca8e144dcdcd87414ae237d6e8bd353f28ed135ddd8da9d0a89af6ed257",
+                    "cards": 25,
+                    "tab": "GA 053 15 Goethe's Gospel"
+                },
+                {
+                    "name": "GA 053 16 Secret Revelation I",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 16 Secret Revelation I",
+                    "version": "fca71fccf905991bdde2c6acc857df72dd59cb854630896625df6c247af29e7f",
+                    "cards": 49,
+                    "tab": "GA 053 16 Secret Revelation I"
+                },
+                {
+                    "name": "GA 053 17 Secret Revelation II",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 17 Secret Revelation II",
+                    "version": "01e9ec94dd4762b2218f8e895da0cdee85e484d805d70a3a77aa05552449d103",
+                    "cards": 51,
+                    "tab": "GA 053 17 Secret Revelation II"
+                },
+                {
+                    "name": "GA 053 18 Secret Revelation III",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 18 Secret Revelation III",
+                    "version": "bc051eb5dbc0b75e3809aba1c1795e173c1952a9b0b4074d2b6172fe64ba6a47",
+                    "cards": 57,
+                    "tab": "GA 053 18 Secret Revelation III"
+                },
+                {
+                    "name": "GA 053 19 Schiller Today",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 19 Schiller Today",
+                    "version": "dc37bf76158ed8faa4d58dcf664e72221e93deaaaf209cb5a9d6d333e340377c",
+                    "cards": 57,
+                    "tab": "GA 053 19 Schiller Today"
+                },
+                {
+                    "name": "GA 053 20 Theology Faculty",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 20 Theology Faculty",
+                    "version": "cd606e12ee4063087f3950cd11b2964312f37d371b6011be4e1b54ea19fc1b6f",
+                    "cards": 57,
+                    "tab": "GA 053 20 Theology Faculty"
+                },
+                {
+                    "name": "GA 053 21 Law Faculty",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 21 Law Faculty",
+                    "version": "43fafa0d572302ecc0d0249c5794dfb3b8166f25e42cd5a16518714a94a17169",
+                    "cards": 46,
+                    "tab": "GA 053 21 Law Faculty"
+                },
+                {
+                    "name": "GA 053 22 Medical Faculty",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 22 Medical Faculty",
+                    "version": "4a224e27b85e0eb8085a456496c862ba5c268cb184321f6be010a84401183d95",
+                    "cards": 27,
+                    "tab": "GA 053 22 Medical Faculty"
+                },
+                {
+                    "name": "GA 053 23 Philosophy Faculty",
+                    "source": "GA 053 Origin and Purpose of Humanity.xlsx#GA 053 23 Philosophy Faculty",
+                    "version": "ec3ff25826ec3f2c059e1cdc6c864421977cb26c591b008d6ebf858f59c3c2ef",
+                    "cards": 30,
+                    "tab": "GA 053 23 Philosophy Faculty"
+                }
+            ]
+        },
+        {
+            "file": "GA 054 World Riddles and Theosophy.xlsx",
+            "bytes": 78120,
+            "sha256": "3f1badb6693a41e7cf781b820af1aabaeccd076d2fdb03f6b37e56d5f6844402",
+            "group": [
+                "GA",
+                "GA 054 World Riddles and Theosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 054 01 Haeckel",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 01 Haeckel",
+                    "version": "9fa67f81238351abbdc0dba5f84b319a940bf28e85e2786e52cb96fe09319acb",
+                    "cards": 57,
+                    "tab": "GA 054 01 Haeckel"
+                },
+                {
+                    "name": "GA 054 02 War and Peace",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 02 War and Peace",
+                    "version": "345dffae70cf6521ccf32224e37e106b9cf5d138c7f4f55ee2b47d44da519624",
+                    "cards": 53,
+                    "tab": "GA 054 02 War and Peace"
+                },
+                {
+                    "name": "GA 054 03 Soul and Spirit",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 03 Soul and Spirit",
+                    "version": "beeeb24656601a40ed05ae4aa4d475026bf1a6cbb0b1ed2db1d7e47c77b36af8",
+                    "cards": 54,
+                    "tab": "GA 054 03 Soul and Spirit"
+                },
+                {
+                    "name": "GA 054 04 The Social Question",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 04 The Social Question",
+                    "version": "610e5c7735849a988703d23c934aeec2a67c3ca8ab27f67e799ee23ab83facf5",
+                    "cards": 57,
+                    "tab": "GA 054 04 The Social Question"
+                },
+                {
+                    "name": "GA 054 05 The Women's Question",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 05 The Women's Question",
+                    "version": "f9c6b6ab4e3ef5f44f475f0a0429408aca139c7db48b89675477d48074898a95",
+                    "cards": 60,
+                    "tab": "GA 054 05 The Women's Question"
+                },
+                {
+                    "name": "GA 054 06 Human Races",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 06 Human Races",
+                    "version": "583f066cc94daaf5dc50368055d56fc49a14fa6e410b4e15d957c7498a317061",
+                    "cards": 59,
+                    "tab": "GA 054 06 Human Races"
+                },
+                {
+                    "name": "GA 054 07 Wisdom in Religions",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 07 Wisdom in Religions",
+                    "version": "2ee3c812794c8f306b86f03bad4fa73b2341dd99facdae774ae5cf9567fd4e30",
+                    "cards": 58,
+                    "tab": "GA 054 07 Wisdom in Religions"
+                },
+                {
+                    "name": "GA 054 08 Brotherhood",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 08 Brotherhood",
+                    "version": "6e9b6d58c36066756c0b3b9308c29d718158b7b14c1546ac99652942c22ac464",
+                    "cards": 54,
+                    "tab": "GA 054 08 Brotherhood"
+                },
+                {
+                    "name": "GA 054 09 Inner Development I",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 09 Inner Development I",
+                    "version": "8a416473d47c3c281e5c2795a1cb4636e322d13c198acd88704ec1044fe49bd1",
+                    "cards": 59,
+                    "tab": "GA 054 09 Inner Development I"
+                },
+                {
+                    "name": "GA 054 10 Christmas",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 10 Christmas",
+                    "version": "de18258a9627137a0e49e5ea30620dc1f2085b02671dd2283b8361bc02a8fe70",
+                    "cards": 53,
+                    "tab": "GA 054 10 Christmas"
+                },
+                {
+                    "name": "GA 054 11 Christian Wisdom",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 11 Christian Wisdom",
+                    "version": "31aa85fa4a40a9fe8491ed8cb21b871494e9a6576492d7e286c8c95dc58a3a31",
+                    "cards": 59,
+                    "tab": "GA 054 11 Christian Wisdom"
+                },
+                {
+                    "name": "GA 054 12 Reincarnation, Karma",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 12 Reincarnation, Karma",
+                    "version": "b01c8e885a32c777c9abbdcb229feb702c21f7f6d99bdec002275a9313b141e7",
+                    "cards": 59,
+                    "tab": "GA 054 12 Reincarnation, Karma"
+                },
+                {
+                    "name": "GA 054 13 Lucifer",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 13 Lucifer",
+                    "version": "7b1e8c8db44acef9b7840a07e5b48371c8dfb51eaed4fa0ad3b43eac31c1e5f5",
+                    "cards": 59,
+                    "tab": "GA 054 13 Lucifer"
+                },
+                {
+                    "name": "GA 054 14 Children of Lucifer",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 14 Children of Lucifer",
+                    "version": "976531d08fe8774fbcd03ccf05cd5a5cac0d33f56cc157c524c0b5e6600a12f5",
+                    "cards": 59,
+                    "tab": "GA 054 14 Children of Lucifer"
+                },
+                {
+                    "name": "GA 054 15 Germanic and Indian",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 15 Germanic and Indian",
+                    "version": "a8325d198f718af677a4de22f5fd8c1c0ebdb62b82b2cb05843bc50f8acbd8a6",
+                    "cards": 59,
+                    "tab": "GA 054 15 Germanic and Indian"
+                },
+                {
+                    "name": "GA 054 16 German Theosophists",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 16 German Theosophists",
+                    "version": "84bf97a599901d6e1c384a6c653642d95c9518439ce63f51c38b3f02d05e60a2",
+                    "cards": 57,
+                    "tab": "GA 054 16 German Theosophists"
+                },
+                {
+                    "name": "GA 054 17 Siegfried",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 17 Siegfried",
+                    "version": "eb9d5e3cea2cf3601a7898f8581ef4761090cca1ea063ad82257d090f70426f4",
+                    "cards": 46,
+                    "tab": "GA 054 17 Siegfried"
+                },
+                {
+                    "name": "GA 054 18 Parzival, Lohengrin",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 18 Parzival, Lohengrin",
+                    "version": "11ac477a38386486b8d7e54e8b0a3d13528df0465ba445c3f5a1ce06af817ce2",
+                    "cards": 56,
+                    "tab": "GA 054 18 Parzival, Lohengrin"
+                },
+                {
+                    "name": "GA 054 19 Easter",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 19 Easter",
+                    "version": "300974d79aa52e149e8be3290385e16076d232f856a97c303a10199bd9f11a50",
+                    "cards": 29,
+                    "tab": "GA 054 19 Easter"
+                },
+                {
+                    "name": "GA 054 20 Inner Development II",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 20 Inner Development II",
+                    "version": "d12ea614031678f2354a973f77bc6396b768e8d97625ebc6e70d2ba6f77ee775",
+                    "cards": 35,
+                    "tab": "GA 054 20 Inner Development II"
+                },
+                {
+                    "name": "GA 054 21 Paracelsus",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 21 Paracelsus",
+                    "version": "2ff290ba08614c38c447dce7bd5c04b1149c2f9fa0c4edc21d67a1e68a686b66",
+                    "cards": 50,
+                    "tab": "GA 054 21 Paracelsus"
+                },
+                {
+                    "name": "GA 054 22 Jacob Boehme",
+                    "source": "GA 054 World Riddles and Theosophy.xlsx#GA 054 22 Jacob Boehme",
+                    "version": "bd3ba94e2b8dde066fac484976d2fd36a82e2973efa36ae987175d98f92017c6",
+                    "cards": 35,
+                    "tab": "GA 054 22 Jacob Boehme"
+                }
+            ]
+        },
+        {
             "file": "GA 055 Supersensible Knowledge.xlsx",
             "bytes": 37474,
             "sha256": "78cb904f3118ea331423a28b488ce9a391c20044b205bd164620904c5ae50e2f",

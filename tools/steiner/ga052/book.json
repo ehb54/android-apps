@@ -1,0 +1,24 @@
+{
+  "file": "GA 052 Teachings Concerning the Soul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA052/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 052 01 Eternal and Transient", "page": "19030906p01.html"},
+    {"id": "02", "name": "GA 052 02 Origin of the Soul", "page": "19031003p01.html"},
+    {"id": "03", "name": "GA 052 03 Nature of Divinity", "page": "19031107p01.html"},
+    {"id": "04", "name": "GA 052 04 Christianity", "page": "19040104p01.html"},
+    {"id": "05", "name": "GA 052 05 Epistemology I", "page": "19031127p01.html"},
+    {"id": "06", "name": "GA 052 06 Epistemology II", "page": "19031204p01.html"},
+    {"id": "07", "name": "GA 052 07 Epistemology III", "page": "19031217p01.html"},
+    {"id": "08", "name": "GA 052 08 Body and Soul", "page": "19040316p01.html"},
+    {"id": "09", "name": "GA 052 09 Soul and Destiny", "page": "19040323p01.html"},
+    {"id": "10", "name": "GA 052 10 Soul and Spirit", "page": "19040330p01.html"},
+    {"id": "11", "name": "GA 052 11 Spiritualism", "page": "19040201p01.html"},
+    {"id": "12", "name": "GA 052 12 Somnambulism", "page": "19040307p01.html"},
+    {"id": "13", "name": "GA 052 13 Spiritualism History", "page": "19040530p01.html"},
+    {"id": "14", "name": "GA 052 14 Hypnotism History", "page": "19040606p01.html"},
+    {"id": "15", "name": "GA 052 15 What Theosophy Offers", "page": "19040308p01.html"},
+    {"id": "16", "name": "GA 052 16 Scholars on Theosophy", "page": "19040428p01.html"},
+    {"id": "17", "name": "GA 052 17 Theosophy and Science", "page": "19041006p01.html"},
+    {"id": "18", "name": "GA 052 18 Buddhist Propaganda", "page": "19041208p01.html"}
+  ]
+}
