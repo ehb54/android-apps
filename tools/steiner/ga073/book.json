@@ -1,0 +1,22 @@
+{
+  "file": "GA 073 Anthroposophy and the Sciences.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA073/English/CMP2004/",
+  "tabs": [
+    {"id": "01", "name": "GA 073 01 Psychology 1", "page": "19171105p01.html", "to": 44},
+    {"id": "02", "name": "GA 073 02 Psychology 2", "page": "19171105p01.html", "from": 45},
+    {"id": "03", "name": "GA 073 03 History 1", "page": "19171107p01.html", "to": 53},
+    {"id": "04", "name": "GA 073 04 History 2", "page": "19171107p01.html", "from": 54},
+    {"id": "05", "name": "GA 073 05 Natural Science 1", "page": "19171112p01.html", "to": 49},
+    {"id": "06", "name": "GA 073 06 Natural Science 2", "page": "19171112p01.html", "from": 50},
+    {"id": "07", "name": "GA 073 07 Sociology 1", "page": "19171114p01.html", "to": 48},
+    {"id": "08", "name": "GA 073 08 Sociology 2", "page": "19171114p01.html", "from": 49},
+    {"id": "09", "name": "GA 073 09 Scientific Basis 1", "page": "19181008p01.html", "to": 30},
+    {"id": "10", "name": "GA 073 10 Scientific Basis 2", "page": "19181008p01.html", "from": 31},
+    {"id": "11", "name": "GA 073 11 Soul Research 1", "page": "19181010p01.html", "to": 40},
+    {"id": "12", "name": "GA 073 12 Soul Research 2", "page": "19181010p01.html", "from": 41},
+    {"id": "13", "name": "GA 073 13 Nature, Religion 1", "page": "19181015p01.html", "to": 37},
+    {"id": "14", "name": "GA 073 14 Nature, Religion 2", "page": "19181015p01.html", "from": 38},
+    {"id": "15", "name": "GA 073 15 Recent History 1", "page": "19181017p01.html", "to": 39},
+    {"id": "16", "name": "GA 073 16 Recent History 2", "page": "19181017p01.html", "from": 40}
+  ]
+}

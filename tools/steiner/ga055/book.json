@@ -1,0 +1,16 @@
+{
+  "file": "GA 055 Supersensible Knowledge.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA055/English/AP1987/",
+  "tabs": [
+    {"id": "01", "name": "GA 055 01 Supersensible Today", "page": "19061011p01.html"},
+    {"id": "02", "name": "GA 055 02 Blood", "page": "19061025p02.html"},
+    {"id": "03", "name": "GA 055 03 Suffering and Evil", "page": "19061108p02.html 19061122p02.html"},
+    {"id": "04", "name": "GA 055 04 Illness and Death", "page": "19061213p02.html"},
+    {"id": "05", "name": "GA 055 05 Education", "page": "19061201p01.html 19070124p01.html"},
+    {"id": "06", "name": "GA 055 06 Insanity and Health", "page": "19070131p01.html 19070214p01.html"},
+    {"id": "07", "name": "GA 055 07 Stages of Life", "page": "19070228p01.html"},
+    {"id": "08", "name": "GA 055 08 Rosicrucians", "page": "19070314p01.html"},
+    {"id": "09", "name": "GA 055 09 Richard Wagner", "page": "19070328p01.html"},
+    {"id": "10", "name": "GA 055 10 Bible and Wisdom", "page": "19070426p01.html"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file": "GA 089 Awareness, Life, Form.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA089/English/CMP2001/",
+  "tabs": [
+    {"id": "01", "name": "GA 089 01 Draft Cosmology 1", "page": "1903.html", "to": 47},
+    {"id": "02", "name": "GA 089 02 Draft Cosmology 2", "page": "1903.html", "from": 48},
+    {"id": "03", "name": "GA 089 03 Cabbala, Cosmology I", "page": "19040318p01.html 19040526p01.html"},
+    {"id": "04", "name": "GA 089 04 Cosmology II", "page": "19040602p01.html"},
+    {"id": "05", "name": "GA 089 05 Cosmology III", "page": "19040609p01.html"},
+    {"id": "06", "name": "GA 089 06 Planetary I-IV", "page": "19041017p01.html 19041019p01.html 19041022p01.html 19041025p01.html"},
+    {"id": "07", "name": "GA 089 07 Planetary V-VII", "page": "19041029p01.html 19041031p01.html 19041101p01.html"},
+    {"id": "08", "name": "GA 089 08 Planetary VIII-X", "page": "19041102p01.html 19041103p01.html 19041105p01.html"},
+    {"id": "09", "name": "GA 089 09 Planetary XI-XII", "page": "19041109p01.html 19041110p01.html"},
+    {"id": "10", "name": "GA 089 10 Symbols, Ten Pages", "page": "19050327p01.html 19050403p01.html"},
+    {"id": "11", "name": "GA 089 11 Letters, Sonship", "page": "19051125e01.html 19060107e01.html 19060113e01.html GA089-PartII-01.html GA089-PartII-02.html GA089-PartII-03.html"},
+    {"id": "12", "name": "GA 089 12 The Logoi", "page": "GA089-PartII-04.html GA089-PartII-05.html GA089-PartII-06.html"},
+    {"id": "13", "name": "GA 089 13 Existence, Life", "page": "GA089-PartII-07.html GA089-PartII-08.html GA089-PartII-09.html GA089-PartII-Appendix.html#2-22"}
+  ]
+}

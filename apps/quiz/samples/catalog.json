@@ -4272,6 +4272,580 @@
             ]
         },
         {
+            "file": "GA 055 Supersensible Knowledge.xlsx",
+            "bytes": 37474,
+            "sha256": "78cb904f3118ea331423a28b488ce9a391c20044b205bd164620904c5ae50e2f",
+            "group": [
+                "GA",
+                "GA 055 Supersensible Knowledge"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 055 01 Supersensible Today",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 01 Supersensible Today",
+                    "version": "656c82e21a3df317dfb8fc1fb94cb2e63f1dbeb1cae4abd8c4b6b3bdf67cee33",
+                    "cards": 54,
+                    "tab": "GA 055 01 Supersensible Today"
+                },
+                {
+                    "name": "GA 055 02 Blood",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 02 Blood",
+                    "version": "4c0e288bd9f5157733b645d667a2987e0c75e8db734b2868929e11a904753e67",
+                    "cards": 58,
+                    "tab": "GA 055 02 Blood"
+                },
+                {
+                    "name": "GA 055 03 Suffering and Evil",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 03 Suffering and Evil",
+                    "version": "050e4ca07e040c357f233e52f375f2c58ac6193b2168b216bcb8b79c978a5d40",
+                    "cards": 60,
+                    "tab": "GA 055 03 Suffering and Evil"
+                },
+                {
+                    "name": "GA 055 04 Illness and Death",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 04 Illness and Death",
+                    "version": "dd00b83c050d74d8f27e841ad34d92a11edf10d50ace32e6448e21b6b8fb6855",
+                    "cards": 50,
+                    "tab": "GA 055 04 Illness and Death"
+                },
+                {
+                    "name": "GA 055 05 Education",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 05 Education",
+                    "version": "fb39c97c3c2144627dc8f04e7fe977c1a68f3f82d5aaf9679246ec5cf9250279",
+                    "cards": 58,
+                    "tab": "GA 055 05 Education"
+                },
+                {
+                    "name": "GA 055 06 Insanity and Health",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 06 Insanity and Health",
+                    "version": "6188ff6e880bd62877d5e46e580cc60b3e407991a2aaf3eae9e736731f2c58b3",
+                    "cards": 50,
+                    "tab": "GA 055 06 Insanity and Health"
+                },
+                {
+                    "name": "GA 055 07 Stages of Life",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 07 Stages of Life",
+                    "version": "99659715bb982b0419eac5af3d83e94a376dc78d46fe919c24ea5ae9596d4caf",
+                    "cards": 47,
+                    "tab": "GA 055 07 Stages of Life"
+                },
+                {
+                    "name": "GA 055 08 Rosicrucians",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 08 Rosicrucians",
+                    "version": "402d699ebcff848676de45c50fc35b8122b0e62822456be3e153bae59b3e940f",
+                    "cards": 61,
+                    "tab": "GA 055 08 Rosicrucians"
+                },
+                {
+                    "name": "GA 055 09 Richard Wagner",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 09 Richard Wagner",
+                    "version": "bd01a36a8a52980881aa41ba115b9352c1305546d6832c885e4e2f1862c2f76d",
+                    "cards": 60,
+                    "tab": "GA 055 09 Richard Wagner"
+                },
+                {
+                    "name": "GA 055 10 Bible and Wisdom",
+                    "source": "GA 055 Supersensible Knowledge.xlsx#GA 055 10 Bible and Wisdom",
+                    "version": "b2133ae5aed2ad1e788736fe6f21fcf26d7de6ecdad7bfa57c521651fc96d718",
+                    "cards": 53,
+                    "tab": "GA 055 10 Bible and Wisdom"
+                }
+            ]
+        },
+        {
+            "file": "GA 058 Metamorphoses of the Soul I.xlsx",
+            "bytes": 38453,
+            "sha256": "3a9f59dcd38012a07eee9da97105f58bc370d8a2cb1c89a4d0e8d3dbb52a043b",
+            "group": [
+                "GA",
+                "GA 058 Metamorphoses of the Soul I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 058 01 Spiritual Science",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 01 Spiritual Science",
+                    "version": "1f16cbba4fd26f0e543fa42eb7ea3ed4f52aafab4af5f1d536e8b5b47ef072e2",
+                    "cards": 59,
+                    "tab": "GA 058 01 Spiritual Science"
+                },
+                {
+                    "name": "GA 058 02 Anger",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 02 Anger",
+                    "version": "8527529caa046015b56eef1fb5968738a3829b18f1d8c4fd5be432fbacd6329b",
+                    "cards": 59,
+                    "tab": "GA 058 02 Anger"
+                },
+                {
+                    "name": "GA 058 03 Truth",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 03 Truth",
+                    "version": "da1791c6d185d5401cecbdd3a973a84ec99e0c1b531c306baacacf22f148b528",
+                    "cards": 59,
+                    "tab": "GA 058 03 Truth"
+                },
+                {
+                    "name": "GA 058 04 Reverence",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 04 Reverence",
+                    "version": "02ff426578ffe664ca484b9c4a8057ce1a9e1ed522731935643e0f4f8cfc63d4",
+                    "cards": 47,
+                    "tab": "GA 058 04 Reverence"
+                },
+                {
+                    "name": "GA 058 05 Human Character",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 05 Human Character",
+                    "version": "0e78b2e331e28b78c26ffd71a7a72bf2eae472f1a551f74dd25149f9d140e762",
+                    "cards": 58,
+                    "tab": "GA 058 05 Human Character"
+                },
+                {
+                    "name": "GA 058 06 Asceticism, Illness",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 06 Asceticism, Illness",
+                    "version": "f209bc9383542ee7cf35be8cb0b2a51a00276667ba7339dff871875ef4643b52",
+                    "cards": 60,
+                    "tab": "GA 058 06 Asceticism, Illness"
+                },
+                {
+                    "name": "GA 058 07 Egoism 1",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 07 Egoism 1",
+                    "version": "d8640b173c02aed3516e13866ca04cf2886c8b9005f53025ff8e4c5d39eff0a5",
+                    "cards": 45,
+                    "tab": "GA 058 07 Egoism 1"
+                },
+                {
+                    "name": "GA 058 08 Egoism 2",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 08 Egoism 2",
+                    "version": "6df61933bf7d2d62853244503a1e58cf5ed5773d5ff36a86379a240ba1e3d468",
+                    "cards": 54,
+                    "tab": "GA 058 08 Egoism 2"
+                },
+                {
+                    "name": "GA 058 09 Buddha and Christ",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 09 Buddha and Christ",
+                    "version": "10b913f7456d927cd9c36b9046ff83b1b4de2c6728608d19f1bcea6e8967c351",
+                    "cards": 57,
+                    "tab": "GA 058 09 Buddha and Christ"
+                },
+                {
+                    "name": "GA 058 10 The Moon",
+                    "source": "GA 058 Metamorphoses of the Soul I.xlsx#GA 058 10 The Moon",
+                    "version": "0bac13cd36c3e4e2bb34d8e2171f05b78202f359192b065994b1f2cec10eb281",
+                    "cards": 59,
+                    "tab": "GA 058 10 The Moon"
+                }
+            ]
+        },
+        {
+            "file": "GA 059 Metamorphoses of the Soul II.xlsx",
+            "bytes": 35988,
+            "sha256": "e90af1b8c48766e7a082b5f2a55d3eb6ea9c58783fe1565603aa6ac49e051b5e",
+            "group": [
+                "GA",
+                "GA 059 Metamorphoses of the Soul II"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 059 01 Language",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 01 Language",
+                    "version": "204775c33dfaac5ffaf90a17115a81c3ba20ea95c0414b642e36723478f83889",
+                    "cards": 61,
+                    "tab": "GA 059 01 Language"
+                },
+                {
+                    "name": "GA 059 02 Laughing and Weeping",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 02 Laughing and Weeping",
+                    "version": "d6122dd20bbd0b85a94144b1c36d3b60ca86be12b8cd3984632c379f73acabc8",
+                    "cards": 50,
+                    "tab": "GA 059 02 Laughing and Weeping"
+                },
+                {
+                    "name": "GA 059 03 Mysticism",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 03 Mysticism",
+                    "version": "17ee146f97090def74f187392784c69cbd795c4b3dba252f8dc4b3de25baca5c",
+                    "cards": 56,
+                    "tab": "GA 059 03 Mysticism"
+                },
+                {
+                    "name": "GA 059 04 Prayer",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 04 Prayer",
+                    "version": "1ac4e5c723faeed88b9c09e185719ee34e09afc40341bd27fd54bd631705498c",
+                    "cards": 59,
+                    "tab": "GA 059 04 Prayer"
+                },
+                {
+                    "name": "GA 059 05 Sickness and Healing",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 05 Sickness and Healing",
+                    "version": "685abf7d34bd3d40222c7d895f3246951bc197497550de7af25b503f96b4ff16",
+                    "cards": 58,
+                    "tab": "GA 059 05 Sickness and Healing"
+                },
+                {
+                    "name": "GA 059 06 Positive, Negative",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 06 Positive, Negative",
+                    "version": "89f7a7601e74ab8d4092c9ee2b5f7d47443dd10b5e5289f8eed4ac01054aec01",
+                    "cards": 56,
+                    "tab": "GA 059 06 Positive, Negative"
+                },
+                {
+                    "name": "GA 059 07 Error, Disorder",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 07 Error, Disorder",
+                    "version": "9a4cd07a61864b709563f694459ef92025e6ee31e76616a2e6f9ccbae9a16e90",
+                    "cards": 60,
+                    "tab": "GA 059 07 Error, Disorder"
+                },
+                {
+                    "name": "GA 059 08 Conscience",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 08 Conscience",
+                    "version": "53adcc11436792e992bad5d5ddd08a116f31ce6e0bc2fffff913f1dad73764a5",
+                    "cards": 58,
+                    "tab": "GA 059 08 Conscience"
+                },
+                {
+                    "name": "GA 059 09 Mission of Art",
+                    "source": "GA 059 Metamorphoses of the Soul II.xlsx#GA 059 09 Mission of Art",
+                    "version": "7a2c3dcfb05930075cf7a44e2b6feb833573df321db42f78c6ba884157e1df08",
+                    "cards": 59,
+                    "tab": "GA 059 09 Mission of Art"
+                }
+            ]
+        },
+        {
+            "file": "GA 073 Anthroposophy and the Sciences.xlsx",
+            "bytes": 61445,
+            "sha256": "56d974b6858250ddb049215471c633e80a81d87e71a533e3365e27a9ce0655dd",
+            "group": [
+                "GA",
+                "GA 073 Anthroposophy and the Sciences"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 073 01 Psychology 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 01 Psychology 1",
+                    "version": "8f2dc5a688e5a71b7800e59a0c25993e80f99de11f73ab58cb3a7f1f76104b0f",
+                    "cards": 58,
+                    "tab": "GA 073 01 Psychology 1"
+                },
+                {
+                    "name": "GA 073 02 Psychology 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 02 Psychology 2",
+                    "version": "9ece1aa8182e17b534b3574d419104d99e1804c9ef4a02481530ffa5990f2a84",
+                    "cards": 58,
+                    "tab": "GA 073 02 Psychology 2"
+                },
+                {
+                    "name": "GA 073 03 History 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 03 History 1",
+                    "version": "01466c6f3c6e055eaa264668a0d6ea4ba4986048a924c13d3568ec73ef9ab335",
+                    "cards": 58,
+                    "tab": "GA 073 03 History 1"
+                },
+                {
+                    "name": "GA 073 04 History 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 04 History 2",
+                    "version": "370c3ab3451ec6d08abf794a0c17533241cf9f5824af2284aab4206b0f824421",
+                    "cards": 58,
+                    "tab": "GA 073 04 History 2"
+                },
+                {
+                    "name": "GA 073 05 Natural Science 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 05 Natural Science 1",
+                    "version": "aac2f850edf2a3324b5f1908d989179cf13af409ffc100c5e7c316cc1dca959e",
+                    "cards": 54,
+                    "tab": "GA 073 05 Natural Science 1"
+                },
+                {
+                    "name": "GA 073 06 Natural Science 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 06 Natural Science 2",
+                    "version": "d73326b64277e1ef807b4ba4caa9215d53c49a39955cc28f622cb0bcc41cea55",
+                    "cards": 56,
+                    "tab": "GA 073 06 Natural Science 2"
+                },
+                {
+                    "name": "GA 073 07 Sociology 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 07 Sociology 1",
+                    "version": "d38643b59c54f3162e9af2c6758eb708442cdcbda119b12e8b0531c875a6b61c",
+                    "cards": 60,
+                    "tab": "GA 073 07 Sociology 1"
+                },
+                {
+                    "name": "GA 073 08 Sociology 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 08 Sociology 2",
+                    "version": "d5412bf4f5800e09d42e3f2a26242540ab522634071f50089a4b182ad87d35fd",
+                    "cards": 58,
+                    "tab": "GA 073 08 Sociology 2"
+                },
+                {
+                    "name": "GA 073 09 Scientific Basis 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 09 Scientific Basis 1",
+                    "version": "5000d99a02f7a198de6e9e9835b375998f113c40caff939a87c6ded0ceb5e5f2",
+                    "cards": 46,
+                    "tab": "GA 073 09 Scientific Basis 1"
+                },
+                {
+                    "name": "GA 073 10 Scientific Basis 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 10 Scientific Basis 2",
+                    "version": "23c7db8a7aaef5b5cb6c20884043cfc2a17ee03455d006f73b00c5915ec99741",
+                    "cards": 44,
+                    "tab": "GA 073 10 Scientific Basis 2"
+                },
+                {
+                    "name": "GA 073 11 Soul Research 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 11 Soul Research 1",
+                    "version": "ef3d2d01a8a2037fd1c6eddea4c0727f164cd5c47b26b5e77742e85ebd67857d",
+                    "cards": 54,
+                    "tab": "GA 073 11 Soul Research 1"
+                },
+                {
+                    "name": "GA 073 12 Soul Research 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 12 Soul Research 2",
+                    "version": "03861813dcb0a3dc0d4f5c21e922000813175641ccfdda33fa4ffd324606e878",
+                    "cards": 49,
+                    "tab": "GA 073 12 Soul Research 2"
+                },
+                {
+                    "name": "GA 073 13 Nature, Religion 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 13 Nature, Religion 1",
+                    "version": "347e42926dd41126b4f0f9baee4423084f54df0524655e7a365b916a8ddf0716",
+                    "cards": 44,
+                    "tab": "GA 073 13 Nature, Religion 1"
+                },
+                {
+                    "name": "GA 073 14 Nature, Religion 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 14 Nature, Religion 2",
+                    "version": "1b62fcb3991cf5052907f8dcc3618581fb44204a45be40789d6f4fd5ab58cb1e",
+                    "cards": 49,
+                    "tab": "GA 073 14 Nature, Religion 2"
+                },
+                {
+                    "name": "GA 073 15 Recent History 1",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 15 Recent History 1",
+                    "version": "415fd2e6d9106a2d3d8fad31de6560988d55711246b5c0f04cf29fec34f6f83e",
+                    "cards": 56,
+                    "tab": "GA 073 15 Recent History 1"
+                },
+                {
+                    "name": "GA 073 16 Recent History 2",
+                    "source": "GA 073 Anthroposophy and the Sciences.xlsx#GA 073 16 Recent History 2",
+                    "version": "f2c03fbb5e04e1ad0cbe333d891f3f57a2d14b249b23e9fd2939df58061eb085",
+                    "cards": 53,
+                    "tab": "GA 073 16 Recent History 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 074 Redemption of Thinking.xlsx",
+            "bytes": 13178,
+            "sha256": "6f3826c349c114c0396f782054a574d1579cac5f41902a5fc48e0b42af7b8925",
+            "group": [
+                "GA",
+                "GA 074 Redemption of Thinking"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 074 01 Augustine, Thomas",
+                    "source": "GA 074 Redemption of Thinking.xlsx#GA 074 01 Augustine, Thomas",
+                    "version": "782dffc1a529cb8f01a66c59d5869b076ca960b4388f287d65c01c7bb2d9a3b7",
+                    "cards": 60,
+                    "tab": "GA 074 01 Augustine, Thomas"
+                },
+                {
+                    "name": "GA 074 02 Essence of Thomism",
+                    "source": "GA 074 Redemption of Thinking.xlsx#GA 074 02 Essence of Thomism",
+                    "version": "a8b5aba0602615b9dbfc256e3b0a9a68156756c710bd94cf042f57d526e9a671",
+                    "cards": 59,
+                    "tab": "GA 074 02 Essence of Thomism"
+                },
+                {
+                    "name": "GA 074 03 Thomism Today",
+                    "source": "GA 074 Redemption of Thinking.xlsx#GA 074 03 Thomism Today",
+                    "version": "54e25599147a0349eb3b736a36eba31e71576089080a43b06c7bda811de53169",
+                    "cards": 61,
+                    "tab": "GA 074 03 Thomism Today"
+                }
+            ]
+        },
+        {
+            "file": "GA 083 Tension Between East and West.xlsx",
+            "bytes": 42301,
+            "sha256": "800e50de6dbfb08399e4da1bf2c65f3acf10d1f55f899e0ab2498f311cf40d06",
+            "group": [
+                "GA",
+                "GA 083 Tension Between East and West"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 083 01 Natural Science",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 01 Natural Science",
+                    "version": "4f7f1a3a2c27827f7af2c34d991a316998d27d1b66d8c7a5f2962e943ef68a12",
+                    "cards": 60,
+                    "tab": "GA 083 01 Natural Science"
+                },
+                {
+                    "name": "GA 083 02 Psychology",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 02 Psychology",
+                    "version": "caf4873009ee4c2db1982e73f77ef36503dd2390524e541250e4ce514f0e987f",
+                    "cards": 59,
+                    "tab": "GA 083 02 Psychology"
+                },
+                {
+                    "name": "GA 083 03 East and West",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 03 East and West",
+                    "version": "34346acc7e7019fce2bb836b649f0d7f13ad1b9f39a8a0109cd5be1241ce953c",
+                    "cards": 60,
+                    "tab": "GA 083 03 East and West"
+                },
+                {
+                    "name": "GA 083 04 Geography",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 04 Geography",
+                    "version": "070d36c9ba773b6cbe8b64b1f9519f9337636636e684e51c51c50ae4a9269f42",
+                    "cards": 56,
+                    "tab": "GA 083 04 Geography"
+                },
+                {
+                    "name": "GA 083 05 Cosmology",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 05 Cosmology",
+                    "version": "5ed946d68fa9ba30bf8961b856eefae97ac8de6665c4d9be32f81fed605ececf",
+                    "cards": 57,
+                    "tab": "GA 083 05 Cosmology"
+                },
+                {
+                    "name": "GA 083 06 Individual, Society",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 06 Individual, Society",
+                    "version": "d2f48fc4062a86c7d775479b7a2c4f38409e59958a2b42bfc86be4673d0bb040",
+                    "cards": 56,
+                    "tab": "GA 083 06 Individual, Society"
+                },
+                {
+                    "name": "GA 083 07 Spirit and Society",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 07 Spirit and Society",
+                    "version": "aff2099bc174e0ffcd332f3737bfda62b8af808cc9258672dab7e50a047adda5",
+                    "cards": 59,
+                    "tab": "GA 083 07 Spirit and Society"
+                },
+                {
+                    "name": "GA 083 08 Asia and Europe",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 08 Asia and Europe",
+                    "version": "e35150bd8ab79f0d21723b5e76cac4408877c229178b0c12b0bddc53cd9a2e9e",
+                    "cards": 60,
+                    "tab": "GA 083 08 Asia and Europe"
+                },
+                {
+                    "name": "GA 083 09 Europe and America",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 09 Europe and America",
+                    "version": "fbbd4f63c2ee14a879ed1494c62e604014c04aa3726fe7831c1cbbfb4e5ae7ad",
+                    "cards": 57,
+                    "tab": "GA 083 09 Europe and America"
+                },
+                {
+                    "name": "GA 083 10 Threefold Unity",
+                    "source": "GA 083 Tension Between East and West.xlsx#GA 083 10 Threefold Unity",
+                    "version": "2b8bca72b3678f9347d3ef5ac3e3df978e6cdffbbe389fb9fcfe1329fb2bd18f",
+                    "cards": 60,
+                    "tab": "GA 083 10 Threefold Unity"
+                }
+            ]
+        },
+        {
+            "file": "GA 089 Awareness, Life, Form.xlsx",
+            "bytes": 45372,
+            "sha256": "e0071bbdb87856342ed9e34fd79f2955d03ba74e58dcf31429c2010f7b761dea",
+            "group": [
+                "GA",
+                "GA 089 Awareness, Life, Form"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 089 01 Draft Cosmology 1",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 01 Draft Cosmology 1",
+                    "version": "f202138b099ae5f17437000a20794b909dcd694d5a0641903f23515c5ee4ddb5",
+                    "cards": 61,
+                    "tab": "GA 089 01 Draft Cosmology 1"
+                },
+                {
+                    "name": "GA 089 02 Draft Cosmology 2",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 02 Draft Cosmology 2",
+                    "version": "00dbb30782f02d80ca84d2d3e1dd313959fe7851c3bb01d878df848a8e8d2cf1",
+                    "cards": 61,
+                    "tab": "GA 089 02 Draft Cosmology 2"
+                },
+                {
+                    "name": "GA 089 03 Cabbala, Cosmology I",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 03 Cabbala, Cosmology I",
+                    "version": "a6d1e4f142fa3c2a97dd955470efa0d0eda11360a4ab0b15351f9983cf93dcb2",
+                    "cards": 52,
+                    "tab": "GA 089 03 Cabbala, Cosmology I"
+                },
+                {
+                    "name": "GA 089 04 Cosmology II",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 04 Cosmology II",
+                    "version": "b0d59b2669af09053b3803238ce3eafa7f291624c4482af1593bdab7dcca0802",
+                    "cards": 44,
+                    "tab": "GA 089 04 Cosmology II"
+                },
+                {
+                    "name": "GA 089 05 Cosmology III",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 05 Cosmology III",
+                    "version": "d88f0fbed37759321a89c65b3e9e37a54aa3289cb1c83374bd0b1266e541f1d9",
+                    "cards": 44,
+                    "tab": "GA 089 05 Cosmology III"
+                },
+                {
+                    "name": "GA 089 06 Planetary I-IV",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 06 Planetary I-IV",
+                    "version": "6c3c9b550671645345270a7a6e56d02998b3b8747caf05a69072199469fe41ce",
+                    "cards": 61,
+                    "tab": "GA 089 06 Planetary I-IV"
+                },
+                {
+                    "name": "GA 089 07 Planetary V-VII",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 07 Planetary V-VII",
+                    "version": "47b322b68e851e2a029d79b44a88308417e4a86723eb50c05ec483604f0bcab6",
+                    "cards": 62,
+                    "tab": "GA 089 07 Planetary V-VII"
+                },
+                {
+                    "name": "GA 089 08 Planetary VIII-X",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 08 Planetary VIII-X",
+                    "version": "723b156fb0febc2493566647de2910b8117825a3f7cc13d5922be9b21e271ef4",
+                    "cards": 60,
+                    "tab": "GA 089 08 Planetary VIII-X"
+                },
+                {
+                    "name": "GA 089 09 Planetary XI-XII",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 09 Planetary XI-XII",
+                    "version": "ce0894b9c204da556046ed8c14e8187a7c1c598a59c6618fd542af947fbd65d8",
+                    "cards": 50,
+                    "tab": "GA 089 09 Planetary XI-XII"
+                },
+                {
+                    "name": "GA 089 10 Symbols, Ten Pages",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 10 Symbols, Ten Pages",
+                    "version": "cead37333417f897a3cffedef46ce97b2777bbfbcb146f1dee16b71888fe679e",
+                    "cards": 56,
+                    "tab": "GA 089 10 Symbols, Ten Pages"
+                },
+                {
+                    "name": "GA 089 11 Letters, Sonship",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 11 Letters, Sonship",
+                    "version": "6b44166321ce0288aa9b7cb396718a0ed27ecb863c70624be7407968270a02fe",
+                    "cards": 60,
+                    "tab": "GA 089 11 Letters, Sonship"
+                },
+                {
+                    "name": "GA 089 12 The Logoi",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 12 The Logoi",
+                    "version": "b73fb99d72fbc2323f77d80c452cefebc76bedfc6e10d06d8b51b49ef600009c",
+                    "cards": 51,
+                    "tab": "GA 089 12 The Logoi"
+                },
+                {
+                    "name": "GA 089 13 Existence, Life",
+                    "source": "GA 089 Awareness, Life, Form.xlsx#GA 089 13 Existence, Life",
+                    "version": "83b21119ac5498c3079f22d590a34932de5dc1f248be474e5ed891e5b87816e2",
+                    "cards": 59,
+                    "tab": "GA 089 13 Existence, Life"
+                }
+            ]
+        },
+        {
             "file": "GA 093 Temple Legend.xlsx",
             "bytes": 72939,
             "sha256": "8bb6c06c5e3f81303e4b79c232a8d2f6e90f4a8699f456458cf71f6e92f8ddfb",
