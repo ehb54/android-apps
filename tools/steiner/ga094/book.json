@@ -1,0 +1,30 @@
+{
+  "file": "GA 094 An Esoteric Cosmology.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA094/English/SGP1978/",
+  "tabs": [
+    {"id": "01", "name": "GA 094 Paris Lectures 01-02", "page": "19060525p01.html 19060526p01.html", "places": "Paris, 25 May and 26 May 1906"},
+    {"id": "02", "name": "GA 094 Paris Lectures 03-04", "page": "19060527p01.html 19060528p01.html", "places": "Paris, 27 May and 28 May 1906"},
+    {"id": "03", "name": "GA 094 Paris Lectures 05-06", "page": "19060529p01.html 19060530p01.html", "places": "Paris, 29 May and 30 May 1906"},
+    {"id": "04", "name": "GA 094 Paris Lectures 07-08", "page": "19060531p01.html 19060601p01.html", "places": "Paris, 31 May and 1 June 1906"},
+    {"id": "05", "name": "GA 094 Paris Lectures 09-10", "page": "19060602p01.html 19060606p01.html", "places": "Paris, 2 June and 6 June 1906"},
+    {"id": "06", "name": "GA 094 Paris Lectures 11-12", "page": "19060607p01.html 19060608p01.html", "places": "Paris, 7 June and 8 June 1906"},
+    {"id": "07", "name": "GA 094 Paris Lectures 13-14", "page": "19060609p01.html 19060610p01.html", "places": "Paris, 9 June and 10 June 1906"},
+    {"id": "08", "name": "GA 094 Paris Lectures 15-16", "page": "19060611p01.html 19060612p01.html", "places": "Paris, 11 June and 12 June 1906"},
+    {"id": "09", "name": "GA 094 Paris Lectures 17-18", "page": "19060613p01.html 19060614p01.html", "places": "Paris, 13 June and 14 June 1906"},
+    {"id": "10", "name": "GA 094 Popular Occultism 01-02", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19060628p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060629p01.html", "places": "Leipzig, 28 and 29 June 1906"},
+    {"id": "11", "name": "GA 094 Popular Occultism 03-05", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19060630p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060701p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060702p01.html", "places": "Leipzig, 30 June to 2 July 1906"},
+    {"id": "12", "name": "GA 094 Popular Occultism 06-08", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19060703p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060704p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060705p01.html", "places": "Leipzig, 3 to 5 July 1906"},
+    {"id": "13", "name": "GA 094 Popular Occultism 09-11", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19060706p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060707p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060708p01.html", "places": "Leipzig, 6 to 8 July 1906"},
+    {"id": "14", "name": "GA 094 Popular Occultism 12-14", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19060709p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060710p01.html https://rsarchive.org/Lectures/GA094/English/SOL/19060711p01.html", "places": "Leipzig, 9 to 11 July 1906"},
+    {"id": "15", "name": "GA 094 John, Berlin 1-2", "page": "https://rsarchive.org/Lectures/GA094/English/UNK1980/19060219p01.html https://rsarchive.org/Lectures/GA094/English/UNK1980/19060226p01.html", "places": "Berlin, 19 and 26 February 1906"},
+    {"id": "16", "name": "GA 094 John, Berlin 3", "page": "https://rsarchive.org/Lectures/GA094/English/UNK1980/19060305p01.html", "places": "Berlin, 5 March 1906"},
+    {"id": "17", "name": "GA 094 John, Munich 1", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061027p01.html", "places": "Munich, 27 October 1906"},
+    {"id": "18", "name": "GA 094 John, Munich 2", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061028p01.html", "places": "Munich, 28 October 1906"},
+    {"id": "19", "name": "GA 094 John, Munich 3", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061031p01.html", "places": "Munich, 31 October 1906"},
+    {"id": "20", "name": "GA 094 John, Munich 4", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061102p01.html", "places": "Munich, 2 November 1906"},
+    {"id": "21", "name": "GA 094 John, Munich 5", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061103p01.html", "places": "Munich, 3 November 1906"},
+    {"id": "22", "name": "GA 094 John, Munich 6", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061104p01.html", "places": "Munich, 4 November 1906"},
+    {"id": "23", "name": "GA 094 John, Munich 7", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061105p01.html", "places": "Munich, 5 November 1906"},
+    {"id": "24", "name": "GA 094 John, Munich 8", "page": "https://rsarchive.org/Lectures/GA094/English/SOL/19061106p01.html", "places": "Munich, 6 November 1906"}
+  ]
+}

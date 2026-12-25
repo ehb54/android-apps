@@ -1,0 +1,24 @@
+{
+  "file": "GA 107 The Being of Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA107/English/RSP1981/",
+  "tabs": [
+    {"id": "01", "name": "GA 107 Lecture 01", "page": "https://rsarchive.org/Lectures/GA107/English/UNK1984/19081019p01.html", "places": "Berlin, 19 October 1908"},
+    {"id": "02", "name": "GA 107 Lecture 02", "page": "https://rsarchive.org/Lectures/GA107/English/UNK1984/19081021p01.html", "places": "Berlin, 21 October 1908"},
+    {"id": "03", "name": "GA 107 Lecture 03", "page": "https://rsarchive.org/Lectures/GA107/English/Singles/19081023p01.html", "places": "Berlin, 23 October 1908"},
+    {"id": "04", "name": "GA 107 Lecture 04", "page": "https://rsarchive.org/Lectures/GA107/English/UNK1984/19081026p01.html", "places": "Berlin, 26 October 1908"},
+    {"id": "05", "name": "GA 107 Lectures 05-06", "page": "https://rsarchive.org/Lectures/GA107/English/Singles/19081027v01.html https://rsarchive.org/Lectures/GA107/English/Singles/19081029p01.html", "places": "Berlin, 27 and 29 October 1908"},
+    {"id": "07", "name": "GA 107 Lecture 07", "page": "19081102p01.html", "places": "Berlin, 2 November 1908"},
+    {"id": "08", "name": "GA 107 Lecture 08", "page": "19081110p01.html", "places": "Berlin, 10 November 1908"},
+    {"id": "09", "name": "GA 107 Lecture 09", "page": "https://rsarchive.org/Lectures/19081116p01.html", "places": "Berlin, 16 November 1908"},
+    {"id": "10", "name": "GA 107 Lecture 10", "page": "19081208p01.html", "places": "Berlin, 8 December 1908"},
+    {"id": "11", "name": "GA 107 Lecture 11", "page": "19081221p01.html", "places": "Berlin, 21 December 1908"},
+    {"id": "12", "name": "GA 107 Lecture 12", "page": "https://rsarchive.org/Lectures/GA107/English/AP1954/19090101p01.html", "places": "Berlin, 1 January 1909"},
+    {"id": "13", "name": "GA 107 Lecture 13", "page": "19090112p01.html", "places": "Berlin, 12 January 1909"},
+    {"id": "14", "name": "GA 107 Lecture 14", "page": "19090126p01.html", "places": "Berlin, 26 January 1909"},
+    {"id": "15", "name": "GA 107 Lecture 15", "page": "https://rsarchive.org/Lectures/19090215p01.html#3-36", "places": "Berlin, 15 February 1909"},
+    {"id": "16", "name": "GA 107 Lecture 16", "page": "https://rsarchive.org/Lectures/GA107/English/AP1954/19090322p01.html", "places": "Berlin, 22 March 1909"},
+    {"id": "17", "name": "GA 107 Lecture 17", "page": "19090427p01.html", "places": "Berlin, 27 April 1909"},
+    {"id": "18", "name": "GA 107 Lecture 18", "page": "19090503p01.html", "places": "Berlin, 3 May 1909"},
+    {"id": "19", "name": "GA 107 Lecture 19", "page": "19090617p01.html", "places": "Berlin, 17 June 1909"}
+  ]
+}

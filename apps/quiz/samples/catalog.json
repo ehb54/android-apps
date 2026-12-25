@@ -11377,6 +11377,185 @@
             ]
         },
         {
+            "file": "GA 094 An Esoteric Cosmology.xlsx",
+            "bytes": 62901,
+            "sha256": "6f5b9f8ca790759315d647f0f2ccfa18bd1f8bc0c6ab947477f5f39c65854e5d",
+            "group": [
+                "GA",
+                "GA 094 An Esoteric Cosmology"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 094 Paris Lectures 01-02",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 01-02",
+                    "version": "1d2116afb0ed6213f8ee2f9a3166ff9c5ea3803a7978f81c853649f826408e2b",
+                    "cards": 27,
+                    "tab": "GA 094 Paris Lectures 01-02"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 03-04",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 03-04",
+                    "version": "5faea26ef354aab67d84cfc0be8c8c03c97dd706d6539b5c576a31c85f59e7f1",
+                    "cards": 27,
+                    "tab": "GA 094 Paris Lectures 03-04"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 05-06",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 05-06",
+                    "version": "c35a235156abc3d940e8b31bbd1015aebd043c6e644e615cfc3d26887115312e",
+                    "cards": 36,
+                    "tab": "GA 094 Paris Lectures 05-06"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 07-08",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 07-08",
+                    "version": "33975472dc77cefbbd5de3f63d83dce7ca074f6fd0eeab204f1909a0bc283765",
+                    "cards": 33,
+                    "tab": "GA 094 Paris Lectures 07-08"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 09-10",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 09-10",
+                    "version": "13b409872292948890da4b3dffd5e50c0526736a9c7ea7b9d243166e2f149f19",
+                    "cards": 40,
+                    "tab": "GA 094 Paris Lectures 09-10"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 11-12",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 11-12",
+                    "version": "c82378f5cbf042afa43f4d5a137af4b481bd1bfce9dfb8cc18a57e77f78ec04d",
+                    "cards": 42,
+                    "tab": "GA 094 Paris Lectures 11-12"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 13-14",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 13-14",
+                    "version": "445998b89eebe77a1100a57bb39a2dd5f58a399e4ac0bd60ef6a2d05d9b76a41",
+                    "cards": 38,
+                    "tab": "GA 094 Paris Lectures 13-14"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 15-16",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 15-16",
+                    "version": "f4d9401490f8e3df399687a5daa830c3c54c979fae4b3cd9251d5e830ec9538d",
+                    "cards": 43,
+                    "tab": "GA 094 Paris Lectures 15-16"
+                },
+                {
+                    "name": "GA 094 Paris Lectures 17-18",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Paris Lectures 17-18",
+                    "version": "8cde82c75dd49d427bc02791fee5969498ec24604e6d84480108eaccfe0a7755",
+                    "cards": 49,
+                    "tab": "GA 094 Paris Lectures 17-18"
+                },
+                {
+                    "name": "GA 094 Popular Occultism 01-02",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Popular Occultism 01-02",
+                    "version": "78109a31a44bc637187c307400ded989f3dba8a2565b4a3c4b98829cfada82f3",
+                    "cards": 41,
+                    "tab": "GA 094 Popular Occultism 01-02"
+                },
+                {
+                    "name": "GA 094 Popular Occultism 03-05",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Popular Occultism 03-05",
+                    "version": "d68ab9aaa267ec977e8f5fadb9460a8550458b2ad3b6fbb22cd094fda2a1e90e",
+                    "cards": 32,
+                    "tab": "GA 094 Popular Occultism 03-05"
+                },
+                {
+                    "name": "GA 094 Popular Occultism 06-08",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Popular Occultism 06-08",
+                    "version": "823458334b47c58936309933ff73e3f2444e54d04133127ddbe4255e2b838765",
+                    "cards": 37,
+                    "tab": "GA 094 Popular Occultism 06-08"
+                },
+                {
+                    "name": "GA 094 Popular Occultism 09-11",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Popular Occultism 09-11",
+                    "version": "faa88016a3789bd02af1af51d7646a96dfaefcd41b348b849863f6ff07e20a55",
+                    "cards": 35,
+                    "tab": "GA 094 Popular Occultism 09-11"
+                },
+                {
+                    "name": "GA 094 Popular Occultism 12-14",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 Popular Occultism 12-14",
+                    "version": "637e4632c082e19d58859599a115afbfec9e9645238459818aec114203d03fae",
+                    "cards": 46,
+                    "tab": "GA 094 Popular Occultism 12-14"
+                },
+                {
+                    "name": "GA 094 John, Berlin 1-2",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Berlin 1-2",
+                    "version": "06e8e9a3d6a1ced785d8ffac66d2b0f34461c96a4da6e68a6acbae3910b6c7c6",
+                    "cards": 53,
+                    "tab": "GA 094 John, Berlin 1-2"
+                },
+                {
+                    "name": "GA 094 John, Berlin 3",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Berlin 3",
+                    "version": "36aa666331626a6a5e91977bc962eefb27b892fb91a939fca73047dc10dbf595",
+                    "cards": 48,
+                    "tab": "GA 094 John, Berlin 3"
+                },
+                {
+                    "name": "GA 094 John, Munich 1",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 1",
+                    "version": "f1e9fcb8046dd71502dd0c423a788e4de029604845f8209978f948c4f63f59fe",
+                    "cards": 33,
+                    "tab": "GA 094 John, Munich 1"
+                },
+                {
+                    "name": "GA 094 John, Munich 2",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 2",
+                    "version": "2cade57adf8a9e0303739eab0245e49dbcec1f17ba82fed9b411269ffc245c0b",
+                    "cards": 33,
+                    "tab": "GA 094 John, Munich 2"
+                },
+                {
+                    "name": "GA 094 John, Munich 3",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 3",
+                    "version": "f8acf83708fa93e5c108251b213a0e23c0bc25e3a2451e51cbe0f5a056695292",
+                    "cards": 29,
+                    "tab": "GA 094 John, Munich 3"
+                },
+                {
+                    "name": "GA 094 John, Munich 4",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 4",
+                    "version": "d95994eca739519ffb386ca305205d85a84783af8b195f107bd577c00fa2bb8a",
+                    "cards": 28,
+                    "tab": "GA 094 John, Munich 4"
+                },
+                {
+                    "name": "GA 094 John, Munich 5",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 5",
+                    "version": "23184f85d3b156e13f287d728cbd6ee90b40926c6a0b2851ac7ddb87daba00eb",
+                    "cards": 34,
+                    "tab": "GA 094 John, Munich 5"
+                },
+                {
+                    "name": "GA 094 John, Munich 6",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 6",
+                    "version": "fc14d67f551f6c5286e98ccb9af500ec51785428046151bcf83a7c365342545e",
+                    "cards": 33,
+                    "tab": "GA 094 John, Munich 6"
+                },
+                {
+                    "name": "GA 094 John, Munich 7",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 7",
+                    "version": "a7bd8c26e33ea253120472ff8b931b80f3990b1dd4a129a16f94ccc75183fba4",
+                    "cards": 36,
+                    "tab": "GA 094 John, Munich 7"
+                },
+                {
+                    "name": "GA 094 John, Munich 8",
+                    "source": "GA 094 An Esoteric Cosmology.xlsx#GA 094 John, Munich 8",
+                    "version": "c5d2821096379f44277ab648c1e2c2efcac8432d0cf6cd9cf264c639dbafafbe",
+                    "cards": 30,
+                    "tab": "GA 094 John, Munich 8"
+                }
+            ]
+        },
+        {
             "file": "GA 095 At the Gates of Spiritual Science.xlsx",
             "bytes": 38145,
             "sha256": "8acbd1d7f4017aa34f716c61f215206aa6f4cda5b7292f4d15f4d6f97cbceb8a",
@@ -11830,6 +12009,136 @@
             ]
         },
         {
+            "file": "GA 098 Nature and Spirit Beings.xlsx",
+            "bytes": 46802,
+            "sha256": "972e100d372b300c354ce39c5809569a6a39b98053f42a0eecb7c680ea98ab0c",
+            "group": [
+                "GA",
+                "GA 098 Nature and Spirit Beings"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 098 Lecture 01",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 01",
+                    "version": "5d246f09506971abda16943e0c4c7cd2026196964680596c6c1587be3cd4cd49",
+                    "cards": 41,
+                    "tab": "GA 098 Lecture 01"
+                },
+                {
+                    "name": "GA 098 Lecture 02",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 02",
+                    "version": "fcaf7b2e577a8a971fab1c2d376b7465a1f5538261474ede4bbebf8e8eb792de",
+                    "cards": 41,
+                    "tab": "GA 098 Lecture 02"
+                },
+                {
+                    "name": "GA 098 Lecture 03",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 03",
+                    "version": "0d3307ae1f8450a5477e27d53525b53d9510a8bcf10f8f36a72e4899198e0baa",
+                    "cards": 55,
+                    "tab": "GA 098 Lecture 03"
+                },
+                {
+                    "name": "GA 098 Lecture 04a",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 04a",
+                    "version": "2a1a314af8d9d0d51afc75d07ea63d36b195b1fc434673ec058e364ca54a2af8",
+                    "cards": 37,
+                    "tab": "GA 098 Lecture 04a"
+                },
+                {
+                    "name": "GA 098 Lecture 04b",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 04b",
+                    "version": "70d4aed3ec721242ae550f29138d0fad64313da2e342ee06b4d6f85adcb70553",
+                    "cards": 32,
+                    "tab": "GA 098 Lecture 04b"
+                },
+                {
+                    "name": "GA 098 Lecture 05",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 05",
+                    "version": "fa0993de62c3f43d41bc457f3f2d6013c39ad29783c369ab65b2d61acbd0e9fe",
+                    "cards": 31,
+                    "tab": "GA 098 Lecture 05"
+                },
+                {
+                    "name": "GA 098 Lecture 06",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 06",
+                    "version": "3418f40b6f5f05046f91740ee39ed0339fd8c1a7f62069b3057dea8ff8d812c5",
+                    "cards": 30,
+                    "tab": "GA 098 Lecture 06"
+                },
+                {
+                    "name": "GA 098 Lecture 07",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 07",
+                    "version": "19ebb4da974788cdc416ef39488139f2cc1a25a5b388a0469ccfccdce4a1e26d",
+                    "cards": 42,
+                    "tab": "GA 098 Lecture 07"
+                },
+                {
+                    "name": "GA 098 Lecture 08",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 08",
+                    "version": "ac2f18373afb1ca1e7a59c63ceb8151b58f83d947eebcc622b53118587cde1a2",
+                    "cards": 47,
+                    "tab": "GA 098 Lecture 08"
+                },
+                {
+                    "name": "GA 098 Lecture 09",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 09",
+                    "version": "d008faaeef24ccb5d74c3808ec04e6e573cfbe6397ffe2484209273a9e6429c6",
+                    "cards": 31,
+                    "tab": "GA 098 Lecture 09"
+                },
+                {
+                    "name": "GA 098 Lectures 10, 18",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lectures 10, 18",
+                    "version": "74ed864882e929bdc5c3c528ce687661c21ce3aa7531f04a4498c3e40996151a",
+                    "cards": 40,
+                    "tab": "GA 098 Lectures 10, 18"
+                },
+                {
+                    "name": "GA 098 Lectures 11-12",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lectures 11-12",
+                    "version": "af6abed014f0572222da83f9f747e871dbb34af67404de071da4418cd56a54ed",
+                    "cards": 41,
+                    "tab": "GA 098 Lectures 11-12"
+                },
+                {
+                    "name": "GA 098 Lecture 13",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 13",
+                    "version": "db3f80d077fe0371e4346d82124f95da2cf0949098027dc2f83a707e46c7356c",
+                    "cards": 43,
+                    "tab": "GA 098 Lecture 13"
+                },
+                {
+                    "name": "GA 098 Lecture 14",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 14",
+                    "version": "ef020e8c9b50a168dd6bf22fe6d4e5ad9e88e28dee23fdca3df77d41c1738d22",
+                    "cards": 30,
+                    "tab": "GA 098 Lecture 14"
+                },
+                {
+                    "name": "GA 098 Lecture 15",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 15",
+                    "version": "fe272afb1ee54648dc7384aca3bf8b081cadffa9fefa635223e9d840b2a9fcb5",
+                    "cards": 26,
+                    "tab": "GA 098 Lecture 15"
+                },
+                {
+                    "name": "GA 098 Lecture 16",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 16",
+                    "version": "baf0f40c5831694acb84a3bd41472f4d4f4f8e6ff9ae4decd3373e52d949ec1c",
+                    "cards": 43,
+                    "tab": "GA 098 Lecture 16"
+                },
+                {
+                    "name": "GA 098 Lecture 17",
+                    "source": "GA 098 Nature and Spirit Beings.xlsx#GA 098 Lecture 17",
+                    "version": "775f167d2626dc62e4364988fe907a7c547cd6f0d9998bea4e72d9ef78f57be9",
+                    "cards": 53,
+                    "tab": "GA 098 Lecture 17"
+                }
+            ]
+        },
+        {
             "file": "GA 099 Theosophy of the Rosicrucian.xlsx",
             "bytes": 38775,
             "sha256": "25dfb9140072b49eba8f459bc7f1cf94ddbb5d39e6f478ea6c9ff3ceaa4c1f8c",
@@ -12086,6 +12395,129 @@
                     "version": "2b58918a8d4933ca3864e3b8000044887846d43c824750b94cdfa104d1a1809f",
                     "cards": 42,
                     "tab": "GA 100 Basel 8"
+                }
+            ]
+        },
+        {
+            "file": "GA 101 Myths, Signs and Symbols.xlsx",
+            "bytes": 45503,
+            "sha256": "1d2e6f90bbe1ec6d26b4e455ca9162cdef3ffef0a9db20421e607bab6ff7cd56",
+            "group": [
+                "GA",
+                "GA 101 Myths, Signs and Symbols"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 101 Lecture 01",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 01",
+                    "version": "dda6b6e93403393c3ae45b3b0715f2f0da7709a8ecd7deeb30da038436134769",
+                    "cards": 28,
+                    "tab": "GA 101 Lecture 01"
+                },
+                {
+                    "name": "GA 101 Lecture 02",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 02",
+                    "version": "1594b2a0d92c6315aa5d642a086a0a50bd45c6d8e7b4125accad20ef7de929d0",
+                    "cards": 43,
+                    "tab": "GA 101 Lecture 02"
+                },
+                {
+                    "name": "GA 101 Lecture 03",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 03",
+                    "version": "a15254a8d8f66f96ce3db845ea209efc852076f63f7c9a0e159e5072ef093296",
+                    "cards": 42,
+                    "tab": "GA 101 Lecture 03"
+                },
+                {
+                    "name": "GA 101 Lecture 04",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 04",
+                    "version": "4d5f2c9d0066e38471683f3fbc18f8e17c0666e6d4d8b9824c62657bb7256927",
+                    "cards": 52,
+                    "tab": "GA 101 Lecture 04"
+                },
+                {
+                    "name": "GA 101 Lecture 05",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 05",
+                    "version": "d10b8c70871b9265737f9c2715d62ca7779729d30b7b6578ea747eb5b0219a27",
+                    "cards": 51,
+                    "tab": "GA 101 Lecture 05"
+                },
+                {
+                    "name": "GA 101 Lecture 06",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 06",
+                    "version": "3f9ba4e13bd0d3425b635d00f0b87a4516127c24b9136a8aae6ba9ac6eecd4f8",
+                    "cards": 41,
+                    "tab": "GA 101 Lecture 06"
+                },
+                {
+                    "name": "GA 101 Lecture 07",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 07",
+                    "version": "46fd35acdbef6797432467d4c36316935511b15a586513615cbc53c93571e99e",
+                    "cards": 55,
+                    "tab": "GA 101 Lecture 07"
+                },
+                {
+                    "name": "GA 101 Lecture 08",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 08",
+                    "version": "97947e1c789bdeda94c171510f4ce644bb3affe0e6277b66e80156ad1ba70912",
+                    "cards": 33,
+                    "tab": "GA 101 Lecture 08"
+                },
+                {
+                    "name": "GA 101 Lecture 09",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 09",
+                    "version": "043d33c53ddb8b36b28af5160c482ac370253df07026764f3cbe00df536f181b",
+                    "cards": 31,
+                    "tab": "GA 101 Lecture 09"
+                },
+                {
+                    "name": "GA 101 Lecture 10",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 10",
+                    "version": "b00154b59090fe00cd4b7ee540a39cb333f285e1c577d28e512a5471c1a77059",
+                    "cards": 34,
+                    "tab": "GA 101 Lecture 10"
+                },
+                {
+                    "name": "GA 101 Lecture 11",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 11",
+                    "version": "6e9e90c7a25abdd1d484e7ac4f663ac62baae5dd25752463ffa5fcfb29524703",
+                    "cards": 33,
+                    "tab": "GA 101 Lecture 11"
+                },
+                {
+                    "name": "GA 101 Lecture 12",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 12",
+                    "version": "bf2a312ac842800d1c08c112d8791cb885f989ddbfe43e37bc35c31638e95aa0",
+                    "cards": 42,
+                    "tab": "GA 101 Lecture 12"
+                },
+                {
+                    "name": "GA 101 Lecture 13",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 13",
+                    "version": "4cd32fb3771ba4bc066998a1e0807256f0878951a1a39277f0366764e43c078e",
+                    "cards": 50,
+                    "tab": "GA 101 Lecture 13"
+                },
+                {
+                    "name": "GA 101 Lecture 14",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 14",
+                    "version": "d55003bbf69edbdf98b19740673fd9e6321fd2354e88df9188b8f0acea0fb24c",
+                    "cards": 44,
+                    "tab": "GA 101 Lecture 14"
+                },
+                {
+                    "name": "GA 101 Lecture 15",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 15",
+                    "version": "31b5a095f104d6d8c2a175d3493a45990ae7a72e0d5bf98a77bab1b2292a42fe",
+                    "cards": 53,
+                    "tab": "GA 101 Lecture 15"
+                },
+                {
+                    "name": "GA 101 Lecture 16",
+                    "source": "GA 101 Myths, Signs and Symbols.xlsx#GA 101 Lecture 16",
+                    "version": "f246e797bebf3b06171c5b7ba0951aacc77b70d7076a4ea0741d13fa299a4940",
+                    "cards": 42,
+                    "tab": "GA 101 Lecture 16"
                 }
             ]
         },
@@ -12642,6 +13074,143 @@
                     "version": "d58ec7fef5720f35b6c0aa7b318314c4ad0e315b0cd64c657dfa0306cb64b8ad",
                     "cards": 54,
                     "tab": "GA 106 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 107 The Being of Man.xlsx",
+            "bytes": 52504,
+            "sha256": "f65d814767459d1b4bbbb156071653e4e5a44eae440d58946b4581131f226204",
+            "group": [
+                "GA",
+                "GA 107 The Being of Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 107 Lecture 01",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 01",
+                    "version": "b91de819a3ee4cdaf1d71c4cd56c3bd3eab89289d418c74ef4793fe2054086b5",
+                    "cards": 40,
+                    "tab": "GA 107 Lecture 01"
+                },
+                {
+                    "name": "GA 107 Lecture 02",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 02",
+                    "version": "a8abb1d7139c9a124138df78f6b56fd3ea2fec19251eb99155fda004fdaaa4fd",
+                    "cards": 41,
+                    "tab": "GA 107 Lecture 02"
+                },
+                {
+                    "name": "GA 107 Lecture 03",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 03",
+                    "version": "e17c7b70e0dec8b1a7167106c2a81e09e94f10660081ecaeeb46be0f0d316894",
+                    "cards": 35,
+                    "tab": "GA 107 Lecture 03"
+                },
+                {
+                    "name": "GA 107 Lecture 04",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 04",
+                    "version": "a69eee9273e0f648fa844ec537414c0107732d92bf75f739aa438bd2dabff429",
+                    "cards": 27,
+                    "tab": "GA 107 Lecture 04"
+                },
+                {
+                    "name": "GA 107 Lectures 05-06",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lectures 05-06",
+                    "version": "7fdd1fcf51024a7b8ebc6d3f0a81549c7e950a382e087a8ac3077c7a941cb086",
+                    "cards": 42,
+                    "tab": "GA 107 Lectures 05-06"
+                },
+                {
+                    "name": "GA 107 Lecture 07",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 07",
+                    "version": "8139aca5de2929ccbdc3bf36b332b18122ae89de770906e4a0a43b6606eed421",
+                    "cards": 37,
+                    "tab": "GA 107 Lecture 07"
+                },
+                {
+                    "name": "GA 107 Lecture 08",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 08",
+                    "version": "25d9a4c9fcb438b867e17470e167005a692eb36efeb1a13f991811a617146c17",
+                    "cards": 42,
+                    "tab": "GA 107 Lecture 08"
+                },
+                {
+                    "name": "GA 107 Lecture 09",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 09",
+                    "version": "511c157d2a3b6ff36975df247de43ed6c2e87ab789c8a30b2a04dfd00afe6bcb",
+                    "cards": 45,
+                    "tab": "GA 107 Lecture 09"
+                },
+                {
+                    "name": "GA 107 Lecture 10",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 10",
+                    "version": "cd85ba9938937f337deb78585a4f1d52842dbdc466e02cfea3e14cda08b67846",
+                    "cards": 39,
+                    "tab": "GA 107 Lecture 10"
+                },
+                {
+                    "name": "GA 107 Lecture 11",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 11",
+                    "version": "d44ef16757cf4668b1393634221d60627bc5867d0a954a2a00a857b506ef61a8",
+                    "cards": 34,
+                    "tab": "GA 107 Lecture 11"
+                },
+                {
+                    "name": "GA 107 Lecture 12",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 12",
+                    "version": "4edd2555851977b5f13999d2925a85621fecc94a6ae7afb80cb8247aad9a2fb3",
+                    "cards": 56,
+                    "tab": "GA 107 Lecture 12"
+                },
+                {
+                    "name": "GA 107 Lecture 13",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 13",
+                    "version": "d30cac65ecc3673d97ec7c3519d0319bf5269ca29d4dafc6b5883e4b34461e3a",
+                    "cards": 41,
+                    "tab": "GA 107 Lecture 13"
+                },
+                {
+                    "name": "GA 107 Lecture 14",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 14",
+                    "version": "fbc7dfd319c184793b4cd1d8fb7ad9d1ee8cdca0717ec96d5067fa15ee154d81",
+                    "cards": 42,
+                    "tab": "GA 107 Lecture 14"
+                },
+                {
+                    "name": "GA 107 Lecture 15",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 15",
+                    "version": "e4b4a39697751507fef73867149e604ccd389210a1f9c5b94aa4087047af08a2",
+                    "cards": 48,
+                    "tab": "GA 107 Lecture 15"
+                },
+                {
+                    "name": "GA 107 Lecture 16",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 16",
+                    "version": "067d1ac857ae4af901889645de98784f3600f07e1008b5d435e722d082fc472f",
+                    "cards": 55,
+                    "tab": "GA 107 Lecture 16"
+                },
+                {
+                    "name": "GA 107 Lecture 17",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 17",
+                    "version": "9a7cba8b537ba3f53fd40b90c58b1ee221cc2c662ad92cc7fa948a203323f055",
+                    "cards": 42,
+                    "tab": "GA 107 Lecture 17"
+                },
+                {
+                    "name": "GA 107 Lecture 18",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 18",
+                    "version": "b71c273d372b665c13db6739cac864650b2406cbf0503d8553024d0f5d447ab8",
+                    "cards": 50,
+                    "tab": "GA 107 Lecture 18"
+                },
+                {
+                    "name": "GA 107 Lecture 19",
+                    "source": "GA 107 The Being of Man.xlsx#GA 107 Lecture 19",
+                    "version": "f71a62e8bec2fdecde048b77ee329622b7edf7f75ebe6fd7eb0dd338e824c4ec",
+                    "cards": 55,
+                    "tab": "GA 107 Lecture 19"
                 }
             ]
         },
