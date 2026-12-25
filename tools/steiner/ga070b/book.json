@@ -1,0 +1,29 @@
+{
+  "file": "GA 070b Eternal Forces of the Soul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA070b/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 070b 01a German idealism 1", "page": "19151125p01.html#1-31", "places": "Stuttgart, 25 November 1915"},
+    {"id": "01b", "name": "GA 070b 01b German idealism 2", "page": "19151125p01.html#32-74", "places": "Stuttgart, 25 November 1915, continued"},
+    {"id": "02a", "name": "GA 070b 02a Eternal forces 1", "page": "19151126p01.html#1-28", "places": "Stuttgart, 26 November 1915"},
+    {"id": "02b", "name": "GA 070b 02b Eternal forces 2", "page": "19151126p01.html#29-64", "places": "Stuttgart, 26 November 1915, continued"},
+    {"id": "03", "name": "GA 070b 03 Arena of thought", "page": "19151128p01.html#1-15 19151128p01.html#19-49 19151128p01.html#53-56", "places": "Munich, 28 November 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "04", "name": "GA 070b 04 Eternal forces 3", "page": "19151129p01.html#5-7 19151129p01.html#10-15 19151129p01.html#19-21 19151129p01.html#28-30 19151129p01.html#40-44", "places": "Munich, 29 November 1915 (what it adds to the fuller lectures before it)"},
+    {"id": "05a", "name": "GA 070b 05a Eternal paths 1", "page": "19160108p01.html#1-49", "places": "Bern, 8 January 1916"},
+    {"id": "05b", "name": "GA 070b 05b Eternal paths 2", "page": "19160108p01.html#50-96", "places": "Bern, 8 January 1916, continued"},
+    {"id": "06", "name": "GA 070b 06 Eternal paths 3", "page": "19160110p01.html#1-15 19160110p01.html#30-48 19160110p01.html#59-63 19160110p01.html#67-73 19160110p01.html#83-95", "places": "Zurich, 10 January 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "07", "name": "GA 070b 07 Supersensible being", "page": "https://rsarchive.org/Lectures/19160112p01.html#2-42", "places": "Basel, 12 January 1916, in the printed translation (Reincarnation and Immortality)"},
+    {"id": "08", "name": "GA 070b 08 Science and Dornach", "page": "19160114p01.html#1-11 19160114p01.html#18-31 19160114p01.html#41-45", "places": "Basel, 14 January 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "09a", "name": "GA 070b 09a German idealism 3", "page": "19160215p01.html#1 19160215p01.html#7-34", "places": "Hamburg, 15 February 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "09b", "name": "GA 070b 09b German idealism 4", "page": "19160215p01.html#35-49 19160215p01.html#57-76", "places": "Hamburg, 15 February 1916, continued"},
+    {"id": "10", "name": "GA 070b 10 German idealism 5", "page": "19160219p01.html#26-30 19160219p01.html#43-78 19160219p01.html#103-113", "places": "Kassel, 19 February 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "11", "name": "GA 070b 11 Forgotten quest 1", "page": "19160221p01.html#1-25 19160221p01.html#39-57 19160221p01.html#93-98", "places": "Leipzig, 21 February 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "12", "name": "GA 070b 12 Forgotten quest 2", "page": "19160229p01.html#1-7 19160229p01.html#19-34 19160229p01.html#45-52 19160229p01.html#79-85 19160229p01.html#115-123 19160229p01.html#131-137 19160313p01.html#1-12 19160313p01.html#39-43 19160313p01.html#71-73 19160313p01.html#105-110", "places": "Hanover, 29 February 1916, and Stuttgart, 13 March 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "13", "name": "GA 070b 13 Forgotten quest 3", "page": "19160302p01.html#8-12 19160302p01.html#37-42 19160302p01.html#50-57 19160302p01.html#75-80 19160302p01.html#107-117 19160302p01.html#131-137", "places": "Bremen, 2 March 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "15a", "name": "GA 070b 15a Studying the soul 1", "page": "19160314p01.html#1-48", "places": "Stuttgart, 14 March 1916"},
+    {"id": "15b", "name": "GA 070b 15b Studying the soul 2", "page": "19160314p01.html#49-98", "places": "Stuttgart, 14 March 1916, continued"},
+    {"id": "16a", "name": "GA 070b 16a Forgotten quest 4", "page": "19160317p01.html#1-8 19160317p01.html#20-68", "places": "Munich, 17 March 1916"},
+    {"id": "16b", "name": "GA 070b 16b Forgotten quest 5", "page": "19160317p01.html#69-108 19160317p01.html#122-126 19160317p01.html#136-142", "places": "Munich, 17 March 1916, continued"},
+    {"id": "17a", "name": "GA 070b 17a Healthy soul life 1", "page": "19160319p01.html#1-48", "places": "Munich, 19 March 1916"},
+    {"id": "17b", "name": "GA 070b 17b Healthy soul life 2", "page": "19160319p01.html#49-59 19160319p01.html#64-100", "places": "Munich, 19 March 1916, continued"}
+  ]
+}

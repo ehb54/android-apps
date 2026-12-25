@@ -1,0 +1,22 @@
+{
+  "file": "GA 071b Man as Spirit and Soul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA071b/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 071b 01 Spirit and soul 1", "page": "19180225p01.html#1 https://rsarchive.org/Lectures/19180225p01.html", "places": "Stuttgart, 25 February 1918, in the printed translation (Man as a Being of Spirit and Soul), whose first paragraph comes from the archive's own"},
+    {"id": "02", "name": "GA 071b 02 Body, soul, spirit", "page": "19180211p01.html#1-10 19180211p01.html#17-26 19180211p01.html#35-63", "places": "Nuremberg, 11 February 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "03", "name": "GA 071b 03 Spirit and soul 2", "page": "19180216p01.html#1-5 19180216p01.html#23-66", "places": "Munich, 16 February 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "04a", "name": "GA 071b 04a The unconscious 1", "page": "https://rsarchive.org/Lectures/19180226p01.html#1-37", "places": "Stuttgart, 26 February 1918, in the printed translation (Man as a Being of Spirit and Soul)"},
+    {"id": "04b", "name": "GA 071b 04b The unconscious 2", "page": "https://rsarchive.org/Lectures/19180226p01.html#38-75", "places": "Stuttgart, 26 February 1918, continued"},
+    {"id": "05", "name": "GA 071b 05 The unconscious 3", "page": "19180212p01.html#1-11 19180212p01.html#31-59 19180212p01.html#64-68 19180212p01.html#74-86", "places": "Nuremberg, 12 February 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "06", "name": "GA 071b 06 The unconscious 4", "page": "19180218p01.html#6-10 19180218p01.html#35-39 19180218p01.html#51-55 19180218p01.html#69-77", "places": "Munich, 18 February 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "07", "name": "GA 071b 07 Art and life", "page": "19180328p01.html 19181108p01.html", "places": "notes: Berlin, 28 March 1918 (art), and Basel, 8 November 1918 (moral, social and religious life)"},
+    {"id": "08", "name": "GA 071b 08 Free will 1", "page": "https://rsarchive.org/Lectures/19180424p01.html#2-68", "places": "Nuremberg, 24 April 1918, in the printed translation (Reincarnation and Immortality)"},
+    {"id": "09a", "name": "GA 071b 09a History 1", "page": "19180425p01.html#1 https://rsarchive.org/Lectures/19180425p01.html#2-36", "places": "Nuremberg, 25 April 1918, in the printed translation (Reincarnation and Immortality), whose first paragraph comes from the archive's own"},
+    {"id": "09b", "name": "GA 071b 09b History 2", "page": "https://rsarchive.org/Lectures/19180425p01.html#37-71", "places": "Nuremberg, 25 April 1918, continued"},
+    {"id": "10", "name": "GA 071b 10 Free will 2", "page": "19180501p01.html#1-56 19180511p01.html#7-22", "places": "Munich, 1 May 1918, and Leipzig, 11 May 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "11", "name": "GA 071b 11 History 3", "page": "19180503p01.html#5-9 19180503p01.html#17-20 19180503p01.html#24-27 19180503p01.html#31-34 19180503p01.html#47-57 19180529p01.html#25-28 19180529p01.html#37-41 19180529p01.html#52-59", "places": "Munich, 3 May 1918, and Vienna, 29 May 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "12", "name": "GA 071b 12 Supersensible life 1", "page": "19180527p01.html#1-12 19180527p01.html#17-42 19180527p01.html#48-53", "places": "Vienna, 27 May 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "13", "name": "GA 071b 13 Supersensible life 2", "page": "19180614p01.html#1-5 19180614p01.html#11-15 19180614p01.html#21-50", "places": "14 June 1918 (what it adds to the fuller lectures before it)"},
+    {"id": "14", "name": "GA 071b 14 Supersensible life 3", "page": "19180701p01.html#1-22 19180701p01.html#33-47", "places": "Hamburg, 1 July 1918 (what it adds to the fuller lectures before it)"}
+  ]
+}

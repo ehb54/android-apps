@@ -1,0 +1,31 @@
+{
+  "file": "GA 071a Soul Immortality, Destiny.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA071a/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 071a 01a Task and Dornach 1", "page": "https://rsarchive.org/Lectures/19160111p01.html#1-33", "places": "Liestal, 11 January 1916, in the printed translation (The Mission of Spiritual Science and of Its Building at Dornach)"},
+    {"id": "01b", "name": "GA 071a 01b Task and Dornach 2", "page": "https://rsarchive.org/Lectures/19160111p01.html#34-64", "places": "Liestal, 11 January 1916, continued"},
+    {"id": "02a", "name": "GA 071a 02a Human life 1", "page": "https://rsarchive.org/Lectures/19161016p01.html#1-23", "places": "Liestal, 16 October 1916, in the printed translation (Human Life in the Light of Spiritual Science)"},
+    {"id": "02b", "name": "GA 071a 02b Human life 2", "page": "https://rsarchive.org/Lectures/19161016p01.html#24-47", "places": "Liestal, 16 October 1916, continued"},
+    {"id": "03a", "name": "GA 071a 03a The eternal soul 1", "page": "19161004p01.html#1-28 19161004p01.html#38-42", "places": "Basel, 4 October 1916"},
+    {"id": "03b", "name": "GA 071a 03b The eternal soul 2", "page": "19161004p01.html#43-70", "places": "Basel, 4 October 1916, continued"},
+    {"id": "04", "name": "GA 071a 04 Mysteries of man", "page": "19161006p01.html#1-3 19161006p01.html#12-22 19161006p01.html#35-44 19161006p01.html#49-57 19161006p01.html#62-72 19161006p01.html#82-98", "places": "Basel, 6 October 1916: what it adds to Zurich (tabs 06a, 06b)"},
+    {"id": "05", "name": "GA 071a 05 Soul and destiny 1", "page": "19161008p01.html#1-28 19161008p01.html#37-48 19161008p01.html#55-70 19161008p01.html#86-89", "places": "Basel, 8 October 1916"},
+    {"id": "06a", "name": "GA 071a 06a Mystery of man 1", "page": "https://rsarchive.org/Lectures/19161009p01.html#2-70", "places": "Zurich, 9 October 1916, in the printed translation (Reincarnation and Immortality)"},
+    {"id": "06b", "name": "GA 071a 06b Mystery of man 2", "page": "https://rsarchive.org/Lectures/19161009p01.html#71-140", "places": "Zurich, 9 October 1916, continued"},
+    {"id": "07", "name": "GA 071a 07 Soul and body 1", "page": "19161023p01.html#1-6 19161023p01.html#19-26 19161023p01.html#36-46 19161023p01.html#54-55 19161023p01.html#61-68 19161023p01.html#76-89", "places": "Zurich, 23 October 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "08", "name": "GA 071a 08 Soul and destiny 2", "page": "19161202p01.html#1-11 19161202p01.html#16-29 19161202p01.html#42-55 19161202p01.html#61-68", "places": "Zurich, 2 December 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "09", "name": "GA 071a 09 Mysteries of life", "page": "19161025p01.html#1-37 19161025p01.html#45-71 19161025p01.html#92-100", "places": "St. Gallen, 25 October 1916 (what it adds to the fuller lectures before it)"},
+    {"id": "10a", "name": "GA 071a 10a Soul mysteries 1", "page": "19161110p01.html#1-34", "places": "Bern, 10 November 1916"},
+    {"id": "10b", "name": "GA 071a 10b Soul mysteries 2", "page": "19161110p01.html#35-86 19161110p01.html#108-115", "places": "Bern, 10 November 1916, continued"},
+    {"id": "11", "name": "GA 071a 11 Immortality 1", "page": "19170512p01.html#7-10 19170512p01.html#17-26 19170512p01.html#35-50 19170512p01.html#60-68", "places": "Stuttgart, 12 May 1917 (what it adds to the fuller lectures before it)"},
+    {"id": "12a", "name": "GA 071a 12a Soul and body 2", "page": "19170514p01.html#1-40", "places": "Stuttgart, 14 May 1917"},
+    {"id": "12b", "name": "GA 071a 12b Soul and body 3", "page": "19170514p01.html#41-95", "places": "Stuttgart, 14 May 1917, continued"},
+    {"id": "13", "name": "GA 071a 13 Immortality 2", "page": "19170518p01.html#5-10 19170518p01.html#32-44 19170518p01.html#50-53 19170518p01.html#59-69", "places": "Munich, 18 May 1917 (what it adds to the fuller lectures before it)"},
+    {"id": "14", "name": "GA 071a 14 Soul and world", "page": "19170521p01.html#1-5 19170521p01.html#28-36 19170521p01.html#40-65 19170225p01.html", "places": "Munich, 21 May 1917, and Stuttgart, 25 February 1917 (what it adds to the fuller lectures before it)"},
+    {"id": "15", "name": "GA 071a 15 Immortality 3", "page": "19170604p01.html#12-18 19170604p01.html#31-44 19170604p01.html#70-99 19170604p01.html#110-119", "places": "Hamburg, 4 June 1917 (what it adds to the fuller lectures before it)"},
+    {"id": "16a", "name": "GA 071a 16a Immortality 4", "page": "19170611p01.html#1-37", "places": "Leipzig, 11 June 1917"},
+    {"id": "16b", "name": "GA 071a 16b Immortality 5", "page": "19170611p01.html#38-74", "places": "Leipzig, 11 June 1917, continued"},
+    {"id": "17", "name": "GA 071a 17 Immortality 6", "page": "19170613p01.html#1-11 19170613p01.html#17-24 19170613p01.html#29-34 19170613p01.html#39-58 19170613p01.html#81-86", "places": "Hanover, 13 June 1917 (what it adds to the fuller lectures before it)"},
+    {"id": "18", "name": "GA 071a 18 Immortality 7", "page": "19170616p01.html#10-17 19170616p01.html#46-49 19170616p01.html#70-77", "places": "Bremen, 16 June 1917 (what it adds to the fuller lectures before it)"}
+  ]
+}
