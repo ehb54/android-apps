@@ -1,0 +1,19 @@
+{
+  "file": "GA 172 The Karma of Vocation.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA172/English/AP1984/",
+  "tabs": [
+    {"id": "01a", "name": "GA 172 Lecture 01, part 1", "page": "19161104p01.html", "from": 2, "to": 22},
+    {"id": "01b", "name": "GA 172 Lecture 01, part 2", "page": "19161104p01.html", "from": 23},
+    {"id": "02", "name": "GA 172 Lecture 02", "page": "19161105p01.html", "from": 2},
+    {"id": "03", "name": "GA 172 Lecture 03", "page": "19161106p01.html", "from": 2},
+    {"id": "04", "name": "GA 172 Lecture 04", "page": "19161112p01.html", "from": 2},
+    {"id": "05", "name": "GA 172 Lecture 05", "page": "19161113p02.html", "from": 2},
+    {"id": "06", "name": "GA 172 Lecture 06", "page": "19161118p02.html", "from": 2},
+    {"id": "07a", "name": "GA 172 Lecture 07, part 1", "page": "19161119p02.html", "from": 2, "to": 18},
+    {"id": "07b", "name": "GA 172 Lecture 07, part 2", "page": "19161119p02.html", "from": 19},
+    {"id": "08", "name": "GA 172 Lecture 08", "page": "19161125p01.html", "from": 2},
+    {"id": "09", "name": "GA 172 Lecture 09", "page": "19161126p02.html", "from": 2},
+    {"id": "10a", "name": "GA 172 Lecture 10, part 1", "page": "19161127p01.html", "from": 2, "to": 26},
+    {"id": "10b", "name": "GA 172 Lecture 10, part 2", "page": "19161127p01.html", "from": 27}
+  ]
+}

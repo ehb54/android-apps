@@ -8093,6 +8093,787 @@
             ]
         },
         {
+            "file": "GA 163 Chance, Providence and Necessity.xlsx",
+            "bytes": 28142,
+            "sha256": "2545926b6090c93346f9b3323be714c77a4acc40beb013ae8573026c96266df7",
+            "group": [
+                "GA",
+                "GA 163 Chance, Providence and Necessity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 163 Lecture 01",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 01",
+                    "version": "248332e6ea4c640287db92e8894871e65132826e288986044d5346d1b6941a32",
+                    "cards": 51,
+                    "tab": "GA 163 Lecture 01"
+                },
+                {
+                    "name": "GA 163 Lecture 02",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 02",
+                    "version": "4b22eca1e8b8d1eb68f7df6db532557ec1e7a0590f0a9ba9f14232aad6bd7281",
+                    "cards": 53,
+                    "tab": "GA 163 Lecture 02"
+                },
+                {
+                    "name": "GA 163 Lecture 03",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 03",
+                    "version": "fa0d9f5fd59020e2709fe73a1acdcafbc973d2d031c1f411f6246d17538760a1",
+                    "cards": 50,
+                    "tab": "GA 163 Lecture 03"
+                },
+                {
+                    "name": "GA 163 Lecture 04",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 04",
+                    "version": "e2b3a0620407ddd23791932f0faae759a244f552365ed18303be1e5014ab8813",
+                    "cards": 32,
+                    "tab": "GA 163 Lecture 04"
+                },
+                {
+                    "name": "GA 163 Lecture 05",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 05",
+                    "version": "bf6ead8f5c9c474b45bd3b57847acca68d177ebc0e98ae87db0e6a2ed87bc791",
+                    "cards": 57,
+                    "tab": "GA 163 Lecture 05"
+                },
+                {
+                    "name": "GA 163 Lecture 06",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 06",
+                    "version": "7e208ee1350de6823368835b97e53b83fc75a9fce18214986f3876f840d77e72",
+                    "cards": 45,
+                    "tab": "GA 163 Lecture 06"
+                },
+                {
+                    "name": "GA 163 Lecture 07",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 07",
+                    "version": "78c0f949b8f1c6355e7f6b4dc07a08112014bc2bfa4a7390fc544297c6b7cd2a",
+                    "cards": 44,
+                    "tab": "GA 163 Lecture 07"
+                },
+                {
+                    "name": "GA 163 Lecture 08",
+                    "source": "GA 163 Chance, Providence and Necessity.xlsx#GA 163 Lecture 08",
+                    "version": "82ffbfedb252c5109ed16b55cd47a29702256dbe7f5651d789d4e7c61cfd0d2e",
+                    "cards": 58,
+                    "tab": "GA 163 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 166 Necessity and Freedom.xlsx",
+            "bytes": 23469,
+            "sha256": "dfd36b8ce3ab3864c96f7876e0da3d09fb6ec24d95f549fb18836b603643c815",
+            "group": [
+                "GA",
+                "GA 166 Necessity and Freedom"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 166 Lecture 01",
+                    "source": "GA 166 Necessity and Freedom.xlsx#GA 166 Lecture 01",
+                    "version": "d6c8aa3e9322bfcdcbe5f7aeee6a294c871d31687943487a85a72a1683ff52d0",
+                    "cards": 58,
+                    "tab": "GA 166 Lecture 01"
+                },
+                {
+                    "name": "GA 166 Lecture 02",
+                    "source": "GA 166 Necessity and Freedom.xlsx#GA 166 Lecture 02",
+                    "version": "ef5108e0d7d821cf39e6453ef0bf2371b603787b1cd8ab3ec4b252d825b06beb",
+                    "cards": 57,
+                    "tab": "GA 166 Lecture 02"
+                },
+                {
+                    "name": "GA 166 Lecture 03",
+                    "source": "GA 166 Necessity and Freedom.xlsx#GA 166 Lecture 03",
+                    "version": "950eed6231ebbffe44ee236d53ec7ea6f171b221f873e84eb859cd9821e36b69",
+                    "cards": 55,
+                    "tab": "GA 166 Lecture 03"
+                },
+                {
+                    "name": "GA 166 Lecture 04",
+                    "source": "GA 166 Necessity and Freedom.xlsx#GA 166 Lecture 04",
+                    "version": "95d146fe891174c74f5841b4034523aa9e21f85fc529b6edb8320c51f7170a2f",
+                    "cards": 60,
+                    "tab": "GA 166 Lecture 04"
+                },
+                {
+                    "name": "GA 166 Lecture 05, part 1",
+                    "source": "GA 166 Necessity and Freedom.xlsx#GA 166 Lecture 05, part 1",
+                    "version": "b0f9ff77af312bfa31e8fddee86e7a3e32c4069816d9cf58bfb1ac93c30f52c2",
+                    "cards": 46,
+                    "tab": "GA 166 Lecture 05, part 1"
+                },
+                {
+                    "name": "GA 166 Lecture 05, part 2",
+                    "source": "GA 166 Necessity and Freedom.xlsx#GA 166 Lecture 05, part 2",
+                    "version": "5f3979f5a7de094d11eef099947f993676fc80560e0b7f1131edc4696a1b4a03",
+                    "cards": 40,
+                    "tab": "GA 166 Lecture 05, part 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 169 Toward Imagination.xlsx",
+            "bytes": 31841,
+            "sha256": "ab7806ff8ca1dec116793f547d65b788531f82c59a3a2b07bd8bb12e08eeb9ff",
+            "group": [
+                "GA",
+                "GA 169 Toward Imagination"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 169 Lecture 01",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 01",
+                    "version": "b2b2987b02e3df6eb462a226391af9efd2abb254d3a9f7927c860126c5f0e553",
+                    "cards": 59,
+                    "tab": "GA 169 Lecture 01"
+                },
+                {
+                    "name": "GA 169 Lecture 02",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 02",
+                    "version": "41e95deaf16fb40b59b0df7507c348580bb735e7fa5b70125337a17030d067cf",
+                    "cards": 53,
+                    "tab": "GA 169 Lecture 02"
+                },
+                {
+                    "name": "GA 169 Lecture 03",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 03",
+                    "version": "1e11601aaca9604d6cd2c8fdecf0aa372c58117f8819e1ac4583b57769f9b455",
+                    "cards": 60,
+                    "tab": "GA 169 Lecture 03"
+                },
+                {
+                    "name": "GA 169 Lecture 04",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 04",
+                    "version": "e12c9b11c9d8b48867e15e2ee9af2df3850e041f33f7b9a0d73a91e8eb75a6de",
+                    "cards": 59,
+                    "tab": "GA 169 Lecture 04"
+                },
+                {
+                    "name": "GA 169 Lecture 05",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 05",
+                    "version": "5772cfa89a4b6ee4e943d8eeae862abffa053061baa239598d9e28c6e89ca081",
+                    "cards": 55,
+                    "tab": "GA 169 Lecture 05"
+                },
+                {
+                    "name": "GA 169 Lecture 06",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 06",
+                    "version": "858f6454a3009601ac7a53021ca8eeb35be5c16cf1d2356ccc6de6b84cca6687",
+                    "cards": 54,
+                    "tab": "GA 169 Lecture 06"
+                },
+                {
+                    "name": "GA 169 Lecture 07, part 1",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 07, part 1",
+                    "version": "f307c3a6205acf150f763884227a029958df498c00c8aef84d70186a2be16f75",
+                    "cards": 54,
+                    "tab": "GA 169 Lecture 07, part 1"
+                },
+                {
+                    "name": "GA 169 Lecture 07, part 2",
+                    "source": "GA 169 Toward Imagination.xlsx#GA 169 Lecture 07, part 2",
+                    "version": "60fe937ecf6171d81cb001645b8c33ae7ce9d917b0184949a1632f86e460df5a",
+                    "cards": 50,
+                    "tab": "GA 169 Lecture 07, part 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 170 The Riddle of Humanity.xlsx",
+            "bytes": 52547,
+            "sha256": "7f828f036354671b0f9fe502ee46e6231ee8dcc55794abf1185ea79b9035015e",
+            "group": [
+                "GA",
+                "GA 170 The Riddle of Humanity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 170 Lecture 01",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 01",
+                    "version": "a67d9d64a0fe391fae229a1c9e7680d6dd299f49a5b5f5a7ed65f74667e104b8",
+                    "cards": 57,
+                    "tab": "GA 170 Lecture 01"
+                },
+                {
+                    "name": "GA 170 Lecture 02",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 02",
+                    "version": "b5bed5176eb3ac63fbdcc0129b14988d5c22fd23582e77aa712c25525507320b",
+                    "cards": 44,
+                    "tab": "GA 170 Lecture 02"
+                },
+                {
+                    "name": "GA 170 Lecture 03",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 03",
+                    "version": "422cb03d631109e95814d377a46edbba679ff2809b2aeeda37f948b175fef43b",
+                    "cards": 50,
+                    "tab": "GA 170 Lecture 03"
+                },
+                {
+                    "name": "GA 170 Lecture 04",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 04",
+                    "version": "7007df42bd8c1053fc920952a83b5b8b5dd60f525395c0648a90f4e1b6cb0fb9",
+                    "cards": 56,
+                    "tab": "GA 170 Lecture 04"
+                },
+                {
+                    "name": "GA 170 Lecture 05",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 05",
+                    "version": "c84165d7cf2072b6220361feaf6eb2a08ea959727cd1c2cfd19351b6b22ff1c9",
+                    "cards": 52,
+                    "tab": "GA 170 Lecture 05"
+                },
+                {
+                    "name": "GA 170 Lecture 06",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 06",
+                    "version": "dc4f599bb987a238059785cb1906b82085e2ef8cc3b09492aa6fb6d09baaf727",
+                    "cards": 34,
+                    "tab": "GA 170 Lecture 06"
+                },
+                {
+                    "name": "GA 170 Lecture 07",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 07",
+                    "version": "c2a49dad7e8d5a35248cd54d40b20579cb05374786c24378ad7df2c807bb18da",
+                    "cards": 53,
+                    "tab": "GA 170 Lecture 07"
+                },
+                {
+                    "name": "GA 170 Lecture 08",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 08",
+                    "version": "104939ef86b82898e6c77e283909e508a796208db9eedbf783b84a844418af5f",
+                    "cards": 59,
+                    "tab": "GA 170 Lecture 08"
+                },
+                {
+                    "name": "GA 170 Lecture 09",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 09",
+                    "version": "b0f67e4b127741b709502b97e14f92b6c1054e9defd6ca75a4e928a18c314fd6",
+                    "cards": 60,
+                    "tab": "GA 170 Lecture 09"
+                },
+                {
+                    "name": "GA 170 Lecture 10",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 10",
+                    "version": "85c91f4837c2120eb88d0231ffe40d6812335458d310836ec5e5f03df12aa594",
+                    "cards": 60,
+                    "tab": "GA 170 Lecture 10"
+                },
+                {
+                    "name": "GA 170 Lecture 11",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 11",
+                    "version": "ec4ed2b0c4594481fe794b8a16af8285ef5c57df4bd87ae026db8f55174e97fb",
+                    "cards": 49,
+                    "tab": "GA 170 Lecture 11"
+                },
+                {
+                    "name": "GA 170 Lecture 12",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 12",
+                    "version": "6981babf6db56cb6ef864f63ac9290915795e2ed8f6b47d52b59a724ab09147b",
+                    "cards": 48,
+                    "tab": "GA 170 Lecture 12"
+                },
+                {
+                    "name": "GA 170 Lecture 13",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 13",
+                    "version": "b7f06ef24ef6a005d0d939e0ce94c6ca5bf8ed9f778b26ca513a4bca881ea26c",
+                    "cards": 49,
+                    "tab": "GA 170 Lecture 13"
+                },
+                {
+                    "name": "GA 170 Lecture 14",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 14",
+                    "version": "6cc9dc553f356aee0e1b71573a8ef2987f48d24e02767d68e8e790c4b006798a",
+                    "cards": 51,
+                    "tab": "GA 170 Lecture 14"
+                },
+                {
+                    "name": "GA 170 Lecture 15",
+                    "source": "GA 170 The Riddle of Humanity.xlsx#GA 170 Lecture 15",
+                    "version": "5f1702603cf74d883fa9d12ab8cbc316020b73b88f030af8073dffda6591b5e4",
+                    "cards": 51,
+                    "tab": "GA 170 Lecture 15"
+                }
+            ]
+        },
+        {
+            "file": "GA 172 The Karma of Vocation.xlsx",
+            "bytes": 51610,
+            "sha256": "0fd79f1808d6bef24e3837f5541d9e8cef44972be64f0584f3e0abb69fe651da",
+            "group": [
+                "GA",
+                "GA 172 The Karma of Vocation"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 172 Lecture 01, part 1",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 01, part 1",
+                    "version": "e7dfdbf9b6e7a0b7f7654ca485632b2466140d7b4d6dd0de6eed8035c2e834f2",
+                    "cards": 52,
+                    "tab": "GA 172 Lecture 01, part 1"
+                },
+                {
+                    "name": "GA 172 Lecture 01, part 2",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 01, part 2",
+                    "version": "b1df327973e8fc5b4df4e3adff6e09e7ac3c7237accf594c9eb78ba52e840afe",
+                    "cards": 49,
+                    "tab": "GA 172 Lecture 01, part 2"
+                },
+                {
+                    "name": "GA 172 Lecture 02",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 02",
+                    "version": "0bab3f8e11bfbea0c608e6dd08d5232f5fddf3b79ffcfb8f448ad960233e2429",
+                    "cards": 62,
+                    "tab": "GA 172 Lecture 02"
+                },
+                {
+                    "name": "GA 172 Lecture 03",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 03",
+                    "version": "109c793e3f4e7abf68fe2aab4adb15c4bba3903feafb125d1cda694b60acb965",
+                    "cards": 59,
+                    "tab": "GA 172 Lecture 03"
+                },
+                {
+                    "name": "GA 172 Lecture 04",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 04",
+                    "version": "b02295563f440be01e388a0d731348ed18e05a38ab72e0da2e9d7da298ee8893",
+                    "cards": 56,
+                    "tab": "GA 172 Lecture 04"
+                },
+                {
+                    "name": "GA 172 Lecture 05",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 05",
+                    "version": "e29806e5ea06563a361ff9874c5a492a8a57cc7b109466fe416186fd8d0bcaf1",
+                    "cards": 53,
+                    "tab": "GA 172 Lecture 05"
+                },
+                {
+                    "name": "GA 172 Lecture 06",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 06",
+                    "version": "e354132c25182b90d219b94ebd29c10bc9c9b09c76004699a57701b9add8d298",
+                    "cards": 53,
+                    "tab": "GA 172 Lecture 06"
+                },
+                {
+                    "name": "GA 172 Lecture 07, part 1",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 07, part 1",
+                    "version": "3c23c10976af773932d1f387c4fa92dc96bdf2ddba764080afa28bf617917711",
+                    "cards": 48,
+                    "tab": "GA 172 Lecture 07, part 1"
+                },
+                {
+                    "name": "GA 172 Lecture 07, part 2",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 07, part 2",
+                    "version": "b01741900f662968e89bdc2a12c50361cfdc7c3197a23fcc15f6bb0c3222e090",
+                    "cards": 48,
+                    "tab": "GA 172 Lecture 07, part 2"
+                },
+                {
+                    "name": "GA 172 Lecture 08",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 08",
+                    "version": "43baf87a38478f0a0861ba334f2ce877d0eacdbdffccb64f97edecc6fd97ce7f",
+                    "cards": 60,
+                    "tab": "GA 172 Lecture 08"
+                },
+                {
+                    "name": "GA 172 Lecture 09",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 09",
+                    "version": "eeec3e5998851c173b8cd727c592badc779dac3fe27302eab5665ff095930b4c",
+                    "cards": 60,
+                    "tab": "GA 172 Lecture 09"
+                },
+                {
+                    "name": "GA 172 Lecture 10, part 1",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 10, part 1",
+                    "version": "f46b78299f3305edecd29ef4589b75328fd790b7fd424f36303747efb0aa8cf9",
+                    "cards": 54,
+                    "tab": "GA 172 Lecture 10, part 1"
+                },
+                {
+                    "name": "GA 172 Lecture 10, part 2",
+                    "source": "GA 172 The Karma of Vocation.xlsx#GA 172 Lecture 10, part 2",
+                    "version": "fabe78029c891ff7d6b23237658871677dee8bc406d3c665cfd4ae92be5c9cf2",
+                    "cards": 49,
+                    "tab": "GA 172 Lecture 10, part 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 175 Mystery of Golgotha.xlsx",
+            "bytes": 70582,
+            "sha256": "9e1c690f0194a076b3aaaad001ec01be01cb7426412d071847411219abb5a6e1",
+            "group": [
+                "GA",
+                "GA 175 Mystery of Golgotha"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 175 Lecture 01",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 01",
+                    "version": "a084d3b2520e33c79ae0624dc6fa488462f46dcbe779a1081278d3e9a5e859e7",
+                    "cards": 53,
+                    "tab": "GA 175 Lecture 01"
+                },
+                {
+                    "name": "GA 175 Lecture 02",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 02",
+                    "version": "1a3a8c3575c59fcb9c3b2710bb756290712168b1deb55b55a187b4c0e0abb235",
+                    "cards": 53,
+                    "tab": "GA 175 Lecture 02"
+                },
+                {
+                    "name": "GA 175 Lecture 03",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 03",
+                    "version": "546962e08e910eda1a45aaedfeea8f546cb86bc4bc13688d0b0733d2c3e71a43",
+                    "cards": 57,
+                    "tab": "GA 175 Lecture 03"
+                },
+                {
+                    "name": "GA 175 Lecture 04",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 04",
+                    "version": "8c21242bf505c2385b8a4745367a32d11909bf0679652d850bca09b64efefc84",
+                    "cards": 59,
+                    "tab": "GA 175 Lecture 04"
+                },
+                {
+                    "name": "GA 175 Lecture 05",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 05",
+                    "version": "072237d0c177560fc3f90ab05ae7bc40fd0bffefa8562a8ed100bce2e3e20b5d",
+                    "cards": 59,
+                    "tab": "GA 175 Lecture 05"
+                },
+                {
+                    "name": "GA 175 Lecture 06",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 06",
+                    "version": "8f655e4f23e10d62ec776d339bc99150c26c4a8e2a8b4eaef2b002acfada35d0",
+                    "cards": 57,
+                    "tab": "GA 175 Lecture 06"
+                },
+                {
+                    "name": "GA 175 Lecture 07",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 07",
+                    "version": "37dfa408b1499c44be72c48b7872e5626034a0b4ba433a017a78a4c203124c31",
+                    "cards": 59,
+                    "tab": "GA 175 Lecture 07"
+                },
+                {
+                    "name": "GA 175 Lecture 08",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 08",
+                    "version": "ddf2d9de9e6edd6fc7cdc7fce85bec5885810bf336ddaa470ac4018db56a1854",
+                    "cards": 59,
+                    "tab": "GA 175 Lecture 08"
+                },
+                {
+                    "name": "GA 175 Lecture 09",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 09",
+                    "version": "1e188ae2e45664de6fcbc550d614007c17cdd96efef1adccd932fe9b44d0b355",
+                    "cards": 59,
+                    "tab": "GA 175 Lecture 09"
+                },
+                {
+                    "name": "GA 175 Lecture 10",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 10",
+                    "version": "d66867d186c2daba0841ca1def266db92044f449d0c91c262ba6449a22c39a12",
+                    "cards": 60,
+                    "tab": "GA 175 Lecture 10"
+                },
+                {
+                    "name": "GA 175 Lecture 11",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 11",
+                    "version": "879bc3fab8533fdd6d4214e3b8fe6f6ba9218caf47368a13490f8949b3cb5ec3",
+                    "cards": 60,
+                    "tab": "GA 175 Lecture 11"
+                },
+                {
+                    "name": "GA 175 Lecture 12",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 12",
+                    "version": "e8891376210ae200652ba7f96977b9933ff64e033b1558e75808c60d7dee7437",
+                    "cards": 58,
+                    "tab": "GA 175 Lecture 12"
+                },
+                {
+                    "name": "GA 175 Lecture 13",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 13",
+                    "version": "542b61687ac0d82ad39af93de083aeff17f47b2a1712413362a9c5ef322ca045",
+                    "cards": 55,
+                    "tab": "GA 175 Lecture 13"
+                },
+                {
+                    "name": "GA 175 Lecture 14",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 14",
+                    "version": "fd0799fab49b7a28a2370ce1120d2b140e7ad111b1bfd08239fb59093c7e06c8",
+                    "cards": 59,
+                    "tab": "GA 175 Lecture 14"
+                },
+                {
+                    "name": "GA 175 Lecture 15",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 15",
+                    "version": "c15b2652cdb7d3e32e627312770eb8bacf2b09c3bcd278d237f2b4ca35869bd2",
+                    "cards": 62,
+                    "tab": "GA 175 Lecture 15"
+                },
+                {
+                    "name": "GA 175 Lecture 16, part 1",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 16, part 1",
+                    "version": "aa44f4e1ca47223cbb896a9a7455c9d14d148c9891409dad3327f9a4bb7b1548",
+                    "cards": 43,
+                    "tab": "GA 175 Lecture 16, part 1"
+                },
+                {
+                    "name": "GA 175 Lecture 16, part 2",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 16, part 2",
+                    "version": "0dde0f7192bf83914e020cd13617653dc32eb9c9d96843fe434b73ffe0b30369",
+                    "cards": 55,
+                    "tab": "GA 175 Lecture 16, part 2"
+                },
+                {
+                    "name": "GA 175 Lecture 17",
+                    "source": "GA 175 Mystery of Golgotha.xlsx#GA 175 Lecture 17",
+                    "version": "8ae83c54780e2bdcccbae27b8a42a08c3206014ef161eff7064407db5f475563",
+                    "cards": 60,
+                    "tab": "GA 175 Lecture 17"
+                }
+            ]
+        },
+        {
+            "file": "GA 176 Evolution and Karma of Materialism.xlsx",
+            "bytes": 65386,
+            "sha256": "db08ac7fcc334c4d2886012e0d4314d8d0e3e1d83057f9688fc9bff26f3ffcc9",
+            "group": [
+                "GA",
+                "GA 176 Evolution and Karma of Materialism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 176 Lecture 01",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 01",
+                    "version": "c68bd892508edb1e368cc87e509b670bfdca8edd1d62cfe8e6b227eb4f60bcf2",
+                    "cards": 46,
+                    "tab": "GA 176 Lecture 01"
+                },
+                {
+                    "name": "GA 176 Lecture 02",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 02",
+                    "version": "73fb7090a31177fd0cf4e25d2a011f3ed51a827645aa1750754f675d62dc55ba",
+                    "cards": 59,
+                    "tab": "GA 176 Lecture 02"
+                },
+                {
+                    "name": "GA 176 Lecture 03",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 03",
+                    "version": "5a2350e35399c4d0b1fdc8a917cadf704e8ae292232ab57b8323efc643bca319",
+                    "cards": 60,
+                    "tab": "GA 176 Lecture 03"
+                },
+                {
+                    "name": "GA 176 Lecture 04",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 04",
+                    "version": "18ff9468da6bf832337d0adb634e76faef0ab2231c82d5d1423a28409ec76f5b",
+                    "cards": 60,
+                    "tab": "GA 176 Lecture 04"
+                },
+                {
+                    "name": "GA 176 Lecture 05",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 05",
+                    "version": "45c2430dd55bf6294b0865678f3ebb3169d1dfcefc11dadab4f5a6ffd27d6a55",
+                    "cards": 60,
+                    "tab": "GA 176 Lecture 05"
+                },
+                {
+                    "name": "GA 176 Lecture 06",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 06",
+                    "version": "89b31864f5a2b8e6014d40aec6511387aa2ce40709622d840bb9f8c52f0456a2",
+                    "cards": 60,
+                    "tab": "GA 176 Lecture 06"
+                },
+                {
+                    "name": "GA 176 Lecture 07",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 07",
+                    "version": "d46c14df75f7cd1aae703ed194af5ba8a6cad5877624f9392135fbd5598dcafb",
+                    "cards": 60,
+                    "tab": "GA 176 Lecture 07"
+                },
+                {
+                    "name": "GA 176 Lecture 08",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 08",
+                    "version": "ee44ae98b1e79ad75f802fe6f807a0921775f7d31fc6c162407f21680b4a27a4",
+                    "cards": 60,
+                    "tab": "GA 176 Lecture 08"
+                },
+                {
+                    "name": "GA 176 Lecture 09",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 09",
+                    "version": "c0698fc684166bbe616af8ade855c5315e8ceb6841147ef75ded28ffdbbddec2",
+                    "cards": 60,
+                    "tab": "GA 176 Lecture 09"
+                },
+                {
+                    "name": "GA 176 Lecture 10",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 10",
+                    "version": "d57ce6b5abc6ab57fcfd4f759969ee81f76352aada4b0c8e6d147415b8b18c8b",
+                    "cards": 57,
+                    "tab": "GA 176 Lecture 10"
+                },
+                {
+                    "name": "GA 176 Lecture 11",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 11",
+                    "version": "1ab349fc8915c3ea60b64ad7d49954f70db69d2f93bd0cc2533951de27223917",
+                    "cards": 55,
+                    "tab": "GA 176 Lecture 11"
+                },
+                {
+                    "name": "GA 176 Lecture 12",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 12",
+                    "version": "528a65324d54e3a6b20cf8245604ad7f17c79eab1923d6c5d5714ab692a207bf",
+                    "cards": 59,
+                    "tab": "GA 176 Lecture 12"
+                },
+                {
+                    "name": "GA 176 Lecture 13",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 13",
+                    "version": "e845b3f10065d2b753c99fb7db4add1af8728969dd37aef97fa72b2ffc931526",
+                    "cards": 51,
+                    "tab": "GA 176 Lecture 13"
+                },
+                {
+                    "name": "GA 176 Lecture 14",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 14",
+                    "version": "2c0f19336473fc57d585409628d5aedc9237db7c7612a3f522313bfc6a6dc0da",
+                    "cards": 48,
+                    "tab": "GA 176 Lecture 14"
+                },
+                {
+                    "name": "GA 176 Lecture 15",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 15",
+                    "version": "f100bc90da3e3f6734077606cb3cfcd28c022bb7eef2758f15eafc29561e81b9",
+                    "cards": 46,
+                    "tab": "GA 176 Lecture 15"
+                },
+                {
+                    "name": "GA 176 Lecture 16",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 16",
+                    "version": "127ddb23fbb26c76fb89dbdef3075e3f973e92bee93a2cb50a196cea429be9f9",
+                    "cards": 59,
+                    "tab": "GA 176 Lecture 16"
+                },
+                {
+                    "name": "GA 176 Lecture 17",
+                    "source": "GA 176 Evolution and Karma of Materialism.xlsx#GA 176 Lecture 17",
+                    "version": "2eda7ab4999555c8d76f21ee3b65a33afec517efbd2f155a788babb8e907c23b",
+                    "cards": 58,
+                    "tab": "GA 176 Lecture 17"
+                }
+            ]
+        },
+        {
+            "file": "GA 177 Fall of the Spirits of Darkness.xlsx",
+            "bytes": 52769,
+            "sha256": "eacc768e3ff96d6ac82e9ce7a106cc804bcfb62d9ea0777dbd229767c86ea67c",
+            "group": [
+                "GA",
+                "GA 177 Fall of the Spirits of Darkness"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 177 Lecture 01",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 01",
+                    "version": "b4c066cddb0b731990adc1fde2206c0de79fbb7ad51f566534cb49fc24735c39",
+                    "cards": 49,
+                    "tab": "GA 177 Lecture 01"
+                },
+                {
+                    "name": "GA 177 Lecture 02",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 02",
+                    "version": "64bf767efec141f54b3e839bf29dbc879754b573d3361b48bb360e502785b404",
+                    "cards": 52,
+                    "tab": "GA 177 Lecture 02"
+                },
+                {
+                    "name": "GA 177 Lecture 03",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 03",
+                    "version": "84787f69fbe859e0707a3a3064a5fc1028e60e4f61fca83c70fd99954172f843",
+                    "cards": 53,
+                    "tab": "GA 177 Lecture 03"
+                },
+                {
+                    "name": "GA 177 Lecture 04",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 04",
+                    "version": "def3bd9c144688a9bfd26bb6b7539190f68c1951b672afbdbacf4f7a2d1db6d7",
+                    "cards": 51,
+                    "tab": "GA 177 Lecture 04"
+                },
+                {
+                    "name": "GA 177 Lecture 05",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 05",
+                    "version": "c798b170112d5a9d72f168d2fb306abfbe34f1734cb6de4efc69c80f253efa7c",
+                    "cards": 56,
+                    "tab": "GA 177 Lecture 05"
+                },
+                {
+                    "name": "GA 177 Lecture 06",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 06",
+                    "version": "32567b58ab458a99f3e9488bd97c18231843186235d33761924c13b78c473c18",
+                    "cards": 55,
+                    "tab": "GA 177 Lecture 06"
+                },
+                {
+                    "name": "GA 177 Lecture 07",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 07",
+                    "version": "6f193102f8d40fa26121b5ff2a21f1867cb5428278fb6e4bd635750c2b4386be",
+                    "cards": 59,
+                    "tab": "GA 177 Lecture 07"
+                },
+                {
+                    "name": "GA 177 Lecture 08",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 08",
+                    "version": "317ca0db994e4f86e8244202b5603c9ca1498530b8e7f52b97a4c77a9cc1319a",
+                    "cards": 59,
+                    "tab": "GA 177 Lecture 08"
+                },
+                {
+                    "name": "GA 177 Lecture 09",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 09",
+                    "version": "49015f680b02b3906f80e214c831489034ba256582b46c2ec98e0d30b5e26a80",
+                    "cards": 47,
+                    "tab": "GA 177 Lecture 09"
+                },
+                {
+                    "name": "GA 177 Lecture 10",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 10",
+                    "version": "e8e6fd55548b2c9ba10b5992b6979dc07b071143d9a8b90433a7b7cb5f262390",
+                    "cards": 56,
+                    "tab": "GA 177 Lecture 10"
+                },
+                {
+                    "name": "GA 177 Lecture 11",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 11",
+                    "version": "380f2550ad6b872e7e377d5ea833b96b75c6a09902aa6c758563d5722d648b2f",
+                    "cards": 57,
+                    "tab": "GA 177 Lecture 11"
+                },
+                {
+                    "name": "GA 177 Lecture 12",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 12",
+                    "version": "d4a6208f69c0d91c3c05b2cc73ed8e4cd0976dbb14cea096e72e1456cb8fa831",
+                    "cards": 57,
+                    "tab": "GA 177 Lecture 12"
+                },
+                {
+                    "name": "GA 177 Lecture 13",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 13",
+                    "version": "b94dcd94b914c8e4dc87637b1c543e19e93a00e5deb673474efadef2b86bcb6e",
+                    "cards": 55,
+                    "tab": "GA 177 Lecture 13"
+                },
+                {
+                    "name": "GA 177 Lecture 14",
+                    "source": "GA 177 Fall of the Spirits of Darkness.xlsx#GA 177 Lecture 14",
+                    "version": "0f85ce132ef9ba6d7955c6a75d0523e887c1a3624aac3af8ce4b7f733feabe2a",
+                    "cards": 60,
+                    "tab": "GA 177 Lecture 14"
+                }
+            ]
+        },
+        {
             "file": "GA 234 Anthroposophy, an Introduction.xlsx",
             "bytes": 28074,
             "sha256": "3470172bb0d57c8592a644d8376c0f0a1331f74e7e8ec44149a3460eed2f2a24",

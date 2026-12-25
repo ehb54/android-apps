@@ -1,0 +1,14 @@
+{
+  "file": "GA 169 Toward Imagination.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA169/English/AP1990/",
+  "tabs": [
+    {"id": "01", "name": "GA 169 Lecture 01", "page": "19160606p02.html"},
+    {"id": "02", "name": "GA 169 Lecture 02", "page": "19160613p01.html"},
+    {"id": "03", "name": "GA 169 Lecture 03", "page": "19160620p01.html"},
+    {"id": "04", "name": "GA 169 Lecture 04", "page": "19160627p01.html"},
+    {"id": "05", "name": "GA 169 Lecture 05", "page": "19160704p01.html"},
+    {"id": "06", "name": "GA 169 Lecture 06", "page": "19160711p01.html"},
+    {"id": "07a", "name": "GA 169 Lecture 07, part 1", "page": "19160718p01.html", "from": 1, "to": 23},
+    {"id": "07b", "name": "GA 169 Lecture 07, part 2", "page": "19160718p01.html", "from": 24}
+  ]
+}

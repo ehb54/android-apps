@@ -1,0 +1,23 @@
+{
+  "file": "GA 176 Evolution and Karma of Materialism.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA176/English/AP1987/",
+  "tabs": [
+    {"id": "01", "name": "GA 176 Lecture 01", "page": "19170529p01.html"},
+    {"id": "02", "name": "GA 176 Lecture 02", "page": "19170605p01.html"},
+    {"id": "03", "name": "GA 176 Lecture 03", "page": "19170619p01.html"},
+    {"id": "04", "name": "GA 176 Lecture 04", "page": "19170626p01.html"},
+    {"id": "05", "name": "GA 176 Lecture 05", "page": "19170703p01.html"},
+    {"id": "06", "name": "GA 176 Lecture 06", "page": "19170710p01.html"},
+    {"id": "07", "name": "GA 176 Lecture 07", "page": "19170717p01.html"},
+    {"id": "08", "name": "GA 176 Lecture 08", "page": "19170724p01.html"},
+    {"id": "09", "name": "GA 176 Lecture 09", "page": "../AP1985/19170731p01.html"},
+    {"id": "10", "name": "GA 176 Lecture 10", "page": "../AP1985/19170807p01.html"},
+    {"id": "11", "name": "GA 176 Lecture 11", "page": "../AP1985/19170814p01.html"},
+    {"id": "12", "name": "GA 176 Lecture 12", "page": "../AP1985/19170821p01.html"},
+    {"id": "13", "name": "GA 176 Lecture 13", "page": "../AP1985/19170828p01.html"},
+    {"id": "14", "name": "GA 176 Lecture 14", "page": "../AP1985/19170904p01.html"},
+    {"id": "15", "name": "GA 176 Lecture 15", "page": "../AP1985/19170911p01.html"},
+    {"id": "16", "name": "GA 176 Lecture 16", "page": "../AP1985/19170918p01.html"},
+    {"id": "17", "name": "GA 176 Lecture 17", "page": "../AP1985/19170925p01.html"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "file": "GA 170 The Riddle of Humanity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA170/English/RSP1990/",
+  "tabs": [
+    {"id": "01", "name": "GA 170 Lecture 01", "page": "19160729p01.html"},
+    {"id": "02", "name": "GA 170 Lecture 02", "page": "19160730p01.html"},
+    {"id": "03", "name": "GA 170 Lecture 03", "page": "19160731p01.html"},
+    {"id": "04", "name": "GA 170 Lecture 04", "page": "19160805p01.html"},
+    {"id": "05", "name": "GA 170 Lecture 05", "page": "19160806p01.html"},
+    {"id": "06", "name": "GA 170 Lecture 06", "page": "19160807p01.html"},
+    {"id": "07", "name": "GA 170 Lecture 07", "page": "19160812p01.html"},
+    {"id": "08", "name": "GA 170 Lecture 08", "page": "19160813p01.html"},
+    {"id": "09", "name": "GA 170 Lecture 09", "page": "19160815p01.html"},
+    {"id": "10", "name": "GA 170 Lecture 10", "page": "19160821p01.html"},
+    {"id": "11", "name": "GA 170 Lecture 11", "page": "19160826p01.html"},
+    {"id": "12", "name": "GA 170 Lecture 12", "page": "19160827p01.html"},
+    {"id": "13", "name": "GA 170 Lecture 13", "page": "19160828p01.html"},
+    {"id": "14", "name": "GA 170 Lecture 14", "page": "19160902p01.html"},
+    {"id": "15", "name": "GA 170 Lecture 15", "page": "19160903p01.html"}
+  ]
+}
