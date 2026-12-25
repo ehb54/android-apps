@@ -1,0 +1,13 @@
+{
+  "file": "GA 222 Spiritual Powers in History.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA222/English/SBC1972/",
+  "tabs": [
+    {"id": "01", "name": "GA 222 Lecture 01", "page": "19230311p01.html"},
+    {"id": "02", "name": "GA 222 Lecture 02", "page": "19230312p01.html"},
+    {"id": "03", "name": "GA 222 Lecture 03", "page": "19230316p02.html"},
+    {"id": "04", "name": "GA 222 Lecture 04", "page": "19230317p01.html"},
+    {"id": "05", "name": "GA 222 Lecture 05", "page": "19230318p01.html"},
+    {"id": "06", "name": "GA 222 Lecture 06", "page": "19230322p01.html"},
+    {"id": "07", "name": "GA 222 Lecture 07", "page": "19230323p01.html"}
+  ]
+}

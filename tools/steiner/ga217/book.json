@@ -1,0 +1,19 @@
+{
+  "file": "GA 217 The Younger Generation.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA217/English/AP1967/",
+  "tabs": [
+    {"id": "01", "name": "GA 217 Lecture 01", "page": "19221003p01.html"},
+    {"id": "02", "name": "GA 217 Lecture 02", "page": "19221004p01.html"},
+    {"id": "03", "name": "GA 217 Lecture 03", "page": "19221005p01.html"},
+    {"id": "04", "name": "GA 217 Lecture 04", "page": "19221006p01.html"},
+    {"id": "05", "name": "GA 217 Lecture 05", "page": "19221007p01.html"},
+    {"id": "06", "name": "GA 217 Lecture 06", "page": "19221008p01.html"},
+    {"id": "07", "name": "GA 217 Lecture 07", "page": "19221009p01.html"},
+    {"id": "08", "name": "GA 217 Lecture 08", "page": "19221010p01.html"},
+    {"id": "09", "name": "GA 217 Lecture 09", "page": "19221011p01.html"},
+    {"id": "10", "name": "GA 217 Lecture 10", "page": "19221012p01.html"},
+    {"id": "11", "name": "GA 217 Lecture 11", "page": "19221013p01.html"},
+    {"id": "12", "name": "GA 217 Lecture 12", "page": "19221014p01.html"},
+    {"id": "13", "name": "GA 217 Lecture 13", "page": "19221015p01.html"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "GA 223 The Cycle of the Year.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA223/English/AP1984/",
+  "tabs": [
+    {"id": "01", "name": "GA 223 Cycle of the Year 1", "page": "19230331p01.html"},
+    {"id": "02", "name": "GA 223 Cycle of the Year 2", "page": "19230401p01.html"},
+    {"id": "03", "name": "GA 223 Cycle of the Year 3", "page": "19230402p01.html"},
+    {"id": "04", "name": "GA 223 Cycle of the Year 4", "page": "19230407p01.html"},
+    {"id": "05", "name": "GA 223 Cycle of the Year 5", "page": "19230408p01.html"},
+    {"id": "06", "name": "GA 223 Michaelmas 1", "page": "../AP1946/19230927p01.html"},
+    {"id": "07", "name": "GA 223 Michaelmas 2", "page": "../AP1946/19230928p01.html"},
+    {"id": "08", "name": "GA 223 Michaelmas 3", "page": "../AP1946/19230930p02.html"},
+    {"id": "09", "name": "GA 223 Michaelmas 4", "page": "../AP1946/19231001p01.html"}
+  ]
+}
