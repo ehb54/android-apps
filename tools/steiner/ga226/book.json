@@ -1,0 +1,14 @@
+{
+  "file": "GA 226 Man's Being, His Destiny.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA226/English/AP1966/",
+  "tabs": [
+    {"id": "01", "name": "GA 226 Lecture 01", "page": "19230516p01.html"},
+    {"id": "02", "name": "GA 226 Lecture 02", "page": "19230517a01.html"},
+    {"id": "03", "name": "GA 226 Lecture 03", "page": "19230518v01.html"},
+    {"id": "04", "name": "GA 226 Lecture 04", "page": "19230519p01.html"},
+    {"id": "05", "name": "GA 226 Lecture 05", "page": "19230520a01.html"},
+    {"id": "06", "name": "GA 226 Lecture 06", "page": "19230521p01.html"},
+    {"id": "06b", "name": "GA 226 Lecture 06, the close", "page": "../SOL/19230521p01.html", "from": 36, "to": 50},
+    {"id": "07", "name": "GA 226 World Pentecost", "page": "../../../AscenPent/19230517p01.html", "from": 2, "to": 49}
+  ]
+}

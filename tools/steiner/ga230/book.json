@@ -1,0 +1,18 @@
+{
+  "file": "GA 230 Man as Symphony of the Word.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA230/English/RSP1970/",
+  "tabs": [
+    {"id": "01", "name": "GA 230 Lecture 01", "page": "19231019p01.html"},
+    {"id": "02", "name": "GA 230 Lecture 02", "page": "19231020p01.html"},
+    {"id": "03", "name": "GA 230 Lecture 03", "page": "19231021p01.html"},
+    {"id": "04", "name": "GA 230 Lecture 04", "page": "19231026p01.html"},
+    {"id": "05", "name": "GA 230 Lecture 05", "page": "19231027p01.html"},
+    {"id": "06", "name": "GA 230 Lecture 06", "page": "19231028p01.html"},
+    {"id": "07", "name": "GA 230 Lecture 07", "page": "19231102p01.html"},
+    {"id": "08", "name": "GA 230 Lecture 08", "page": "19231103p01.html"},
+    {"id": "09", "name": "GA 230 Lecture 09", "page": "19231104p01.html"},
+    {"id": "10", "name": "GA 230 Lecture 10", "page": "19231109p01.html"},
+    {"id": "11", "name": "GA 230 Lecture 11", "page": "19231110p01.html"},
+    {"id": "12", "name": "GA 230 Lecture 12", "page": "19231111p01.html"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file": "GA 229 Seasons and the Archangels.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA229/English/RSP1968/",
+  "tabs": [
+    {"id": "01", "name": "GA 229 Michael Imagination", "page": "19231005p01.html"},
+    {"id": "02", "name": "GA 229 Christmas Imagination", "page": "19231006p01.html"},
+    {"id": "03", "name": "GA 229 Easter Imagination", "page": "19231007p01.html"},
+    {"id": "04", "name": "GA 229 St. John Imagination", "page": "19231012p01.html"},
+    {"id": "05", "name": "GA 229 Four Archangels", "page": "19231013p01.html"},
+    {"id": "06", "name": "GA 229 Michael Inspiration", "page": "../../../Michaelmas/19231015p01.html"}
+  ]
+}

@@ -11673,6 +11673,735 @@
             ]
         },
         {
+            "file": "GA 217 The Younger Generation.xlsx",
+            "bytes": 44157,
+            "sha256": "778b2ee48cb743df3f2c9a45409a30b7b87d03552661312d28ce12d0545b8708",
+            "group": [
+                "GA",
+                "GA 217 The Younger Generation"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 217 Lecture 01",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 01",
+                    "version": "f85494e48a8e9d5ab541a10a98dd10c9762b18398c9363ff9c2e18a2b6559407",
+                    "cards": 40,
+                    "tab": "GA 217 Lecture 01"
+                },
+                {
+                    "name": "GA 217 Lecture 02",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 02",
+                    "version": "905188722b9f757cf88ebd1c35335cfd973f2f8e65d476107cf624cdad6e7fc4",
+                    "cards": 50,
+                    "tab": "GA 217 Lecture 02"
+                },
+                {
+                    "name": "GA 217 Lecture 03",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 03",
+                    "version": "2cc93275fe16d62316246202df81684f7763bb0eb925de0b5878ce431342a330",
+                    "cards": 47,
+                    "tab": "GA 217 Lecture 03"
+                },
+                {
+                    "name": "GA 217 Lecture 04",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 04",
+                    "version": "82a6d7e2444413d9f3701faebc0a69a83103d4717e58a7a749f0754239e32d8d",
+                    "cards": 48,
+                    "tab": "GA 217 Lecture 04"
+                },
+                {
+                    "name": "GA 217 Lecture 05",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 05",
+                    "version": "709c6d2c52fbb93b6b69848eee7faea5be5a0cd0bed80f9813d261c787ee22f3",
+                    "cards": 45,
+                    "tab": "GA 217 Lecture 05"
+                },
+                {
+                    "name": "GA 217 Lecture 06",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 06",
+                    "version": "d3f417b2d415b95f3b7879cdfdd2b5ea4031fb731e6c251d79f00d150882149e",
+                    "cards": 38,
+                    "tab": "GA 217 Lecture 06"
+                },
+                {
+                    "name": "GA 217 Lecture 07",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 07",
+                    "version": "e586651fbf48dd94168bf0602558d4acd874379d4397924b0953b1acdfb0eb79",
+                    "cards": 46,
+                    "tab": "GA 217 Lecture 07"
+                },
+                {
+                    "name": "GA 217 Lecture 08",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 08",
+                    "version": "4bf1aefcfe38940d41c10d57d243f3c6b86e3ec8ee52a897dae17e9e90acc1b4",
+                    "cards": 48,
+                    "tab": "GA 217 Lecture 08"
+                },
+                {
+                    "name": "GA 217 Lecture 09",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 09",
+                    "version": "41a8000c00aeed7a8555f25a53276c970b3f4c4b3abbd42f1792b1aaee01f2f2",
+                    "cards": 45,
+                    "tab": "GA 217 Lecture 09"
+                },
+                {
+                    "name": "GA 217 Lecture 10",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 10",
+                    "version": "babd85e23e7ba32f5287f3c60900288557210a93db9477ea46a5c6778eededfe",
+                    "cards": 49,
+                    "tab": "GA 217 Lecture 10"
+                },
+                {
+                    "name": "GA 217 Lecture 11",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 11",
+                    "version": "76fc8dca8a5f1922a3d6d146614851d548a1fdcd957b95f237823a353950597b",
+                    "cards": 52,
+                    "tab": "GA 217 Lecture 11"
+                },
+                {
+                    "name": "GA 217 Lecture 12",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 12",
+                    "version": "d59e66e0e6bc35054d6cc7645aa2c2798dabcf052a330cbc990a69b53cf4ec2c",
+                    "cards": 52,
+                    "tab": "GA 217 Lecture 12"
+                },
+                {
+                    "name": "GA 217 Lecture 13",
+                    "source": "GA 217 The Younger Generation.xlsx#GA 217 Lecture 13",
+                    "version": "2904a7ac6171e17f89674dd98a8a81d0cd608800a2f4a107e3beffb6329769d5",
+                    "cards": 54,
+                    "tab": "GA 217 Lecture 13"
+                }
+            ]
+        },
+        {
+            "file": "GA 219 Man and the World of Stars.xlsx",
+            "bytes": 40808,
+            "sha256": "d99d914e14f1b7d932bc907a84d6f82c61899fcd4d84a11a7e65f533367ad36d",
+            "group": [
+                "GA",
+                "GA 219 Man and the World of Stars"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 219 Lecture 01",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 01",
+                    "version": "618e5030ab482590b95162ce5848f8fd7d6064e0b611d3694ca2b7013e3b0d9b",
+                    "cards": 53,
+                    "tab": "GA 219 Lecture 01"
+                },
+                {
+                    "name": "GA 219 Lecture 02",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 02",
+                    "version": "2afd780efddbcb934413f8bdb1aa5dd078db5318030ee93196434e1a0658c01a",
+                    "cards": 50,
+                    "tab": "GA 219 Lecture 02"
+                },
+                {
+                    "name": "GA 219 Lecture 03",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 03",
+                    "version": "7c3546cd21cc2eb83ab82e09baa896fff1eb927bb767fb70f07aa861e695ba08",
+                    "cards": 55,
+                    "tab": "GA 219 Lecture 03"
+                },
+                {
+                    "name": "GA 219 Lecture 04",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 04",
+                    "version": "725a217db4b2a28f1763d5171d203dbfe5411d71a8d4e364a0efa2b56456ca95",
+                    "cards": 50,
+                    "tab": "GA 219 Lecture 04"
+                },
+                {
+                    "name": "GA 219 Lecture 05",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 05",
+                    "version": "210156a40153bf6c37f1e7a14cb2cc05e828102d021827f7bcd448be0c858e40",
+                    "cards": 50,
+                    "tab": "GA 219 Lecture 05"
+                },
+                {
+                    "name": "GA 219 Lecture 06",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 06",
+                    "version": "fed6422b5e315747f94fb0b70abfc96196722c4140db32b7de27a606d52ef6c3",
+                    "cards": 51,
+                    "tab": "GA 219 Lecture 06"
+                },
+                {
+                    "name": "GA 219 Lecture 07",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 07",
+                    "version": "68b4164f143215e6043e50bddb8432c4fb9af19594f774bd1654fff34f75ab45",
+                    "cards": 47,
+                    "tab": "GA 219 Lecture 07"
+                },
+                {
+                    "name": "GA 219 Lecture 08",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 08",
+                    "version": "a0828aaca20477f7a78ffc19e9c4912e6e42d3c0ae2e0ed7de9ede63396ee4b1",
+                    "cards": 51,
+                    "tab": "GA 219 Lecture 08"
+                },
+                {
+                    "name": "GA 219 Lecture 09",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 09",
+                    "version": "f8d62994f1243bfecb9f4835ea1c0caf9cdb4c4b0892551981988f6825204317",
+                    "cards": 48,
+                    "tab": "GA 219 Lecture 09"
+                },
+                {
+                    "name": "GA 219 Lecture 10",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 10",
+                    "version": "a7e4ecac538e046139ac749273065849c234effe667186625188128036af891a",
+                    "cards": 50,
+                    "tab": "GA 219 Lecture 10"
+                },
+                {
+                    "name": "GA 219 Lecture 11",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 11",
+                    "version": "cb8ac5189bb3b0c4ee3dd20fd0ceb54386302729728febdfa46a175358fea14e",
+                    "cards": 51,
+                    "tab": "GA 219 Lecture 11"
+                },
+                {
+                    "name": "GA 219 Lecture 12",
+                    "source": "GA 219 Man and the World of Stars.xlsx#GA 219 Lecture 12",
+                    "version": "42c73248f17eb3de71abcb5ff8fae736bf168256a70fcc72c674273d07fd49fe",
+                    "cards": 55,
+                    "tab": "GA 219 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 222 Spiritual Powers in History.xlsx",
+            "bytes": 25526,
+            "sha256": "e5f63f12b85578a7e534a4aac387bd2c06ae53eb3c6674276ad3e538b3c59c9e",
+            "group": [
+                "GA",
+                "GA 222 Spiritual Powers in History"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 222 Lecture 01",
+                    "source": "GA 222 Spiritual Powers in History.xlsx#GA 222 Lecture 01",
+                    "version": "599f5d94151d84b1d51152eaaeebcf0146beb0558b16eadabf0d105f05f52fe4",
+                    "cards": 51,
+                    "tab": "GA 222 Lecture 01"
+                },
+                {
+                    "name": "GA 222 Lecture 02",
+                    "source": "GA 222 Spiritual Powers in History.xlsx#GA 222 Lecture 02",
+                    "version": "18e705c18b32e80c9991ade021d067fa9d53a690ce41dc77a11c5f9526986d22",
+                    "cards": 54,
+                    "tab": "GA 222 Lecture 02"
+                },
+                {
+                    "name": "GA 222 Lecture 03",
+                    "source": "GA 222 Spiritual Powers in History.xlsx#GA 222 Lecture 03",
+                    "version": "310ebc80aceb393ea2eb96b7c0347980922b21a6e9ffa2f2aea1ad1b08482110",
+                    "cards": 51,
+                    "tab": "GA 222 Lecture 03"
+                },
+                {
+                    "name": "GA 222 Lecture 04",
+                    "source": "GA 222 Spiritual Powers in History.xlsx#GA 222 Lecture 04",
+                    "version": "03f5c4b4a01de92c221c983ca003857b5af6960c529d512f2f025ec6eec30a06",
+                    "cards": 51,
+                    "tab": "GA 222 Lecture 04"
+                },
+                {
+                    "name": "GA 222 Lecture 05",
+                    "source": "GA 222 Spiritual Powers in History.xlsx#GA 222 Lecture 05",
+                    "version": "98c7d0eca8c8f2cde5b83f5236957bc8ff8d4ad7a31bdbe768bdb7c0c0929d74",
+                    "cards": 49,
+                    "tab": "GA 222 Lecture 05"
+                },
+                {
+                    "name": "GA 222 Lecture 06",
+                    "source": "GA 222 Spiritual Powers in History.xlsx#GA 222 Lecture 06",
+                    "version": "8059438e00cd58c9ae4ff056f7150ef871d96c9d66033d2b46a0851aa2c70188",
+                    "cards": 49,
+                    "tab": "GA 222 Lecture 06"
+                },
+                {
+                    "name": "GA 222 Lecture 07",
+                    "source": "GA 222 Spiritual Powers in History.xlsx#GA 222 Lecture 07",
+                    "version": "4d57d2831b13a4ab3abe6f25909a5b0628198655991a4d03c461a7112a0d7e06",
+                    "cards": 51,
+                    "tab": "GA 222 Lecture 07"
+                }
+            ]
+        },
+        {
+            "file": "GA 223 The Cycle of the Year.xlsx",
+            "bytes": 33036,
+            "sha256": "439627de254bc05176021f95600b614f09a147ad0e52728819da0cff7b4572f7",
+            "group": [
+                "GA",
+                "GA 223 The Cycle of the Year"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 223 Cycle of the Year 1",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Cycle of the Year 1",
+                    "version": "efc62912bb37990b585a8ad2c96ad2dde8d66c73953b22ad6968d0c9c4a14aba",
+                    "cards": 45,
+                    "tab": "GA 223 Cycle of the Year 1"
+                },
+                {
+                    "name": "GA 223 Cycle of the Year 2",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Cycle of the Year 2",
+                    "version": "4ebc93abbcf5c4a43e37ba4c9a6055da8d3333e51e63cac6f085033c08a3ca7d",
+                    "cards": 50,
+                    "tab": "GA 223 Cycle of the Year 2"
+                },
+                {
+                    "name": "GA 223 Cycle of the Year 3",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Cycle of the Year 3",
+                    "version": "f08bee879f10d847ce1311a7276476bf2dc1f9e4131fb43a4f6d01cdc5fce15b",
+                    "cards": 49,
+                    "tab": "GA 223 Cycle of the Year 3"
+                },
+                {
+                    "name": "GA 223 Cycle of the Year 4",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Cycle of the Year 4",
+                    "version": "3c3de8feddf62a93a0e2a33427bca5f14cb7b222104e9c28480fd207b4341226",
+                    "cards": 50,
+                    "tab": "GA 223 Cycle of the Year 4"
+                },
+                {
+                    "name": "GA 223 Cycle of the Year 5",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Cycle of the Year 5",
+                    "version": "03fadea639ec667dcae35be78e9088fde5780371abfd6f82fbaa047b80a0c521",
+                    "cards": 54,
+                    "tab": "GA 223 Cycle of the Year 5"
+                },
+                {
+                    "name": "GA 223 Michaelmas 1",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Michaelmas 1",
+                    "version": "21befb7112da600ecce59cdaf17384b2cc54a7f25a94d1a85d72554796cd0fe4",
+                    "cards": 54,
+                    "tab": "GA 223 Michaelmas 1"
+                },
+                {
+                    "name": "GA 223 Michaelmas 2",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Michaelmas 2",
+                    "version": "6e36e9aec456e589eb75e1b136b792cf031103415f4c01b534ad4c03213bc283",
+                    "cards": 54,
+                    "tab": "GA 223 Michaelmas 2"
+                },
+                {
+                    "name": "GA 223 Michaelmas 3",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Michaelmas 3",
+                    "version": "9393f94954bfc3053fefe415ee7a20d524d84c80298ba569974059bf696f8ce9",
+                    "cards": 58,
+                    "tab": "GA 223 Michaelmas 3"
+                },
+                {
+                    "name": "GA 223 Michaelmas 4",
+                    "source": "GA 223 The Cycle of the Year.xlsx#GA 223 Michaelmas 4",
+                    "version": "9e3fa87794d5b7b73d0ea42b2c6a42409f9b5c801cc7059c9ed32a3e57e24eb7",
+                    "cards": 52,
+                    "tab": "GA 223 Michaelmas 4"
+                }
+            ]
+        },
+        {
+            "file": "GA 226 Man's Being, His Destiny.xlsx",
+            "bytes": 26573,
+            "sha256": "25690d5bf71a6b893073282e3d2b16a2c3377b22adf2f2ce0984342a089bb867",
+            "group": [
+                "GA",
+                "GA 226 Man's Being, His Destiny"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 226 Lecture 01",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 Lecture 01",
+                    "version": "b8d64d916a96be08acdfcb42999c86c88c466d7a6750192f19a54cce09449bef",
+                    "cards": 46,
+                    "tab": "GA 226 Lecture 01"
+                },
+                {
+                    "name": "GA 226 Lecture 02",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 Lecture 02",
+                    "version": "1c6f25a0e08c71e945cf04fb975c6f0006f5493fbbf3d82efdfa45969bc233e4",
+                    "cards": 51,
+                    "tab": "GA 226 Lecture 02"
+                },
+                {
+                    "name": "GA 226 Lecture 03",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 Lecture 03",
+                    "version": "3a41e6c3314cd65061e72eb620124affa51a1f18e2d2b0c46c082d59c07ab84c",
+                    "cards": 46,
+                    "tab": "GA 226 Lecture 03"
+                },
+                {
+                    "name": "GA 226 Lecture 04",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 Lecture 04",
+                    "version": "c5a282bc58f78886cb58c3083cdb5746718a58a20ff1e4ac16142656329e03f2",
+                    "cards": 51,
+                    "tab": "GA 226 Lecture 04"
+                },
+                {
+                    "name": "GA 226 Lecture 05",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 Lecture 05",
+                    "version": "2a61fc8c192cfb3cec903f3fa56b6c45f4cfb3aa4811d62312c64b585ac1e38c",
+                    "cards": 58,
+                    "tab": "GA 226 Lecture 05"
+                },
+                {
+                    "name": "GA 226 Lecture 06",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 Lecture 06",
+                    "version": "b40dfaaf27c3d259e15cc691e1ef425676980292c9e7c0958b288ce2438fde79",
+                    "cards": 49,
+                    "tab": "GA 226 Lecture 06"
+                },
+                {
+                    "name": "GA 226 Lecture 06, the close",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 Lecture 06, the close",
+                    "version": "100fe991e07d360f961bc8a7e2d8543cee6979b14939901343499b4b85bf0fe2",
+                    "cards": 28,
+                    "tab": "GA 226 Lecture 06, the close"
+                },
+                {
+                    "name": "GA 226 World Pentecost",
+                    "source": "GA 226 Man's Being, His Destiny.xlsx#GA 226 World Pentecost",
+                    "version": "9915c1c0011dec413fc41a78f14e9031d5d062bf6ed6b248be16073feea55009",
+                    "cards": 45,
+                    "tab": "GA 226 World Pentecost"
+                }
+            ]
+        },
+        {
+            "file": "GA 227 Evolution of Consciousness.xlsx",
+            "bytes": 55637,
+            "sha256": "2f1c687a9b1e997c21150fac390c3d05c6729634c227c58cb623957a509b8cc9",
+            "group": [
+                "GA",
+                "GA 227 Evolution of Consciousness"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 227 Lecture 01",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 01",
+                    "version": "a25db5fe60ccafae1e72b8e288f8c824c4adf7420ffbd7f59583c681fc19ecfb",
+                    "cards": 58,
+                    "tab": "GA 227 Lecture 01"
+                },
+                {
+                    "name": "GA 227 Lecture 02",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 02",
+                    "version": "81a620f3a43be574ea15a55368e2ac99738162d26f087eba06c3f928d4e54b7b",
+                    "cards": 57,
+                    "tab": "GA 227 Lecture 02"
+                },
+                {
+                    "name": "GA 227 Lecture 02, answers",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 02, answers",
+                    "version": "536772d51067ff2e4c0846d9269f3bfb1998312eff354e90dd561113f1645a25",
+                    "cards": 33,
+                    "tab": "GA 227 Lecture 02, answers"
+                },
+                {
+                    "name": "GA 227 Lecture 03",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 03",
+                    "version": "7521abe2a4e58081f1dcf76c111fc0e9bd9fc7edc6979d8c5b58302b9acd9c71",
+                    "cards": 48,
+                    "tab": "GA 227 Lecture 03"
+                },
+                {
+                    "name": "GA 227 Lecture 03, answers",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 03, answers",
+                    "version": "593fdc513028d149b34f348385d02dd752a977eaddd12073372890df36439dc1",
+                    "cards": 38,
+                    "tab": "GA 227 Lecture 03, answers"
+                },
+                {
+                    "name": "GA 227 Lecture 04",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 04",
+                    "version": "4d01c6f4ab46c15ee39a41b5ec8843c70e141567613b55e7863c429a8f656dc8",
+                    "cards": 49,
+                    "tab": "GA 227 Lecture 04"
+                },
+                {
+                    "name": "GA 227 Lecture 05",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 05",
+                    "version": "1657c5ede8ecf8dd500b6190eb75ca0b7624bd98abe9657a08f0a41fb301014f",
+                    "cards": 52,
+                    "tab": "GA 227 Lecture 05"
+                },
+                {
+                    "name": "GA 227 Lecture 06",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 06",
+                    "version": "9b3b5cfc1b7e8a0dca8a9ed8a1cdafee426adb701ff1650ee6f8d23e11733c41",
+                    "cards": 52,
+                    "tab": "GA 227 Lecture 06"
+                },
+                {
+                    "name": "GA 227 Lecture 07",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 07",
+                    "version": "dd3778d7dc95e61d1d44851b1df99463edcbdb6e0f2f9ffb3a73aa9dd9f84758",
+                    "cards": 54,
+                    "tab": "GA 227 Lecture 07"
+                },
+                {
+                    "name": "GA 227 Lecture 08",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 08",
+                    "version": "95689707020640ab08aad71a8344f9910420bff934157b9d642e13be606122c2",
+                    "cards": 54,
+                    "tab": "GA 227 Lecture 08"
+                },
+                {
+                    "name": "GA 227 Lecture 09",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 09",
+                    "version": "a8b739b06f6080bae700088de9f9569d009646a17333c1017e5891e77e3481ed",
+                    "cards": 53,
+                    "tab": "GA 227 Lecture 09"
+                },
+                {
+                    "name": "GA 227 Lecture 10",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 10",
+                    "version": "73ffe73f17390cd238a739549f3c40388a18e91d50a3f60a3a0e6c0e6712be06",
+                    "cards": 53,
+                    "tab": "GA 227 Lecture 10"
+                },
+                {
+                    "name": "GA 227 Lecture 11",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 11",
+                    "version": "d082c0e85fba93a7414fc1a5c28e46e7ae2b4c6ff7baf29ef83f9ddfed388c81",
+                    "cards": 55,
+                    "tab": "GA 227 Lecture 11"
+                },
+                {
+                    "name": "GA 227 Lecture 12",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 12",
+                    "version": "f895f3db6775c195f0624d0118b0f0f880666dc3cc8208195bb858118b8f9e19",
+                    "cards": 53,
+                    "tab": "GA 227 Lecture 12"
+                },
+                {
+                    "name": "GA 227 Lecture 13",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Lecture 13",
+                    "version": "46f64b75c913c8f48ccb9603eb69c4bafc5b2cb1f02bd6c9c7d0833b64a1be4d",
+                    "cards": 53,
+                    "tab": "GA 227 Lecture 13"
+                },
+                {
+                    "name": "GA 227 Welcome and farewell",
+                    "source": "GA 227 Evolution of Consciousness.xlsx#GA 227 Welcome and farewell",
+                    "version": "32bbf3cd46e9f5275af68952b1f617b8dc911843c8744ca503e2642636e27bf2",
+                    "cards": 39,
+                    "tab": "GA 227 Welcome and farewell"
+                }
+            ]
+        },
+        {
+            "file": "GA 229 Seasons and the Archangels.xlsx",
+            "bytes": 20587,
+            "sha256": "1770cc7c7877815e0dd28125c2fd6335f6fba8c672a3040f48db022299346231",
+            "group": [
+                "GA",
+                "GA 229 Seasons and the Archangels"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 229 Michael Imagination",
+                    "source": "GA 229 Seasons and the Archangels.xlsx#GA 229 Michael Imagination",
+                    "version": "86cb99ad2347eeece63aef32b8214026b9cd552215d030be4c226c0536a9bd0c",
+                    "cards": 48,
+                    "tab": "GA 229 Michael Imagination"
+                },
+                {
+                    "name": "GA 229 Christmas Imagination",
+                    "source": "GA 229 Seasons and the Archangels.xlsx#GA 229 Christmas Imagination",
+                    "version": "644cc05b3918f2238850de790b5986b39432ea022f09d782914116d0d0ac8514",
+                    "cards": 51,
+                    "tab": "GA 229 Christmas Imagination"
+                },
+                {
+                    "name": "GA 229 Easter Imagination",
+                    "source": "GA 229 Seasons and the Archangels.xlsx#GA 229 Easter Imagination",
+                    "version": "0d5326cbc46011a47fcf6fcd81aa1539110a395ac73c57054a59c6ed1daa2e0a",
+                    "cards": 52,
+                    "tab": "GA 229 Easter Imagination"
+                },
+                {
+                    "name": "GA 229 St. John Imagination",
+                    "source": "GA 229 Seasons and the Archangels.xlsx#GA 229 St. John Imagination",
+                    "version": "1e71595fe8d8842a48369c4f1e516fb89bc95d6dfb732e10ec24d2ae13457625",
+                    "cards": 42,
+                    "tab": "GA 229 St. John Imagination"
+                },
+                {
+                    "name": "GA 229 Four Archangels",
+                    "source": "GA 229 Seasons and the Archangels.xlsx#GA 229 Four Archangels",
+                    "version": "64eedfb8e6999439686298b66f1a1ec44b604a492b13447c69a352fe01e4a8d1",
+                    "cards": 51,
+                    "tab": "GA 229 Four Archangels"
+                },
+                {
+                    "name": "GA 229 Michael Inspiration",
+                    "source": "GA 229 Seasons and the Archangels.xlsx#GA 229 Michael Inspiration",
+                    "version": "90cc44320d8bce1bf7babe40268fcc2db9984937f704f5e2740f9363a15c6959",
+                    "cards": 51,
+                    "tab": "GA 229 Michael Inspiration"
+                }
+            ]
+        },
+        {
+            "file": "GA 230 Man as Symphony of the Word.xlsx",
+            "bytes": 40135,
+            "sha256": "9101ca0d820bb9bc1d6e4076b43bb7d53fa30153b67b1a14ce446d2cf9918a1c",
+            "group": [
+                "GA",
+                "GA 230 Man as Symphony of the Word"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 230 Lecture 01",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 01",
+                    "version": "0d01a727f73e12833bece48fc4176f99e84015f71a4d9d59290e0ae104eb38e2",
+                    "cards": 57,
+                    "tab": "GA 230 Lecture 01"
+                },
+                {
+                    "name": "GA 230 Lecture 02",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 02",
+                    "version": "5e075c22f188366eaccfdd5ec5ddc41fe74bc3b08bb6ceb4d990d65643f29d8c",
+                    "cards": 57,
+                    "tab": "GA 230 Lecture 02"
+                },
+                {
+                    "name": "GA 230 Lecture 03",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 03",
+                    "version": "43b7e718e8cbb9564dffa8c1d276bffb11474c59e9c033901b7b941bb75592f7",
+                    "cards": 52,
+                    "tab": "GA 230 Lecture 03"
+                },
+                {
+                    "name": "GA 230 Lecture 04",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 04",
+                    "version": "fa9922af8ea468435f961d6b75b072bb5591ae2740938d172cccd8a1c92333bb",
+                    "cards": 43,
+                    "tab": "GA 230 Lecture 04"
+                },
+                {
+                    "name": "GA 230 Lecture 05",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 05",
+                    "version": "c117b98db95ab17a0133229c14090357f114276c43523fc9822f4d27490125e9",
+                    "cards": 53,
+                    "tab": "GA 230 Lecture 05"
+                },
+                {
+                    "name": "GA 230 Lecture 06",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 06",
+                    "version": "67a34c725f8e4f13f5cd59e3f9038845dd7a8d2d28bbe2d35b8a143c406f99f5",
+                    "cards": 57,
+                    "tab": "GA 230 Lecture 06"
+                },
+                {
+                    "name": "GA 230 Lecture 07",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 07",
+                    "version": "cfbdd7ab8c2789e290a25f87fbb61b0608aa86906ff4e1b544692665f501334f",
+                    "cards": 53,
+                    "tab": "GA 230 Lecture 07"
+                },
+                {
+                    "name": "GA 230 Lecture 08",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 08",
+                    "version": "cacd660df752a1abecc52ea4c2738aac99ddbd21e090a91667da0b6a982f17ae",
+                    "cards": 50,
+                    "tab": "GA 230 Lecture 08"
+                },
+                {
+                    "name": "GA 230 Lecture 09",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 09",
+                    "version": "84a2f8bdd3c5a679ee146a80ef91e1b612add17058467358c84da9e92353e294",
+                    "cards": 53,
+                    "tab": "GA 230 Lecture 09"
+                },
+                {
+                    "name": "GA 230 Lecture 10",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 10",
+                    "version": "a95530ec61ee94ae5425b3945dcf505e9831ab136cdfe042bc5d26a4bd4d850a",
+                    "cards": 58,
+                    "tab": "GA 230 Lecture 10"
+                },
+                {
+                    "name": "GA 230 Lecture 11",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 11",
+                    "version": "07824b769aa1a8a3cfb25c0424293cf583ffd12c02fb2ac84855e61fffb9ce9f",
+                    "cards": 52,
+                    "tab": "GA 230 Lecture 11"
+                },
+                {
+                    "name": "GA 230 Lecture 12",
+                    "source": "GA 230 Man as Symphony of the Word.xlsx#GA 230 Lecture 12",
+                    "version": "7ddf1849c29562a5c1e95fcfde0d172cf982a292e03de5503f8adab2a3e7e44c",
+                    "cards": 57,
+                    "tab": "GA 230 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 231 Supersensible Man.xlsx",
+            "bytes": 28108,
+            "sha256": "161bb4e4647cfc5d96d63b9daccfc04441b2bf48f6dc3c68948c338515f777e2",
+            "group": [
+                "GA",
+                "GA 231 Supersensible Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 231 Lecture 01",
+                    "source": "GA 231 Supersensible Man.xlsx#GA 231 Lecture 01",
+                    "version": "2f132ca2c4f1c390f019b0f3958342781a3e14962c801d12bcd7d1c96d2cdaa9",
+                    "cards": 56,
+                    "tab": "GA 231 Lecture 01"
+                },
+                {
+                    "name": "GA 231 Lecture 02",
+                    "source": "GA 231 Supersensible Man.xlsx#GA 231 Lecture 02",
+                    "version": "e037de560b76d0f46bc3f6df94f0cef7447edde185c32d2990c844d5ca847b2d",
+                    "cards": 54,
+                    "tab": "GA 231 Lecture 02"
+                },
+                {
+                    "name": "GA 231 Lecture 03",
+                    "source": "GA 231 Supersensible Man.xlsx#GA 231 Lecture 03",
+                    "version": "923b9b8e79c31b2a7a8a855ae705a36ddbcd1ca5415ddd1a13a13e68c6a95c85",
+                    "cards": 58,
+                    "tab": "GA 231 Lecture 03"
+                },
+                {
+                    "name": "GA 231 Lecture 04",
+                    "source": "GA 231 Supersensible Man.xlsx#GA 231 Lecture 04",
+                    "version": "adff312cd82cf1e7656d61cac2145a94e3aa37a1dc83c6109554fc718b21111a",
+                    "cards": 57,
+                    "tab": "GA 231 Lecture 04"
+                },
+                {
+                    "name": "GA 231 Lecture 05",
+                    "source": "GA 231 Supersensible Man.xlsx#GA 231 Lecture 05",
+                    "version": "e46e589fc0736f6a4f67035b72499c7990a412a8a130b8828a31bb35ed77b189",
+                    "cards": 59,
+                    "tab": "GA 231 Lecture 05"
+                },
+                {
+                    "name": "GA 231 Demand of the Times",
+                    "source": "GA 231 Supersensible Man.xlsx#GA 231 Demand of the Times",
+                    "version": "f79366a60ff3b9a337bae5b7d32f7f82f898b42a3c242828c6b5c167c6c65eef",
+                    "cards": 59,
+                    "tab": "GA 231 Demand of the Times"
+                },
+                {
+                    "name": "GA 231 Path in Life",
+                    "source": "GA 231 Supersensible Man.xlsx#GA 231 Path in Life",
+                    "version": "bef860efdb7aa6945339fa21c84c0bc68ea69a2db01e1bfd82568fb7f4ccd316",
+                    "cards": 59,
+                    "tab": "GA 231 Path in Life"
+                }
+            ]
+        },
+        {
             "file": "GA 232 Mystery Knowledge.xlsx",
             "bytes": 45247,
             "sha256": "1c912c4cd52a16f0aa3cfbc1b55e09857bcf2484212605bbc1eeaba7b52cfc5d",
