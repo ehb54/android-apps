@@ -1,0 +1,16 @@
+{
+  "file": "GA 193 Inner Aspect of the Social Question.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA193/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 193 Lecture 01", "page": "../RSP1974/19190204p01.html"},
+    {"id": "02", "name": "GA 193 Lecture 02", "page": "19190208p01.html"},
+    {"id": "03", "name": "GA 193 Lecture 03", "page": "../RSP1974/19190211p01.html"},
+    {"id": "04", "name": "GA 193 Lecture 04", "page": "../RSP1974/19190309p01.html"},
+    {"id": "05", "name": "GA 193 Lecture 05", "page": "19190612p01.html"},
+    {"id": "06", "name": "GA 193 Lecture 06", "page": "../../../ProbTime/19190912d01.html"},
+    {"id": "07", "name": "GA 193 Lecture 07", "page": "../../../ProbTime/19190913d01.html"},
+    {"id": "08", "name": "GA 193 Lecture 08", "page": "../../../ProbTime/19190914d01.html"},
+    {"id": "09", "name": "GA 193 Lecture 09", "page": "19191027p01.html"},
+    {"id": "10", "name": "GA 193 Lecture 10", "page": "../../../GA191/English/SBC1976/19191104p02.html"}
+  ]
+}

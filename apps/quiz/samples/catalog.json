@@ -20187,6 +20187,699 @@
             ]
         },
         {
+            "file": "GA 188 Goetheanism.xlsx",
+            "bytes": 44198,
+            "sha256": "95455ed18deac5a27990d13917909c47103c11b0fdfa19d6c4cc56e8c38cf615",
+            "group": [
+                "GA",
+                "GA 188 Goetheanism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 188 Lecture 01",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 01",
+                    "version": "63624636d7d04e700cbd16629aecb17cd0abda5a9edf1525d9a016ecb2c41cdf",
+                    "cards": 55,
+                    "tab": "GA 188 Lecture 01"
+                },
+                {
+                    "name": "GA 188 Lecture 02",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 02",
+                    "version": "82b2feb4ce8023df351418312b61700148778e953b0ae45588023a24acb31b06",
+                    "cards": 47,
+                    "tab": "GA 188 Lecture 02"
+                },
+                {
+                    "name": "GA 188 Lecture 03a",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 03a",
+                    "version": "7f522e57572e47a50bca31f10da94db074f7deca7fe9f02bb4d159db06dbe721",
+                    "cards": 40,
+                    "tab": "GA 188 Lecture 03a"
+                },
+                {
+                    "name": "GA 188 Lecture 03b",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 03b",
+                    "version": "1952b3fa5d7e5660182f0d896b1c13d0402bda681505bd511a59bcad12b5e86d",
+                    "cards": 45,
+                    "tab": "GA 188 Lecture 03b"
+                },
+                {
+                    "name": "GA 188 Lecture 04",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 04",
+                    "version": "92b148d83015054ecc79df7f16a0b918367e51a2ca1c7c1b5219b15828f527c8",
+                    "cards": 55,
+                    "tab": "GA 188 Lecture 04"
+                },
+                {
+                    "name": "GA 188 Lecture 05",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 05",
+                    "version": "11e2570f27cc80a6d6d1928ac1026a8a223474d6624362f318e121d82e27b6d4",
+                    "cards": 52,
+                    "tab": "GA 188 Lecture 05"
+                },
+                {
+                    "name": "GA 188 Lecture 06",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 06",
+                    "version": "94bb96183fc9beda3fc2c9f23ac1fb39e6bb1b756e8637d2279aba40790eb2b9",
+                    "cards": 54,
+                    "tab": "GA 188 Lecture 06"
+                },
+                {
+                    "name": "GA 188 Lecture 07",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 07",
+                    "version": "d6b952de6bf68d133e154faf226038c75c0447eaa9c4c617e6ab232a86362b4a",
+                    "cards": 54,
+                    "tab": "GA 188 Lecture 07"
+                },
+                {
+                    "name": "GA 188 Lecture 08",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 08",
+                    "version": "b0d381333185ffad7e5fc885e44e98d40dd7cb513dab41046fa48156bb1034ba",
+                    "cards": 32,
+                    "tab": "GA 188 Lecture 08"
+                },
+                {
+                    "name": "GA 188 Lecture 09",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 09",
+                    "version": "22d2d474ad22ec9a195d0a496a795cd724c3c17c7893265bcfff204722eb3369",
+                    "cards": 55,
+                    "tab": "GA 188 Lecture 09"
+                },
+                {
+                    "name": "GA 188 Lecture 10",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 10",
+                    "version": "fbb22b1849bb3a23ed106d130fd79c906473f0b32a4bf5bfcdf1c38dfd3831eb",
+                    "cards": 47,
+                    "tab": "GA 188 Lecture 10"
+                },
+                {
+                    "name": "GA 188 Lecture 11",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 11",
+                    "version": "451bb977a45639d4d48c0821d0ba420800db7c60ab3faba969ccea6d157f5bc0",
+                    "cards": 40,
+                    "tab": "GA 188 Lecture 11"
+                },
+                {
+                    "name": "GA 188 Lecture 12",
+                    "source": "GA 188 Goetheanism.xlsx#GA 188 Lecture 12",
+                    "version": "6e330e23e1dd60eb2bcfb7c5e454dfa2fe01592a38795a5f9585ede1d64fa81a",
+                    "cards": 31,
+                    "tab": "GA 188 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 189 Question of Consciousness.xlsx",
+            "bytes": 27949,
+            "sha256": "c6de88141fa1022dece08ddcdabaa2161ab2d182ee291856611044202f9cf7ae",
+            "group": [
+                "GA",
+                "GA 189 Question of Consciousness"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 189 Lecture 01",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 01",
+                    "version": "0e92b6fecccafcfc5707a9e276c726a325e19e6bed0a35c5fe1ef3977bc27f7d",
+                    "cards": 45,
+                    "tab": "GA 189 Lecture 01"
+                },
+                {
+                    "name": "GA 189 Lecture 02",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 02",
+                    "version": "07b9d376d5af64a996750a8a067f4053b81c19903542f084cfa3a6df5272440a",
+                    "cards": 50,
+                    "tab": "GA 189 Lecture 02"
+                },
+                {
+                    "name": "GA 189 Lecture 03",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 03",
+                    "version": "ce0fbe51f076400dcd6b0235358264901a8188929250b580793a33b060ebfdd3",
+                    "cards": 53,
+                    "tab": "GA 189 Lecture 03"
+                },
+                {
+                    "name": "GA 189 Lecture 04",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 04",
+                    "version": "1456ee0590ca2ac8cc36fb724028dac05b2c316447253e0c41027f7dfff310f2",
+                    "cards": 44,
+                    "tab": "GA 189 Lecture 04"
+                },
+                {
+                    "name": "GA 189 Lecture 05",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 05",
+                    "version": "1165b15541f559381069aed9dfaa7ca343f0bd7b81c77370a1edb378fd86eee2",
+                    "cards": 43,
+                    "tab": "GA 189 Lecture 05"
+                },
+                {
+                    "name": "GA 189 Lecture 06",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 06",
+                    "version": "6c7873a1a24e668f850ca4fc6e38a2cad1277007599d9aa13fd5b18f9d0a0350",
+                    "cards": 49,
+                    "tab": "GA 189 Lecture 06"
+                },
+                {
+                    "name": "GA 189 Lecture 07",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 07",
+                    "version": "f66275c7e1f180d665a39f98c2d2c963a984f03bb0a936e1dacb88c0b5f9306b",
+                    "cards": 40,
+                    "tab": "GA 189 Lecture 07"
+                },
+                {
+                    "name": "GA 189 Lecture 08",
+                    "source": "GA 189 Question of Consciousness.xlsx#GA 189 Lecture 08",
+                    "version": "8825b8e21e3915c61e2599e444fc4fd9168ed94d5fb470cbdb07adc4708e4c15",
+                    "cards": 50,
+                    "tab": "GA 189 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 190 Past and Future Impulses.xlsx",
+            "bytes": 39881,
+            "sha256": "19f8a534ea7424077880be54ac0abbe221377ea3d959bf8e3aa6de8d9ce46b0f",
+            "group": [
+                "GA",
+                "GA 190 Past and Future Impulses"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 190 Lecture 01",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 01",
+                    "version": "a29b78deee73ddd0694032909cc1ca32c7cb1d904d3bfb7dddeeefc8c577c9f2",
+                    "cards": 56,
+                    "tab": "GA 190 Lecture 01"
+                },
+                {
+                    "name": "GA 190 Lecture 02",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 02",
+                    "version": "f7f143d5196abe65225701e404907e0566b04f84791ca0c60183080ab4b0de25",
+                    "cards": 37,
+                    "tab": "GA 190 Lecture 02"
+                },
+                {
+                    "name": "GA 190 Lecture 03",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 03",
+                    "version": "e5deb73b8111c40b2504cb280f9cbc95bf2802b5cdac6bf29ce7ca8d92429d16",
+                    "cards": 35,
+                    "tab": "GA 190 Lecture 03"
+                },
+                {
+                    "name": "GA 190 Lecture 04",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 04",
+                    "version": "eb8f5ff935b822680dad61e031907e6cb6fff19461315bf333e3dad3be2dfd12",
+                    "cards": 46,
+                    "tab": "GA 190 Lecture 04"
+                },
+                {
+                    "name": "GA 190 Lecture 05",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 05",
+                    "version": "715a056d61b161a22611776992cb7152f8853a0111001eb870df81f7ab6e0e7d",
+                    "cards": 44,
+                    "tab": "GA 190 Lecture 05"
+                },
+                {
+                    "name": "GA 190 Lecture 06",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 06",
+                    "version": "8437a4ec77c5a13b851abdc53c8b6aaa8348da02883843c33fdf38dd023ad312",
+                    "cards": 38,
+                    "tab": "GA 190 Lecture 06"
+                },
+                {
+                    "name": "GA 190 Lecture 07",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 07",
+                    "version": "4b296abd740e450ae18209c3761b30fabd1775716040dcd079d318ae3d68dabc",
+                    "cards": 39,
+                    "tab": "GA 190 Lecture 07"
+                },
+                {
+                    "name": "GA 190 Lecture 08",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 08",
+                    "version": "50a9ac96493beb3d55ba6b6219031ea2e77906cfc077ecfb4368a31282b5f11c",
+                    "cards": 49,
+                    "tab": "GA 190 Lecture 08"
+                },
+                {
+                    "name": "GA 190 Lecture 09",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 09",
+                    "version": "c79553982d43affbbba5c7acd199b70fc4021f3eb0c2952abc82f70f1ed81e48",
+                    "cards": 42,
+                    "tab": "GA 190 Lecture 09"
+                },
+                {
+                    "name": "GA 190 Lecture 10",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 10",
+                    "version": "5aac079b0121db2a18b2e8326b23329fd08b1eb86f9eca801cb236353e56c72e",
+                    "cards": 40,
+                    "tab": "GA 190 Lecture 10"
+                },
+                {
+                    "name": "GA 190 Lecture 11",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 11",
+                    "version": "792c757bb8ca3cbfb5315e0fc295914c83efb9ab47bfe1235d0886e91c168a93",
+                    "cards": 48,
+                    "tab": "GA 190 Lecture 11"
+                },
+                {
+                    "name": "GA 190 Lecture 12a",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 12a",
+                    "version": "da4db9a52b7595e4befc958dadda7639b4c09085ee494e2c5370733832422789",
+                    "cards": 34,
+                    "tab": "GA 190 Lecture 12a"
+                },
+                {
+                    "name": "GA 190 Lecture 12b",
+                    "source": "GA 190 Past and Future Impulses.xlsx#GA 190 Lecture 12b",
+                    "version": "a4c24c040ea27032336895657c35275cc082f13b58ece1b979192317640ecf9a",
+                    "cards": 35,
+                    "tab": "GA 190 Lecture 12b"
+                }
+            ]
+        },
+        {
+            "file": "GA 191 Social Understanding.xlsx",
+            "bytes": 46674,
+            "sha256": "7e4b2c9b1980759dba1a4576f2df6894349c28cfdf0244f54fec5f6aadf35e1c",
+            "group": [
+                "GA",
+                "GA 191 Social Understanding"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 191 Lecture 01",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 01",
+                    "version": "23301773f35d91bd7001ad770577387d421f4bf31291f87380d0ae8937a6146f",
+                    "cards": 48,
+                    "tab": "GA 191 Lecture 01"
+                },
+                {
+                    "name": "GA 191 Lecture 02",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 02",
+                    "version": "78b13f46844c30b79c0ca34c7ec9c624ad1a501c132424946db709a2676387a0",
+                    "cards": 45,
+                    "tab": "GA 191 Lecture 02"
+                },
+                {
+                    "name": "GA 191 Lecture 03",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 03",
+                    "version": "f9e643763ef467edb1a97a0923a7f7ea86b89ab9b51f4567e838c73ff3b1a86b",
+                    "cards": 46,
+                    "tab": "GA 191 Lecture 03"
+                },
+                {
+                    "name": "GA 191 Lecture 04",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 04",
+                    "version": "7681cbb0458f9890c7898039aff4d1892323512a3b833408979e3c832e2b3035",
+                    "cards": 55,
+                    "tab": "GA 191 Lecture 04"
+                },
+                {
+                    "name": "GA 191 Lecture 05",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 05",
+                    "version": "e5b2e02554f7cd1fc080adc17af4efbf0568cb120bddf25bae98ff4afad21552",
+                    "cards": 30,
+                    "tab": "GA 191 Lecture 05"
+                },
+                {
+                    "name": "GA 191 Lecture 06",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 06",
+                    "version": "41faf7051f1af92cda023aaba2f981ae1cb349049fe03b238f3276347fd8d839",
+                    "cards": 55,
+                    "tab": "GA 191 Lecture 06"
+                },
+                {
+                    "name": "GA 191 Lecture 07",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 07",
+                    "version": "e9e9f7f7a49f8666e6a773056f2ffe67326f0d2c1b206582c1e65a2ff7a8c6c0",
+                    "cards": 44,
+                    "tab": "GA 191 Lecture 07"
+                },
+                {
+                    "name": "GA 191 Lecture 08",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 08",
+                    "version": "dbfe50b10fbb5c1af3f6bcd42d84d9d28537ccc29583359232daea168b5e31f4",
+                    "cards": 48,
+                    "tab": "GA 191 Lecture 08"
+                },
+                {
+                    "name": "GA 191 Lecture 09",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 09",
+                    "version": "08313f925a1ee2c182223906df5ef60b4d1877e9ff038346e9949db341531343",
+                    "cards": 38,
+                    "tab": "GA 191 Lecture 09"
+                },
+                {
+                    "name": "GA 191 Lecture 10",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 10",
+                    "version": "5ce53f8c58dd169defa76b5bce01c494e71eabc68ec9d564f4f3420e0f643cd0",
+                    "cards": 35,
+                    "tab": "GA 191 Lecture 10"
+                },
+                {
+                    "name": "GA 191 Lecture 11",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 11",
+                    "version": "33233e98809526c9ed565becc85a331bb3b41067241053ce2e360652a1151a49",
+                    "cards": 37,
+                    "tab": "GA 191 Lecture 11"
+                },
+                {
+                    "name": "GA 191 Lecture 12",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 12",
+                    "version": "64df4ebeb24f14035bb4c0d5dd3ccac44c3144015d1b9a65dda62edbbfa5a0bc",
+                    "cards": 33,
+                    "tab": "GA 191 Lecture 12"
+                },
+                {
+                    "name": "GA 191 Lecture 13",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 13",
+                    "version": "3c562c07d54e1a33577a468580578ff6d6ea979186ee2178681d17f7737575f1",
+                    "cards": 43,
+                    "tab": "GA 191 Lecture 13"
+                },
+                {
+                    "name": "GA 191 Lecture 14",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 14",
+                    "version": "3b9b8c6be037006b98346a60eebb8568aa44335402a2f279a1fb7eb82db12f09",
+                    "cards": 48,
+                    "tab": "GA 191 Lecture 14"
+                },
+                {
+                    "name": "GA 191 Lecture 15",
+                    "source": "GA 191 Social Understanding.xlsx#GA 191 Lecture 15",
+                    "version": "93374ca9d569d760495a2f8a85e708f898a6366fcd249867cdf9523d1365bc38",
+                    "cards": 37,
+                    "tab": "GA 191 Lecture 15"
+                }
+            ]
+        },
+        {
+            "file": "GA 192 Social and Pedagogic Questions.xlsx",
+            "bytes": 62895,
+            "sha256": "6077672475cd42708fa86480ab8eb702139d72619e1024f5a9892b4db2a9bc51",
+            "group": [
+                "GA",
+                "GA 192 Social and Pedagogic Questions"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 192 Lecture 01",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 01",
+                    "version": "930d8b2b0cdfa46db02ceeea411e081c8b1b038fbd253e38cacbd79ba4c6c881",
+                    "cards": 56,
+                    "tab": "GA 192 Lecture 01"
+                },
+                {
+                    "name": "GA 192 Lecture 02",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 02",
+                    "version": "30078f51abdaf7db0276c7c919913c2f221c559fa31b771b20e02234d501bac0",
+                    "cards": 52,
+                    "tab": "GA 192 Lecture 02"
+                },
+                {
+                    "name": "GA 192 Lecture 03",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 03",
+                    "version": "659cb9dcced5cdaa666adce5f60bb780cd8d8a8f755269c402d77e79ec804843",
+                    "cards": 48,
+                    "tab": "GA 192 Lecture 03"
+                },
+                {
+                    "name": "GA 192 Lecture 04",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 04",
+                    "version": "a584caa452e25b75884760a99c171d0605086bd16bad3264fb94bf2dc9b9d28d",
+                    "cards": 55,
+                    "tab": "GA 192 Lecture 04"
+                },
+                {
+                    "name": "GA 192 Lecture 05",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 05",
+                    "version": "d36e5895fe563aded0adf854e5a7484d878ce75097ad805849e61d1815ff12e1",
+                    "cards": 56,
+                    "tab": "GA 192 Lecture 05"
+                },
+                {
+                    "name": "GA 192 Lecture 06",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 06",
+                    "version": "2887dc201388f9c331bb7710a31e6f65e7462688b0980b43dd1a8788f1285f6d",
+                    "cards": 53,
+                    "tab": "GA 192 Lecture 06"
+                },
+                {
+                    "name": "GA 192 Lecture 07",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 07",
+                    "version": "1c36d6f1fdd987052a3f36cde7dca9e510f5bd7c9259e33dfbbfa3bb21c219a9",
+                    "cards": 50,
+                    "tab": "GA 192 Lecture 07"
+                },
+                {
+                    "name": "GA 192 Lecture 08",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 08",
+                    "version": "66ee7a2b7562e1ca06d96dfdf2cab8bce18f58cc1b2b1422c357da88e3e1b41b",
+                    "cards": 50,
+                    "tab": "GA 192 Lecture 08"
+                },
+                {
+                    "name": "GA 192 Lecture 09",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 09",
+                    "version": "cb29fde22d73eaa1bf80193e7d5738f4a671b5c5b776cd449f145fab35360402",
+                    "cards": 50,
+                    "tab": "GA 192 Lecture 09"
+                },
+                {
+                    "name": "GA 192 Lecture 10",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 10",
+                    "version": "067f5c4f27c83f783f361b9e57ae7937f237df8f72106edcc3865c42194e2138",
+                    "cards": 56,
+                    "tab": "GA 192 Lecture 10"
+                },
+                {
+                    "name": "GA 192 Lecture 11",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 11",
+                    "version": "3c2529f1fceb43051f87a07c3e60e06b10d4da53ee395da5f90b04b1fe5f6f7a",
+                    "cards": 56,
+                    "tab": "GA 192 Lecture 11"
+                },
+                {
+                    "name": "GA 192 Lecture 12",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 12",
+                    "version": "051271bb6f4b76c04c6a9db9d93801977325cff66c68ebe2b5f3331a3f9842c1",
+                    "cards": 51,
+                    "tab": "GA 192 Lecture 12"
+                },
+                {
+                    "name": "GA 192 Lecture 13",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 13",
+                    "version": "80e2b75e492351dd313e3ad7d2f717e91566b757a9bee91d32b0e5183b1ac2f1",
+                    "cards": 56,
+                    "tab": "GA 192 Lecture 13"
+                },
+                {
+                    "name": "GA 192 Lecture 14",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 14",
+                    "version": "fa86aa6c495c613074f7e9127e94f4c7d4e4dc7e2161cea23899a6af24ace4e2",
+                    "cards": 56,
+                    "tab": "GA 192 Lecture 14"
+                },
+                {
+                    "name": "GA 192 Lecture 15",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 15",
+                    "version": "72cbe6003e039127f7f90caf3275b0d36cfbc3759a6824365b5b4c1ea277dada",
+                    "cards": 56,
+                    "tab": "GA 192 Lecture 15"
+                },
+                {
+                    "name": "GA 192 Lecture 16",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 16",
+                    "version": "ee5833f9cbb53979841ef8e958d5a8a9084e469de4ad1c5d9994c4779dc58bdf",
+                    "cards": 53,
+                    "tab": "GA 192 Lecture 16"
+                },
+                {
+                    "name": "GA 192 Lecture 17",
+                    "source": "GA 192 Social and Pedagogic Questions.xlsx#GA 192 Lecture 17",
+                    "version": "11794f771357c3cc3bcb25f669a6ead11cbfed343033291f44cc52a93616b974",
+                    "cards": 54,
+                    "tab": "GA 192 Lecture 17"
+                }
+            ]
+        },
+        {
+            "file": "GA 193 Inner Aspect of the Social Question.xlsx",
+            "bytes": 34176,
+            "sha256": "adb4988fda51ad67950063ff4d3e0d823f1648432d22d4714ee30337f978bc3f",
+            "group": [
+                "GA",
+                "GA 193 Inner Aspect of the Social Question"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 193 Lecture 01",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 01",
+                    "version": "10849489a351add358e7f24d34a3f5fc9b4d1183b45e6ecd7ee072da2631f12d",
+                    "cards": 34,
+                    "tab": "GA 193 Lecture 01"
+                },
+                {
+                    "name": "GA 193 Lecture 02",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 02",
+                    "version": "f9f1035b6c519af7a9b02a6ce559ed55e9994485fed3c325fd23d95f823f5bde",
+                    "cards": 48,
+                    "tab": "GA 193 Lecture 02"
+                },
+                {
+                    "name": "GA 193 Lecture 03",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 03",
+                    "version": "340382fa83be7d8b6d0bd68ed0ed87340d879d6f739d58c4333e3b70dd7c255e",
+                    "cards": 45,
+                    "tab": "GA 193 Lecture 03"
+                },
+                {
+                    "name": "GA 193 Lecture 04",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 04",
+                    "version": "c57bad1397bf0ce7710931a3e39bce4c12343cfc10faf3363b2d5cde22c3a278",
+                    "cards": 50,
+                    "tab": "GA 193 Lecture 04"
+                },
+                {
+                    "name": "GA 193 Lecture 05",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 05",
+                    "version": "b1ed12b01aa04f1f2f1aaba9a53241d6e896b49e156f5e6a107554553bfaeed3",
+                    "cards": 47,
+                    "tab": "GA 193 Lecture 05"
+                },
+                {
+                    "name": "GA 193 Lecture 06",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 06",
+                    "version": "c50fe2ff5234665e34fa071a26d52df69c9492c649c291c54f138278c3df0f44",
+                    "cards": 46,
+                    "tab": "GA 193 Lecture 06"
+                },
+                {
+                    "name": "GA 193 Lecture 07",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 07",
+                    "version": "1f5dde734e1123059a518fdbd8e6e9d664926e7914db2e6fa44d3a105675c4de",
+                    "cards": 49,
+                    "tab": "GA 193 Lecture 07"
+                },
+                {
+                    "name": "GA 193 Lecture 08",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 08",
+                    "version": "b5123afe0cebd7586655ce4129007d3d04c2fe758279dc32aad5cc21576861f7",
+                    "cards": 41,
+                    "tab": "GA 193 Lecture 08"
+                },
+                {
+                    "name": "GA 193 Lecture 09",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 09",
+                    "version": "0fa0aa9ec338299754127eb070576602362e69fb5a487aef5d6bfe1535f97c36",
+                    "cards": 46,
+                    "tab": "GA 193 Lecture 09"
+                },
+                {
+                    "name": "GA 193 Lecture 10",
+                    "source": "GA 193 Inner Aspect of the Social Question.xlsx#GA 193 Lecture 10",
+                    "version": "c8080670a8117b978b2b3c78ced7e0cd1053cf988ac45784d5a1563ab9743e93",
+                    "cards": 49,
+                    "tab": "GA 193 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 194 Mission of Michael.xlsx",
+            "bytes": 38551,
+            "sha256": "4a6767149108b2fbb638e4707615c001de2395362dc5a21d7ffc8447a312154c",
+            "group": [
+                "GA",
+                "GA 194 Mission of Michael"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 194 Lecture 01",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 01",
+                    "version": "8dea418030c617c50d7ac86796277b6fd1048465023a76a722be555c2ffce334",
+                    "cards": 40,
+                    "tab": "GA 194 Lecture 01"
+                },
+                {
+                    "name": "GA 194 Lecture 02",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 02",
+                    "version": "93018e403d915278ae5b941d26dd570c490e87efd9bfd8464c20eea46be324d3",
+                    "cards": 39,
+                    "tab": "GA 194 Lecture 02"
+                },
+                {
+                    "name": "GA 194 Lecture 03",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 03",
+                    "version": "5c6849d8bc0e989c0e07a7eef6ab3358a5d9ce02f551c6ca47c64c58578aaeac",
+                    "cards": 47,
+                    "tab": "GA 194 Lecture 03"
+                },
+                {
+                    "name": "GA 194 Lecture 04",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 04",
+                    "version": "6054712266cb2023c401b2c077cb20a3d865ebaee552556d3c21822252bb62f3",
+                    "cards": 46,
+                    "tab": "GA 194 Lecture 04"
+                },
+                {
+                    "name": "GA 194 Lecture 05",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 05",
+                    "version": "9501d7abf56e15271a54df5a5e02638e9390d1f5245443be5854ff7865aeb2d9",
+                    "cards": 43,
+                    "tab": "GA 194 Lecture 05"
+                },
+                {
+                    "name": "GA 194 Lecture 06",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 06",
+                    "version": "e0fda74386f0e0fa385905f47002ae5dbac9177a939aa4bc2720c4f4290f202e",
+                    "cards": 42,
+                    "tab": "GA 194 Lecture 06"
+                },
+                {
+                    "name": "GA 194 Lecture 07",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 07",
+                    "version": "f53b6cf3d8fcd7353c16a3611882aecbfe391bdeab8a2fd934c30deaeaec7e83",
+                    "cards": 42,
+                    "tab": "GA 194 Lecture 07"
+                },
+                {
+                    "name": "GA 194 Lecture 08",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 08",
+                    "version": "069ec2865d04852ff57a03ec525097651722951cd56a93b43f54425c552dee6f",
+                    "cards": 42,
+                    "tab": "GA 194 Lecture 08"
+                },
+                {
+                    "name": "GA 194 Lecture 09",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 09",
+                    "version": "64791dec95dec61717500f652c6835f23291b6c0a873a6a07494e43f6a98f61e",
+                    "cards": 48,
+                    "tab": "GA 194 Lecture 09"
+                },
+                {
+                    "name": "GA 194 Lecture 10",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 10",
+                    "version": "fbc8d22cc45dbda1b65ea97d873c5a91caa2e209d4f97352d8244580ef850b0a",
+                    "cards": 39,
+                    "tab": "GA 194 Lecture 10"
+                },
+                {
+                    "name": "GA 194 Lecture 11",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 11",
+                    "version": "212907686e03d5464168360bad071fbe1eeb410dce1c9ec53b96e182f266d78d",
+                    "cards": 52,
+                    "tab": "GA 194 Lecture 11"
+                },
+                {
+                    "name": "GA 194 Lecture 12",
+                    "source": "GA 194 Mission of Michael.xlsx#GA 194 Lecture 12",
+                    "version": "ceb6ea8113216954d7cf3e0119c236a90493f5a9f5dbe35bf25f7a0deb7e64ed",
+                    "cards": 51,
+                    "tab": "GA 194 Lecture 12"
+                }
+            ]
+        },
+        {
             "file": "GA 195 The Cosmic New Year.xlsx",
             "bytes": 16803,
             "sha256": "0bf3a7afe723ba317f3f1bc1b24fe91526a9b8327047d9846eac9d5f76ef15b9",
