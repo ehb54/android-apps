@@ -1,0 +1,16 @@
+{
+  "file": "GA 069b Knowledge and Immortality.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA069b/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 069b 01 Immortality 1", "page": "19100219p01.html", "places": "Düsseldorf, 19 February 1910"},
+    {"id": "02", "name": "GA 069b 02 Immortality 2", "page": "19100524p01.html", "places": "Hamburg, 24 May 1910"},
+    {"id": "03", "name": "GA 069b 03 Immortality 3", "page": "19101127p01.html", "places": "Bremen, 27 November 1910"},
+    {"id": "04", "name": "GA 069b 04 Child's gifts", "page": "19101114p01.html", "places": "Nuremberg, 14 November 1910"},
+    {"id": "05", "name": "GA 069b 05 Gifts, upbringing 1", "page": "19110206p01.html 19110212p01.html", "places": "Düsseldorf, 6 February 1911, and Munich, 12 February 1911"},
+    {"id": "06", "name": "GA 069b 06 Gifts, upbringing 2", "page": "19110223p01.html", "places": "Basel, 23 February 1911: what it adds to Düsseldorf and Munich"},
+    {"id": "07a", "name": "GA 069b 07a Zarathustra 1", "page": "19101211p01.html", "from": 1, "to": 28, "places": "Munich, 11 December 1910"},
+    {"id": "07b", "name": "GA 069b 07b Zarathustra 2", "page": "19101211p01.html", "from": 29, "to": 57, "places": "Munich, 11 December 1910, continued"},
+    {"id": "08", "name": "GA 069b 08 Moses", "page": "19110213p01.html", "places": "Munich, 13 February 1911"},
+    {"id": "09", "name": "GA 069b 09 Everyday life", "page": "19110205p01.html", "places": "Elberfeld, 5 February 1911"}
+  ]
+}

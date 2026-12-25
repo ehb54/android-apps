@@ -1,0 +1,19 @@
+{
+  "file": "GA 069a Truths and Errors.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA069a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 069a 01 Future of humanity", "page": "19110224p01.html", "places": "Zurich, 24 February 1911"},
+    {"id": "02a", "name": "GA 069a 02a Against theosophy 1", "page": "19110319p01.html", "from": 1, "to": 24, "places": "Prague, 19 March 1911"},
+    {"id": "02b", "name": "GA 069a 02b Against theosophy 2", "page": "19110319p01.html", "from": 25, "to": 53, "places": "Prague, 19 March 1911, continued"},
+    {"id": "03", "name": "GA 069a 03 Defending theosophy", "page": "19110325p01.html", "places": "Prague, 25 March 1911"},
+    {"id": "04a", "name": "GA 069a 04a Research truths 1", "page": "19121125p01.html", "from": 1, "to": 29, "places": "Munich, 25 November 1912"},
+    {"id": "04b", "name": "GA 069a 04b Research truths 2", "page": "19121125p01.html", "from": 30, "to": 62, "places": "Munich, 25 November 1912, continued"},
+    {"id": "05a", "name": "GA 069a 05a Research errors 1", "page": "19121127p01.html", "from": 1, "to": 21, "places": "Munich, 27 November 1912"},
+    {"id": "05b", "name": "GA 069a 05b Research errors 2", "page": "19121127p01.html", "from": 22, "to": 45, "places": "Munich, 27 November 1912, continued"},
+    {"id": "06", "name": "GA 069a 06 Errors, Stuttgart", "page": "19130219p01.html", "places": "Stuttgart, 19 February 1913"},
+    {"id": "07", "name": "GA 069a 07 Death, Tübingen", "page": "19130216p01.html", "places": "Tübingen, 16 February 1913"},
+    {"id": "08", "name": "GA 069a 08 Death, Stuttgart", "page": "19130517p01.html", "places": "Stuttgart, 17 May 1913"},
+    {"id": "09", "name": "GA 069a 09 Riddles, Karlsruhe", "page": "19130301p01.html", "places": "Karlsruhe, 1 March 1913"},
+    {"id": "10", "name": "GA 069a 10 Riddles, Frankfurt", "page": "19130303p01.html", "places": "Frankfurt, 3 March 1913"}
+  ]
+}

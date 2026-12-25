@@ -1,0 +1,17 @@
+{
+  "file": "GA 069c New Experience of Christ.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA069c/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 069c 01 Christ, Oslo 1910", "page": "19100613p01.html", "places": "Oslo, 13 June 1910"},
+    {"id": "02", "name": "GA 069c 02 Christ, Cologne 1912", "page": "19120222p01.html 19120506p01.html", "places": "Stuttgart, 22 February 1912, and Cologne, 6 May 1912"},
+    {"id": "03", "name": "GA 069c 03 Christ, Hamburg 1912", "page": "19121116p01.html", "places": "Hamburg, 16 November 1912"},
+    {"id": "04", "name": "GA 069c 04 Christ, Bremen 1914", "page": "19140110p01.html 19140208p01.html", "places": "Bremen, 10 January 1914, with answers to questions in Pforzheim, 8 February 1914"},
+    {"id": "05a", "name": "GA 069c 05a Christianity 1", "page": "19101118p01.html 19110218p01.html#1-28", "places": "Dresden, 18 November 1910 (From Buddha to Christ), and Strasbourg, 18 February 1911 (The Essence of Christianity)"},
+    {"id": "05b", "name": "GA 069c 05b Christianity 2", "page": "19110218p01.html", "from": 29, "to": 64, "places": "Strasbourg, 18 February 1911, continued"},
+    {"id": "06", "name": "GA 069c 06 Jesus to Christ 1911", "page": "19111201p01.html", "places": "Nuremberg, 1 December 1911 (the Karlsruhe lecture of 4 October 1911 is in GA 131)"},
+    {"id": "07a", "name": "GA 069c 07a Christ 1913, part 1", "page": "19131115p01.html", "from": 1, "to": 25, "places": "Hamburg, 15 November 1913"},
+    {"id": "07b", "name": "GA 069c 07b Christ 1913, part 2", "page": "19131115p01.html", "from": 26, "to": 51, "places": "Hamburg, 15 November 1913, continued"},
+    {"id": "08", "name": "GA 069c 08 Raphael, Munich", "page": "19130311p01.html", "places": "Munich, 11 March 1913"},
+    {"id": "09", "name": "GA 069c 09 Raphael, Stuttgart", "page": "19130519p01.html", "places": "Stuttgart, 19 May 1913: what it adds to Munich"}
+  ]
+}

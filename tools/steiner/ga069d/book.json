@@ -1,0 +1,23 @@
+{
+  "file": "GA 069d Death and Immortality.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA069d/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 069d 01 Life and death", "page": "19101128p01.html 19110305p01.html", "places": "Hamburg, 28 November 1910, and Hanover, 5 March 1911"},
+    {"id": "02", "name": "GA 069d 02 Immortality 1911", "page": "19111117p01.html", "places": "Munich, 17 November 1911"},
+    {"id": "03", "name": "GA 069d 03 Immortality 1912", "page": "19120128p01.html 19120206p01.html 19120418p01.html", "places": "Kassel, 28 January 1912, Vienna, 6 February 1912, and a newspaper report from Stockholm, 18 April 1912"},
+    {"id": "04", "name": "GA 069d 04 Nature of eternity", "page": "19120102p01.html 19120207p01.html", "places": "Hanover, 2 January 1912, and Vienna, 7 February 1912"},
+    {"id": "05", "name": "GA 069d 05 Supersensible worlds", "page": "19120219p01.html 19130119p01.html", "places": "Stuttgart, 19 February 1912, and Vienna, 19 January 1913"},
+    {"id": "06", "name": "GA 069d 06 Depths of the soul", "page": "19120224p01.html", "places": "Munich, 24 February 1912"},
+    {"id": "07", "name": "GA 069d 07 Origin of man", "page": "19120226p01.html", "places": "Munich, 26 February 1912"},
+    {"id": "08", "name": "GA 069d 08 Science and riddles", "page": "19130120p01.html 19130127p01.html", "places": "Vienna, 20 January 1913, with a newspaper report from Linz, 27 January 1913"},
+    {"id": "09", "name": "GA 069d 09 Soul, death 1", "page": "19130226p01.html", "places": "Heidelberg, 26 February 1913"},
+    {"id": "10", "name": "GA 069d 10 Higher worlds", "page": "19130309p01.html", "places": "Munich, 9 March 1913"},
+    {"id": "11", "name": "GA 069d 11 Soul, death 2", "page": "19130313p01.html", "places": "Augsburg, 13 March 1913"},
+    {"id": "12", "name": "GA 069d 12 Riddle of death", "page": "19131004p01.html 19131009p01.html 19131015p01.html", "places": "Oslo, 4 October 1913, a newspaper report from Bergen, 9 October 1913, and notes from Copenhagen, 15 October 1913"},
+    {"id": "13", "name": "GA 069d 13 Origin of evil", "page": "19140329p01.html", "places": "Munich, 29 March 1914"},
+    {"id": "14", "name": "GA 069d 14 On death", "page": "19140306p01.html 19140331p01.html", "places": "Stuttgart, 6 March 1914, and Munich, 31 March 1914"},
+    {"id": "15a", "name": "GA 069d 15a Soul's true self 1", "page": "19140416p01.html 19140508p01.html#1-21", "places": "Prague, 16 April 1914, and Kassel, 8 May 1914"},
+    {"id": "15b", "name": "GA 069d 15b Soul's true self 2", "page": "19140508p01.html", "from": 22, "to": 47, "places": "Kassel, 8 May 1914, continued"},
+    {"id": "16", "name": "GA 069d 16 Animal soul, karma", "page": "19101203p01.html 19110531p01.html", "places": "Kassel, 3 December 1910, and Linz, 31 May 1911"}
+  ]
+}
