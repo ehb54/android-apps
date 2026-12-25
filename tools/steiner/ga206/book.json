@@ -1,0 +1,18 @@
+{
+  "file": "GA 206 World Soul and World Spirit II.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA206/English/SOL/",
+  "places": "Dornach, 22 July to 20 August 1921 (lectures 14 to 24, after the thirteen of GA 205)",
+  "tabs": [
+    {"id": "14", "name": "GA 206 Lecture 14", "page": "https://rsarchive.org/Lectures/GA206/English/APC1958/19210722p01.html"},
+    {"id": "15", "name": "GA 206 Lecture 15", "page": "https://rsarchive.org/Lectures/GA206/English/APC1958/19210723p01.html"},
+    {"id": "16", "name": "GA 206 Lecture 16", "page": "https://rsarchive.org/Lectures/GA206/English/APC1958/19210724p01.html"},
+    {"id": "17", "name": "GA 206 Lecture 17", "page": "19210805p01.html"},
+    {"id": "18", "name": "GA 206 Lecture 18", "page": "19210806p01.html"},
+    {"id": "19", "name": "GA 206 Lecture 19", "page": "19210807p01.html"},
+    {"id": "20", "name": "GA 206 Lecture 20", "page": "19210812p01.html"},
+    {"id": "21", "name": "GA 206 Lecture 21", "page": "19210813p01.html"},
+    {"id": "22", "name": "GA 206 Lecture 22", "page": "19210814p01.html"},
+    {"id": "23", "name": "GA 206 Lecture 23", "page": "https://rsarchive.org/Lectures/GA206/English/Singles/19210819p01.html"},
+    {"id": "24", "name": "GA 206 Lecture 24", "page": "19210820p01.html"}
+  ]
+}

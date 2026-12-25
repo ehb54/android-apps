@@ -20926,6 +20926,143 @@
             ]
         },
         {
+            "file": "GA 196 Spiritual and Social Transformations.xlsx",
+            "bytes": 60410,
+            "sha256": "e4f940a14cb63bf8ecde4c9fe0493a3fa0acb58a79c259747e34cfe990366119",
+            "group": [
+                "GA",
+                "GA 196 Spiritual and Social Transformations"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 196 Lecture 01",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 01",
+                    "version": "bcb5c9c6cad5c1733346c52d44f399729bab36ee77c6570b98e58a6a5197529c",
+                    "cards": 43,
+                    "tab": "GA 196 Lecture 01"
+                },
+                {
+                    "name": "GA 196 Lecture 02",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 02",
+                    "version": "68c93ca18f0686e471b3fe87444832af37a2047c380b279cc97accec672f7610",
+                    "cards": 35,
+                    "tab": "GA 196 Lecture 02"
+                },
+                {
+                    "name": "GA 196 Lecture 03",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 03",
+                    "version": "1ad1f6ec45c2cf49f68af202f35dc4736b0a5d7ae02aa2d1dd5a55bec85e3b7f",
+                    "cards": 51,
+                    "tab": "GA 196 Lecture 03"
+                },
+                {
+                    "name": "GA 196 Lecture 04",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 04",
+                    "version": "0c0d3fc3d7bfb189d953f88d1eb2486c7b0af595715b1737cc69edc485501541",
+                    "cards": 50,
+                    "tab": "GA 196 Lecture 04"
+                },
+                {
+                    "name": "GA 196 Lecture 05",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 05",
+                    "version": "820d8733dd271ceaf65499d0e55726726ab7cb689f79545c695d6266e67d05d0",
+                    "cards": 54,
+                    "tab": "GA 196 Lecture 05"
+                },
+                {
+                    "name": "GA 196 Lecture 06",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 06",
+                    "version": "7065ac40f774c58d85b2d28e3507c63915953c7dda30b6e0148fc44c83dcf1f5",
+                    "cards": 50,
+                    "tab": "GA 196 Lecture 06"
+                },
+                {
+                    "name": "GA 196 Lecture 07",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 07",
+                    "version": "d60e1b33ba8b27166ff277f4aedafcfda249ac5636b98edcbc0bae2352b84dff",
+                    "cards": 44,
+                    "tab": "GA 196 Lecture 07"
+                },
+                {
+                    "name": "GA 196 Lecture 08",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 08",
+                    "version": "d031b26f07251a9ca87612da7dd0ed43feb4803dd98c0894467eae7b1b8096f0",
+                    "cards": 48,
+                    "tab": "GA 196 Lecture 08"
+                },
+                {
+                    "name": "GA 196 Lecture 09",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 09",
+                    "version": "2df44a20cbbb4fb94811e5104ac056d7d722f2ae041d6dcabc9b0475acf08dcc",
+                    "cards": 45,
+                    "tab": "GA 196 Lecture 09"
+                },
+                {
+                    "name": "GA 196 Lecture 10",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 10",
+                    "version": "2972df1fc8d637c3848efd4df8561b83bd5d2a82f1d0c320b0e38df71381fb08",
+                    "cards": 48,
+                    "tab": "GA 196 Lecture 10"
+                },
+                {
+                    "name": "GA 196 Lecture 11",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 11",
+                    "version": "0cfbe801639e7fbfe174dc54acdf34d259bf9996ab206afb85e3b6f7ff498cba",
+                    "cards": 43,
+                    "tab": "GA 196 Lecture 11"
+                },
+                {
+                    "name": "GA 196 Lecture 12",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 12",
+                    "version": "aaf43e1b3c85c1606e1ef14eb1bedc59ebbc1a67133d5becba3566a33c690803",
+                    "cards": 48,
+                    "tab": "GA 196 Lecture 12"
+                },
+                {
+                    "name": "GA 196 Lecture 13",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 13",
+                    "version": "d0a5b732451049c77e10969b3047c146dcd1a510f26abca9e4cc4a3c24a839c5",
+                    "cards": 46,
+                    "tab": "GA 196 Lecture 13"
+                },
+                {
+                    "name": "GA 196 Lecture 14",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 14",
+                    "version": "98576aaa428e9773bb734070ebcdf3a19868fe631c707e2764cae78b72fed64d",
+                    "cards": 46,
+                    "tab": "GA 196 Lecture 14"
+                },
+                {
+                    "name": "GA 196 Lecture 15",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 15",
+                    "version": "91f6f86f382b4af1a446d1c54c98f002295aaf3e7e892bdcb7755b1267d6bdb9",
+                    "cards": 48,
+                    "tab": "GA 196 Lecture 15"
+                },
+                {
+                    "name": "GA 196 Lecture 16",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 16",
+                    "version": "332ca7b89ed02e5e0fe55cdec7200da6159afc285d7e5af28495f23211d61d93",
+                    "cards": 39,
+                    "tab": "GA 196 Lecture 16"
+                },
+                {
+                    "name": "GA 196 Lecture 17",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 17",
+                    "version": "a8a788b2e226c71225536a42222a8f7bd5a833436ded5e30cc8e4ec5659276b0",
+                    "cards": 37,
+                    "tab": "GA 196 Lecture 17"
+                },
+                {
+                    "name": "GA 196 Lecture 18",
+                    "source": "GA 196 Spiritual and Social Transformations.xlsx#GA 196 Lecture 18",
+                    "version": "3176022d75735f866cc15268444f8a6db7e2bf9e7488e53859fc0c8c0d0786f0",
+                    "cards": 50,
+                    "tab": "GA 196 Lecture 18"
+                }
+            ]
+        },
+        {
             "file": "GA 197 Polarities in Evolution.xlsx",
             "bytes": 41492,
             "sha256": "3700c2d2b11176f00ab61771ab9ffb3c0d38ac037d996df179e9ee72772c08eb",
@@ -21010,6 +21147,143 @@
                     "version": "356e4df5000ba5bf610983f9b5637e735c2350accd615df4743f600a96e5c7f4",
                     "cards": 56,
                     "tab": "GA 197 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 198 Healing Factors.xlsx",
+            "bytes": 60455,
+            "sha256": "bafa464acd402b950f6f408c6dc4645ed49d530bdc2af9823c4f86025427ab29",
+            "group": [
+                "GA",
+                "GA 198 Healing Factors"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 198 Lecture 01",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 01",
+                    "version": "0bc9cf6e3bf5cf48493c09c6f7a819daaa0b5aded73eae609973fb1be8afc0da",
+                    "cards": 32,
+                    "tab": "GA 198 Lecture 01"
+                },
+                {
+                    "name": "GA 198 Lecture 02",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 02",
+                    "version": "24daef6cae87499fc4fb12fd9ce5a2424e952a4c876a57125eb51ca1f5edce61",
+                    "cards": 47,
+                    "tab": "GA 198 Lecture 02"
+                },
+                {
+                    "name": "GA 198 Lecture 03",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 03",
+                    "version": "75b9279ea6571362c865b6e2ad5547c82661f34b3af61f6bd6a49e8b223dc327",
+                    "cards": 45,
+                    "tab": "GA 198 Lecture 03"
+                },
+                {
+                    "name": "GA 198 Lecture 04",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 04",
+                    "version": "b5fb5b262888197f576eab79104e876e3f05e09974ea508f165914f3777ab751",
+                    "cards": 51,
+                    "tab": "GA 198 Lecture 04"
+                },
+                {
+                    "name": "GA 198 Lecture 05",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 05",
+                    "version": "ff0321650abe26481121b3c7dc8c3d3f2fd6ccf75e9bfe023e7b6f4f80a86829",
+                    "cards": 43,
+                    "tab": "GA 198 Lecture 05"
+                },
+                {
+                    "name": "GA 198 Lecture 06",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 06",
+                    "version": "99ffba91872dac9f6b7eb7f86f88073c598b90cc2a8f20de75935e3dbe2373ac",
+                    "cards": 51,
+                    "tab": "GA 198 Lecture 06"
+                },
+                {
+                    "name": "GA 198 Lecture 07",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 07",
+                    "version": "36b03c9edd776a89625dd51c89cfa665d59af4f680a74341d6acb394fae5e208",
+                    "cards": 40,
+                    "tab": "GA 198 Lecture 07"
+                },
+                {
+                    "name": "GA 198 Lecture 08",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 08",
+                    "version": "99185d23d3409c525f1e64443864590477bde963521952ad0adc5677a52dd4ec",
+                    "cards": 49,
+                    "tab": "GA 198 Lecture 08"
+                },
+                {
+                    "name": "GA 198 Lecture 09",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 09",
+                    "version": "314f60be743b6d429351b46eb9a9e1184248efed95f055544db24a26f57906c4",
+                    "cards": 42,
+                    "tab": "GA 198 Lecture 09"
+                },
+                {
+                    "name": "GA 198 Lecture 10",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 10",
+                    "version": "e22ea7dbf758887eab14b0b288c1e43c857133e77dbc59bfd478afc1aeb1f180",
+                    "cards": 56,
+                    "tab": "GA 198 Lecture 10"
+                },
+                {
+                    "name": "GA 198 Lecture 11",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 11",
+                    "version": "e59488fcc9a9bf872fef235eec1e787b6f1f2639181cca7074c8345116093969",
+                    "cards": 53,
+                    "tab": "GA 198 Lecture 11"
+                },
+                {
+                    "name": "GA 198 Lecture 12, I",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 12, I",
+                    "version": "f676ea71c5e8ae8cfb703fc501930b55698566863e2e77c5d761b3795cbbe3c8",
+                    "cards": 36,
+                    "tab": "GA 198 Lecture 12, I"
+                },
+                {
+                    "name": "GA 198 Lecture 12, II",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 12, II",
+                    "version": "ac23c2b78b5604b2fcf2432f62cc671c2904cb55b85a0f31a28ee9e7fed69ab1",
+                    "cards": 42,
+                    "tab": "GA 198 Lecture 12, II"
+                },
+                {
+                    "name": "GA 198 Lecture 13",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 13",
+                    "version": "2cdb06e971bec556ca4a6373638c2c63149b94dd8f03848450b0496eccfcfd27",
+                    "cards": 49,
+                    "tab": "GA 198 Lecture 13"
+                },
+                {
+                    "name": "GA 198 Lecture 14",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 14",
+                    "version": "f497b832db3a75901dbd33aef8bcdeacc2be5f22f831921e9f4d650bd7c703e0",
+                    "cards": 53,
+                    "tab": "GA 198 Lecture 14"
+                },
+                {
+                    "name": "GA 198 Lecture 15",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 15",
+                    "version": "53a36475be7ab414e77aa1a71abbcee53d6779ad9e3927228693259daf8eace3",
+                    "cards": 45,
+                    "tab": "GA 198 Lecture 15"
+                },
+                {
+                    "name": "GA 198 Lecture 16",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 16",
+                    "version": "7eed66baa43e427edffcc05f9a45a08713662af85cccc85ce78937619b348d5c",
+                    "cards": 47,
+                    "tab": "GA 198 Lecture 16"
+                },
+                {
+                    "name": "GA 198 Lecture 17",
+                    "source": "GA 198 Healing Factors.xlsx#GA 198 Lecture 17",
+                    "version": "f2e42b6bf084bf63da14ca21f3622d971593714302ae647b3e0e81f5eb796657",
+                    "cards": 44,
+                    "tab": "GA 198 Lecture 17"
                 }
             ]
         },
@@ -21334,6 +21608,273 @@
             ]
         },
         {
+            "file": "GA 202 The Bridge.xlsx",
+            "bytes": 49839,
+            "sha256": "36205ab25d25071098be478c30d7bac91d0a62406a7c74ff2d23874c41985940",
+            "group": [
+                "GA",
+                "GA 202 The Bridge"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 202 Lecture 01",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 01",
+                    "version": "eb4f76c8c8a11778d66a86caaf2acdaee0a2fba3113be6d9fe0aa525463cfb37",
+                    "cards": 42,
+                    "tab": "GA 202 Lecture 01"
+                },
+                {
+                    "name": "GA 202 Lecture 02",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 02",
+                    "version": "4e39eb675e262b66a8a1f33ddff5037cf05f22474b673e417c9dd583d16a5d13",
+                    "cards": 46,
+                    "tab": "GA 202 Lecture 02"
+                },
+                {
+                    "name": "GA 202 Lecture 03",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 03",
+                    "version": "1c7b5effbc71da2be0c2c43f19568efd4ba44b2f1608de2d082b99a210365734",
+                    "cards": 39,
+                    "tab": "GA 202 Lecture 03"
+                },
+                {
+                    "name": "GA 202 Lecture 04",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 04",
+                    "version": "3eb8677163e03f5f7fb2bcbe6f071d836047eed51caf07648177bcf15b1d8ff5",
+                    "cards": 44,
+                    "tab": "GA 202 Lecture 04"
+                },
+                {
+                    "name": "GA 202 Lecture 05",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 05",
+                    "version": "bad2b5f006d3b7e226f0c08e36a5238ad36512120cb00d524d55119aa918fe6f",
+                    "cards": 38,
+                    "tab": "GA 202 Lecture 05"
+                },
+                {
+                    "name": "GA 202 Lecture 06",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 06",
+                    "version": "ba473ca6f95a098c5cfabfcae1f6ca6fa7de67abc61cf4578021a165dffce636",
+                    "cards": 49,
+                    "tab": "GA 202 Lecture 06"
+                },
+                {
+                    "name": "GA 202 Lecture 07",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 07",
+                    "version": "9660989616045bcf6928b2ae81f888a8cb26588b70cdb32d785d9992308bf348",
+                    "cards": 44,
+                    "tab": "GA 202 Lecture 07"
+                },
+                {
+                    "name": "GA 202 Lecture 08",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 08",
+                    "version": "15e3b3fd35a914c0450987bba4d0dc9a9fd0cf53ca6b23525d23795ada58baa9",
+                    "cards": 42,
+                    "tab": "GA 202 Lecture 08"
+                },
+                {
+                    "name": "GA 202 Lecture 09, I",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 09, I",
+                    "version": "221e58616aeb2f6a125eda14665551481782ca2e9685a25ea5eb8e4d44a1a304",
+                    "cards": 26,
+                    "tab": "GA 202 Lecture 09, I"
+                },
+                {
+                    "name": "GA 202 Lecture 09, II",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 09, II",
+                    "version": "3500abd0a1dd718bf7967dbf24d88efd9331d08bd76716147b22b97e0ff78227",
+                    "cards": 42,
+                    "tab": "GA 202 Lecture 09, II"
+                },
+                {
+                    "name": "GA 202 Lecture 10",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 10",
+                    "version": "597378011e1f462271da39ba9a35a36831ec5fc88b771629fd6c0d00085915b7",
+                    "cards": 42,
+                    "tab": "GA 202 Lecture 10"
+                },
+                {
+                    "name": "GA 202 Lecture 11",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 11",
+                    "version": "0f5da654a5e6423005a341fec2433938d83a2f277d100184b6c17110eca2f3bb",
+                    "cards": 44,
+                    "tab": "GA 202 Lecture 11"
+                },
+                {
+                    "name": "GA 202 Lecture 12",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 12",
+                    "version": "cad48bdd3ef744c8d9d23f1c42380875970727c9f2b4b345c791ea422089ff39",
+                    "cards": 42,
+                    "tab": "GA 202 Lecture 12"
+                },
+                {
+                    "name": "GA 202 Lecture 13",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 13",
+                    "version": "8e7471df1d4834dd429b3089d4ca3d793ee045d781fc7b00804343805e73eee3",
+                    "cards": 46,
+                    "tab": "GA 202 Lecture 13"
+                },
+                {
+                    "name": "GA 202 Lecture 14",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 14",
+                    "version": "187325c1d0a4f15e5e8acf9de65bea7a0bce5f067296149af7ebd25f4cee1a91",
+                    "cards": 45,
+                    "tab": "GA 202 Lecture 14"
+                },
+                {
+                    "name": "GA 202 Lecture 15",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 15",
+                    "version": "3b6711158dd9ce88f4737f56fa4b8576906d7138b8d08156da1cd2627cb1420b",
+                    "cards": 40,
+                    "tab": "GA 202 Lecture 15"
+                },
+                {
+                    "name": "GA 202 Lecture 16",
+                    "source": "GA 202 The Bridge.xlsx#GA 202 Lecture 16",
+                    "version": "3c5453aa863d5ebcea0774d5ce83edc9eddec33215a27d724d7f8871f0512f32",
+                    "cards": 51,
+                    "tab": "GA 202 Lecture 16"
+                }
+            ]
+        },
+        {
+            "file": "GA 203 Responsibility for World Evolution.xlsx",
+            "bytes": 62877,
+            "sha256": "7deb04fcdd7025c06b02bb48620734393ed6e11e0bb10d4314452a91c971bc85",
+            "group": [
+                "GA",
+                "GA 203 Responsibility for World Evolution"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 203 Lecture 01",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 01",
+                    "version": "ff094b181089d02ab45b69c3e703bc00071d95da5ad220101bb675028102aa53",
+                    "cards": 53,
+                    "tab": "GA 203 Lecture 01"
+                },
+                {
+                    "name": "GA 203 Lecture 02",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 02",
+                    "version": "2686a1cb738a6705fda2ea0c03dbe1d85fcab30dd9e9f9a3d18fba37fa0e61b3",
+                    "cards": 44,
+                    "tab": "GA 203 Lecture 02"
+                },
+                {
+                    "name": "GA 203 Lecture 03",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 03",
+                    "version": "806333e16c9b6f102e5c0642f2e056d3caffde87f55333f7eb34e040fe1c2b5c",
+                    "cards": 54,
+                    "tab": "GA 203 Lecture 03"
+                },
+                {
+                    "name": "GA 203 Lecture 04",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 04",
+                    "version": "cf454ec032bdc089953ad7d07263fa154e9acbb7cf4b8f0b9ba72d96638a9744",
+                    "cards": 47,
+                    "tab": "GA 203 Lecture 04"
+                },
+                {
+                    "name": "GA 203 Lecture 05",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 05",
+                    "version": "5258bf4ac41805e4c4b014f9fd7518a76d9da281c01531ed784db44e756c3ecd",
+                    "cards": 43,
+                    "tab": "GA 203 Lecture 05"
+                },
+                {
+                    "name": "GA 203 Lecture 06",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 06",
+                    "version": "200fc7c87a876db6eb5cee18a6c52eaf97279fae28531585d8e554b04ab86292",
+                    "cards": 45,
+                    "tab": "GA 203 Lecture 06"
+                },
+                {
+                    "name": "GA 203 Lecture 07",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 07",
+                    "version": "23b9bd07110bed96a16d629955c59cb5ef9b6206c10b05ea331906e5c704727c",
+                    "cards": 53,
+                    "tab": "GA 203 Lecture 07"
+                },
+                {
+                    "name": "GA 203 Lecture 08",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 08",
+                    "version": "5ff7ece637bc5a3af80b889126bcc1b440066c29cee74a97e0511daaf57f17d8",
+                    "cards": 48,
+                    "tab": "GA 203 Lecture 08"
+                },
+                {
+                    "name": "GA 203 Lecture 09",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 09",
+                    "version": "bed34886a601c306f433ba471c27e60b69e442438a5ccfdec3d7a4565b84d6d3",
+                    "cards": 50,
+                    "tab": "GA 203 Lecture 09"
+                },
+                {
+                    "name": "GA 203 Lecture 10",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 10",
+                    "version": "70bd3a3cc021572b9ba693bda157de07e6a33becfb00e4358ec7ee18203a990f",
+                    "cards": 50,
+                    "tab": "GA 203 Lecture 10"
+                },
+                {
+                    "name": "GA 203 Lecture 11",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 11",
+                    "version": "8f2c46aa0833a025a4057cb8198e11d328c5561bd1977dcb5c5a7c361de714dd",
+                    "cards": 56,
+                    "tab": "GA 203 Lecture 11"
+                },
+                {
+                    "name": "GA 203 Lecture 12",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 12",
+                    "version": "54d08c79e8f99654997df1f5a62b0520a9b0ffc973b06208053dea41b7ab6a29",
+                    "cards": 58,
+                    "tab": "GA 203 Lecture 12"
+                },
+                {
+                    "name": "GA 203 Lecture 13",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 13",
+                    "version": "24c964e8e3e7624e6b2effa207c4269d0cf466cc07c5bf91a9853ceaf19abb0a",
+                    "cards": 54,
+                    "tab": "GA 203 Lecture 13"
+                },
+                {
+                    "name": "GA 203 Lecture 14",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 14",
+                    "version": "3f5858f54ebae0e185bd47d2e950bf2c5ad050da9860334592ed014fd00824f5",
+                    "cards": 48,
+                    "tab": "GA 203 Lecture 14"
+                },
+                {
+                    "name": "GA 203 Lecture 15",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 15",
+                    "version": "88335d9f430226a891b49d0fa7b605257a76a05c30133e5051e60c1d6a12603e",
+                    "cards": 45,
+                    "tab": "GA 203 Lecture 15"
+                },
+                {
+                    "name": "GA 203 Lecture 16",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 16",
+                    "version": "62f8a8168cb6c3433800007652a4b8f577dd4885cfb4efd83183fa0855ac53e5",
+                    "cards": 41,
+                    "tab": "GA 203 Lecture 16"
+                },
+                {
+                    "name": "GA 203 Lecture 17",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 17",
+                    "version": "8822888d70059b75cd841b1614ccf6049a68e18a80635ca0f037df6408b11b0e",
+                    "cards": 53,
+                    "tab": "GA 203 Lecture 17"
+                },
+                {
+                    "name": "GA 203 Lecture 18",
+                    "source": "GA 203 Responsibility for World Evolution.xlsx#GA 203 Lecture 18",
+                    "version": "f8172839950b930350fb801446893bd0af187c868bfb8b756d979b0517931ecb",
+                    "cards": 39,
+                    "tab": "GA 203 Lecture 18"
+                }
+            ]
+        },
+        {
             "file": "GA 204 Materialism and Anthroposophy.xlsx",
             "bytes": 60444,
             "sha256": "93702a1b865c736a5365eef7c9c3324f66ef8592c337c4401c35a47b720b75d5",
@@ -21460,6 +22001,196 @@
                     "version": "4aa41865f5ea5fbdef6cd5a611cacfbcb60b415b6d8ba7628d2e5bef3144e430",
                     "cards": 56,
                     "tab": "GA 204 Lecture 17"
+                }
+            ]
+        },
+        {
+            "file": "GA 205 World Soul and World Spirit I.xlsx",
+            "bytes": 43301,
+            "sha256": "a1d9b86552e82b4662350e8ed1a9bff82dae6e5a18697bd65531e6d5ba2d583e",
+            "group": [
+                "GA",
+                "GA 205 World Soul and World Spirit I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 205 Lecture 01",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 01",
+                    "version": "3602304dea94d111bd352edeede36638b948bc264f8e8602327c53c4779fd97b",
+                    "cards": 61,
+                    "tab": "GA 205 Lecture 01"
+                },
+                {
+                    "name": "GA 205 Lecture 02",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 02",
+                    "version": "68efc5107aebb7c51e3e67e1343b919464ee49c37185776e15e34c525990d4b7",
+                    "cards": 64,
+                    "tab": "GA 205 Lecture 02"
+                },
+                {
+                    "name": "GA 205 Lecture 03",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 03",
+                    "version": "14793ea2553bafedcc34a9353f811aa957369430684708d2617c39e22074be1d",
+                    "cards": 37,
+                    "tab": "GA 205 Lecture 03"
+                },
+                {
+                    "name": "GA 205 Lecture 04",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 04",
+                    "version": "713f66582c2cd5663257fedf04596e91bcef6e306c807998d1907011f9ccd31a",
+                    "cards": 40,
+                    "tab": "GA 205 Lecture 04"
+                },
+                {
+                    "name": "GA 205 Lecture 05",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 05",
+                    "version": "6c2aadce264ca5063abdcd976069fa7d1dccda13a89321eb1a745815d5a9dbbb",
+                    "cards": 43,
+                    "tab": "GA 205 Lecture 05"
+                },
+                {
+                    "name": "GA 205 Lecture 06",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 06",
+                    "version": "cc579f5590244ee7c83c22760e918cc9cde7939d32aeab9a9c2de64ba312d4b4",
+                    "cards": 53,
+                    "tab": "GA 205 Lecture 06"
+                },
+                {
+                    "name": "GA 205 Lecture 07",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 07",
+                    "version": "7a7256c445515549111dbda46e597f24684708bf27f16c15fe00d023880832ae",
+                    "cards": 56,
+                    "tab": "GA 205 Lecture 07"
+                },
+                {
+                    "name": "GA 205 Lecture 08",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 08",
+                    "version": "49a06889b1e267888ee320fc4ed3899a9ba097d8623e615405100283837c4142",
+                    "cards": 45,
+                    "tab": "GA 205 Lecture 08"
+                },
+                {
+                    "name": "GA 205 Lecture 09",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 09",
+                    "version": "7301f5b4d742451c20598f15960e2a3461b263444a9edac295590e50a04b2b00",
+                    "cards": 47,
+                    "tab": "GA 205 Lecture 09"
+                },
+                {
+                    "name": "GA 205 Lecture 10",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 10",
+                    "version": "21c770147d4caad5696f5a9459e6aea44e1c7cd8c9272d16ca677548e257ed93",
+                    "cards": 54,
+                    "tab": "GA 205 Lecture 10"
+                },
+                {
+                    "name": "GA 205 Lecture 11",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 11",
+                    "version": "241b6584d5fa93e180d9994875852eb601ec5ba812f5466c474fd5dd04c191ac",
+                    "cards": 51,
+                    "tab": "GA 205 Lecture 11"
+                },
+                {
+                    "name": "GA 205 Lecture 12",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 12",
+                    "version": "12df116eb0f5c94b8039507626c9ed060b7f877be6c7bf00a4dbc9a10d759265",
+                    "cards": 50,
+                    "tab": "GA 205 Lecture 12"
+                },
+                {
+                    "name": "GA 205 Lecture 13",
+                    "source": "GA 205 World Soul and World Spirit I.xlsx#GA 205 Lecture 13",
+                    "version": "442281c4f3468583ab9d0c34efc8766eedef4f3f5ab9ac38a8106347da273c7f",
+                    "cards": 53,
+                    "tab": "GA 205 Lecture 13"
+                }
+            ]
+        },
+        {
+            "file": "GA 206 World Soul and World Spirit II.xlsx",
+            "bytes": 38544,
+            "sha256": "d419eca64414d002de2fa8d67d2ac6e1434aa0e53807695f17943278e65c5590",
+            "group": [
+                "GA",
+                "GA 206 World Soul and World Spirit II"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 206 Lecture 14",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 14",
+                    "version": "6247ee481e470b3538e7668d7a74d4dc29682793badb3d0d503dab209f658fca",
+                    "cards": 46,
+                    "tab": "GA 206 Lecture 14"
+                },
+                {
+                    "name": "GA 206 Lecture 15",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 15",
+                    "version": "7d9a4d48b1ea5d0c324f86d1590ed5c228c6945b5d46f8e8397ff8e2392834fd",
+                    "cards": 50,
+                    "tab": "GA 206 Lecture 15"
+                },
+                {
+                    "name": "GA 206 Lecture 16",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 16",
+                    "version": "75692c1a04753e9b3691e08dc2b4bc317c315476e81405ba6deab8c5f94db812",
+                    "cards": 51,
+                    "tab": "GA 206 Lecture 16"
+                },
+                {
+                    "name": "GA 206 Lecture 17",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 17",
+                    "version": "38ab0621ea1bd36a3fd58d76cc82635fec6731af0093e660d0bac85789a2b927",
+                    "cards": 48,
+                    "tab": "GA 206 Lecture 17"
+                },
+                {
+                    "name": "GA 206 Lecture 18",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 18",
+                    "version": "58b6b82d240eab5fed06d56779ff618aa7f999f9a209117feb0a10771d553502",
+                    "cards": 50,
+                    "tab": "GA 206 Lecture 18"
+                },
+                {
+                    "name": "GA 206 Lecture 19",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 19",
+                    "version": "8c95d38409ee092ff3f1c57e51386ee65bf1901c9a1a21f2c999b3a5cca556b7",
+                    "cards": 56,
+                    "tab": "GA 206 Lecture 19"
+                },
+                {
+                    "name": "GA 206 Lecture 20",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 20",
+                    "version": "3254c4137308f4f098208649fe53bf4909c636c1b19273dad2c7db2a1b3e8dec",
+                    "cards": 49,
+                    "tab": "GA 206 Lecture 20"
+                },
+                {
+                    "name": "GA 206 Lecture 21",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 21",
+                    "version": "837bf4505e33d8f1488815376548c590b18103a0b78250cf3a52eb129181ff77",
+                    "cards": 45,
+                    "tab": "GA 206 Lecture 21"
+                },
+                {
+                    "name": "GA 206 Lecture 22",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 22",
+                    "version": "9ad5ed23962a1ccb4bcd63aa3cd2d690ed53986be79acc03296451feb50e7a51",
+                    "cards": 50,
+                    "tab": "GA 206 Lecture 22"
+                },
+                {
+                    "name": "GA 206 Lecture 23",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 23",
+                    "version": "200719e891921839875d7a673e621e171a04efe392cca4c90e4b5f1efd0a6696",
+                    "cards": 46,
+                    "tab": "GA 206 Lecture 23"
+                },
+                {
+                    "name": "GA 206 Lecture 24",
+                    "source": "GA 206 World Soul and World Spirit II.xlsx#GA 206 Lecture 24",
+                    "version": "45663573afb1b67895fe72dac58a235eba7019741db00906f4f8014438b0d1d5",
+                    "cards": 55,
+                    "tab": "GA 206 Lecture 24"
                 }
             ]
         },

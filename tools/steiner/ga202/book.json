@@ -1,0 +1,24 @@
+{
+  "file": "GA 202 The Bridge.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA202/English/SOL/",
+  "places": "Dornach, 26 November to 26 December 1920, except 09 (Bern, 14 December) and 13 (Basel, 23 December)",
+  "tabs": [
+    {"id": "01", "name": "GA 202 Lecture 01", "page": "https://rsarchive.org/Lectures/GA202/English/Singles/19201126p01.html"},
+    {"id": "02", "name": "GA 202 Lecture 02", "page": "19201127p01.html"},
+    {"id": "03", "name": "GA 202 Lecture 03", "page": "19201128p01.html"},
+    {"id": "04", "name": "GA 202 Lecture 04", "page": "19201204p01.html"},
+    {"id": "05", "name": "GA 202 Lecture 05", "page": "19201205p01.html"},
+    {"id": "06", "name": "GA 202 Lecture 06", "page": "19201210p01.html"},
+    {"id": "07", "name": "GA 202 Lecture 07", "page": "19201211p01.html"},
+    {"id": "08", "name": "GA 202 Lecture 08", "page": "19201212p01.html"},
+    {"id": "09a", "name": "GA 202 Lecture 09, I", "page": "19201214p01.html", "from": 1, "to": 14},
+    {"id": "09b", "name": "GA 202 Lecture 09, II", "page": "19201214p01.html", "from": 15},
+    {"id": "10", "name": "GA 202 Lecture 10", "page": "https://rsarchive.org/Lectures/YoungDoctors/19201217p02.html"},
+    {"id": "11", "name": "GA 202 Lecture 11", "page": "https://rsarchive.org/Lectures/YoungDoctors/19201218p02.html"},
+    {"id": "12", "name": "GA 202 Lecture 12", "page": "https://rsarchive.org/Lectures/YoungDoctors/19201219p02.html"},
+    {"id": "13", "name": "GA 202 Lecture 13", "page": "https://rsarchive.org/Lectures/GA202/English/MP1983/19201223p01.html"},
+    {"id": "14", "name": "GA 202 Lecture 14", "page": "https://rsarchive.org/Lectures/GA202/English/MP1983/19201224p02.html"},
+    {"id": "15", "name": "GA 202 Lecture 15", "page": "https://rsarchive.org/Lectures/GA202/English/MP1983/19201225p01.html"},
+    {"id": "16", "name": "GA 202 Lecture 16", "page": "https://rsarchive.org/Lectures/GA202/English/MP1983/19201226p01.html"}
+  ]
+}
