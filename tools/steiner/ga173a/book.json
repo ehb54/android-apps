@@ -1,0 +1,19 @@
+{
+  "file": "GA 173a Contemporary History I.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA173a/English/SOL/",
+  "places": "Dornach, 4 to 18 December 1916",
+  "tabs": [
+    {"id": "01a", "name": "GA 173a Lecture 01, I", "page": "19161204p01.html", "from": 1, "to": 63},
+    {"id": "01b", "name": "GA 173a Lecture 01, II", "page": "19161204p01.html", "from": 64},
+    {"id": "02", "name": "GA 173a Lecture 02", "page": "19161209p01.html"},
+    {"id": "03", "name": "GA 173a Lecture 03", "page": "19161210p01.html"},
+    {"id": "04a", "name": "GA 173a Lecture 04, I", "page": "19161211p01.html", "from": 1, "to": 30},
+    {"id": "04b", "name": "GA 173a Lecture 04, II", "page": "19161211p01.html", "from": 31},
+    {"id": "05a", "name": "GA 173a Lecture 05, I", "page": "19161216p01.html", "from": 1, "to": 21},
+    {"id": "05b", "name": "GA 173a Lecture 05, II", "page": "19161216p01.html", "from": 22},
+    {"id": "06", "name": "GA 173a Lecture 06", "page": "19161217p01.html"},
+    {"id": "07a", "name": "GA 173a Lecture 07, I", "page": "19161218p01.html", "from": 1, "to": 39},
+    {"id": "07b", "name": "GA 173a Lecture 07, II", "page": "19161218p01.html", "from": 40, "to": 74},
+    {"id": "07c", "name": "GA 173a Lecture 07, III", "page": "19161218p01.html", "from": 75}
+  ]
+}

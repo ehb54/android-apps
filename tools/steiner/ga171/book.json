@@ -1,0 +1,24 @@
+{
+  "file": "GA 171 Inner Impulses of Evolution.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA171/English/AP1984/",
+  "places": "Dornach, 16 September to 30 October 1916",
+  "tabs": [
+    {"id": "01", "name": "GA 171 Lecture 01", "page": "19160916p01.html"},
+    {"id": "02", "name": "GA 171 Lecture 02", "page": "19160917p01.html"},
+    {"id": "03", "name": "GA 171 Lecture 03", "page": "19160918p01.html"},
+    {"id": "04", "name": "GA 171 Lecture 04", "page": "19160923p01.html"},
+    {"id": "05", "name": "GA 171 Lecture 05", "page": "19160924p01.html"},
+    {"id": "06", "name": "GA 171 Lecture 06", "page": "19160925p01.html"},
+    {"id": "07a", "name": "GA 171 Lecture 07, I", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19160930p01.html", "from": 1, "to": 55},
+    {"id": "07b", "name": "GA 171 Lecture 07, II", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19160930p01.html", "from": 56},
+    {"id": "08", "name": "GA 171 Lecture 08", "page": "19161001p01.html"},
+    {"id": "09", "name": "GA 171 Lecture 09", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161002p01.html"},
+    {"id": "10", "name": "GA 171 Lecture 10", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161007p01.html"},
+    {"id": "11", "name": "GA 171 Lecture 11", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161014p01.html"},
+    {"id": "12", "name": "GA 171 Lecture 12", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161015p01.html"},
+    {"id": "13", "name": "GA 171 Lecture 13", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161021p01.html"},
+    {"id": "14", "name": "GA 171 Lecture 14", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161028p01.html"},
+    {"id": "15", "name": "GA 171 Lecture 15", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161029p01.html"},
+    {"id": "16", "name": "GA 171 Lecture 16", "page": "https://rsarchive.org/Lectures/GA171/English/SOL/19161030p01.html"}
+  ]
+}

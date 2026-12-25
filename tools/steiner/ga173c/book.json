@@ -1,0 +1,17 @@
+{
+  "file": "GA 173c Contemporary History III.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA173c/English/SOL/",
+  "places": "Dornach, 13 to 30 January 1917",
+  "tabs": [
+    {"id": "17", "name": "GA 173c Lecture 17", "page": "19170113p01.html"},
+    {"id": "18", "name": "GA 173c Lecture 18", "page": "19170114p01.html"},
+    {"id": "19a", "name": "GA 173c Lecture 19, I", "page": "19170115p01.html", "from": 1, "to": 28},
+    {"id": "19b", "name": "GA 173c Lecture 19, II", "page": "19170115p01.html", "from": 29},
+    {"id": "20", "name": "GA 173c Lecture 20", "page": "19170120p01.html"},
+    {"id": "21", "name": "GA 173c Lecture 21", "page": "19170121p01.html"},
+    {"id": "22", "name": "GA 173c Lecture 22", "page": "19170122p01.html"},
+    {"id": "23", "name": "GA 173c Lecture 23", "page": "19170128p01.html"},
+    {"id": "24a", "name": "GA 173c Lecture 24, I", "page": "19170130p01.html", "from": 1, "to": 33},
+    {"id": "24b", "name": "GA 173c Lecture 24, II", "page": "19170130p01.html", "from": 34}
+  ]
+}
