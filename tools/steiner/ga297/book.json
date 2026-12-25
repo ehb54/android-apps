@@ -1,0 +1,19 @@
+{
+  "file": "GA 297 Spirit of the Waldorf School.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA297/English/AP1995/",
+  "tabs": [
+    {"id": "01", "name": "GA 297 Lecture 01", "page": "19190824d01.html"},
+    {"id": "02", "name": "GA 297 Lecture 02", "page": "19190831d01.html"},
+    {"id": "03", "name": "GA 297 Lecture 03", "page": "19190831d02.html"},
+    {"id": "04", "name": "GA 297 Lecture 04", "page": "19190924d01.html"},
+    {"id": "05a", "name": "GA 297 Lecture 05a", "page": "19191125d01.html", "from": 1, "to": 54},
+    {"id": "05b", "name": "GA 297 Lecture 05b", "page": "19191125d01.html", "from": 55, "to": 103},
+    {"id": "06a", "name": "GA 297 Lecture 06a", "page": "19191127d01.html", "from": 1, "to": 26},
+    {"id": "06b", "name": "GA 297 Lecture 06b", "page": "19191127d01.html", "from": 27, "to": 62},
+    {"id": "07", "name": "GA 297 Lecture 07", "page": "../SOL/19200521.html"},
+    {"id": "08", "name": "GA 297 Lecture 08", "page": "../SOL/19200908.html"},
+    {"id": "09", "name": "GA 297 Lecture 09", "page": "../SOL/19201008.html"},
+    {"id": "10a", "name": "GA 297 Lecture 10a", "page": "../SOL/19201229.html", "from": 1, "to": 28},
+    {"id": "10b", "name": "GA 297 Lecture 10b", "page": "../SOL/19201229.html", "from": 29, "to": 61}
+  ]
+}

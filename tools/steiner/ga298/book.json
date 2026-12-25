@@ -1,0 +1,20 @@
+{
+  "file": "GA 298 Steiner in the Waldorf School.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA298/English/AP1996/",
+  "tabs": [
+    {"id": "01", "name": "GA 298 01 School Opening", "page": "19190907d01.html"},
+    {"id": "02", "name": "GA 298 02-03 First Assemblies", "page": "19191221d01.html 19200610d01.html"},
+    {"id": "03", "name": "GA 298 04 Educational Practices", "page": "19200611d01.html"},
+    {"id": "04", "name": "GA 298 05-06 Year One Ends", "page": "19200724d01.html 19201123d01.html"},
+    {"id": "05", "name": "GA 298 07 Parents' Evening 1921", "page": "19210113d01.html"},
+    {"id": "06", "name": "GA 298 08-09 Year Two Ends", "page": "19210611d01.html 19210617d01.html"},
+    {"id": "07", "name": "GA 298 10-11 Year Three Begins", "page": "19210618d01.html 19211216d01.html"},
+    {"id": "08", "name": "GA 298 12 Parents' Evening 1922", "page": "19220509d01.html"},
+    {"id": "09", "name": "GA 298 13-14 Year Four Begins", "page": "19220620d01.html 19220620d02.html"},
+    {"id": "10", "name": "GA 298 15-17 Assemblies 1923", "page": "19230301d01.html 19230424d01.html 19230503d01.html"},
+    {"id": "11", "name": "GA 298 18 Members' Meeting 1923", "page": "19230525d01.html"},
+    {"id": "12", "name": "GA 298 19 School and Home", "page": "19230622d01.html"},
+    {"id": "13", "name": "GA 298 20-21 Assemblies 1924", "page": "19240327d01.html 19240430d01.html"},
+    {"id": "14", "name": "GA 298 22 Teachers and the Home", "page": "19240601d01.html"}
+  ]
+}
