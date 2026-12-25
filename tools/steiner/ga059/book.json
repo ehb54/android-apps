@@ -1,0 +1,15 @@
+{
+  "file": "GA 059 Metamorphoses of the Soul II.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA059/English/RSP1983/",
+  "tabs": [
+    {"id": "01", "name": "GA 059 01 Language", "page": "19100120p02.html"},
+    {"id": "02", "name": "GA 059 02 Laughing and Weeping", "page": "19100203p01.html"},
+    {"id": "03", "name": "GA 059 03 Mysticism", "page": "19100210p01.html"},
+    {"id": "04", "name": "GA 059 04 Prayer", "page": "19100217p02.html"},
+    {"id": "05", "name": "GA 059 05 Sickness and Healing", "page": "19100303p01.html"},
+    {"id": "06", "name": "GA 059 06 Positive, Negative", "page": "19100310p01.html"},
+    {"id": "07", "name": "GA 059 07 Error, Disorder", "page": "19100428p01.html"},
+    {"id": "08", "name": "GA 059 08 Conscience", "page": "19100505p01.html"},
+    {"id": "09", "name": "GA 059 09 Mission of Art", "page": "19100512p01.html"}
+  ]
+}

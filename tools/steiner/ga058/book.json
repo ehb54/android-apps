@@ -1,0 +1,16 @@
+{
+  "file": "GA 058 Metamorphoses of the Soul I.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA058/English/RSP1983/",
+  "tabs": [
+    {"id": "01", "name": "GA 058 01 Spiritual Science", "page": "19091014p01.html"},
+    {"id": "02", "name": "GA 058 02 Anger", "page": "19091205p01.html"},
+    {"id": "03", "name": "GA 058 03 Truth", "page": "19091022p01.html"},
+    {"id": "04", "name": "GA 058 04 Reverence", "page": "19091028a01.html"},
+    {"id": "05", "name": "GA 058 05 Human Character", "page": "19100314p01.html"},
+    {"id": "06", "name": "GA 058 06 Asceticism, Illness", "page": "19091111p01.html"},
+    {"id": "07", "name": "GA 058 07 Egoism 1", "page": "19091125p01.html", "to": 26},
+    {"id": "08", "name": "GA 058 08 Egoism 2", "page": "19091125p01.html", "from": 27},
+    {"id": "09", "name": "GA 058 09 Buddha and Christ", "page": "19091202p02.html"},
+    {"id": "10", "name": "GA 058 10 The Moon", "page": "19091209p01.html"}
+  ]
+}

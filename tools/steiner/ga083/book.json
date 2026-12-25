@@ -1,0 +1,16 @@
+{
+  "file": "GA 083 Tension Between East and West.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA083/English/HS1963/",
+  "tabs": [
+    {"id": "01", "name": "GA 083 01 Natural Science", "page": "19220601p01.html"},
+    {"id": "02", "name": "GA 083 02 Psychology", "page": "19220602p01.html"},
+    {"id": "03", "name": "GA 083 03 East and West", "page": "19220603p01.html"},
+    {"id": "04", "name": "GA 083 04 Geography", "page": "19220604p01.html"},
+    {"id": "05", "name": "GA 083 05 Cosmology", "page": "19220605p01.html"},
+    {"id": "06", "name": "GA 083 06 Individual, Society", "page": "19220607a01.html"},
+    {"id": "07", "name": "GA 083 07 Spirit and Society", "page": "19220608p01.html"},
+    {"id": "08", "name": "GA 083 08 Asia and Europe", "page": "19220609p01.html"},
+    {"id": "09", "name": "GA 083 09 Europe and America", "page": "19220610p01.html"},
+    {"id": "10", "name": "GA 083 10 Threefold Unity", "page": "19220611a01.html"}
+  ]
+}
