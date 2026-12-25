@@ -1,0 +1,19 @@
+{
+  "file": "GA 168 Living and Dead.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA168/English/SOL/",
+  "places": "Hamburg, Kassel and Leipzig, 16, 18 and 22 February 1916 (01 to 03); Zurich, 10 and 24 October 1916 (04, 05); St. Gallen, 26 October (06); Bern, 9 November (07); Zurich, 3 December 1916 (08)",
+  "tabs": [
+    {"id": "01a", "name": "GA 168 Lecture 01, I", "page": "19160216p01.html", "from": 1, "to": 28},
+    {"id": "01b", "name": "GA 168 Lecture 01, II", "page": "19160216p01.html", "from": 29},
+    {"id": "02a", "name": "GA 168 Lecture 02, I", "page": "19160218p01.html", "from": 1, "to": 32},
+    {"id": "02b", "name": "GA 168 Lecture 02, II", "page": "19160218p01.html", "from": 33},
+    {"id": "03", "name": "GA 168 Lecture 03", "page": "19160222p01.html"},
+    {"id": "04", "name": "GA 168 Lecture 04", "page": "https://rsarchive.org/Lectures/GA168/English/Singles/19161010p01.html"},
+    {"id": "05a", "name": "GA 168 Lecture 05, I", "page": "19161024p01.html", "from": 1, "to": 15},
+    {"id": "05b", "name": "GA 168 Lecture 05, II", "page": "19161024p01.html", "from": 16},
+    {"id": "06a", "name": "GA 168 Lecture 06, I", "page": "19161026p01.html", "from": 1, "to": 22},
+    {"id": "06b", "name": "GA 168 Lecture 06, II", "page": "19161026p01.html", "from": 23},
+    {"id": "07", "name": "GA 168 Lecture 07", "page": "19161109p01.html"},
+    {"id": "08", "name": "GA 168 Lecture 08", "page": "19161203p01.html"}
+  ]
+}

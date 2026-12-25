@@ -1,0 +1,20 @@
+{
+  "file": "GA 165 Unification of Humanity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA165/English/SOL/",
+  "places": "Dornach, 26 December 1915 to 16 January 1916, except 04 (Basel, 28 December 1915) and 10 (Bern, 9 January 1916)",
+  "tabs": [
+    {"id": "01", "name": "GA 165 Lecture 01", "page": "19151226p01.html"},
+    {"id": "02", "name": "GA 165 Lecture 02", "page": "19151227p01.html"},
+    {"id": "03", "name": "GA 165 Lecture 03", "page": "19151228p01.html"},
+    {"id": "04", "name": "GA 165 Lecture 04", "page": "19151228b01.html"},
+    {"id": "05", "name": "GA 165 Lecture 05", "page": "https://rsarchive.org/Lectures/Festivals/19151231f01.html"},
+    {"id": "06", "name": "GA 165 Lecture 06", "page": "https://rsarchive.org/Lectures/Festivals/19160101f01.html"},
+    {"id": "07", "name": "GA 165 Lecture 07", "page": "https://rsarchive.org/Lectures/Festivals/19160102f01.html"},
+    {"id": "08", "name": "GA 165 Lecture 08", "page": "19160106p01.html"},
+    {"id": "09", "name": "GA 165 Lecture 09", "page": "19160107p01.html"},
+    {"id": "10", "name": "GA 165 Lecture 10", "page": "https://rsarchive.org/Lectures/UniHuman/19160109p01.html"},
+    {"id": "11", "name": "GA 165 Lecture 11", "page": "19160115p01.html"},
+    {"id": "12a", "name": "GA 165 Lecture 12, I", "page": "19160116p01.html", "from": 1, "to": 25},
+    {"id": "12b", "name": "GA 165 Lecture 12, II", "page": "19160116p01.html", "from": 26}
+  ]
+}

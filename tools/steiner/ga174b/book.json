@@ -1,0 +1,25 @@
+{
+  "file": "GA 174b Background of World War I.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA174b/English/SOL/",
+  "places": "Stuttgart, 30 September 1914 to 21 March 1921",
+  "tabs": [
+    {"id": "01", "name": "GA 174b Lecture 01", "page": "19140930p01.html"},
+    {"id": "02", "name": "GA 174b Lecture 02", "page": "19150213p01.html"},
+    {"id": "03", "name": "GA 174b Lecture 03", "page": "19150214p01.html"},
+    {"id": "04", "name": "GA 174b Lecture 04", "page": "19151122p01.html"},
+    {"id": "05", "name": "GA 174b Lecture 05", "page": "19151123p01.html"},
+    {"id": "06", "name": "GA 174b Lecture 06", "page": "19151124p01.html"},
+    {"id": "07", "name": "GA 174b Lecture 07", "page": "19160312p01.html"},
+    {"id": "08", "name": "GA 174b Lecture 08", "page": "19160315p01.html"},
+    {"id": "09a", "name": "GA 174b Lecture 09, I", "page": "19170511p01.html", "from": 1, "to": 18},
+    {"id": "09b", "name": "GA 174b Lecture 09, II", "page": "19170511p01.html", "from": 19},
+    {"id": "10", "name": "GA 174b Lecture 10", "page": "19170513p01.html"},
+    {"id": "11", "name": "GA 174b Lecture 11", "page": "19170515p01.html"},
+    {"id": "12", "name": "GA 174b Lecture 12", "page": "19180223p01.html"},
+    {"id": "13", "name": "GA 174b Lecture 13", "page": "19180224p01.html"},
+    {"id": "14", "name": "GA 174b Lecture 14", "page": "19180423p01.html"},
+    {"id": "15", "name": "GA 174b Lecture 15", "page": "19180426p01.html"},
+    {"id": "16a", "name": "GA 174b Lecture 16, I", "page": "19210321p01.html", "from": 1, "to": 19},
+    {"id": "16b", "name": "GA 174b Lecture 16, II", "page": "19210321p01.html", "from": 20}
+  ]
+}

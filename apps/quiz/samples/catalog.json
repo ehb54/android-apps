@@ -18263,6 +18263,108 @@
             ]
         },
         {
+            "file": "GA 165 Unification of Humanity.xlsx",
+            "bytes": 37560,
+            "sha256": "94006addfb818f188cdf161d53044574d199bdb4106494896ae8da34caee5fbd",
+            "group": [
+                "GA",
+                "GA 165 Unification of Humanity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 165 Lecture 01",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 01",
+                    "version": "c3f2ebb8ef64641cfef83938d5766be56151dae032be819646f879955ab02ba4",
+                    "cards": 26,
+                    "tab": "GA 165 Lecture 01"
+                },
+                {
+                    "name": "GA 165 Lecture 02",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 02",
+                    "version": "74912919d7654578577883e82453c276add2919c93a3a935c38e6e0235a27bf9",
+                    "cards": 48,
+                    "tab": "GA 165 Lecture 02"
+                },
+                {
+                    "name": "GA 165 Lecture 03",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 03",
+                    "version": "881c17825e75c42f1460777a332505dfa1cf4de9320e5809bcb021bb91c3a655",
+                    "cards": 55,
+                    "tab": "GA 165 Lecture 03"
+                },
+                {
+                    "name": "GA 165 Lecture 04",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 04",
+                    "version": "844c2e9580aed581111d328b7157579d3d2b0016c15d3634f7f1a6d87608059c",
+                    "cards": 23,
+                    "tab": "GA 165 Lecture 04"
+                },
+                {
+                    "name": "GA 165 Lecture 05",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 05",
+                    "version": "df3f5341c78c972f2fcd45bba2e032df3b6ca7d6a16655c8e9e66ca6e1890bf1",
+                    "cards": 29,
+                    "tab": "GA 165 Lecture 05"
+                },
+                {
+                    "name": "GA 165 Lecture 06",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 06",
+                    "version": "1f4268e971373e7489cad6e6656b872d08152711f9cf111240b21d9d81d9a3d4",
+                    "cards": 44,
+                    "tab": "GA 165 Lecture 06"
+                },
+                {
+                    "name": "GA 165 Lecture 07",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 07",
+                    "version": "d5e4d8222809d71d09ce0bac91ad8f1b0bf89afd422c6d4190c3cf4cdd8e6383",
+                    "cards": 38,
+                    "tab": "GA 165 Lecture 07"
+                },
+                {
+                    "name": "GA 165 Lecture 08",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 08",
+                    "version": "bd957b0b0dc2995dc136e1bba47c8736dd8afc2d41478fa7e4cbd14baddbd640",
+                    "cards": 33,
+                    "tab": "GA 165 Lecture 08"
+                },
+                {
+                    "name": "GA 165 Lecture 09",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 09",
+                    "version": "8c9e7dd497a826e42bbc02c8b1bd8366509a63554296f592848fcc20b4110c8e",
+                    "cards": 50,
+                    "tab": "GA 165 Lecture 09"
+                },
+                {
+                    "name": "GA 165 Lecture 10",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 10",
+                    "version": "9752a3eeeb534a36d1ae8d62d96a375bf472e16a1da64fdaa359b0e5fb79e93e",
+                    "cards": 55,
+                    "tab": "GA 165 Lecture 10"
+                },
+                {
+                    "name": "GA 165 Lecture 11",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 11",
+                    "version": "6438afbdef8e8b29040c5e3b86c59ad884ecc1f0a3566cab6340f405e3bc8000",
+                    "cards": 38,
+                    "tab": "GA 165 Lecture 11"
+                },
+                {
+                    "name": "GA 165 Lecture 12, I",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 12, I",
+                    "version": "7c3b0c97af59214d1d89c05b3f6abcec39824ccd08230dad52374e1129a1a3be",
+                    "cards": 40,
+                    "tab": "GA 165 Lecture 12, I"
+                },
+                {
+                    "name": "GA 165 Lecture 12, II",
+                    "source": "GA 165 Unification of Humanity.xlsx#GA 165 Lecture 12, II",
+                    "version": "485c825983a837bf0519f3be73dd7d80f6dad0ec4eba62df35151ae571c643ff",
+                    "cards": 36,
+                    "tab": "GA 165 Lecture 12, II"
+                }
+            ]
+        },
+        {
             "file": "GA 166 Necessity and Freedom.xlsx",
             "bytes": 23469,
             "sha256": "dfd36b8ce3ab3864c96f7876e0da3d09fb6ec24d95f549fb18836b603643c815",
@@ -18312,6 +18414,203 @@
                     "version": "5f3979f5a7de094d11eef099947f993676fc80560e0b7f1131edc4696a1b4a03",
                     "cards": 40,
                     "tab": "GA 166 Lecture 05, part 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 167 Present and Past.xlsx",
+            "bytes": 48965,
+            "sha256": "829d1f201ce558c4bc42d0dc16c17576791878c5f338499e068cd5b0ab2e0477",
+            "group": [
+                "GA",
+                "GA 167 Present and Past"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 167 Lecture 01",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 01",
+                    "version": "b45f3e8667a9cb51aff009090d6455dc715fdce4fe915f141cfbf3d133e43964",
+                    "cards": 51,
+                    "tab": "GA 167 Lecture 01"
+                },
+                {
+                    "name": "GA 167 Lecture 02",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 02",
+                    "version": "68dd45bd005f6b3e9b7127693627585ec5e55ab4272ea8e02ae457194e3662c2",
+                    "cards": 56,
+                    "tab": "GA 167 Lecture 02"
+                },
+                {
+                    "name": "GA 167 Lecture 03",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 03",
+                    "version": "e8a292978246de68dd2f3cef49107f0ce899b4ffc1a9c12c3bb32dc4d829f355",
+                    "cards": 57,
+                    "tab": "GA 167 Lecture 03"
+                },
+                {
+                    "name": "GA 167 Lecture 04",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 04",
+                    "version": "824b9ceb9229e6e4d7ce39f7776d9ee913e10b1c2e82c90875bac65a0477fd03",
+                    "cards": 55,
+                    "tab": "GA 167 Lecture 04"
+                },
+                {
+                    "name": "GA 167 Lecture 05, I",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 05, I",
+                    "version": "6d0fa5169336b917022803ea5cf47a6c77229419d94dd6510ae73891171798d7",
+                    "cards": 49,
+                    "tab": "GA 167 Lecture 05, I"
+                },
+                {
+                    "name": "GA 167 Lecture 05, II",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 05, II",
+                    "version": "a57c20d7f098f59fa711ac8adb63af9a6c6529ee85eaf657da981455abdd1bda",
+                    "cards": 42,
+                    "tab": "GA 167 Lecture 05, II"
+                },
+                {
+                    "name": "GA 167 Lecture 06",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 06",
+                    "version": "bcd634faf0cc18843fc77d2c44e23fe9cfe09ef480dc5342dd55e4168b9ad9da",
+                    "cards": 55,
+                    "tab": "GA 167 Lecture 06"
+                },
+                {
+                    "name": "GA 167 Lecture 07",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 07",
+                    "version": "f664f5160f9a5f73828044f069f3df4f62a29b7b63a8bd390cc3955a85a80c9b",
+                    "cards": 55,
+                    "tab": "GA 167 Lecture 07"
+                },
+                {
+                    "name": "GA 167 Lecture 08",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 08",
+                    "version": "39b7c395c68d0d9b72242f4ea55e283154cf27528e40c48325e2926f3ea4a533",
+                    "cards": 53,
+                    "tab": "GA 167 Lecture 08"
+                },
+                {
+                    "name": "GA 167 Lecture 09",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 09",
+                    "version": "7dad0ab35e43740817aa68663ad3dba19ebe0aa1e747eea3aa19dab2870ab9a3",
+                    "cards": 56,
+                    "tab": "GA 167 Lecture 09"
+                },
+                {
+                    "name": "GA 167 Lecture 10",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 10",
+                    "version": "4576b8cd9886550f36ef1ad7f378a1cc4214353ccab119709cec73412c2ae69b",
+                    "cards": 56,
+                    "tab": "GA 167 Lecture 10"
+                },
+                {
+                    "name": "GA 167 Lecture 11",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 11",
+                    "version": "5919164e2b9f67def008de855655153c66791170b898f972ee13dc489f573e17",
+                    "cards": 56,
+                    "tab": "GA 167 Lecture 11"
+                },
+                {
+                    "name": "GA 167 Lecture 12",
+                    "source": "GA 167 Present and Past.xlsx#GA 167 Lecture 12",
+                    "version": "b1e0bb1a2c1fad0f787b8dcc479d9df5d291d6bcee501121f86f26a7871dfbf8",
+                    "cards": 56,
+                    "tab": "GA 167 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 168 Living and Dead.xlsx",
+            "bytes": 36894,
+            "sha256": "b664755a312e6a4cd844dc6889ed2b2766e76d145c164ed8f9632c578f950879",
+            "group": [
+                "GA",
+                "GA 168 Living and Dead"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 168 Lecture 01, I",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 01, I",
+                    "version": "d47192f04ff30f06917b0c143c99ead1400048b6000259781a43cdb76e5d9385",
+                    "cards": 36,
+                    "tab": "GA 168 Lecture 01, I"
+                },
+                {
+                    "name": "GA 168 Lecture 01, II",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 01, II",
+                    "version": "1d1dc2c283f5d38a65207678363cb551e4f9f229ae95434d8f3e80c60ce9c632",
+                    "cards": 38,
+                    "tab": "GA 168 Lecture 01, II"
+                },
+                {
+                    "name": "GA 168 Lecture 02, I",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 02, I",
+                    "version": "8023f2b3aec3bc35d284c4594ac3360dd442d7223d36f7bf47d663399915b26d",
+                    "cards": 37,
+                    "tab": "GA 168 Lecture 02, I"
+                },
+                {
+                    "name": "GA 168 Lecture 02, II",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 02, II",
+                    "version": "054b4f88a0864d26b4c84c3da7027658043ceab3e3f56337a2eaadc8faf92548",
+                    "cards": 35,
+                    "tab": "GA 168 Lecture 02, II"
+                },
+                {
+                    "name": "GA 168 Lecture 03",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 03",
+                    "version": "bde4767ca6e8ed8445959cdd3ba2882e5c3bb8594de52ae9e69f48760ab7b32a",
+                    "cards": 54,
+                    "tab": "GA 168 Lecture 03"
+                },
+                {
+                    "name": "GA 168 Lecture 04",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 04",
+                    "version": "34a7dc779dabd63eb684d814d249f48399f6c018f4e8607bb1756177a9150187",
+                    "cards": 55,
+                    "tab": "GA 168 Lecture 04"
+                },
+                {
+                    "name": "GA 168 Lecture 05, I",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 05, I",
+                    "version": "3537d63b0788486315acd0b49ecd1655793216dfcb6726bf0a8a1e9df878e01a",
+                    "cards": 32,
+                    "tab": "GA 168 Lecture 05, I"
+                },
+                {
+                    "name": "GA 168 Lecture 05, II",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 05, II",
+                    "version": "2f13496fab8b21f80a5a5e6ae062424e11f20d00cb499a531c2e31cb1dca10be",
+                    "cards": 38,
+                    "tab": "GA 168 Lecture 05, II"
+                },
+                {
+                    "name": "GA 168 Lecture 06, I",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 06, I",
+                    "version": "03f9466b4a1cd4542a06026db7415fb3793506d4ac7171703cc0b5856775e1b4",
+                    "cards": 41,
+                    "tab": "GA 168 Lecture 06, I"
+                },
+                {
+                    "name": "GA 168 Lecture 06, II",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 06, II",
+                    "version": "7cc8d07c480bb60f4b90af31a3a3b7c1e2412c130491fb34f5496d087f500379",
+                    "cards": 35,
+                    "tab": "GA 168 Lecture 06, II"
+                },
+                {
+                    "name": "GA 168 Lecture 07",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 07",
+                    "version": "cdeb1e96cf8511a27effa731ceefce6b26f9db9e0672fb00b68f4d268d38d971",
+                    "cards": 55,
+                    "tab": "GA 168 Lecture 07"
+                },
+                {
+                    "name": "GA 168 Lecture 08",
+                    "source": "GA 168 Living and Dead.xlsx#GA 168 Lecture 08",
+                    "version": "1035ba0f367b631c90d487050b067ad61eae0af5d258ba1910c18c24a018b2e0",
+                    "cards": 55,
+                    "tab": "GA 168 Lecture 08"
                 }
             ]
         },
@@ -18499,6 +18798,136 @@
             ]
         },
         {
+            "file": "GA 171 Inner Impulses of Evolution.xlsx",
+            "bytes": 58768,
+            "sha256": "fa8122bae4fee8ae342c4d7429d8b4de698a242064e3f9cab3a318e822697293",
+            "group": [
+                "GA",
+                "GA 171 Inner Impulses of Evolution"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 171 Lecture 01",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 01",
+                    "version": "bfc0fd771b05bc9566be04f17d7a4f5e56aa66f64435788a14d3a00950f678d9",
+                    "cards": 48,
+                    "tab": "GA 171 Lecture 01"
+                },
+                {
+                    "name": "GA 171 Lecture 02",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 02",
+                    "version": "c87227a050ee90505f56ce4d033aa8f1e9bd1211a692a8bf9fe5b275be68f9ff",
+                    "cards": 57,
+                    "tab": "GA 171 Lecture 02"
+                },
+                {
+                    "name": "GA 171 Lecture 03",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 03",
+                    "version": "5314c9cc1a5bf55071ac526b67280a48eb95eafa5781ae10c113b63e6baeb2fc",
+                    "cards": 49,
+                    "tab": "GA 171 Lecture 03"
+                },
+                {
+                    "name": "GA 171 Lecture 04",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 04",
+                    "version": "b8e5ac4f8565115489438a6d0e8c9ca08688db96e55bb738d450e468e301f86f",
+                    "cards": 55,
+                    "tab": "GA 171 Lecture 04"
+                },
+                {
+                    "name": "GA 171 Lecture 05",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 05",
+                    "version": "d8d3a3fc83c06731cbab1c39fd1eb4a1e11cd41eaf35f808075599697b18038e",
+                    "cards": 55,
+                    "tab": "GA 171 Lecture 05"
+                },
+                {
+                    "name": "GA 171 Lecture 06",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 06",
+                    "version": "64295f43da003abd5bf497f8bc3bf4df2543bf36f05a53453432b8de3b5f8a11",
+                    "cards": 55,
+                    "tab": "GA 171 Lecture 06"
+                },
+                {
+                    "name": "GA 171 Lecture 07, I",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 07, I",
+                    "version": "2aa0e431b747b17a1791a5410c041d6452e4c9d21c29a3135ccf21c9c7b03f9c",
+                    "cards": 39,
+                    "tab": "GA 171 Lecture 07, I"
+                },
+                {
+                    "name": "GA 171 Lecture 07, II",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 07, II",
+                    "version": "b68f8c5183db5ae8301348214ed3a9d04554384a4020b33d0fec7b286cfd7fcd",
+                    "cards": 38,
+                    "tab": "GA 171 Lecture 07, II"
+                },
+                {
+                    "name": "GA 171 Lecture 08",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 08",
+                    "version": "61262b22ea18bff32061704ccabcff68def9b0ad7f0ed479add2ec47e9d136af",
+                    "cards": 53,
+                    "tab": "GA 171 Lecture 08"
+                },
+                {
+                    "name": "GA 171 Lecture 09",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 09",
+                    "version": "8217d16f6bc3edf41b6f0e04e5effc43da4cc91d9dfd7610f72c269e7c5f22b8",
+                    "cards": 55,
+                    "tab": "GA 171 Lecture 09"
+                },
+                {
+                    "name": "GA 171 Lecture 10",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 10",
+                    "version": "bdb4f1650618248cd0eae7c1fb1f88494900e6743caede1f9b3ef31c36fdf421",
+                    "cards": 44,
+                    "tab": "GA 171 Lecture 10"
+                },
+                {
+                    "name": "GA 171 Lecture 11",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 11",
+                    "version": "6d346f925c9ce86964d9466c6344c2b6db24b33ead96347ea5addc8258dabce8",
+                    "cards": 48,
+                    "tab": "GA 171 Lecture 11"
+                },
+                {
+                    "name": "GA 171 Lecture 12",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 12",
+                    "version": "67c76500e8e848cc8a4acd65abe5d9b11ddc3596425d74377277f5c81f51c60e",
+                    "cards": 45,
+                    "tab": "GA 171 Lecture 12"
+                },
+                {
+                    "name": "GA 171 Lecture 13",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 13",
+                    "version": "7da50bdab501c86c5d871b5ac35995b1f7d3fd970c6e6a8c562bf3950fa9e63c",
+                    "cards": 42,
+                    "tab": "GA 171 Lecture 13"
+                },
+                {
+                    "name": "GA 171 Lecture 14",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 14",
+                    "version": "b53598c4ba4d65eab32395b70f48b8f71c1058cab7d62a9bc0cf8ddca89f831d",
+                    "cards": 53,
+                    "tab": "GA 171 Lecture 14"
+                },
+                {
+                    "name": "GA 171 Lecture 15",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 15",
+                    "version": "a7af579877b8dda2877e0a3853224fb214695d1c2212a367a5344959a8c00d31",
+                    "cards": 52,
+                    "tab": "GA 171 Lecture 15"
+                },
+                {
+                    "name": "GA 171 Lecture 16",
+                    "source": "GA 171 Inner Impulses of Evolution.xlsx#GA 171 Lecture 16",
+                    "version": "ad7253dbedba7dafcfd75f68dcaddaeb9a0a622186c299056583a8ce7bf611e3",
+                    "cards": 54,
+                    "tab": "GA 171 Lecture 16"
+                }
+            ]
+        },
+        {
             "file": "GA 172 The Karma of Vocation.xlsx",
             "bytes": 51610,
             "sha256": "0fd79f1808d6bef24e3837f5541d9e8cef44972be64f0584f3e0abb69fe651da",
@@ -18597,6 +19026,509 @@
                     "version": "fabe78029c891ff7d6b23237658871677dee8bc406d3c665cfd4ae92be5c9cf2",
                     "cards": 49,
                     "tab": "GA 172 Lecture 10, part 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 173a Contemporary History I.xlsx",
+            "bytes": 43827,
+            "sha256": "2f1782818363c644e2a0494d44342b1ed0eaccbc5cea60ef3b31f3308f35e37e",
+            "group": [
+                "GA",
+                "GA 173a Contemporary History I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 173a Lecture 01, I",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 01, I",
+                    "version": "49a11a3213cfffa199e01adb943520345b7f83e5dce2be6458f34de4676da6b7",
+                    "cards": 52,
+                    "tab": "GA 173a Lecture 01, I"
+                },
+                {
+                    "name": "GA 173a Lecture 01, II",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 01, II",
+                    "version": "3ebac165b6c1d88ee30dc37222b314706b7378a6f7057abeffd5708086247a3e",
+                    "cards": 48,
+                    "tab": "GA 173a Lecture 01, II"
+                },
+                {
+                    "name": "GA 173a Lecture 02",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 02",
+                    "version": "bf407ac5af59ef8681c9f256e37079670bf9c6e12920958f71dbc2340f344ec4",
+                    "cards": 56,
+                    "tab": "GA 173a Lecture 02"
+                },
+                {
+                    "name": "GA 173a Lecture 03",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 03",
+                    "version": "eb138d60f56fac80efd73942a1e19a6f684c8cb75b23f94cef59bf07c45fa01f",
+                    "cards": 53,
+                    "tab": "GA 173a Lecture 03"
+                },
+                {
+                    "name": "GA 173a Lecture 04, I",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 04, I",
+                    "version": "131779d51f41f5ffc28d957f206ff635d2e25f2fddd8dd0f9b3d425d417d15e3",
+                    "cards": 44,
+                    "tab": "GA 173a Lecture 04, I"
+                },
+                {
+                    "name": "GA 173a Lecture 04, II",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 04, II",
+                    "version": "3f733e0881f2b368e88d6d9234dcc0007e9538b2ead10620d06a7a29aa7c0bfc",
+                    "cards": 42,
+                    "tab": "GA 173a Lecture 04, II"
+                },
+                {
+                    "name": "GA 173a Lecture 05, I",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 05, I",
+                    "version": "ce01b9590b1d3ba4e5098b310ec345c2d16f3eaf96b6701c142315bca77a8722",
+                    "cards": 36,
+                    "tab": "GA 173a Lecture 05, I"
+                },
+                {
+                    "name": "GA 173a Lecture 05, II",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 05, II",
+                    "version": "01015e5714c94aca9782d522edf6060d7d77ad75e29a9a81b98e362df4e3e39f",
+                    "cards": 51,
+                    "tab": "GA 173a Lecture 05, II"
+                },
+                {
+                    "name": "GA 173a Lecture 06",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 06",
+                    "version": "233c1ae807de18c723c7838f5e6439425f050e7af9813c872b814730f9a8fe5d",
+                    "cards": 57,
+                    "tab": "GA 173a Lecture 06"
+                },
+                {
+                    "name": "GA 173a Lecture 07, I",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 07, I",
+                    "version": "8dc4d19007378e0e28bb540e3a2a8cbeb05d757cceda575670d18162a7dee94e",
+                    "cards": 48,
+                    "tab": "GA 173a Lecture 07, I"
+                },
+                {
+                    "name": "GA 173a Lecture 07, II",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 07, II",
+                    "version": "c97c784e8ca3693497df41706d41d154115937d981aa2f49b21531aa18ba995c",
+                    "cards": 48,
+                    "tab": "GA 173a Lecture 07, II"
+                },
+                {
+                    "name": "GA 173a Lecture 07, III",
+                    "source": "GA 173a Contemporary History I.xlsx#GA 173a Lecture 07, III",
+                    "version": "07e84e44fc237cd4a38debc587ec3f64ca9fa60f984b8342fb22702db19a08a3",
+                    "cards": 54,
+                    "tab": "GA 173a Lecture 07, III"
+                }
+            ]
+        },
+        {
+            "file": "GA 173b Contemporary History II.xlsx",
+            "bytes": 41918,
+            "sha256": "5cfa102a3ae768d38e17f2f7266b14cb07c005074b8293a87bb78d0e60855a47",
+            "group": [
+                "GA",
+                "GA 173b Contemporary History II"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 173b Lecture 08",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 08",
+                    "version": "741431359f70703faffe4e42fb9b6fca96b6e1bb668070ab1da752d871589975",
+                    "cards": 58,
+                    "tab": "GA 173b Lecture 08"
+                },
+                {
+                    "name": "GA 173b Lecture 09",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 09",
+                    "version": "703e38a715722a5066d7d985ed7ed1327c2de1915777f4f6e73588dfe3bf6420",
+                    "cards": 57,
+                    "tab": "GA 173b Lecture 09"
+                },
+                {
+                    "name": "GA 173b Lecture 10, I",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 10, I",
+                    "version": "65db52e438646bc4dcdb92f995aca54330d915f3fc01878a8630c210f409431e",
+                    "cards": 43,
+                    "tab": "GA 173b Lecture 10, I"
+                },
+                {
+                    "name": "GA 173b Lecture 10, II",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 10, II",
+                    "version": "07ebb7815f230dd8831773efdcce0f20b3ceb958fb1d3017049ae578cfcea465",
+                    "cards": 46,
+                    "tab": "GA 173b Lecture 10, II"
+                },
+                {
+                    "name": "GA 173b Lecture 11",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 11",
+                    "version": "f0453b4ab65e80778fbaeaa7b49bfddabe806fe09c1f9d7ce4fc9357a678dc4d",
+                    "cards": 54,
+                    "tab": "GA 173b Lecture 11"
+                },
+                {
+                    "name": "GA 173b Lecture 12, I",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 12, I",
+                    "version": "1532bad86d1bf0cf4c9479f69622fdd487b1fc3d15837f4a7246254dafb4745c",
+                    "cards": 36,
+                    "tab": "GA 173b Lecture 12, I"
+                },
+                {
+                    "name": "GA 173b Lecture 12, II",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 12, II",
+                    "version": "e279ba367d0b53b75ab1fd573c10684343aced4e8966de6c526aa2dcad525c84",
+                    "cards": 39,
+                    "tab": "GA 173b Lecture 12, II"
+                },
+                {
+                    "name": "GA 173b Lecture 13",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 13",
+                    "version": "bf1270cec30ce8e06991ed3994bf213f3bbaf6c40882a88e24a87118bc77643b",
+                    "cards": 55,
+                    "tab": "GA 173b Lecture 13"
+                },
+                {
+                    "name": "GA 173b Lecture 14",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 14",
+                    "version": "6a79555da67228c40c29d8f24d50abe14d3706e94ffcbf9df72bce4bad2e627a",
+                    "cards": 48,
+                    "tab": "GA 173b Lecture 14"
+                },
+                {
+                    "name": "GA 173b Lecture 15",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 15",
+                    "version": "8556ae0324ce18dca8f997969cafe35588318df874eafd2138498d3d3852963c",
+                    "cards": 45,
+                    "tab": "GA 173b Lecture 15"
+                },
+                {
+                    "name": "GA 173b Lecture 16, I",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 16, I",
+                    "version": "c499345042e1fd13cbc5f81feda255c3b8e57de7f49aaa8db4fe50cd971c2ab8",
+                    "cards": 43,
+                    "tab": "GA 173b Lecture 16, I"
+                },
+                {
+                    "name": "GA 173b Lecture 16, II",
+                    "source": "GA 173b Contemporary History II.xlsx#GA 173b Lecture 16, II",
+                    "version": "6636fe1113445d4fbea737ec60d47d050d48b67358143d5a5219e432aca826da",
+                    "cards": 42,
+                    "tab": "GA 173b Lecture 16, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 173c Contemporary History III.xlsx",
+            "bytes": 35952,
+            "sha256": "95f7b1cc23a1f2fa32cd935362a30a49fb556908cafb70cbdf7bf46b695bbdf0",
+            "group": [
+                "GA",
+                "GA 173c Contemporary History III"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 173c Lecture 17",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 17",
+                    "version": "4f6bd515163e43af10531e45fe751b6fad86ef7deaff29d3338e8c1cd979fbac",
+                    "cards": 55,
+                    "tab": "GA 173c Lecture 17"
+                },
+                {
+                    "name": "GA 173c Lecture 18",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 18",
+                    "version": "0f0667b389eb12595008909d42a655097c8580030d6e50a5343bd9fb3cdba87e",
+                    "cards": 56,
+                    "tab": "GA 173c Lecture 18"
+                },
+                {
+                    "name": "GA 173c Lecture 19, I",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 19, I",
+                    "version": "5580a6ab8407f189bd07715fbc028d25c62bb1869c8257f6ecbf8a6a024cb255",
+                    "cards": 50,
+                    "tab": "GA 173c Lecture 19, I"
+                },
+                {
+                    "name": "GA 173c Lecture 19, II",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 19, II",
+                    "version": "36d873c04bcc25233f01366308ac4b642da9644f224a234c1f64d797375cd0ae",
+                    "cards": 53,
+                    "tab": "GA 173c Lecture 19, II"
+                },
+                {
+                    "name": "GA 173c Lecture 20",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 20",
+                    "version": "3738fe23b397f14dfc84448e717d9c0cbfa85da80c95ee52ad4a8049a6d95004",
+                    "cards": 42,
+                    "tab": "GA 173c Lecture 20"
+                },
+                {
+                    "name": "GA 173c Lecture 21",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 21",
+                    "version": "557344f734b5ee53777172f5043a7a37bb4f59b132d3b1dc6bf6c859352d2280",
+                    "cards": 49,
+                    "tab": "GA 173c Lecture 21"
+                },
+                {
+                    "name": "GA 173c Lecture 22",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 22",
+                    "version": "0e0c90b0803da3e28eb3e64d2f923dae5f8c1f3e6c841ebde466ce4277d8cdd1",
+                    "cards": 59,
+                    "tab": "GA 173c Lecture 22"
+                },
+                {
+                    "name": "GA 173c Lecture 23",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 23",
+                    "version": "a40a3a16584d6c0e101a422c3976b706e5950fd78df03200b8728ce9c95aa535",
+                    "cards": 53,
+                    "tab": "GA 173c Lecture 23"
+                },
+                {
+                    "name": "GA 173c Lecture 24, I",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 24, I",
+                    "version": "fa1b891956df7e3375608bd902cba910922a2a5e4b2a0049bfec1c01b2396444",
+                    "cards": 47,
+                    "tab": "GA 173c Lecture 24, I"
+                },
+                {
+                    "name": "GA 173c Lecture 24, II",
+                    "source": "GA 173c Contemporary History III.xlsx#GA 173c Lecture 24, II",
+                    "version": "ee68c541db71fbcf67ad54cdc4a223cbc527900dc92d094bb139b43bb88baf78",
+                    "cards": 43,
+                    "tab": "GA 173c Lecture 24, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 174a Central Europe.xlsx",
+            "bytes": 46667,
+            "sha256": "113764c2728dce9d112ce1be87c2f3c91373b8677a23a732194a920f7dffd717",
+            "group": [
+                "GA",
+                "GA 174a Central Europe"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 174a Lecture 01",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 01",
+                    "version": "ae29ac827a0246de3e6164d745bd828231f1287e2874eefd1ea81e48df664f0a",
+                    "cards": 51,
+                    "tab": "GA 174a Lecture 01"
+                },
+                {
+                    "name": "GA 174a Lecture 02",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 02",
+                    "version": "a2fb3708404dabc02c84f7c8c18b25972ddd8f20e0dab2f39b2c601e5f25d213",
+                    "cards": 57,
+                    "tab": "GA 174a Lecture 02"
+                },
+                {
+                    "name": "GA 174a Lecture 03",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 03",
+                    "version": "2571cc8ffd8ab58f4c13195c8124590315602688269e50d70302b8bdc3ed6230",
+                    "cards": 58,
+                    "tab": "GA 174a Lecture 03"
+                },
+                {
+                    "name": "GA 174a Lecture 04",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 04",
+                    "version": "a744c1174e14d3bc7f75f878950dddb15a7b6973ef9205eb35e0319ad56b9a0f",
+                    "cards": 54,
+                    "tab": "GA 174a Lecture 04"
+                },
+                {
+                    "name": "GA 174a Lecture 05",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 05",
+                    "version": "0fbeed17aa0bb6ad2f2184cc76e16306b74fa92d8d3e5534b925e868d40ed89a",
+                    "cards": 59,
+                    "tab": "GA 174a Lecture 05"
+                },
+                {
+                    "name": "GA 174a Lecture 06",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 06",
+                    "version": "492a0cdeb800504b67b3843ffaef2f3218126062e2f301274b438267f5ce41a0",
+                    "cards": 58,
+                    "tab": "GA 174a Lecture 06"
+                },
+                {
+                    "name": "GA 174a Lecture 07",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 07",
+                    "version": "c1804b379c6d1857ab5dcd4310aaa8c02ceca3b61315d84d8d9690f8a1727d44",
+                    "cards": 52,
+                    "tab": "GA 174a Lecture 07"
+                },
+                {
+                    "name": "GA 174a Lecture 08",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 08",
+                    "version": "af53b6e3b913334876728448f8c2e7e949c7457743df55c51cb45369c070fb98",
+                    "cards": 57,
+                    "tab": "GA 174a Lecture 08"
+                },
+                {
+                    "name": "GA 174a Lecture 09",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 09",
+                    "version": "62fb3a9920c2bfc3b539c1fdf8c8b62095acad0b36792c712eea2ded45345d6f",
+                    "cards": 51,
+                    "tab": "GA 174a Lecture 09"
+                },
+                {
+                    "name": "GA 174a Lecture 10",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 10",
+                    "version": "ba0f42e89fe9c6c67285d745b20f9170b50c33d57c378acb1f3cbc3e4862fc4c",
+                    "cards": 53,
+                    "tab": "GA 174a Lecture 10"
+                },
+                {
+                    "name": "GA 174a Lecture 11",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 11",
+                    "version": "8794e9d44b881cac1f7782f8cb906632264c4e7603426ab7525402b275c44ed3",
+                    "cards": 55,
+                    "tab": "GA 174a Lecture 11"
+                },
+                {
+                    "name": "GA 174a Lecture 12",
+                    "source": "GA 174a Central Europe.xlsx#GA 174a Lecture 12",
+                    "version": "b1cf89a41f72386d58f34a6ab1b9f0b49058be4593027a9b2013914426f8620f",
+                    "cards": 55,
+                    "tab": "GA 174a Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 174b Background of World War I.xlsx",
+            "bytes": 64133,
+            "sha256": "b267e0813b214f949c60b924ad4d8cc241d217dc4c3f391b9e03127373d1e6c6",
+            "group": [
+                "GA",
+                "GA 174b Background of World War I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 174b Lecture 01",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 01",
+                    "version": "42a1e8c07c4e3dbb7c164fa2137f4cf1734100737e75e0e8f6ae88c30f0db2ba",
+                    "cards": 46,
+                    "tab": "GA 174b Lecture 01"
+                },
+                {
+                    "name": "GA 174b Lecture 02",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 02",
+                    "version": "ac51c27d289f972e7821548094da5989337d8e1e4b2da71afb14b1a874096036",
+                    "cards": 58,
+                    "tab": "GA 174b Lecture 02"
+                },
+                {
+                    "name": "GA 174b Lecture 03",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 03",
+                    "version": "b985ee9a21f08154b1f368551980e7956aa27853b768e1220232c13e938eba58",
+                    "cards": 60,
+                    "tab": "GA 174b Lecture 03"
+                },
+                {
+                    "name": "GA 174b Lecture 04",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 04",
+                    "version": "ad587b97c6da6c4712ea15e3359820d013353c5a18bf70db047250e8d270583a",
+                    "cards": 42,
+                    "tab": "GA 174b Lecture 04"
+                },
+                {
+                    "name": "GA 174b Lecture 05",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 05",
+                    "version": "693890e702c779e82a27bc12f03837d5618371e922ccdcc10a578c6cfd0b5c84",
+                    "cards": 52,
+                    "tab": "GA 174b Lecture 05"
+                },
+                {
+                    "name": "GA 174b Lecture 06",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 06",
+                    "version": "4377b04a8d06ad716e46d74cb2f84bedea4f47294fe91e543e25fe3db73b74b5",
+                    "cards": 56,
+                    "tab": "GA 174b Lecture 06"
+                },
+                {
+                    "name": "GA 174b Lecture 07",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 07",
+                    "version": "c66ee40dacaa5dc24d8cd5d2c749a35a07d77e4463f49f249dcb6a5b2aacf524",
+                    "cards": 55,
+                    "tab": "GA 174b Lecture 07"
+                },
+                {
+                    "name": "GA 174b Lecture 08",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 08",
+                    "version": "49e0b88683ff9c87bb2232ee65365ac74d38e131b2a4723407ca6c872b0e643e",
+                    "cards": 55,
+                    "tab": "GA 174b Lecture 08"
+                },
+                {
+                    "name": "GA 174b Lecture 09, I",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 09, I",
+                    "version": "e21f0dc7005bfa10f70b55bd8382c8ae48b55b65098119a7dcde6282c7dd993f",
+                    "cards": 37,
+                    "tab": "GA 174b Lecture 09, I"
+                },
+                {
+                    "name": "GA 174b Lecture 09, II",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 09, II",
+                    "version": "27fdda74666d51585373d39de40921e0b8187a229907bd39fcd672d5ea1333bc",
+                    "cards": 36,
+                    "tab": "GA 174b Lecture 09, II"
+                },
+                {
+                    "name": "GA 174b Lecture 10",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 10",
+                    "version": "a414cf8739b0c47076d04206790bad1b3de0ea8b981cd02aacacb7835868269c",
+                    "cards": 56,
+                    "tab": "GA 174b Lecture 10"
+                },
+                {
+                    "name": "GA 174b Lecture 11",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 11",
+                    "version": "14018899b67ccf22897ab11cce0f8965e71cff5f67d39732f03acd0b66b64237",
+                    "cards": 58,
+                    "tab": "GA 174b Lecture 11"
+                },
+                {
+                    "name": "GA 174b Lecture 12",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 12",
+                    "version": "306c45322f92efc8394b4233b29b99145ab16846cb21caea699c33bc24819e1d",
+                    "cards": 56,
+                    "tab": "GA 174b Lecture 12"
+                },
+                {
+                    "name": "GA 174b Lecture 13",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 13",
+                    "version": "2a992634ef9b01024f98a881a82b6dd204ca3f806b7ecf83183331f7a868dcc4",
+                    "cards": 57,
+                    "tab": "GA 174b Lecture 13"
+                },
+                {
+                    "name": "GA 174b Lecture 14",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 14",
+                    "version": "24b3fc1dabfd1ecb6f869f6a56fcf1dac22b1b5f2c6bc34272a72206c0901b34",
+                    "cards": 53,
+                    "tab": "GA 174b Lecture 14"
+                },
+                {
+                    "name": "GA 174b Lecture 15",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 15",
+                    "version": "47b4d2b39949575a9203f16b1b68255c88d429b81d5623b5c3ae6058c2f632ee",
+                    "cards": 55,
+                    "tab": "GA 174b Lecture 15"
+                },
+                {
+                    "name": "GA 174b Lecture 16, I",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 16, I",
+                    "version": "804b56356625f46b2fbdfd6465c387c6b914e3e714eb7e2179d37ce252646715",
+                    "cards": 41,
+                    "tab": "GA 174b Lecture 16, I"
+                },
+                {
+                    "name": "GA 174b Lecture 16, II",
+                    "source": "GA 174b Background of World War I.xlsx#GA 174b Lecture 16, II",
+                    "version": "19bda9dbdb889c6323b9f2e63e772d08e21e816ba96b515b03bc637d859e4ea6",
+                    "cards": 43,
+                    "tab": "GA 174b Lecture 16, II"
                 }
             ]
         },

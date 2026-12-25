@@ -1,0 +1,20 @@
+{
+  "file": "GA 167 Present and Past.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA167/English/SOL/",
+  "places": "Berlin, 13 February to 30 May 1916",
+  "tabs": [
+    {"id": "01", "name": "GA 167 Lecture 01", "page": "19160213p01.html"},
+    {"id": "02", "name": "GA 167 Lecture 02", "page": "19160307p01.html"},
+    {"id": "03", "name": "GA 167 Lecture 03", "page": "19160328p01.html"},
+    {"id": "04", "name": "GA 167 Lecture 04", "page": "19160404p01.html"},
+    {"id": "05a", "name": "GA 167 Lecture 05, I", "page": "19160411p01.html", "from": 1, "to": 23},
+    {"id": "05b", "name": "GA 167 Lecture 05, II", "page": "19160411p01.html", "from": 24},
+    {"id": "06", "name": "GA 167 Lecture 06", "page": "19160418p01.html"},
+    {"id": "07", "name": "GA 167 Lecture 07", "page": "19160425p01.html"},
+    {"id": "08", "name": "GA 167 Lecture 08", "page": "19160502p01.html"},
+    {"id": "09", "name": "GA 167 Lecture 09", "page": "19160509p01.html"},
+    {"id": "10", "name": "GA 167 Lecture 10", "page": "19160516p01.html"},
+    {"id": "11", "name": "GA 167 Lecture 11", "page": "19160523p01.html"},
+    {"id": "12", "name": "GA 167 Lecture 12", "page": "19160530p01.html"}
+  ]
+}

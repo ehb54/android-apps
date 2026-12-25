@@ -1,0 +1,19 @@
+{
+  "file": "GA 174a Central Europe.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA174a/English/SOL/",
+  "places": "Munich, 13 September 1914 to 4 May 1918",
+  "tabs": [
+    {"id": "01", "name": "GA 174a Lecture 01", "page": "19140913p01.html"},
+    {"id": "02", "name": "GA 174a Lecture 02", "page": "19141203p01.html"},
+    {"id": "03", "name": "GA 174a Lecture 03", "page": "19150323p01.html"},
+    {"id": "04", "name": "GA 174a Lecture 04", "page": "19151129p01.html"},
+    {"id": "05", "name": "GA 174a Lecture 05", "page": "19160318p01.html"},
+    {"id": "06", "name": "GA 174a Lecture 06", "page": "19160320p01.html"},
+    {"id": "07", "name": "GA 174a Lecture 07", "page": "19170519p01.html"},
+    {"id": "08", "name": "GA 174a Lecture 08", "page": "19170520p01.html"},
+    {"id": "09", "name": "GA 174a Lecture 09", "page": "https://rsarchive.org/Lectures/MissMich/19180214p01.html"},
+    {"id": "10", "name": "GA 174a Lecture 10", "page": "https://rsarchive.org/Lectures/MissMich/19180217p01.html"},
+    {"id": "11", "name": "GA 174a Lecture 11", "page": "19180502p01.html"},
+    {"id": "12", "name": "GA 174a Lecture 12", "page": "19180504p01.html"}
+  ]
+}
