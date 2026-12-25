@@ -1,0 +1,18 @@
+{
+  "file": "GA 273 The Faust Problem.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA273/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 273 Lecture 01", "page": "19161210.html", "places": "Dornach, 10 December 1916"},
+    {"id": "02", "name": "GA 273 Lecture 02", "page": "19170127.html", "places": "Dornach, 27 January 1917"},
+    {"id": "03", "name": "GA 273 Lecture 03", "page": "19171102.html", "places": "Dornach, 2 November 1917"},
+    {"id": "04", "name": "GA 273 Lecture 04", "page": "19171103.html", "places": "Dornach, 3 November 1917"},
+    {"id": "05", "name": "GA 273 Lecture 05", "page": "19171104.html", "places": "Dornach, 4 November 1917"},
+    {"id": "06", "name": "GA 273 Lecture 06", "page": "https://rsarchive.org/Lectures/GA273/English/Singles/19180612p01.html", "places": "Prague, 12 June 1918"},
+    {"id": "07", "name": "GA 273 Lecture 07", "page": "19180927.html", "places": "Dornach, 27 September 1918"},
+    {"id": "08", "name": "GA 273 Lecture 08", "page": "19180928.html", "places": "Dornach, 28 September 1918"},
+    {"id": "09", "name": "GA 273 Lecture 09", "page": "19180929.html", "places": "Dornach, 29 September 1918"},
+    {"id": "10", "name": "GA 273 Lecture 10", "page": "19190117.html", "places": "Dornach, 17 January 1919"},
+    {"id": "11", "name": "GA 273 Lecture 11", "page": "19190118.html", "places": "Dornach, 18 January 1919"},
+    {"id": "12", "name": "GA 273 Lecture 12", "page": "19190119.html", "places": "Dornach, 19 January 1919"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file": "GA 228 Man Past Present and Future.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA228/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 228 Lecture 01", "page": "19230727p01.html", "places": "Dornach, 27 July 1923"},
+    {"id": "02", "name": "GA 228 Lecture 02", "page": "19230728p01.html", "places": "Dornach, 28 July 1923"},
+    {"id": "03", "name": "GA 228 Lecture 03", "page": "https://rsarchive.org/Lectures/GA291/English/RSPC1935/19230729p01.html#1-38 19230729p01.html#39-40 https://rsarchive.org/Lectures/GA291/English/RSPC1935/19230729p01.html#39-56", "places": "Dornach, 29 July 1923"},
+    {"id": "04", "name": "GA 228 Lecture 04", "page": "https://rsarchive.org/Lectures/GA228/English/Singles/19230902p01.html", "places": "London, 2 September 1923"},
+    {"id": "05", "name": "GA 228 Lecture 05", "page": "19230909p01.html", "places": "Dornach, 9 September 1923"},
+    {"id": "06", "name": "GA 228 Lecture 06", "page": "https://rsarchive.org/Lectures/GA228/English/RSP1966/19230910p01.html", "places": "Dornach, 10 September 1923"},
+    {"id": "07", "name": "GA 228 Lecture 07", "page": "https://rsarchive.org/Lectures/GA228/English/RSP1966/19230914p01.html", "places": "Stuttgart, 14 September 1923"},
+    {"id": "08", "name": "GA 228 Lecture 08", "page": "https://rsarchive.org/Lectures/GA228/English/RSP1966/19230915p01.html", "places": "Stuttgart, 15 September 1923"},
+    {"id": "09", "name": "GA 228 Lecture 09", "page": "https://rsarchive.org/Lectures/GA228/English/RSP1966/19230916p01.html", "places": "Stuttgart, 16 September 1923"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "file": "GA 272 Faust the Striving Human Being.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA272/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 272 Lecture 01", "page": "19100123.html", "places": "Strasbourg, 23 January 1910"},
+    {"id": "02", "name": "GA 272 Lecture 02", "page": "19111217.html", "places": "Berlin, 17 December 1911"},
+    {"id": "03", "name": "GA 272 Lecture 03", "page": "https://rsarchive.org/Lectures/Festivals/19150404f01.html", "places": "Dornach, 4 April 1915"},
+    {"id": "04", "name": "GA 272 Lecture 04", "page": "https://rsarchive.org/Lectures/Festivals/19150411f01.html", "places": "Dornach, 11 April 1915"},
+    {"id": "05", "name": "GA 272 Lecture 05", "page": "https://rsarchive.org/Lectures/Festivals/19150522f01.html", "places": "Dornach, 22 May 1915"},
+    {"id": "06", "name": "GA 272 Lecture 06", "page": "19150814.html", "places": "Dornach, 14 August 1915"},
+    {"id": "07", "name": "GA 272 Lecture 07", "page": "19150815.html", "places": "Dornach, 15 August 1915"},
+    {"id": "08", "name": "GA 272 Lecture 08", "page": "19150816.html", "places": "Dornach, 16 August 1915"},
+    {"id": "09", "name": "GA 272 Lecture 09", "page": "19160819.html", "places": "Dornach, 19 August 1916"},
+    {"id": "10", "name": "GA 272 Lecture 10", "page": "19160820.html", "places": "Dornach, 20 August 1916"},
+    {"id": "11", "name": "GA 272 Lecture 11", "page": "19160904.html", "places": "Dornach, 4 September 1916"},
+    {"id": "12", "name": "GA 272 Lecture 12", "page": "19160909.html", "places": "Dornach, 9 September 1916"},
+    {"id": "13", "name": "GA 272 Lecture 13", "page": "19160910.html", "places": "Dornach, 10 September 1916"},
+    {"id": "14", "name": "GA 272 Lecture 14", "page": "19160911.html", "places": "Dornach, 11 September 1916"}
+  ]
+}

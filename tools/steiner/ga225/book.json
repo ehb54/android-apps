@@ -1,0 +1,19 @@
+{
+  "file": "GA 225 Three Perspectives.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA225/English/SOL/",
+  "places": "Dornach, 5 May to 23 September 1923",
+  "tabs": [
+    {"id": "01", "name": "GA 225 Lecture 01", "page": "19230505p01.html"},
+    {"id": "02", "name": "GA 225 Lecture 02", "page": "19230506p01.html"},
+    {"id": "03", "name": "GA 225 Lecture 03", "page": "19230701p01.html"},
+    {"id": "04", "name": "GA 225 Lecture 04", "page": "19230706p01.html"},
+    {"id": "05", "name": "GA 225 Lecture 05", "page": "19230707p01.html"},
+    {"id": "06", "name": "GA 225 Lecture 06", "page": "19230708p01.html"},
+    {"id": "07", "name": "GA 225 Lecture 07", "page": "https://rsarchive.org/Lectures/GA225/English/Singles/19230715p01.html"},
+    {"id": "08", "name": "GA 225 Lecture 08", "page": "19230720p01.html"},
+    {"id": "09", "name": "GA 225 Lecture 09", "page": "19230721p01.html"},
+    {"id": "10", "name": "GA 225 Lecture 10", "page": "19230722p01.html"},
+    {"id": "11", "name": "GA 225 Lecture 11", "page": "https://rsarchive.org/Lectures/GA225/English/Singles/19230922p02.html"},
+    {"id": "12", "name": "GA 225 Lecture 12", "page": "19230923p01.html"}
+  ]
+}
