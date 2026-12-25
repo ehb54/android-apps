@@ -1,0 +1,16 @@
+{
+  "file": "GA 253 Community Life.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA253/English/AP1991/",
+  "tabs": [
+    {"id": "01", "name": "GA 253 Lecture 01", "page": "19150910p01.html"},
+    {"id": "02", "name": "GA 253 Lecture 02", "page": "19150911p01.html"},
+    {"id": "03", "name": "GA 253 Lecture 03", "page": "19150912p01.html"},
+    {"id": "04", "name": "GA 253 Lecture 04", "page": "19150913p01.html"},
+    {"id": "05", "name": "GA 253 Lecture 05", "page": "19150914p01.html"},
+    {"id": "06", "name": "GA 253 Lecture 06", "page": "19150915p01.html"},
+    {"id": "07", "name": "GA 253 Lecture 07", "page": "19150916p01.html"},
+    {"id": "08", "name": "GA 253 Address of 21 August", "page": "19150821p01.html", "from": 1, "to": 39},
+    {"id": "09a", "name": "GA 253 Address of 22 August, I", "page": "19150822p01.html", "from": 1, "to": 32},
+    {"id": "09b", "name": "GA 253 Address of 22 August, II", "page": "19150822p01.html", "from": 33}
+  ]
+}

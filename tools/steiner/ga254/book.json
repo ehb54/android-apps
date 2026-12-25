@@ -1,0 +1,22 @@
+{
+  "file": "GA 254 Occult Movement.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA254/English/RSP1973/",
+  "tabs": [
+    {"id": "01", "name": "GA 254 Lecture 01", "page": "19151010p01.html"},
+    {"id": "02a", "name": "GA 254 Lecture 02, I", "page": "19151011p01.html", "from": 1, "to": 31},
+    {"id": "02b", "name": "GA 254 Lecture 02, II", "page": "19151011p01.html", "from": 32},
+    {"id": "03", "name": "GA 254 Lecture 03", "page": "19151016p01.html"},
+    {"id": "04", "name": "GA 254 Lecture 04", "page": "19151017p01.html"},
+    {"id": "05", "name": "GA 254 Lecture 05", "page": "19151018p01.html", "from": 1, "to": 44},
+    {"id": "06", "name": "GA 254 Lecture 06", "page": "19151019p01.html"},
+    {"id": "07", "name": "GA 254 Lecture 07", "page": "19151022p01.html"},
+    {"id": "08", "name": "GA 254 Lecture 08", "page": "19151023p01.html"},
+    {"id": "09", "name": "GA 254 Lecture 09", "page": "19151024p01.html"},
+    {"id": "10a", "name": "GA 254 Lecture 10, I", "page": "19151025p01.html", "from": 1, "to": 31},
+    {"id": "10b", "name": "GA 254 Lecture 10, II", "page": "19151025p01.html", "from": 32},
+    {"id": "11", "name": "GA 254 Lecture 11", "page": "https://rsarchive.org/Lectures/GA254/English/SOL/19151031.html"},
+    {"id": "12a", "name": "GA 254 Lecture 12, I", "page": "https://rsarchive.org/Lectures/GA254/English/SOL/19151101.html", "from": 1, "to": 28},
+    {"id": "12b", "name": "GA 254 Lecture 12, II", "page": "https://rsarchive.org/Lectures/GA254/English/SOL/19151101.html", "from": 29},
+    {"id": "13", "name": "GA 254 Lecture 13", "page": "https://rsarchive.org/Lectures/GA254/English/SOL/19151107.html"}
+  ]
+}

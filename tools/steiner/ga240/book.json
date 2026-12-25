@@ -1,0 +1,21 @@
+{
+  "file": "GA 240 Karmic Relationships VI, VIII.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA240/English/RSP1971/",
+  "tabs": [
+    {"id": "01", "name": "GA 240 Lecture 01", "page": "19240125p01.html"},
+    {"id": "02", "name": "GA 240 Lecture 02", "page": "19240416p01.html"},
+    {"id": "03", "name": "GA 240 Lecture 03", "page": "19240128p01.html"},
+    {"id": "04", "name": "GA 240 Lecture 04", "page": "19240206p01.html"},
+    {"id": "05", "name": "GA 240 Lecture 05", "page": "19240409p01.html"},
+    {"id": "06", "name": "GA 240 Lecture 06", "page": "19240601p01.html"},
+    {"id": "07", "name": "GA 240 Lecture 07", "page": "19240718p01.html"},
+    {"id": "08", "name": "GA 240 Lecture 08", "page": "19240719p01.html"},
+    {"id": "09", "name": "GA 240 Lecture 09", "page": "19240720p01.html"},
+    {"id": "10", "name": "GA 240 Lecture 10", "page": "https://rsarchive.org/Lectures/GA240/English/SOL/19240812p01.html#1-23 https://rsarchive.org/Lectures/GA240/English/RSP1975/19240812v01.html https://rsarchive.org/Lectures/GA240/English/SOL/19240812p01.html#53-61"},
+    {"id": "11", "name": "GA 240 Lecture 11", "page": "https://rsarchive.org/Lectures/GA240/English/RSP1975/19240814v01.html"},
+    {"id": "12", "name": "GA 240 Lecture 12", "page": "https://rsarchive.org/Lectures/GA240/English/RSP1975/19240821v01.html"},
+    {"id": "13", "name": "GA 240 Lecture 13", "page": "https://rsarchive.org/Lectures/GA240/English/SOL/19240824a01.html#1-13 https://rsarchive.org/Lectures/GA240/English/RSP1975/19240824a01.html"},
+    {"id": "14", "name": "GA 240 Lecture 14", "page": "https://rsarchive.org/Lectures/GA240/English/RSP1975/19240824p01.html"},
+    {"id": "15", "name": "GA 240 Lecture 15", "page": "https://rsarchive.org/Lectures/GA240/English/RSP1975/19240827p01.html"}
+  ]
+}

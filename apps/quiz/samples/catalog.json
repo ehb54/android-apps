@@ -12542,6 +12542,745 @@
             ]
         },
         {
+            "file": "GA 240 Karmic Relationships VI, VIII.xlsx",
+            "bytes": 54314,
+            "sha256": "7220cc6249950d014a32a74cc5e3658e18b5b52af8baa8480acb6e2bc6a458f8",
+            "group": [
+                "GA",
+                "GA 240 Karmic Relationships VI, VIII"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 240 Lecture 01",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 01",
+                    "version": "4b3d196cf212094c5af0494ce87eba8c74adab6f23fefa0dd77a9fea78a3c784",
+                    "cards": 54,
+                    "tab": "GA 240 Lecture 01"
+                },
+                {
+                    "name": "GA 240 Lecture 02",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 02",
+                    "version": "d7f43443a2f64dd237a69cf75bae106ea3b635e716801ccae4b016591db0d826",
+                    "cards": 54,
+                    "tab": "GA 240 Lecture 02"
+                },
+                {
+                    "name": "GA 240 Lecture 03",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 03",
+                    "version": "b156729802e302a6279e5e281f311f34d39b0ffc7e6c84828bbb468bdd3a2646",
+                    "cards": 49,
+                    "tab": "GA 240 Lecture 03"
+                },
+                {
+                    "name": "GA 240 Lecture 04",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 04",
+                    "version": "94626b4cba4bc526c60900317a89071ea98816b74541a5da93d2faec01bcaf26",
+                    "cards": 56,
+                    "tab": "GA 240 Lecture 04"
+                },
+                {
+                    "name": "GA 240 Lecture 05",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 05",
+                    "version": "0a7c14c511f058a95262466fd985939905068833b87ad5f699e2311861a17377",
+                    "cards": 55,
+                    "tab": "GA 240 Lecture 05"
+                },
+                {
+                    "name": "GA 240 Lecture 06",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 06",
+                    "version": "4a054e94815cbaea9f9e5f6fa8fd7b2496384d38f9b6fc8554b03db6713ca447",
+                    "cards": 58,
+                    "tab": "GA 240 Lecture 06"
+                },
+                {
+                    "name": "GA 240 Lecture 07",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 07",
+                    "version": "aafaac572f28f309eb663a8116887d98b588995f81f7081423042840df13d1d9",
+                    "cards": 55,
+                    "tab": "GA 240 Lecture 07"
+                },
+                {
+                    "name": "GA 240 Lecture 08",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 08",
+                    "version": "95d450f16020ccfb7c036b7e23f327ec4ae6744c72b5e66aa30896406c58de06",
+                    "cards": 55,
+                    "tab": "GA 240 Lecture 08"
+                },
+                {
+                    "name": "GA 240 Lecture 09",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 09",
+                    "version": "fb306f16bb4dbf91ec3697ec5635295ce83cc910191f1f0f03fce0eb4d7da741",
+                    "cards": 46,
+                    "tab": "GA 240 Lecture 09"
+                },
+                {
+                    "name": "GA 240 Lecture 10",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 10",
+                    "version": "8baa84be40e29b3f09fb60224bcdde0d8c1be805147113ab35c2e4906db92f46",
+                    "cards": 46,
+                    "tab": "GA 240 Lecture 10"
+                },
+                {
+                    "name": "GA 240 Lecture 11",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 11",
+                    "version": "568df5a6dd2491f6ba1e4d1bbf715f683124d045116576b68e3558c2121f51c4",
+                    "cards": 44,
+                    "tab": "GA 240 Lecture 11"
+                },
+                {
+                    "name": "GA 240 Lecture 12",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 12",
+                    "version": "f162f95d9d78fe8b174f90c0e28727dd590da210d73c655b6cc752e0b558f2e9",
+                    "cards": 45,
+                    "tab": "GA 240 Lecture 12"
+                },
+                {
+                    "name": "GA 240 Lecture 13",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 13",
+                    "version": "738497507a540095b90ed9cbd7d96a9f263d9e23073fe2b852b6b089f0d2d8c4",
+                    "cards": 46,
+                    "tab": "GA 240 Lecture 13"
+                },
+                {
+                    "name": "GA 240 Lecture 14",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 14",
+                    "version": "4f4e46949c2409c9216443842f3ed9cef9baeae5fa221b07bf4a31ef918801f2",
+                    "cards": 56,
+                    "tab": "GA 240 Lecture 14"
+                },
+                {
+                    "name": "GA 240 Lecture 15",
+                    "source": "GA 240 Karmic Relationships VI, VIII.xlsx#GA 240 Lecture 15",
+                    "version": "20c2f99300d6a770bdf27cc2f336a41b1ecfdcd4f609e81c86eac42aa6a640e7",
+                    "cards": 58,
+                    "tab": "GA 240 Lecture 15"
+                }
+            ]
+        },
+        {
+            "file": "GA 243 True and False Paths.xlsx",
+            "bytes": 37263,
+            "sha256": "ef45a4629f25b5786a3c529b05e73eec3cb0997d444133d8391735ed1194d27c",
+            "group": [
+                "GA",
+                "GA 243 True and False Paths"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 243 Lecture 01",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 01",
+                    "version": "a191184e6505eb968a41dd75485642f84be103cf36728e011a8a195dafb70015",
+                    "cards": 45,
+                    "tab": "GA 243 Lecture 01"
+                },
+                {
+                    "name": "GA 243 Lecture 02",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 02",
+                    "version": "52c071f99824a43a9f8894e13990f6dbe28102df382789a89abdb86d05baa3c4",
+                    "cards": 51,
+                    "tab": "GA 243 Lecture 02"
+                },
+                {
+                    "name": "GA 243 Lecture 03",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 03",
+                    "version": "3c285b14555ad0daf069d7ed6163f594fc700d0db38ac0521f27a3532e07a1ac",
+                    "cards": 50,
+                    "tab": "GA 243 Lecture 03"
+                },
+                {
+                    "name": "GA 243 Lecture 04",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 04",
+                    "version": "b288110c7d1dd653da32ab1a62f111087c8cc647ae92689606aa9544ffd629cd",
+                    "cards": 50,
+                    "tab": "GA 243 Lecture 04"
+                },
+                {
+                    "name": "GA 243 Lecture 05",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 05",
+                    "version": "f842b3cd1658d0d26a39c43120f5108dab47a011477eb79e985eb61b6813dd12",
+                    "cards": 52,
+                    "tab": "GA 243 Lecture 05"
+                },
+                {
+                    "name": "GA 243 Lecture 06",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 06",
+                    "version": "3335d2d2ca58b8f55a32ccb44706acf2e3187123bb5865c78a63e3e528235d2f",
+                    "cards": 50,
+                    "tab": "GA 243 Lecture 06"
+                },
+                {
+                    "name": "GA 243 Lecture 07",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 07",
+                    "version": "7dabab9b9d826fa13cda4a0bb17b39b44c0369f0858bcf806db9c54acba86824",
+                    "cards": 55,
+                    "tab": "GA 243 Lecture 07"
+                },
+                {
+                    "name": "GA 243 Lecture 08",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 08",
+                    "version": "ac4005f5c74f7ee91f1a5d077c4f1bb44b58927e9d6b3c215e853a9c7c76f6c5",
+                    "cards": 47,
+                    "tab": "GA 243 Lecture 08"
+                },
+                {
+                    "name": "GA 243 Lecture 09",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 09",
+                    "version": "2c987ccd7203b86db7fb4948ccf5e794e28224ca2c14788b1ce9814569fef79c",
+                    "cards": 48,
+                    "tab": "GA 243 Lecture 09"
+                },
+                {
+                    "name": "GA 243 Lecture 10",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 10",
+                    "version": "e550a96bf94fa1004314ca6d3791346f633eaca376b2ae1c213baae9f3a9c188",
+                    "cards": 47,
+                    "tab": "GA 243 Lecture 10"
+                },
+                {
+                    "name": "GA 243 Lecture 11",
+                    "source": "GA 243 True and False Paths.xlsx#GA 243 Lecture 11",
+                    "version": "8d4fce72732c17259e04fcbac46cff2095a489d5fb8494dbadf5fa06d5a25588",
+                    "cards": 48,
+                    "tab": "GA 243 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 253 Community Life.xlsx",
+            "bytes": 31306,
+            "sha256": "a9ab48f0214cd103bd102500240b824efa1adc4578406c304acee32a25b6a6e3",
+            "group": [
+                "GA",
+                "GA 253 Community Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 253 Lecture 01",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Lecture 01",
+                    "version": "2dd83f84bc5b0ccf161f342b97801822f230d305be0a852040e17ae06d0c9bc6",
+                    "cards": 44,
+                    "tab": "GA 253 Lecture 01"
+                },
+                {
+                    "name": "GA 253 Lecture 02",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Lecture 02",
+                    "version": "7baf164315130e95755242e389259a28943f64af3080589ad472cdf8c537a587",
+                    "cards": 45,
+                    "tab": "GA 253 Lecture 02"
+                },
+                {
+                    "name": "GA 253 Lecture 03",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Lecture 03",
+                    "version": "daeaa28bbbefaf86cd1bf25c5b891d247ef77d89ea06c40108ba39683da5abf7",
+                    "cards": 41,
+                    "tab": "GA 253 Lecture 03"
+                },
+                {
+                    "name": "GA 253 Lecture 04",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Lecture 04",
+                    "version": "a683b226e210ecbc6c52147c258dd5f562364f88eb249577e55ca5c0e4fd7d1b",
+                    "cards": 46,
+                    "tab": "GA 253 Lecture 04"
+                },
+                {
+                    "name": "GA 253 Lecture 05",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Lecture 05",
+                    "version": "d93d1e1a2824a6017d67b52242b50e517ea553827e115bf99fc0b63e249b4342",
+                    "cards": 40,
+                    "tab": "GA 253 Lecture 05"
+                },
+                {
+                    "name": "GA 253 Lecture 06",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Lecture 06",
+                    "version": "9a183f6df636d46a418ba5190624aefebe5fc98cafd8d004ddf98214a9e4edad",
+                    "cards": 32,
+                    "tab": "GA 253 Lecture 06"
+                },
+                {
+                    "name": "GA 253 Lecture 07",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Lecture 07",
+                    "version": "d017ade7b140f9b9ab9cf92afa2a63c23ecd7694428c5df3497b56cf4e5a86a9",
+                    "cards": 36,
+                    "tab": "GA 253 Lecture 07"
+                },
+                {
+                    "name": "GA 253 Address of 21 August",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Address of 21 August",
+                    "version": "1334ec78bfc858701722f7671695874486648a353ffdef4f3d71bd30223d1ab4",
+                    "cards": 51,
+                    "tab": "GA 253 Address of 21 August"
+                },
+                {
+                    "name": "GA 253 Address of 22 August, I",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Address of 22 August, I",
+                    "version": "c71324627a0117038c28a350439c7be016ad22466a58a9a7a9f857cf12f2474c",
+                    "cards": 39,
+                    "tab": "GA 253 Address of 22 August, I"
+                },
+                {
+                    "name": "GA 253 Address of 22 August, II",
+                    "source": "GA 253 Community Life.xlsx#GA 253 Address of 22 August, II",
+                    "version": "245e468cb73256daf1c892740a71e9dbbd076c12b241a601b2e4fdfd4775c119",
+                    "cards": 38,
+                    "tab": "GA 253 Address of 22 August, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 254 Occult Movement.xlsx",
+            "bytes": 47450,
+            "sha256": "07a760ae179afe4f2a9d14037478b250796014406f40b3e43b9045b6dadbb924",
+            "group": [
+                "GA",
+                "GA 254 Occult Movement"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 254 Lecture 01",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 01",
+                    "version": "0164b30847f8185fbee179924fd3a006eca1845467aa329583ff413dc905572a",
+                    "cards": 42,
+                    "tab": "GA 254 Lecture 01"
+                },
+                {
+                    "name": "GA 254 Lecture 02, I",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 02, I",
+                    "version": "bdbdb29cbea331a8975f076a6c65614c72318389ca85870fe1e9fc12ffe6feeb",
+                    "cards": 44,
+                    "tab": "GA 254 Lecture 02, I"
+                },
+                {
+                    "name": "GA 254 Lecture 02, II",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 02, II",
+                    "version": "3516b2980c6a70ad3b840a0be0e6dd6e25ea40e327008bef6bd4bc615776f538",
+                    "cards": 30,
+                    "tab": "GA 254 Lecture 02, II"
+                },
+                {
+                    "name": "GA 254 Lecture 03",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 03",
+                    "version": "ceacc12b6403eaaf12cd01dca3fd2552e661be42226c25b5b5e0f4842bed2cb5",
+                    "cards": 26,
+                    "tab": "GA 254 Lecture 03"
+                },
+                {
+                    "name": "GA 254 Lecture 04",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 04",
+                    "version": "33fd194c3d99911f06edcd615508799254cebaa78936b1691e1e4078d5ba0bb9",
+                    "cards": 53,
+                    "tab": "GA 254 Lecture 04"
+                },
+                {
+                    "name": "GA 254 Lecture 05",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 05",
+                    "version": "98662df946d567d8167844ae22aa3a8d961de7d3ff56155982d05f73b3a52a72",
+                    "cards": 54,
+                    "tab": "GA 254 Lecture 05"
+                },
+                {
+                    "name": "GA 254 Lecture 06",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 06",
+                    "version": "e9562db5affdcf34088c31cd3c91e040de0ef514f2e097fccde85df0f4e8fb69",
+                    "cards": 51,
+                    "tab": "GA 254 Lecture 06"
+                },
+                {
+                    "name": "GA 254 Lecture 07",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 07",
+                    "version": "9021b1a09164f9b0765e49d9aae12703cf854d9374f736162ba63b4954baef9d",
+                    "cards": 36,
+                    "tab": "GA 254 Lecture 07"
+                },
+                {
+                    "name": "GA 254 Lecture 08",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 08",
+                    "version": "685cd3ac7e29ba3d404dca1cf2860d70a9d0695ebcf0cafa9a78a564ae7506d0",
+                    "cards": 37,
+                    "tab": "GA 254 Lecture 08"
+                },
+                {
+                    "name": "GA 254 Lecture 09",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 09",
+                    "version": "5d9d8720a6fee8cc49a71086257a4c60efe406bd51b19da7b1a47f52d58debcb",
+                    "cards": 38,
+                    "tab": "GA 254 Lecture 09"
+                },
+                {
+                    "name": "GA 254 Lecture 10, I",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 10, I",
+                    "version": "2002fcea94b35e983dc1e7838c5fe9f4002abc134c0362d8f2e8bf69d9d8b633",
+                    "cards": 37,
+                    "tab": "GA 254 Lecture 10, I"
+                },
+                {
+                    "name": "GA 254 Lecture 10, II",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 10, II",
+                    "version": "b799322358417373c34ba3ed188f8706a849fd3de5ffcbfea65daa602fbd8228",
+                    "cards": 36,
+                    "tab": "GA 254 Lecture 10, II"
+                },
+                {
+                    "name": "GA 254 Lecture 11",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 11",
+                    "version": "01f684d3817d3cf58a65dab66be414c90752c5d0707eae12e25ac74c7831c862",
+                    "cards": 48,
+                    "tab": "GA 254 Lecture 11"
+                },
+                {
+                    "name": "GA 254 Lecture 12, I",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 12, I",
+                    "version": "9361251894695123b3b7285488ab183550390e863eb5b8040e8b10e5503a4dd6",
+                    "cards": 39,
+                    "tab": "GA 254 Lecture 12, I"
+                },
+                {
+                    "name": "GA 254 Lecture 12, II",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 12, II",
+                    "version": "dd5f6675541713c3ba75bafd3eb63d4e4600151dead42d3937a3ed99eff45cd9",
+                    "cards": 28,
+                    "tab": "GA 254 Lecture 12, II"
+                },
+                {
+                    "name": "GA 254 Lecture 13",
+                    "source": "GA 254 Occult Movement.xlsx#GA 254 Lecture 13",
+                    "version": "b4dde74e1c1a40f398c9dd714440fa10767eb001fcdf977fbb17a7ab49794f23",
+                    "cards": 47,
+                    "tab": "GA 254 Lecture 13"
+                }
+            ]
+        },
+        {
+            "file": "GA 257 Awakening to Community.xlsx",
+            "bytes": 34310,
+            "sha256": "277c4d3ba01497bd4e9a70bbead9cd53ccaaa988279cf157744f7ee6d4e9fc3e",
+            "group": [
+                "GA",
+                "GA 257 Awakening to Community"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 257 Lecture 01",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 01",
+                    "version": "c84702bab36568d2e1979c1867efe04094121f807026dbfb117e7289cefbe404",
+                    "cards": 48,
+                    "tab": "GA 257 Lecture 01"
+                },
+                {
+                    "name": "GA 257 Lecture 02",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 02",
+                    "version": "ca1254dad9e05c4c9fdaab87cc9d8cb3a24e49e7da20031b386124f8e206e096",
+                    "cards": 46,
+                    "tab": "GA 257 Lecture 02"
+                },
+                {
+                    "name": "GA 257 Lecture 03",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 03",
+                    "version": "a658352eebec0292453c76d235ac29e020f1c452a34b21e551b556f65f28fb1a",
+                    "cards": 49,
+                    "tab": "GA 257 Lecture 03"
+                },
+                {
+                    "name": "GA 257 Lecture 04",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 04",
+                    "version": "711c6a6b1e25930d88ef3f25d1e704d21e9879176261d03dd26aac8e4b17e40b",
+                    "cards": 44,
+                    "tab": "GA 257 Lecture 04"
+                },
+                {
+                    "name": "GA 257 Lecture 05",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 05",
+                    "version": "d19ebf10dc9f10b1ae9933d69985d432e568d360b12a6cf3597c44ffff9670c9",
+                    "cards": 44,
+                    "tab": "GA 257 Lecture 05"
+                },
+                {
+                    "name": "GA 257 Lecture 06",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 06",
+                    "version": "589b21b589e359b6eeb1323a3447b3077cc5c0a6a640225609cca7125bee629a",
+                    "cards": 50,
+                    "tab": "GA 257 Lecture 06"
+                },
+                {
+                    "name": "GA 257 Lecture 07",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 07",
+                    "version": "bdea11c2314d9ce61f248473a7426fb0bd80e3990a3f41c957ca1e086c347e0b",
+                    "cards": 48,
+                    "tab": "GA 257 Lecture 07"
+                },
+                {
+                    "name": "GA 257 Lecture 08",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 08",
+                    "version": "4e38bd1a5462a9e671057babee8084de30415072da413891cb8f0982516a927d",
+                    "cards": 44,
+                    "tab": "GA 257 Lecture 08"
+                },
+                {
+                    "name": "GA 257 Lecture 09",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 09",
+                    "version": "6c4b81329ed5bcfd9907d2b6569429946f8cd9c1805fc8d2e6b35d89a3578a1c",
+                    "cards": 47,
+                    "tab": "GA 257 Lecture 09"
+                },
+                {
+                    "name": "GA 257 Lecture 10",
+                    "source": "GA 257 Awakening to Community.xlsx#GA 257 Lecture 10",
+                    "version": "c6ca6204ec058165a69ecf7c59a1e1a9fe1127463edac3a594980282dd17f851",
+                    "cards": 46,
+                    "tab": "GA 257 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 258 Anthroposophic Movement.xlsx",
+            "bytes": 31881,
+            "sha256": "97cea2335b8723bef6576d26b6ea58e01a96c6e06e0ef46eb9b7157b25ea6028",
+            "group": [
+                "GA",
+                "GA 258 Anthroposophic Movement"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 258 Lecture 01",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 01",
+                    "version": "36ce1e73bfea6dd7dd69f9c0c7748f6d20acfe6f9f6862623e1b7d8357eb9656",
+                    "cards": 48,
+                    "tab": "GA 258 Lecture 01"
+                },
+                {
+                    "name": "GA 258 Lecture 02",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 02",
+                    "version": "2cef6b81fd7b78a90d05268e06a34cbe2ca937fc9e606b2fa150988c2b404911",
+                    "cards": 58,
+                    "tab": "GA 258 Lecture 02"
+                },
+                {
+                    "name": "GA 258 Lecture 03",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 03",
+                    "version": "5b0a25199d54112a7e9cc98073e99a5344ece62ba4be723d512f85521f406c79",
+                    "cards": 53,
+                    "tab": "GA 258 Lecture 03"
+                },
+                {
+                    "name": "GA 258 Lecture 04",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 04",
+                    "version": "12406fa2b45a7d01cca3cb2988fce320d58619ca1ec67cb04f59d66159244971",
+                    "cards": 47,
+                    "tab": "GA 258 Lecture 04"
+                },
+                {
+                    "name": "GA 258 Lecture 05",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 05",
+                    "version": "70874b940b764b5683acfdafd19b99ad3e10d70f1d6c7bbf89ad5f99a8ef40a0",
+                    "cards": 49,
+                    "tab": "GA 258 Lecture 05"
+                },
+                {
+                    "name": "GA 258 Lecture 06",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 06",
+                    "version": "f9ed1f2b86d7c8c4f611517b6a0641ea2d8c4f56fd764193f5616a4c8cb534c7",
+                    "cards": 48,
+                    "tab": "GA 258 Lecture 06"
+                },
+                {
+                    "name": "GA 258 Lecture 07",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 07",
+                    "version": "2f93596c9ccddcdb023a35460b183bfa15c7530300b7fe0649b246a89541d681",
+                    "cards": 51,
+                    "tab": "GA 258 Lecture 07"
+                },
+                {
+                    "name": "GA 258 Lecture 08, I",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 08, I",
+                    "version": "a8626c882268f18f807f0bf5f3b666d834c6bdcd75e7e8696577dfcf7ae08d89",
+                    "cards": 36,
+                    "tab": "GA 258 Lecture 08, I"
+                },
+                {
+                    "name": "GA 258 Lecture 08, II",
+                    "source": "GA 258 Anthroposophic Movement.xlsx#GA 258 Lecture 08, II",
+                    "version": "0e5a399faf8fc7d04054440df579ae367d61c7dd98703891019747cd95178936",
+                    "cards": 32,
+                    "tab": "GA 258 Lecture 08, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 260 Christmas Conference.xlsx",
+            "bytes": 36439,
+            "sha256": "bd3858ca47e0c016e7cac291397fc8c468e11d5c9a105a4c8603896d5f438355",
+            "group": [
+                "GA",
+                "GA 260 Christmas Conference"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 260 Opening Lecture",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Opening Lecture",
+                    "version": "496d23aad55fc4f0e0458cd09ce7d4854f70504eccf0008740280ed67c61ec2d",
+                    "cards": 48,
+                    "tab": "GA 260 Opening Lecture"
+                },
+                {
+                    "name": "GA 260 The Statutes",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 The Statutes",
+                    "version": "a33540ef816a254383c929d823c106f580b7090900e466a283accc1bbb186ffb",
+                    "cards": 35,
+                    "tab": "GA 260 The Statutes"
+                },
+                {
+                    "name": "GA 260 The Foundation Stone",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 The Foundation Stone",
+                    "version": "cdb4d4f5bdf0c235950761855b16ee1cd02a2e3f8e0368fc055679fba1edfe00",
+                    "cards": 39,
+                    "tab": "GA 260 The Foundation Stone"
+                },
+                {
+                    "name": "GA 260 General Secretaries",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 General Secretaries",
+                    "version": "c7d2f215ea051fc75b465805a09631d1f961312f69621801a578dec14324859b",
+                    "cards": 42,
+                    "tab": "GA 260 General Secretaries"
+                },
+                {
+                    "name": "GA 260 Debate, 27 December, I",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Debate, 27 December, I",
+                    "version": "e34e23640b00971f2e2bcbcdc71a7b293c2303ff3824bddfaa36e47b2fb3acbf",
+                    "cards": 24,
+                    "tab": "GA 260 Debate, 27 December, I"
+                },
+                {
+                    "name": "GA 260 Debate, 27 December, II",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Debate, 27 December, II",
+                    "version": "1d21dc1771d2afb72c60be54f43fc550bca9fe1c8287be019061dc8ac913ad37",
+                    "cards": 34,
+                    "tab": "GA 260 Debate, 27 December, II"
+                },
+                {
+                    "name": "GA 260 Debate, 28 December, I",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Debate, 28 December, I",
+                    "version": "16f8db907debc17128673ad028b4e4f769450bd2bf900bb4ebd26656d8fd1077",
+                    "cards": 28,
+                    "tab": "GA 260 Debate, 28 December, I"
+                },
+                {
+                    "name": "GA 260 Debate, 28 December, II",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Debate, 28 December, II",
+                    "version": "07e21e712e0699eeea1fb9e825bdd0efe059a11b8094e3b5ecc9237ef1bda419",
+                    "cards": 30,
+                    "tab": "GA 260 Debate, 28 December, II"
+                },
+                {
+                    "name": "GA 260 Meetings, 29 December",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Meetings, 29 December",
+                    "version": "7aab03ca8c0df56ae3764ca6609d53d007ed0d4d9fdff09dbf6cf8ecaa7b47aa",
+                    "cards": 28,
+                    "tab": "GA 260 Meetings, 29 December"
+                },
+                {
+                    "name": "GA 260 Meetings, 30 Dec-1 Jan",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Meetings, 30 Dec-1 Jan",
+                    "version": "f668015e1b6b793362d087aaa7c04eff9782a5eec3f70cf008598e3fc2b2689d",
+                    "cards": 28,
+                    "tab": "GA 260 Meetings, 30 Dec-1 Jan"
+                },
+                {
+                    "name": "GA 260 Swiss Meetings",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 Swiss Meetings",
+                    "version": "83527b192ffe68b0c67753945a8999c6b5217df8d3eea57c6b2b4f3119acbe81",
+                    "cards": 26,
+                    "tab": "GA 260 Swiss Meetings"
+                },
+                {
+                    "name": "GA 260 The New Goetheanum",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 The New Goetheanum",
+                    "version": "519cb47b001948b43a27515028cb5fefe5282b2e1da7ee266daf9c206b79cc18",
+                    "cards": 42,
+                    "tab": "GA 260 The New Goetheanum"
+                },
+                {
+                    "name": "GA 260 The Envy of the Gods",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 The Envy of the Gods",
+                    "version": "260ffb86929369f99a86e6ae4b2b6973b83562be521d5392cae7b4e3257eb9d4",
+                    "cards": 38,
+                    "tab": "GA 260 The Envy of the Gods"
+                },
+                {
+                    "name": "GA 260 The Closing Lecture",
+                    "source": "GA 260 Christmas Conference.xlsx#GA 260 The Closing Lecture",
+                    "version": "b8f7d5147917312acc23557cce18b3113c87e377d4069a9218ab333660ac05fd",
+                    "cards": 35,
+                    "tab": "GA 260 The Closing Lecture"
+                }
+            ]
+        },
+        {
+            "file": "GA 275 Art and Mystery Wisdom.xlsx",
+            "bytes": 24993,
+            "sha256": "ba8fb400f3b9fad48be306a3173dad11f5b3ac230401af3aacca9a64fa73e93e",
+            "group": [
+                "GA",
+                "GA 275 Art and Mystery Wisdom"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 275 Lecture 01",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 01",
+                    "version": "7ddc8794cc1e72c22c54f817fc02280848bf8ee90d2fb9f06d4d1d873db39c69",
+                    "cards": 52,
+                    "tab": "GA 275 Lecture 01"
+                },
+                {
+                    "name": "GA 275 Lecture 02",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 02",
+                    "version": "65bbeed30b86c731ae0da593684a5440b307bc633d5d8f2733c8fc6fe5b5c8f6",
+                    "cards": 39,
+                    "tab": "GA 275 Lecture 02"
+                },
+                {
+                    "name": "GA 275 Lecture 03",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 03",
+                    "version": "1310b3c41d47147c5febaa9661fa5b7fd012ad73d28666cbee5a9d1e6d43d303",
+                    "cards": 43,
+                    "tab": "GA 275 Lecture 03"
+                },
+                {
+                    "name": "GA 275 Lecture 04",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 04",
+                    "version": "7f04937f7fe187f8d9a05ef70f29f1881986e9b73271ceaa8afb2e0ef4ea35a7",
+                    "cards": 47,
+                    "tab": "GA 275 Lecture 04"
+                },
+                {
+                    "name": "GA 275 Lecture 05",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 05",
+                    "version": "dd7547d0f41fecb767164a3925707f781de24d420e40eac22abc316e593e7462",
+                    "cards": 40,
+                    "tab": "GA 275 Lecture 05"
+                },
+                {
+                    "name": "GA 275 Lecture 06",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 06",
+                    "version": "4a540b8126a031a1223118c1eff730a674a6a13497cf33359701fa54ba9d0bd9",
+                    "cards": 41,
+                    "tab": "GA 275 Lecture 06"
+                },
+                {
+                    "name": "GA 275 Lecture 07",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 07",
+                    "version": "4ce07d2a57cb2ca83e111a1eefbd1c0782663792bd0f43c6b6f5a256f0508866",
+                    "cards": 44,
+                    "tab": "GA 275 Lecture 07"
+                },
+                {
+                    "name": "GA 275 Lecture 08",
+                    "source": "GA 275 Art and Mystery Wisdom.xlsx#GA 275 Lecture 08",
+                    "version": "4b6e93c15d65ab9711e124be0a11a6e974d43fa79948337fb0d2edf889f48311",
+                    "cards": 54,
+                    "tab": "GA 275 Lecture 08"
+                }
+            ]
+        },
+        {
             "file": "GA 276 The Arts and Their Mission.xlsx",
             "bytes": 25771,
             "sha256": "45a67a55f5ad148a72ec960f1172a8745dcd7b2ac50ea4d21f389389d2913fdd",
