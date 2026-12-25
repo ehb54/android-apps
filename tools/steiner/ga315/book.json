@@ -1,0 +1,14 @@
+{
+  "file": "GA 315 Curative Eurythmy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA315/English/RSP1983/",
+  "tabs": [
+    {"id": "01", "name": "GA 315 Lecture 01", "page": "19210412p01.html"},
+    {"id": "02", "name": "GA 315 Lecture 02", "page": "19210413p01.html"},
+    {"id": "03", "name": "GA 315 Lecture 03", "page": "19210414p01.html"},
+    {"id": "04", "name": "GA 315 Lecture 04", "page": "19210415p01.html"},
+    {"id": "05", "name": "GA 315 Lecture 05", "page": "19210416p01.html"},
+    {"id": "06", "name": "GA 315 Lecture 06", "page": "19210417p01.html"},
+    {"id": "07", "name": "GA 315 Lecture 07", "page": "19210418p01.html"},
+    {"id": "08", "name": "GA 315 Lecture 08", "page": "19221028v01.html"}
+  ]
+}

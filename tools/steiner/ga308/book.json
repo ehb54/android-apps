@@ -1,0 +1,11 @@
+{
+  "file": "GA 308 The Essentials of Education.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA308/English/AP1997/",
+  "tabs": [
+    {"id": "01", "name": "GA 308 Lecture 01", "page": "19240408d01.html"},
+    {"id": "02", "name": "GA 308 Lecture 02", "page": "19240409d01.html"},
+    {"id": "03", "name": "GA 308 Lecture 03", "page": "19240410d01.html"},
+    {"id": "04", "name": "GA 308 Lecture 04", "page": "19240410d02.html"},
+    {"id": "05", "name": "GA 308 Lecture 05", "page": "19240411d01.html"}
+  ]
+}

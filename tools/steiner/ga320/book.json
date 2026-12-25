@@ -1,0 +1,17 @@
+{
+  "file": "GA 320 The Light Course.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA320/English/GSF1977/",
+  "tabs": [
+    {"id": "01", "name": "GA 320 Lecture 01", "page": "19191223p01.html"},
+    {"id": "02", "name": "GA 320 Lecture 02", "page": "19191224p01.html"},
+    {"id": "03", "name": "GA 320 Lecture 03", "page": "19191225p01.html"},
+    {"id": "04", "name": "GA 320 Lecture 04", "page": "19191226p01.html"},
+    {"id": "05", "name": "GA 320 Lecture 05", "page": "19191227p01.html"},
+    {"id": "06", "name": "GA 320 Lecture 06", "page": "19191229p01.html"},
+    {"id": "07", "name": "GA 320 Lecture 07", "page": "19191230p01.html"},
+    {"id": "08", "name": "GA 320 Lecture 08", "page": "19191231p01.html"},
+    {"id": "09", "name": "GA 320 Lecture 09", "page": "19200102p01.html"},
+    {"id": "10", "name": "GA 320 Lecture 10", "page": "19200103p01.html"},
+    {"id": "11", "name": "GA 320 Discussion of 1921", "page": "https://rsarchive.org/Lectures/GA320/English/SOL/19210808p01.html"}
+  ]
+}

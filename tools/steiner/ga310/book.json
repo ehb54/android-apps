@@ -1,0 +1,17 @@
+{
+  "file": "GA 310 Human Values in Education.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA310/English/RSP1971/",
+  "tabs": [
+    {"id": "01", "name": "GA 310 Lecture 01", "page": "19240717a01.html"},
+    {"id": "02", "name": "GA 310 Lecture 02", "page": "19240718a01.html"},
+    {"id": "03a", "name": "GA 310 Lecture 03a", "page": "19240719a01.html", "from": 1, "to": 15},
+    {"id": "03b", "name": "GA 310 Lecture 03b", "page": "19240719a01.html", "from": 16, "to": 33},
+    {"id": "04", "name": "GA 310 Lecture 04", "page": "19240720a01.html"},
+    {"id": "05", "name": "GA 310 Lecture 05", "page": "19240721a01.html"},
+    {"id": "06", "name": "GA 310 Lecture 06", "page": "19240722p01.html"},
+    {"id": "07", "name": "GA 310 Lecture 07", "page": "19240723p01.html"},
+    {"id": "08", "name": "GA 310 Lecture 08", "page": "19240724a01.html"},
+    {"id": "09", "name": "GA 310 Lecture 09", "page": "19240724b01.html"},
+    {"id": "10", "name": "GA 310 Lecture 10", "page": "19240724c01.html"}
+  ]
+}

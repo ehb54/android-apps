@@ -15552,6 +15552,376 @@
             ]
         },
         {
+            "file": "GA 307 A Modern Art of Education.xlsx",
+            "bytes": 52060,
+            "sha256": "42d71ee6403e84e394d01328f68252430c1c559bb9c2d4917a48ffdb41a01d1d",
+            "group": [
+                "GA",
+                "GA 307 A Modern Art of Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 307 Lecture 01",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 01",
+                    "version": "9b7d501bbd14e616e81d0bb9bde9b1941f66d41b50939105ae7832f671569bb9",
+                    "cards": 49,
+                    "tab": "GA 307 Lecture 01"
+                },
+                {
+                    "name": "GA 307 Lecture 02",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 02",
+                    "version": "d943b7a0fb5ad340e00cc6467e8a70cd15348b6db0ee459e8330fa95d83ca6f6",
+                    "cards": 54,
+                    "tab": "GA 307 Lecture 02"
+                },
+                {
+                    "name": "GA 307 Lecture 03",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 03",
+                    "version": "8d046fb784404d8c2cda7e16d882a49342f3094e64bddf5c0ef884ab91ed8a3a",
+                    "cards": 55,
+                    "tab": "GA 307 Lecture 03"
+                },
+                {
+                    "name": "GA 307 Lecture 04",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 04",
+                    "version": "abdd4ab0190c6a26657bbe36cff1f8085a7a756d67e5e7ab06198f64467ba019",
+                    "cards": 56,
+                    "tab": "GA 307 Lecture 04"
+                },
+                {
+                    "name": "GA 307 Lecture 05",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 05",
+                    "version": "5ffa7eae5f34bedfcd47c34600fa1528fba2aa8d70e4370195bc04679184c2b1",
+                    "cards": 56,
+                    "tab": "GA 307 Lecture 05"
+                },
+                {
+                    "name": "GA 307 Lecture 06",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 06",
+                    "version": "6f21fc596cabeaa85e694f205dd83c9d412dad8160f07274619224d58851077a",
+                    "cards": 54,
+                    "tab": "GA 307 Lecture 06"
+                },
+                {
+                    "name": "GA 307 Lecture 07",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 07",
+                    "version": "bf26386a3a94e27cb274b8d85f3e8e87f38992391f416f2931c44138f5dca48d",
+                    "cards": 55,
+                    "tab": "GA 307 Lecture 07"
+                },
+                {
+                    "name": "GA 307 Lecture 09",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 09",
+                    "version": "c3e9f1bfcc7cc58b2f98b9b1f06b26f39717ea1eaec751312cbe91c8669bc78e",
+                    "cards": 53,
+                    "tab": "GA 307 Lecture 09"
+                },
+                {
+                    "name": "GA 307 Lecture 10",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 10",
+                    "version": "d2e6cacf8a67a67eacf290d4637c3fc62bfa92429456e290924710204cf810d9",
+                    "cards": 53,
+                    "tab": "GA 307 Lecture 10"
+                },
+                {
+                    "name": "GA 307 Lecture 11",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 11",
+                    "version": "7603922d02adde43690f7b1ffb48f2447970450700ac02a6f7611301bf20cfcd",
+                    "cards": 52,
+                    "tab": "GA 307 Lecture 11"
+                },
+                {
+                    "name": "GA 307 Lecture 12",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 12",
+                    "version": "5712bb8ecaaf10948f10e177329b23590c9d5726aacc28a5a2caf1d91eccc5c9",
+                    "cards": 52,
+                    "tab": "GA 307 Lecture 12"
+                },
+                {
+                    "name": "GA 307 Lecture 08",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 08",
+                    "version": "a468c38c1db00ee29bc6db972af1fa87649dc2a99780ed5b88171d147189e421",
+                    "cards": 43,
+                    "tab": "GA 307 Lecture 08"
+                },
+                {
+                    "name": "GA 307 Lecture 13",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 13",
+                    "version": "a05191dbd01774e786d9ed52ad727c23e7f4d2d85a64b690c2353ffaba52397a",
+                    "cards": 58,
+                    "tab": "GA 307 Lecture 13"
+                },
+                {
+                    "name": "GA 307 Lecture 14",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Lecture 14",
+                    "version": "2e190de8ff24c35676eb27c509d8723272477c359601a90cfa99a5c17e0f46af",
+                    "cards": 24,
+                    "tab": "GA 307 Lecture 14"
+                },
+                {
+                    "name": "GA 307 Questions, Exhibition",
+                    "source": "GA 307 A Modern Art of Education.xlsx#GA 307 Questions, Exhibition",
+                    "version": "be0ac8b899ffd7ae4fd8f86f96eac8a1148d59d25c4d08a11ce54a5b9b4587cc",
+                    "cards": 56,
+                    "tab": "GA 307 Questions, Exhibition"
+                }
+            ]
+        },
+        {
+            "file": "GA 308 The Essentials of Education.xlsx",
+            "bytes": 18052,
+            "sha256": "149984ffa2890a80731498fc885b1e3b1d73028b20767bae082393bb489443bf",
+            "group": [
+                "GA",
+                "GA 308 The Essentials of Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 308 Lecture 01",
+                    "source": "GA 308 The Essentials of Education.xlsx#GA 308 Lecture 01",
+                    "version": "a9fb1b576b37756511dc7cbdd37f09d10f4d115c597ad46d59b51ef685341551",
+                    "cards": 47,
+                    "tab": "GA 308 Lecture 01"
+                },
+                {
+                    "name": "GA 308 Lecture 02",
+                    "source": "GA 308 The Essentials of Education.xlsx#GA 308 Lecture 02",
+                    "version": "9b81aac380a07014b1825e288ceea2227c3c4c6da7013917a0c3ea655b73c647",
+                    "cards": 53,
+                    "tab": "GA 308 Lecture 02"
+                },
+                {
+                    "name": "GA 308 Lecture 03",
+                    "source": "GA 308 The Essentials of Education.xlsx#GA 308 Lecture 03",
+                    "version": "c03b7995cd1fcc799139118dc7f38c1bf0daf4fef8eb88f33cf2dcf490e73e03",
+                    "cards": 48,
+                    "tab": "GA 308 Lecture 03"
+                },
+                {
+                    "name": "GA 308 Lecture 04",
+                    "source": "GA 308 The Essentials of Education.xlsx#GA 308 Lecture 04",
+                    "version": "08e5f7fb063139c5e9a3edca50de8d6a0678d8759c8c04c7901fbe4405baef41",
+                    "cards": 55,
+                    "tab": "GA 308 Lecture 04"
+                },
+                {
+                    "name": "GA 308 Lecture 05",
+                    "source": "GA 308 The Essentials of Education.xlsx#GA 308 Lecture 05",
+                    "version": "efdf875ee37229ce59676561a4dd3e3a52c16b5ad3d0624dc82380093d901a46",
+                    "cards": 53,
+                    "tab": "GA 308 Lecture 05"
+                }
+            ]
+        },
+        {
+            "file": "GA 309 The Roots of Education.xlsx",
+            "bytes": 22300,
+            "sha256": "d5535f62b6e3df41f25d5bcaad2fa3726b53f63ad984bc3299899ce14eec1423",
+            "group": [
+                "GA",
+                "GA 309 The Roots of Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 309 Lecture 01",
+                    "source": "GA 309 The Roots of Education.xlsx#GA 309 Lecture 01",
+                    "version": "136b81cec03aecdeee5f3bf1977dca435b91cbdf0ec473369e541fbbac447119",
+                    "cards": 50,
+                    "tab": "GA 309 Lecture 01"
+                },
+                {
+                    "name": "GA 309 Lecture 02",
+                    "source": "GA 309 The Roots of Education.xlsx#GA 309 Lecture 02",
+                    "version": "cc96523b20a33c704b5d0c42abbd02ba19d2465bda9e48f61f94162e5fac49f9",
+                    "cards": 56,
+                    "tab": "GA 309 Lecture 02"
+                },
+                {
+                    "name": "GA 309 Lecture 03",
+                    "source": "GA 309 The Roots of Education.xlsx#GA 309 Lecture 03",
+                    "version": "60dab28a63af6e3be9da8a35a50cae6b7b587ec22fedc7d6bb7a5eea815a95fa",
+                    "cards": 54,
+                    "tab": "GA 309 Lecture 03"
+                },
+                {
+                    "name": "GA 309 Lecture 04",
+                    "source": "GA 309 The Roots of Education.xlsx#GA 309 Lecture 04",
+                    "version": "ddc866694c90e7b128fcc3bbc051345ca471546de1822b6392af383d3d240206",
+                    "cards": 48,
+                    "tab": "GA 309 Lecture 04"
+                },
+                {
+                    "name": "GA 309 Lecture 05",
+                    "source": "GA 309 The Roots of Education.xlsx#GA 309 Lecture 05",
+                    "version": "b6ac29a2461c5d2cb335dbfdeccd09a1856b247b0dd43476cbb5fd2c4b51bd95",
+                    "cards": 54,
+                    "tab": "GA 309 Lecture 05"
+                },
+                {
+                    "name": "GA 309 Answers to Questions",
+                    "source": "GA 309 The Roots of Education.xlsx#GA 309 Answers to Questions",
+                    "version": "9b30529059608aa4c1ef341aeaf458378c5c5c19b2d4a13cc89a4c6242a950a6",
+                    "cards": 51,
+                    "tab": "GA 309 Answers to Questions"
+                }
+            ]
+        },
+        {
+            "file": "GA 310 Human Values in Education.xlsx",
+            "bytes": 40813,
+            "sha256": "ff8366d82002c5ece05a195ddf8485a4c95789e4754fd91e5f20ef66441139ea",
+            "group": [
+                "GA",
+                "GA 310 Human Values in Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 310 Lecture 01",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 01",
+                    "version": "84fc2cca98c47eb4ebb33a3f72fde8c8a716e07973eeb486d3245fbf74fd28a9",
+                    "cards": 54,
+                    "tab": "GA 310 Lecture 01"
+                },
+                {
+                    "name": "GA 310 Lecture 02",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 02",
+                    "version": "ee49ec81f3c6ea5eaae2f450af82b20f699641419a5e1311a212bdff879cbc04",
+                    "cards": 59,
+                    "tab": "GA 310 Lecture 02"
+                },
+                {
+                    "name": "GA 310 Lecture 03a",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 03a",
+                    "version": "ca4d7a3359ca3d5ff5831fc0f8a8c0603ef23569a6f42ff9f4485a261074809f",
+                    "cards": 44,
+                    "tab": "GA 310 Lecture 03a"
+                },
+                {
+                    "name": "GA 310 Lecture 03b",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 03b",
+                    "version": "1e5417e2842bd3a280af93d23dd8de93ef25b70c67fe2b03ec9de1126f1f7365",
+                    "cards": 42,
+                    "tab": "GA 310 Lecture 03b"
+                },
+                {
+                    "name": "GA 310 Lecture 04",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 04",
+                    "version": "3b6d3d96d413a227654d932296298a4e9ef51d31576d289a4b1667df705c8c9c",
+                    "cards": 60,
+                    "tab": "GA 310 Lecture 04"
+                },
+                {
+                    "name": "GA 310 Lecture 05",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 05",
+                    "version": "9ad096a88c3f01ac136e229a1e15294bc80345dcee741f3f59ec375d77ea8430",
+                    "cards": 60,
+                    "tab": "GA 310 Lecture 05"
+                },
+                {
+                    "name": "GA 310 Lecture 06",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 06",
+                    "version": "c0165e120d3b14e9baa27f84e41248b3dd0184bb84d0b0bbbe17d5e5097576a7",
+                    "cards": 60,
+                    "tab": "GA 310 Lecture 06"
+                },
+                {
+                    "name": "GA 310 Lecture 07",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 07",
+                    "version": "5a5a397d3b0ff699682553dda9eb10772c434f8ee869201ead102300632680bb",
+                    "cards": 57,
+                    "tab": "GA 310 Lecture 07"
+                },
+                {
+                    "name": "GA 310 Lecture 08",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 08",
+                    "version": "edcc2e71e4a74b2bcb4b43552b25f0bebb924524b1d2a2584ec1545ff3707f42",
+                    "cards": 54,
+                    "tab": "GA 310 Lecture 08"
+                },
+                {
+                    "name": "GA 310 Lecture 09",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 09",
+                    "version": "f915eba2e8e4a69d04758e72f6822387e2e9fdb603202d3e359d9ebf3bc0bb0f",
+                    "cards": 55,
+                    "tab": "GA 310 Lecture 09"
+                },
+                {
+                    "name": "GA 310 Lecture 10",
+                    "source": "GA 310 Human Values in Education.xlsx#GA 310 Lecture 10",
+                    "version": "a170790ea0bf0ace515a26d24d5a0fbf0b0a9a3ac7415c0b45e63435a927c274",
+                    "cards": 49,
+                    "tab": "GA 310 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 311 The Kingdom of Childhood.xlsx",
+            "bytes": 29659,
+            "sha256": "0c12af43eb7bc896938b1108cdd623e3c8b327325008e0b3c72d1d5f142bdbfa",
+            "group": [
+                "GA",
+                "GA 311 The Kingdom of Childhood"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 311 Lecture 01",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 01",
+                    "version": "660ea0ce7019f90f6eaa021cd8226666df2dcb734fc485f68cdc7549569b76b5",
+                    "cards": 50,
+                    "tab": "GA 311 Lecture 01"
+                },
+                {
+                    "name": "GA 311 Lecture 02",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 02",
+                    "version": "5fe722dc105a08da4bf3ea4a73ca8097e1f922d90774d637ff45681e62f25baf",
+                    "cards": 59,
+                    "tab": "GA 311 Lecture 02"
+                },
+                {
+                    "name": "GA 311 Lecture 03",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 03",
+                    "version": "81c653ebecf3c594e6106e3ab47b4f13872e860be49b8135fb9824a3dba0ea39",
+                    "cards": 57,
+                    "tab": "GA 311 Lecture 03"
+                },
+                {
+                    "name": "GA 311 Lecture 04",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 04",
+                    "version": "2051c474d98faf688ddd60e5627838ae56cb5cab7070ddb860b6eea5e4b2cf97",
+                    "cards": 53,
+                    "tab": "GA 311 Lecture 04"
+                },
+                {
+                    "name": "GA 311 Lecture 05",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 05",
+                    "version": "30c3177fbfe6e3008293823d8b32813d24d9769bc7c6fa7296e4cfc59d53c158",
+                    "cards": 54,
+                    "tab": "GA 311 Lecture 05"
+                },
+                {
+                    "name": "GA 311 Lecture 06",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 06",
+                    "version": "2301abe957809a91e927f66fd85641e04e64b837ef6f421fe28c6c64eca04f2f",
+                    "cards": 57,
+                    "tab": "GA 311 Lecture 06"
+                },
+                {
+                    "name": "GA 311 Lecture 07",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 07",
+                    "version": "21a9a2a7b1a748ec2eff5bd2482d1f7249a9537fb78f597699a3c1a6470e7d3d",
+                    "cards": 54,
+                    "tab": "GA 311 Lecture 07"
+                },
+                {
+                    "name": "GA 311 Lecture 08",
+                    "source": "GA 311 The Kingdom of Childhood.xlsx#GA 311 Lecture 08",
+                    "version": "b2fab302c80b37657d77d9b4a814284d11017275d2e63c35aff7653722e35db3",
+                    "cards": 52,
+                    "tab": "GA 311 Lecture 08"
+                }
+            ]
+        },
+        {
             "file": "GA 312 Spiritual Science and Medicine.xlsx",
             "bytes": 64213,
             "sha256": "334a81a241b0aa10615eea1cc4355101b36f7136f605968e7563697451912a99",
@@ -15703,6 +16073,147 @@
             ]
         },
         {
+            "file": "GA 313 Medical Therapy.xlsx",
+            "bytes": 29645,
+            "sha256": "4457e7015dbda5c7263b8478627f22dfe491319ad0d7fddfbab4e77aa9b0ff06",
+            "group": [
+                "GA",
+                "GA 313 Medical Therapy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 313 Lecture 01",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 01",
+                    "version": "edb7eea558f348d91edda7b3fae718c2ecae75926c6ead4c448e82fe7b43d96b",
+                    "cards": 44,
+                    "tab": "GA 313 Lecture 01"
+                },
+                {
+                    "name": "GA 313 Lecture 02",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 02",
+                    "version": "2537dd185c6cd0a7e7d581d298a2218a1290de132ba0062825b0d235ba23e579",
+                    "cards": 58,
+                    "tab": "GA 313 Lecture 02"
+                },
+                {
+                    "name": "GA 313 Lecture 03",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 03",
+                    "version": "b78e73f8f591ed7ae86068b347b3ec3a9ee5343c02e0558f5a910e95ac6b6b08",
+                    "cards": 48,
+                    "tab": "GA 313 Lecture 03"
+                },
+                {
+                    "name": "GA 313 Lecture 04",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 04",
+                    "version": "c8eed7150b4cb56d2b1a6132fc8c1f5d5b7464d861e4b0b8b01d030c7ffe6bc6",
+                    "cards": 50,
+                    "tab": "GA 313 Lecture 04"
+                },
+                {
+                    "name": "GA 313 Lecture 05",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 05",
+                    "version": "0310378318e591c5bcd0c8c1c3b19b11d7a635e0f73f3a72a1ab742df2b0b540",
+                    "cards": 46,
+                    "tab": "GA 313 Lecture 05"
+                },
+                {
+                    "name": "GA 313 Lecture 06",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 06",
+                    "version": "2e2a7759bb13fcf194ef39c55f1afd8dd88a42bc3dd4a3d8ac18af2db69e9d0e",
+                    "cards": 54,
+                    "tab": "GA 313 Lecture 06"
+                },
+                {
+                    "name": "GA 313 Lecture 07",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 07",
+                    "version": "350ba5605196973d0e35ea96be4b0b0cc65b7dfeaddf05b85645ab36e760c4e1",
+                    "cards": 53,
+                    "tab": "GA 313 Lecture 07"
+                },
+                {
+                    "name": "GA 313 Lecture 08",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 08",
+                    "version": "555e345ab3cde8758c8ab2683276a8ce8b14f2b15983c1c8c229ed44924c8b7d",
+                    "cards": 53,
+                    "tab": "GA 313 Lecture 08"
+                },
+                {
+                    "name": "GA 313 Lecture 09",
+                    "source": "GA 313 Medical Therapy.xlsx#GA 313 Lecture 09",
+                    "version": "11e8cabee62a5ad02a2b65d41a5309f94b9d232ebc612fb3825ef338356227d6",
+                    "cards": 39,
+                    "tab": "GA 313 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 315 Curative Eurythmy.xlsx",
+            "bytes": 22943,
+            "sha256": "b3cc50d99077b38a2d0412f94fb47ad63edcb6abe5ef6b845f383166fd21ff28",
+            "group": [
+                "GA",
+                "GA 315 Curative Eurythmy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 315 Lecture 01",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 01",
+                    "version": "6aa0ee229a31fa55ef7b2ed3dfabcb1e013dd630b15de38daa6b42273ecd7ca1",
+                    "cards": 39,
+                    "tab": "GA 315 Lecture 01"
+                },
+                {
+                    "name": "GA 315 Lecture 02",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 02",
+                    "version": "305d2da537021963f452d9112c462e015b6ef625fa355ade0f44e32c020dbd7c",
+                    "cards": 43,
+                    "tab": "GA 315 Lecture 02"
+                },
+                {
+                    "name": "GA 315 Lecture 03",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 03",
+                    "version": "7523052182a65e277ba59b6846d3dbedb06da745e5a2ee11eedd01fc1897a826",
+                    "cards": 46,
+                    "tab": "GA 315 Lecture 03"
+                },
+                {
+                    "name": "GA 315 Lecture 04",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 04",
+                    "version": "aaf47a883b7e30d0f4afe168497c96590b0aa0a56c19dad638df2b00e7a27ed2",
+                    "cards": 38,
+                    "tab": "GA 315 Lecture 04"
+                },
+                {
+                    "name": "GA 315 Lecture 05",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 05",
+                    "version": "f1e60d9d5b4006e9223e2509d80b07d0fa0d3e9c05f4aad7ea22b7895875f451",
+                    "cards": 37,
+                    "tab": "GA 315 Lecture 05"
+                },
+                {
+                    "name": "GA 315 Lecture 06",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 06",
+                    "version": "c0a494cd8ec4adcddf068b88e5d30e1b002944b65925de3761a4d524974883c8",
+                    "cards": 38,
+                    "tab": "GA 315 Lecture 06"
+                },
+                {
+                    "name": "GA 315 Lecture 07",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 07",
+                    "version": "b3774bfa687991b61a943ba0f02744d1af2860ef4a0e3a6d36174bc9a504dd0a",
+                    "cards": 41,
+                    "tab": "GA 315 Lecture 07"
+                },
+                {
+                    "name": "GA 315 Lecture 08",
+                    "source": "GA 315 Curative Eurythmy.xlsx#GA 315 Lecture 08",
+                    "version": "e8dfc8a89e6a3c8aeaeba5335b78d3c63be36d48b4b3d9be2dabf7dcea892491",
+                    "cards": 55,
+                    "tab": "GA 315 Lecture 08"
+                }
+            ]
+        },
+        {
             "file": "GA 316 Course for Young Doctors.xlsx",
             "bytes": 47099,
             "sha256": "d2c4b97c0085133f1983c8bc34d84514af6c74caad767fd99c2b066b32e167bf",
@@ -15815,6 +16326,277 @@
                     "version": "81d83ca7e6efe02fe3fed33a52f180a4b24088e18e387425db55c6713d86c7fe",
                     "cards": 53,
                     "tab": "GA 316 15 Easter 5"
+                }
+            ]
+        },
+        {
+            "file": "GA 317 Curative Education.xlsx",
+            "bytes": 44104,
+            "sha256": "5abcdcc1eaf258d8401f24cc966337544a4ccfeed0dd2c96067e7f2b00a8429c",
+            "group": [
+                "GA",
+                "GA 317 Curative Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 317 Lecture 01",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 01",
+                    "version": "813e1707e3a0e0e7c85aea22b845424e3d936686c18654e75ebed6c821d12cab",
+                    "cards": 50,
+                    "tab": "GA 317 Lecture 01"
+                },
+                {
+                    "name": "GA 317 Lecture 02",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 02",
+                    "version": "d8a2875a79a6e476c257280f946f1fd31e2c8dd0b55ab44ad66d3694dbc1cd87",
+                    "cards": 56,
+                    "tab": "GA 317 Lecture 02"
+                },
+                {
+                    "name": "GA 317 Lecture 03",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 03",
+                    "version": "23b7713414fb77390f43f38433808a0ed5ef3c48064ec307f7e0f7aea7e094fb",
+                    "cards": 59,
+                    "tab": "GA 317 Lecture 03"
+                },
+                {
+                    "name": "GA 317 Lecture 04",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 04",
+                    "version": "27eb47413feca7aa0a078a720fdc8e8989c6bba005cff78939b42e80c2eba054",
+                    "cards": 56,
+                    "tab": "GA 317 Lecture 04"
+                },
+                {
+                    "name": "GA 317 Lecture 05",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 05",
+                    "version": "cbd4a3b2d51f998189d3d6d1134a6c8ebf00b7187b4a0e7761e26864d26520ea",
+                    "cards": 53,
+                    "tab": "GA 317 Lecture 05"
+                },
+                {
+                    "name": "GA 317 Lecture 06",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 06",
+                    "version": "7108bad11c54979cf3431c8b9838cdb213c838a0ffacb86a4775a26df86d6b8d",
+                    "cards": 56,
+                    "tab": "GA 317 Lecture 06"
+                },
+                {
+                    "name": "GA 317 Lecture 07",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 07",
+                    "version": "ff1791bf8936ca50313c495cdd2166bb88bc7c13aebf6b2939e41175e2cdb770",
+                    "cards": 57,
+                    "tab": "GA 317 Lecture 07"
+                },
+                {
+                    "name": "GA 317 Lecture 08",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 08",
+                    "version": "1a302d310577cdcb195b42946436c071e2cea2764a571e2608778106799807b0",
+                    "cards": 43,
+                    "tab": "GA 317 Lecture 08"
+                },
+                {
+                    "name": "GA 317 Lecture 09",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 09",
+                    "version": "14cb64f756a9d3063a57dcf486c760ab0c153d811e1ee907fb1a72abaaaec447",
+                    "cards": 58,
+                    "tab": "GA 317 Lecture 09"
+                },
+                {
+                    "name": "GA 317 Lecture 10",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 10",
+                    "version": "c361edad629984d1259ec6d242e482f2d53171210dac27a23b10969166069815",
+                    "cards": 60,
+                    "tab": "GA 317 Lecture 10"
+                },
+                {
+                    "name": "GA 317 Lecture 11",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 11",
+                    "version": "cf445b9e9062dec8ee386e3afcd646742f58f49f8ea93bdae418b2f736077fbd",
+                    "cards": 60,
+                    "tab": "GA 317 Lecture 11"
+                },
+                {
+                    "name": "GA 317 Lecture 12",
+                    "source": "GA 317 Curative Education.xlsx#GA 317 Lecture 12",
+                    "version": "be9a2eed169c2f5dc2b8194c954aff4fefc418da15e9dced3cbd254029883f8c",
+                    "cards": 43,
+                    "tab": "GA 317 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 318 Pastoral Medicine.xlsx",
+            "bytes": 32809,
+            "sha256": "378f3e702f4be954a3cd55999d243df36f940253714fdcc88371b912d8f65d32",
+            "group": [
+                "GA",
+                "GA 318 Pastoral Medicine"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 318 Lecture 01",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 01",
+                    "version": "618f1297d7ba3b7a42f213043676953319e182e6189708c91c213793b73d550b",
+                    "cards": 35,
+                    "tab": "GA 318 Lecture 01"
+                },
+                {
+                    "name": "GA 318 Lecture 02",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 02",
+                    "version": "ffcd0e5d35060a61f0267fc5852536f678376aac30b60e024e214412d9084961",
+                    "cards": 41,
+                    "tab": "GA 318 Lecture 02"
+                },
+                {
+                    "name": "GA 318 Lecture 03",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 03",
+                    "version": "b1c9203222adbab0972775e175bd908950bb03b97f8e9d785905ba67f5e88896",
+                    "cards": 44,
+                    "tab": "GA 318 Lecture 03"
+                },
+                {
+                    "name": "GA 318 Lecture 04",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 04",
+                    "version": "47d9f5b1e43a6612bfd826f4661f97f28939c92779778b0e2a3627d4e62b8214",
+                    "cards": 46,
+                    "tab": "GA 318 Lecture 04"
+                },
+                {
+                    "name": "GA 318 Lecture 05",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 05",
+                    "version": "f56874445b6dfc2c8987d48504ff33874c0a86087ccce5560a68eee2c7b52966",
+                    "cards": 44,
+                    "tab": "GA 318 Lecture 05"
+                },
+                {
+                    "name": "GA 318 Lecture 06",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 06",
+                    "version": "e6d14b9ce88e645ce79a9b6e807b31291ee0c58cae4d942978b9cf431ab71882",
+                    "cards": 43,
+                    "tab": "GA 318 Lecture 06"
+                },
+                {
+                    "name": "GA 318 Lecture 07",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 07",
+                    "version": "171d132076578f5b79e43ae0499ac13f235072c156c2b52af309fc81247ef9d7",
+                    "cards": 45,
+                    "tab": "GA 318 Lecture 07"
+                },
+                {
+                    "name": "GA 318 Lecture 08",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 08",
+                    "version": "54608bf00d2ac9722ce97afaf88d2c11821c58b5fcee4d549c452291eaadfa82",
+                    "cards": 41,
+                    "tab": "GA 318 Lecture 08"
+                },
+                {
+                    "name": "GA 318 Lecture 09",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 09",
+                    "version": "f8e31749a76d7268f5f751b1f53380775e6116d47f741dfab86a34b2eacce742",
+                    "cards": 45,
+                    "tab": "GA 318 Lecture 09"
+                },
+                {
+                    "name": "GA 318 Lecture 10",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 10",
+                    "version": "28a4e47fe91ec8013c1236c71fe2ba94a04744b6730c7411d12fcfc2b6f00a9d",
+                    "cards": 52,
+                    "tab": "GA 318 Lecture 10"
+                },
+                {
+                    "name": "GA 318 Lecture 11",
+                    "source": "GA 318 Pastoral Medicine.xlsx#GA 318 Lecture 11",
+                    "version": "b803565bbe9faef2e7d45a610a31232f686328bee370cb40948e1daebe850bfa",
+                    "cards": 41,
+                    "tab": "GA 318 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 320 The Light Course.xlsx",
+            "bytes": 36012,
+            "sha256": "d9bf93597a24c9656f8581d26bb638818967879225165834cf9e3ee1b720249d",
+            "group": [
+                "GA",
+                "GA 320 The Light Course"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 320 Lecture 01",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 01",
+                    "version": "64cb2f9ba5a5ea04a4cb0d17d8f63dba427b45a5d2742981d13069a2c2c52f9f",
+                    "cards": 54,
+                    "tab": "GA 320 Lecture 01"
+                },
+                {
+                    "name": "GA 320 Lecture 02",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 02",
+                    "version": "7757e0dc08495a425f2045c3267ca2d4ab925e5f1bbf2142f04e0f8c333a5e4a",
+                    "cards": 55,
+                    "tab": "GA 320 Lecture 02"
+                },
+                {
+                    "name": "GA 320 Lecture 03",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 03",
+                    "version": "f48a83c2240f8e28014eb2dd697b4434c109037fd1996a3e09442d904a7da217",
+                    "cards": 52,
+                    "tab": "GA 320 Lecture 03"
+                },
+                {
+                    "name": "GA 320 Lecture 04",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 04",
+                    "version": "5dd6432c6ff12f0926344646737a3dc3676338422ef36f22940ae44ee81ee069",
+                    "cards": 38,
+                    "tab": "GA 320 Lecture 04"
+                },
+                {
+                    "name": "GA 320 Lecture 05",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 05",
+                    "version": "ea24cf563c2b8544d3252360384d9059016529c3163cd4deafce6c53314adf4e",
+                    "cards": 32,
+                    "tab": "GA 320 Lecture 05"
+                },
+                {
+                    "name": "GA 320 Lecture 06",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 06",
+                    "version": "036701beefe09a74021906794da9b920aea2cdff3da1eb1bf9b35a130ff30000",
+                    "cards": 48,
+                    "tab": "GA 320 Lecture 06"
+                },
+                {
+                    "name": "GA 320 Lecture 07",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 07",
+                    "version": "1c22128bb00eb33d1e012751518e42e81b7c922698a68dc149ce0d602f8d42b3",
+                    "cards": 40,
+                    "tab": "GA 320 Lecture 07"
+                },
+                {
+                    "name": "GA 320 Lecture 08",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 08",
+                    "version": "edc03fd9223240f56266f2fa4871486e63d1f55d06276f7659ea552b519ae90a",
+                    "cards": 47,
+                    "tab": "GA 320 Lecture 08"
+                },
+                {
+                    "name": "GA 320 Lecture 09",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 09",
+                    "version": "6b0f44b21eb00ecc40f7bf705dc16e26f1f685a20c4acb036f63f6cf21a3ecd7",
+                    "cards": 50,
+                    "tab": "GA 320 Lecture 09"
+                },
+                {
+                    "name": "GA 320 Lecture 10",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Lecture 10",
+                    "version": "71d900d421f490df16bc691314e7d1822372440acaaa1ac194283589bdd64283",
+                    "cards": 52,
+                    "tab": "GA 320 Lecture 10"
+                },
+                {
+                    "name": "GA 320 Discussion of 1921",
+                    "source": "GA 320 The Light Course.xlsx#GA 320 Discussion of 1921",
+                    "version": "ad6767ded42e735d786f1ecaf510702fb6238aae6952e047d0f8d9e0e1e24214",
+                    "cards": 45,
+                    "tab": "GA 320 Discussion of 1921"
                 }
             ]
         },
