@@ -1,0 +1,15 @@
+{
+  "file": "GA 289 Architecture of the Goetheanum.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA289/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 289 01 Mystery plays", "page": "19201002.html", "places": "Dornach, 2 October 1920"},
+    {"id": "02", "name": "GA 289 02 Artistic impulses", "page": "19201009.html", "places": "Dornach, 9 October 1920"},
+    {"id": "03", "name": "GA 289 03 The double dome", "page": "19201016.html", "places": "Dornach, 16 October 1920"},
+    {"id": "04", "name": "GA 289 04 The Hague", "page": "19210228.html", "places": "The Hague, 28 February 1921"},
+    {"id": "05a", "name": "GA 289 05a Bern 1", "page": "19210629.html", "places": "Bern, 29 June 1921", "from": 1, "to": 49},
+    {"id": "05b", "name": "GA 289 05b Bern 2", "page": "19210629.html", "places": "Bern, 29 June 1921, continued", "from": 50, "to": 106},
+    {"id": "06", "name": "GA 289 06 Stuttgart", "page": "19210907.html", "places": "Stuttgart, 7 September 1921"},
+    {"id": "07", "name": "GA 289 07 Nature's forces", "page": "https://rsarchive.org/Lectures/GA289/English/Singles/19211228p01.html", "places": "Dornach, 28 December 1921, in Peter Stewart's translation (The Living Organic Style)"},
+    {"id": "08", "name": "GA 289 08 Art and nature's laws", "page": "https://rsarchive.org/Lectures/GA289/English/Singles/19211230p01.html", "places": "Dornach, 30 December 1921, in Peter Stewart's translation (The Living Organic Style)"}
+  ]
+}

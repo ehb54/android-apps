@@ -1,0 +1,15 @@
+{
+  "file": "GA 288 Art of the First Goetheanum.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA288/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 288 01a The new building 1", "page": "19150410.html", "places": "Basel, 10 April 1915", "from": 1, "to": 32},
+    {"id": "01b", "name": "GA 288 01b The new building 2", "page": "19150410.html", "places": "Basel, 10 April 1915, continued", "from": 33, "to": 63},
+    {"id": "02", "name": "GA 288 02 Forms and feelings", "page": "19160920.html", "places": "Dornach, 20 September 1916"},
+    {"id": "03", "name": "GA 288 03 The building 1", "page": "19200123.html", "places": "Dornach, 23 January 1920"},
+    {"id": "04", "name": "GA 288 04 The building 2", "page": "19200124.html", "places": "Dornach, 24 January 1920"},
+    {"id": "05", "name": "GA 288 05 The building 3", "page": "19200125.html", "places": "Dornach, 25 January 1920"},
+    {"id": "06", "name": "GA 288 06 Hieroglyph 1", "page": "19200404.html", "places": "Dornach, 4 April 1920"},
+    {"id": "07", "name": "GA 288 07 Hieroglyph 2", "page": "19200405.html", "places": "Dornach, 5 April 1920"},
+    {"id": "08", "name": "GA 288 08 Goetheanum, Stuttgart", "page": "19200612.html", "places": "Stuttgart, 12 June 1920 (public lecture)"}
+  ]
+}

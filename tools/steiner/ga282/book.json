@@ -1,0 +1,27 @@
+{
+  "file": "GA 282 Speech Formation and Dramatic Art.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA282/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 282 01 Art of acting", "page": "19210410.html", "places": "Dornach, 10 April 1921 (answers to questions)"},
+    {"id": "02", "name": "GA 282 02 Marie Steiner", "page": "19240902.html 19240903a.html 19240903p.html 19240904a.html 19240904p.html", "places": "Dornach, 2, 3 and 4 September 1924 (the speech course Marie Steiner gave before the drama course)"},
+    {"id": "03", "name": "GA 282 03 Speech as an art", "page": "19240905.html", "places": "Dornach, 5 September 1924"},
+    {"id": "04", "name": "GA 282 04 Six revelations", "page": "19240906.html", "places": "Dornach, 6 September 1924"},
+    {"id": "05", "name": "GA 282 05 Speech and gesture", "page": "19240907.html", "places": "Dornach, 7 September 1924"},
+    {"id": "06", "name": "GA 282 06 Style from speech", "page": "19240908.html", "places": "Dornach, 8 September 1924"},
+    {"id": "07", "name": "GA 282 07 Matter and form", "page": "19240909.html", "places": "Dornach, 9 September 1924"},
+    {"id": "08", "name": "GA 282 08 Sound and meaning", "page": "19240910.html", "places": "Dornach, 10 September 1924"},
+    {"id": "09", "name": "GA 282 09 Dramatic speech", "page": "19240911.html", "places": "Dornach, 11 September 1924"},
+    {"id": "10", "name": "GA 282 10 Images in language", "page": "19240912.html", "places": "Dornach, 12 September 1924"},
+    {"id": "11", "name": "GA 282 11 Style in gesture", "page": "19240913.html", "places": "Dornach, 13 September 1924"},
+    {"id": "12", "name": "GA 282 12 Nature of drama", "page": "19240914.html", "places": "Dornach, 14 September 1924"},
+    {"id": "13", "name": "GA 282 13 Gesture and face", "page": "19240915.html", "places": "Dornach, 15 September 1924"},
+    {"id": "14", "name": "GA 282 14 Stylized moods", "page": "19240916.html", "places": "Dornach, 16 September 1924"},
+    {"id": "15", "name": "GA 282 15 Shaping the play", "page": "19240917.html", "places": "Dornach, 17 September 1924"},
+    {"id": "16", "name": "GA 282 16 Light and color", "page": "19240918.html", "places": "Dornach, 18 September 1924"},
+    {"id": "17", "name": "GA 282 17 The actor's path", "page": "19240919.html", "places": "Dornach, 19 September 1924"},
+    {"id": "18", "name": "GA 282 18 Fate and character", "page": "19240920.html", "places": "Dornach, 20 September 1924"},
+    {"id": "19", "name": "GA 282 19 Feeling the sound", "page": "19240921.html", "places": "Dornach, 21 September 1924"},
+    {"id": "20", "name": "GA 282 20 Breath and form", "page": "19240922.html", "places": "Dornach, 22 September 1924"},
+    {"id": "21", "name": "GA 282 21 The Word as creator", "page": "19240923.html", "places": "Dornach, 23 September 1924"}
+  ]
+}

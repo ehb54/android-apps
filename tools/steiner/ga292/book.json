@@ -1,0 +1,21 @@
+{
+  "file": "GA 292 The History of Art.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA292/English/UNK1981/",
+  "tabs": [
+    {"id": "01a", "name": "GA 292 01a Cimabue and Giotto 1", "page": "19161008p01.html", "places": "Dornach, 8 October 1916", "from": 1, "to": 32},
+    {"id": "01b", "name": "GA 292 01b Cimabue and Giotto 2", "page": "19161008p01.html", "places": "Dornach, 8 October 1916, continued", "from": 33, "to": 67},
+    {"id": "02a", "name": "GA 292 02a Leonardo", "page": "19161101p01.html", "places": "Dornach, 1 November 1916", "from": 1, "to": 30},
+    {"id": "02b", "name": "GA 292 02b Michelangelo", "page": "19161101p01.html", "places": "Dornach, 1 November 1916, continued", "from": 31, "to": 76},
+    {"id": "03", "name": "GA 292 03 Dürer and Holbein", "page": "19161108p01.html", "places": "Dornach, 8 November 1916", "from": 1, "to": 70},
+    {"id": "04", "name": "GA 292 04 German sculpture", "page": "19161115p01.html", "places": "Dornach, 15 November 1916", "from": 1, "to": 77},
+    {"id": "05", "name": "GA 292 05 Rembrandt", "page": "19161128p01.html", "places": "Dornach, 28 November 1916", "from": 1, "to": 67},
+    {"id": "06", "name": "GA 292 06 Dutch and Flemish", "page": "19161213p01.html", "places": "Dornach, 13 December 1916", "from": 1, "to": 103},
+    {"id": "07", "name": "GA 292 07 The Nativity", "page": "19170102p01.html", "places": "Dornach, 2 January 1917", "from": 1, "to": 70},
+    {"id": "08", "name": "GA 292 08 Raphael and the North", "page": "19170117p01.html", "places": "Dornach, 17 January 1917", "from": 1, "to": 76},
+    {"id": "09", "name": "GA 292 09 Greek sculpture", "page": "19170124p01.html", "places": "Dornach, 24 January 1917", "from": 1, "to": 94},
+    {"id": "10", "name": "GA 292 10 Disputa, Athens", "page": "https://rsarchive.org/Lectures/GA292/English/eLib2016/19171005p01.html", "places": "Dornach, 5 October 1917", "from": 1, "to": 57},
+    {"id": "11", "name": "GA 292 11 Medieval art", "page": "https://rsarchive.org/Lectures/GA292/English/eLib2016/19171015p01.html", "places": "Dornach, 15 October 1917", "from": 1, "to": 55},
+    {"id": "12", "name": "GA 292 12 Early Christian art", "page": "https://rsarchive.org/Lectures/GA292/English/eLib2016/19171022p01.html", "places": "Dornach, 22 October 1917", "from": 1, "to": 59},
+    {"id": "13", "name": "GA 292 13 Images of Christ", "page": "https://rsarchive.org/Lectures/GA292/English/eLib2016/19171029p01.html", "places": "Dornach, 29 October 1917", "from": 1, "to": 87}
+  ]
+}

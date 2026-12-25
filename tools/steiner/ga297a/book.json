@@ -1,0 +1,12 @@
+{
+  "file": "GA 297a Education for Life.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA297a/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 297a 01a Education, life 1", "page": "19210224.html", "places": "Utrecht, 24 February 1921", "from": 1, "to": 36},
+    {"id": "01b", "name": "GA 297a 01b Education, life 2", "page": "19210224.html", "places": "Utrecht, 24 February 1921, continued, with the questions", "from": 37, "to": 65},
+    {"id": "02", "name": "GA 297a 02 Education, life 3", "page": "19210228.html", "places": "Amsterdam, 28 February 1921 (what it adds to the lecture in Utrecht)"},
+    {"id": "03", "name": "GA 297a 03 The supersensible", "page": "19221101.html", "places": "Rotterdam, 1 November 1922"},
+    {"id": "04a", "name": "GA 297a 04a Religious, moral 1", "page": "19221104.html", "places": "The Hague, 4 November 1922", "from": 1, "to": 35},
+    {"id": "04b", "name": "GA 297a 04b Religious, moral 2", "page": "19221104.html 19240404.html", "places": "The Hague, 4 November 1922, continued, and Prague, 4 April 1924 (Steiner's abstract of a lecture)", "from": 36, "to": 88}
+  ]
+}
