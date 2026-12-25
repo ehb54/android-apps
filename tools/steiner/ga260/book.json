@@ -1,0 +1,20 @@
+{
+  "file": "GA 260 Christmas Conference.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA260/English/AP1990/",
+  "tabs": [
+    {"id": "01", "name": "GA 260 Opening Lecture", "page": "19231224a01.html 19231224b01.html#1-39"},
+    {"id": "02", "name": "GA 260 The Statutes", "page": "19231224b01.html#40-92"},
+    {"id": "03", "name": "GA 260 The Foundation Stone", "page": "19231225a01.html 19231226a01.html#7-14 19231227a01.html#1-8 19231228a01.html#5-18 19231229b01.html#4-23 19231230a01.html#3-13 19231231a01.html#1-11 19240101a01.html#1-15"},
+    {"id": "04", "name": "GA 260 General Secretaries", "page": "19231225c01.html 19231226a01.html#1-6 19231226a01.html#15-43"},
+    {"id": "05a", "name": "GA 260 Debate, 27 December, I", "page": "19231227a01.html#9-38"},
+    {"id": "05b", "name": "GA 260 Debate, 27 December, II", "page": "19231227a01.html#39-98"},
+    {"id": "06a", "name": "GA 260 Debate, 28 December, I", "page": "19231228a01.html#1-4 19231228a01.html#19-49"},
+    {"id": "06b", "name": "GA 260 Debate, 28 December, II", "page": "19231228a01.html#50-116"},
+    {"id": "07", "name": "GA 260 Meetings, 29 December", "page": "19231229a01.html 19231229b01.html#24-42"},
+    {"id": "08", "name": "GA 260 Meetings, 30 Dec-1 Jan", "page": "19231230a01.html#14-47 19231231a01.html#12-26 19240101a01.html#16-23"},
+    {"id": "09", "name": "GA 260 Swiss Meetings", "page": "19231228b01.html 19231231c01.html"},
+    {"id": "10", "name": "GA 260 The New Goetheanum", "page": "19231231b01.html https://rsarchive.org/Lectures/GA260/English/SOL/19231231b.html#29-34 19240101b01.html"},
+    {"id": "11", "name": "GA 260 The Envy of the Gods", "page": "19231231p01.html"},
+    {"id": "12", "name": "GA 260 The Closing Lecture", "page": "19240101p01.html https://rsarchive.org/Lectures/GA260/English/SOL/19240101c.html#40-41"}
+  ]
+}

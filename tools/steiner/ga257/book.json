@@ -1,0 +1,16 @@
+{
+  "file": "GA 257 Awakening to Community.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA257/English/AP1974/",
+  "tabs": [
+    {"id": "01", "name": "GA 257 Lecture 01", "page": "19230123p01.html"},
+    {"id": "02", "name": "GA 257 Lecture 02", "page": "19230130p01.html"},
+    {"id": "03", "name": "GA 257 Lecture 03", "page": "19230206p01.html"},
+    {"id": "04", "name": "GA 257 Lecture 04", "page": "19230213p02.html"},
+    {"id": "05", "name": "GA 257 Lecture 05", "page": "19230222p01.html"},
+    {"id": "06", "name": "GA 257 Lecture 06", "page": "19230227p01.html"},
+    {"id": "07", "name": "GA 257 Lecture 07", "page": "19230228p01.html"},
+    {"id": "08", "name": "GA 257 Lecture 08", "page": "19230302p01.html"},
+    {"id": "09", "name": "GA 257 Lecture 09", "page": "19230303p01.html"},
+    {"id": "10", "name": "GA 257 Lecture 10", "page": "19230304p01.html"}
+  ]
+}

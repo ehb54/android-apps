@@ -1,0 +1,15 @@
+{
+  "file": "GA 258 Anthroposophic Movement.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA258/English/HC1938/",
+  "tabs": [
+    {"id": "01", "name": "GA 258 Lecture 01", "page": "19230610p01.html"},
+    {"id": "02", "name": "GA 258 Lecture 02", "page": "19230611p01.html"},
+    {"id": "03", "name": "GA 258 Lecture 03", "page": "19230612p01.html"},
+    {"id": "04", "name": "GA 258 Lecture 04", "page": "19230613p01.html"},
+    {"id": "05", "name": "GA 258 Lecture 05", "page": "19230614p01.html"},
+    {"id": "06", "name": "GA 258 Lecture 06", "page": "19230615p01.html"},
+    {"id": "07", "name": "GA 258 Lecture 07", "page": "19230616p01.html"},
+    {"id": "08a", "name": "GA 258 Lecture 08, I", "page": "19230617p01.html", "from": 1, "to": 35},
+    {"id": "08b", "name": "GA 258 Lecture 08, II", "page": "19230617p01.html", "from": 36}
+  ]
+}
