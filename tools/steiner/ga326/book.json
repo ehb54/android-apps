@@ -1,0 +1,15 @@
+{
+  "file": "GA 326 Origins of Natural Science.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA326/English/AP1985/",
+  "tabs": [
+    {"id": "01", "name": "GA 326 Lecture 01", "page": "19221224p01.html"},
+    {"id": "02", "name": "GA 326 Lecture 02", "page": "19221225p01.html"},
+    {"id": "03", "name": "GA 326 Lecture 03", "page": "19221226p01.html"},
+    {"id": "04", "name": "GA 326 Lecture 04", "page": "19221227p01.html"},
+    {"id": "05", "name": "GA 326 Lecture 05", "page": "19221228p01.html"},
+    {"id": "06", "name": "GA 326 Lecture 06", "page": "19230101p01.html"},
+    {"id": "07", "name": "GA 326 Lecture 07", "page": "19230102p01.html"},
+    {"id": "08", "name": "GA 326 Lecture 08", "page": "19230103p01.html"},
+    {"id": "09", "name": "GA 326 Lecture 09", "page": "19230106p01.html"}
+  ]
+}

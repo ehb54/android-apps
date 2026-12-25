@@ -1,0 +1,20 @@
+{
+  "file": "GA 340 World Economy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA340/English/RSP1972/",
+  "tabs": [
+    {"id": "01", "name": "GA 340 Lecture 01", "page": "19220724p01.html"},
+    {"id": "02", "name": "GA 340 Lecture 02", "page": "19220725p01.html"},
+    {"id": "03", "name": "GA 340 Lecture 03", "page": "19220726p01.html"},
+    {"id": "04", "name": "GA 340 Lecture 04", "page": "19220727p01.html"},
+    {"id": "05", "name": "GA 340 Lecture 05", "page": "19220728p01.html"},
+    {"id": "06", "name": "GA 340 Lecture 06", "page": "19220729p01.html"},
+    {"id": "07", "name": "GA 340 Lecture 07", "page": "19220730p01.html"},
+    {"id": "08", "name": "GA 340 Lecture 08", "page": "19220731a01.html"},
+    {"id": "09", "name": "GA 340 Lecture 09", "page": "19220801a01.html"},
+    {"id": "10", "name": "GA 340 Lecture 10", "page": "19220802a01.html"},
+    {"id": "11", "name": "GA 340 Lecture 11", "page": "19220803a01.html"},
+    {"id": "12", "name": "GA 340 Lecture 12", "page": "19220804a01.html"},
+    {"id": "13", "name": "GA 340 Lecture 13", "page": "19220805a01.html"},
+    {"id": "14", "name": "GA 340 Lecture 14", "page": "19220806p01.html"}
+  ]
+}

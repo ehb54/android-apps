@@ -1,0 +1,15 @@
+{
+  "file": "GA 322 Boundaries of Science.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA322/English/AP1983/",
+  "tabs": [
+    {"id": "01", "name": "GA 322 Lecture 01", "page": "19200927p01.html"},
+    {"id": "02", "name": "GA 322 Lecture 02", "page": "19200928p01.html"},
+    {"id": "03", "name": "GA 322 Lecture 03", "page": "19200929p01.html"},
+    {"id": "04", "name": "GA 322 Lecture 04", "page": "19200930p01.html"},
+    {"id": "05", "name": "GA 322 Lecture 05", "page": "19201001p01.html"},
+    {"id": "06", "name": "GA 322 Lecture 06", "page": "19201002a01.html"},
+    {"id": "07", "name": "GA 322 Lecture 07", "page": "19201002p01.html"},
+    {"id": "08", "name": "GA 322 Lecture 08", "page": "19201003p01.html"},
+    {"id": "09", "name": "GA 322 Closing remarks", "page": "https://rsarchive.org/Lectures/GA322/English/SOL/19201016.html#2-34"}
+  ]
+}

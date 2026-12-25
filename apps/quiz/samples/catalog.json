@@ -14298,6 +14298,738 @@
             ]
         },
         {
+            "file": "GA 321 Warmth Course.xlsx",
+            "bytes": 39359,
+            "sha256": "e647eff2f161de351ae62d3516883cd815974c26258bec2cded859661a90fdec",
+            "group": [
+                "GA",
+                "GA 321 Warmth Course"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 321 Lecture 01",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 01",
+                    "version": "946b343ef12ee48d7c0c7d52c6221f758b4dbf0e3bb9ba73437576a5460a7d8c",
+                    "cards": 50,
+                    "tab": "GA 321 Lecture 01"
+                },
+                {
+                    "name": "GA 321 Lecture 02",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 02",
+                    "version": "dbf39d943fe26f1eab377d1421405c17432a45a0100e6eb3a6c5c2b24d1a9a5e",
+                    "cards": 42,
+                    "tab": "GA 321 Lecture 02"
+                },
+                {
+                    "name": "GA 321 Lecture 03",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 03",
+                    "version": "be9a41f5f473205c3784039f64977c57f5d6882d6f92beb4a7478912cbff2552",
+                    "cards": 38,
+                    "tab": "GA 321 Lecture 03"
+                },
+                {
+                    "name": "GA 321 Lecture 04",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 04",
+                    "version": "cd07a34ac79eb151c70b9c6140a321e7cbfc23f8c81c9d334554170047fae5da",
+                    "cards": 40,
+                    "tab": "GA 321 Lecture 04"
+                },
+                {
+                    "name": "GA 321 Lecture 05",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 05",
+                    "version": "d88a8eb98fb4089ce67374e53d22510c44505bc7ca0b61a2b9d1c83c8735e1d1",
+                    "cards": 52,
+                    "tab": "GA 321 Lecture 05"
+                },
+                {
+                    "name": "GA 321 Lecture 06",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 06",
+                    "version": "cde1e8df1667ba26a1c91cc732000e5c4fbaf37e1d298f8a53d82e89b7b647c8",
+                    "cards": 27,
+                    "tab": "GA 321 Lecture 06"
+                },
+                {
+                    "name": "GA 321 Lecture 07",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 07",
+                    "version": "5e3046176e6246c3e447c5cab7ad669619d93f133a34e93e8574b0f7567b9283",
+                    "cards": 44,
+                    "tab": "GA 321 Lecture 07"
+                },
+                {
+                    "name": "GA 321 Lecture 08",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 08",
+                    "version": "adf40e0da9718a266af03adc45568793bebe8fd115394397eb4e5125d414a574",
+                    "cards": 38,
+                    "tab": "GA 321 Lecture 08"
+                },
+                {
+                    "name": "GA 321 Lecture 09",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 09",
+                    "version": "12f593e3683ead664cbada0dd5be086f9cf046914cdc09813a121ad142c670e2",
+                    "cards": 38,
+                    "tab": "GA 321 Lecture 09"
+                },
+                {
+                    "name": "GA 321 Lecture 10",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 10",
+                    "version": "8262072b953f94174d2aa4cf4f4c67e9d3b3cc6d905c29a7c58302a66a0cff12",
+                    "cards": 36,
+                    "tab": "GA 321 Lecture 10"
+                },
+                {
+                    "name": "GA 321 Lecture 11",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 11",
+                    "version": "296d9e8f8ef9cbdc1b8687c5d1d1dfdc43d7c06124cc8d8ac1b7787d85b5b854",
+                    "cards": 37,
+                    "tab": "GA 321 Lecture 11"
+                },
+                {
+                    "name": "GA 321 Lecture 12",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 12",
+                    "version": "a56066f2319ed73e651002dd5bf005d2e4edcdd9c9c971995e146bc05b508477",
+                    "cards": 34,
+                    "tab": "GA 321 Lecture 12"
+                },
+                {
+                    "name": "GA 321 Lecture 13",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 13",
+                    "version": "b1b48f59c3ff59c58ed59b98bc14792a61250c30aa3c3e33c2e02222591332c7",
+                    "cards": 33,
+                    "tab": "GA 321 Lecture 13"
+                },
+                {
+                    "name": "GA 321 Lecture 14",
+                    "source": "GA 321 Warmth Course.xlsx#GA 321 Lecture 14",
+                    "version": "f9d1ad3bc6a55213409ccb85d3a45ea7df83d899aa6d49784910040fdf382e70",
+                    "cards": 49,
+                    "tab": "GA 321 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 322 Boundaries of Science.xlsx",
+            "bytes": 30131,
+            "sha256": "606e1d8b0241fcf3fd5d3642b6f1f4bac26c51fecd4e7fc318bd6f63267a1ae3",
+            "group": [
+                "GA",
+                "GA 322 Boundaries of Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 322 Lecture 01",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 01",
+                    "version": "805cd174e0e833a2a0b5291c88109513629d9e5528df491174e7ee5fc7d8bc59",
+                    "cards": 39,
+                    "tab": "GA 322 Lecture 01"
+                },
+                {
+                    "name": "GA 322 Lecture 02",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 02",
+                    "version": "55bfc8b15fc008848974f22c2b8bfa4b3f43c858d32000742f20a9dc6a387ab2",
+                    "cards": 37,
+                    "tab": "GA 322 Lecture 02"
+                },
+                {
+                    "name": "GA 322 Lecture 03",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 03",
+                    "version": "e034ab38e74d0ba551e78ab2f5b6c26aec15ff9ddd9efd26d429a5c5926be28a",
+                    "cards": 40,
+                    "tab": "GA 322 Lecture 03"
+                },
+                {
+                    "name": "GA 322 Lecture 04",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 04",
+                    "version": "dc57d2615a5add1e1046e1450f9c0b4390ab400042b4996d1f07ba93818ff301",
+                    "cards": 43,
+                    "tab": "GA 322 Lecture 04"
+                },
+                {
+                    "name": "GA 322 Lecture 05",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 05",
+                    "version": "df11cfa22050569e8086d4a546e4e309c70d3b6112f169b390f26d8cb0b09cca",
+                    "cards": 42,
+                    "tab": "GA 322 Lecture 05"
+                },
+                {
+                    "name": "GA 322 Lecture 06",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 06",
+                    "version": "cae06e479d7c6d53358a1766504ef4521cff1ad76805f0e73a3a5d16cb5f879e",
+                    "cards": 47,
+                    "tab": "GA 322 Lecture 06"
+                },
+                {
+                    "name": "GA 322 Lecture 07",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 07",
+                    "version": "d6b6826f68b1ce4ee703c00823733614f6500f59b21f7a8bc38b3264cccf6b84",
+                    "cards": 53,
+                    "tab": "GA 322 Lecture 07"
+                },
+                {
+                    "name": "GA 322 Lecture 08",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Lecture 08",
+                    "version": "10da8dbaec224fa6107c6873dc60298ec4584147b646186c28e4f00b22247e75",
+                    "cards": 53,
+                    "tab": "GA 322 Lecture 08"
+                },
+                {
+                    "name": "GA 322 Closing remarks",
+                    "source": "GA 322 Boundaries of Science.xlsx#GA 322 Closing remarks",
+                    "version": "8ca48ec8c1afef1593770858decacfb14955e64409e479b755d06a636003ae2e",
+                    "cards": 54,
+                    "tab": "GA 322 Closing remarks"
+                }
+            ]
+        },
+        {
+            "file": "GA 323 Astronomy Course.xlsx",
+            "bytes": 58422,
+            "sha256": "4c181c2d74c2969ffa40a207a56fd49f86a5c07909d8892cdb5f40d7bf0fcd64",
+            "group": [
+                "GA",
+                "GA 323 Astronomy Course"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 323 Lecture 01",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 01",
+                    "version": "891358cc29c94a0adaa482829a5567b4210dc9f3ea5c2c52ea88ac46130f8adc",
+                    "cards": 57,
+                    "tab": "GA 323 Lecture 01"
+                },
+                {
+                    "name": "GA 323 Lecture 02",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 02",
+                    "version": "2779df21f359b48328e05e0cba5ffe594675d056da81e9f4e4236c74b0982967",
+                    "cards": 57,
+                    "tab": "GA 323 Lecture 02"
+                },
+                {
+                    "name": "GA 323 Lecture 03",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 03",
+                    "version": "c1a94637b3d344ae182965ead36d05834e2dde4a9c17095839dc1cfc1e2ab8e8",
+                    "cards": 49,
+                    "tab": "GA 323 Lecture 03"
+                },
+                {
+                    "name": "GA 323 Lecture 04",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 04",
+                    "version": "a5ca5eec51ac2fdbefc824475cd2c1d4917b706a9fd636f1b2ea8a24e44b6c3e",
+                    "cards": 51,
+                    "tab": "GA 323 Lecture 04"
+                },
+                {
+                    "name": "GA 323 Lecture 05",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 05",
+                    "version": "4fa896aa24a67a77f1078f01999d99c9651ddd8e710b08e95b038e8d91b2f84c",
+                    "cards": 53,
+                    "tab": "GA 323 Lecture 05"
+                },
+                {
+                    "name": "GA 323 Lecture 06",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 06",
+                    "version": "3b7f0028f5a93ecbf8e1e32dfa5acec44db40cbc1496b9f421b4740eecb990e4",
+                    "cards": 42,
+                    "tab": "GA 323 Lecture 06"
+                },
+                {
+                    "name": "GA 323 Lecture 07",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 07",
+                    "version": "231c10110dfcf5011bdcedbc86747c2e25e2b6048b378df2fefb6ce8424cbda4",
+                    "cards": 47,
+                    "tab": "GA 323 Lecture 07"
+                },
+                {
+                    "name": "GA 323 Lecture 08",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 08",
+                    "version": "ca34cd22b8c449f5a5b24a4a8f7ed7e93f06898ae795252b6654b6e5a17f5a1e",
+                    "cards": 49,
+                    "tab": "GA 323 Lecture 08"
+                },
+                {
+                    "name": "GA 323 Lecture 09",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 09",
+                    "version": "72bfe2d88cf2f39627378c81994cadd69cf5121ceaa3125daedbcef7ef1f52e9",
+                    "cards": 49,
+                    "tab": "GA 323 Lecture 09"
+                },
+                {
+                    "name": "GA 323 Lecture 10",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 10",
+                    "version": "f8d8262a10a7fc1b589afb10a40e79ad69e78af548f052286c84b34b7f269645",
+                    "cards": 48,
+                    "tab": "GA 323 Lecture 10"
+                },
+                {
+                    "name": "GA 323 Lecture 11",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 11",
+                    "version": "8ba362f0efa3a882332ddf38b599e2d125f22900b55db1338aa2279aef8afe92",
+                    "cards": 37,
+                    "tab": "GA 323 Lecture 11"
+                },
+                {
+                    "name": "GA 323 Lecture 12",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 12",
+                    "version": "4dbb42a515750ebd749c3d66834775bbcc907bd6b45fc0616548ed7e303416cd",
+                    "cards": 42,
+                    "tab": "GA 323 Lecture 12"
+                },
+                {
+                    "name": "GA 323 Lecture 13",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 13",
+                    "version": "8bdcc4169f25a6b1ce79b21b7c3d32c009215127c5779b94d22a8e565de4635c",
+                    "cards": 42,
+                    "tab": "GA 323 Lecture 13"
+                },
+                {
+                    "name": "GA 323 Lecture 14",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 14",
+                    "version": "31b042d9d7c1684f479b1e3ff2dbe47a758085806100e3fc272af0f6d2035d97",
+                    "cards": 42,
+                    "tab": "GA 323 Lecture 14"
+                },
+                {
+                    "name": "GA 323 Lecture 15",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 15",
+                    "version": "3b6fd31201f753c31bb56ab10a3fec225502e1456c35ccbaf045eba95ff2c284",
+                    "cards": 48,
+                    "tab": "GA 323 Lecture 15"
+                },
+                {
+                    "name": "GA 323 Lecture 16",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 16",
+                    "version": "c0e9f1779a5bc2fc18813f922a7f5d6c2a7e1bc20ffd7d7de410fd024591bfdc",
+                    "cards": 52,
+                    "tab": "GA 323 Lecture 16"
+                },
+                {
+                    "name": "GA 323 Lecture 17",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 17",
+                    "version": "0dcd946bdc0877584684dc84dad750d9a8635870e66b16f49b82f1626d697094",
+                    "cards": 45,
+                    "tab": "GA 323 Lecture 17"
+                },
+                {
+                    "name": "GA 323 Lecture 18",
+                    "source": "GA 323 Astronomy Course.xlsx#GA 323 Lecture 18",
+                    "version": "fba0e82a2da492d2ad0e778d33ad1825a5019ef879758222f78dcf74a94723f7",
+                    "cards": 53,
+                    "tab": "GA 323 Lecture 18"
+                }
+            ]
+        },
+        {
+            "file": "GA 324 Anthroposophy and Science.xlsx",
+            "bytes": 25598,
+            "sha256": "b0db3663243376c26fccf80132ebfa6fe198451fc0264b2f0db0b0bd11d8130d",
+            "group": [
+                "GA",
+                "GA 324 Anthroposophy and Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 324 Lecture 01",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 01",
+                    "version": "3edb2dfbf6c10fe61e757a8193acfc391a119bb2e2ec9fa1bfa9ff5901861b76",
+                    "cards": 48,
+                    "tab": "GA 324 Lecture 01"
+                },
+                {
+                    "name": "GA 324 Lecture 02",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 02",
+                    "version": "281aa94a8c57f14b1775edff973604d69af2bbb881cdaee1da3f7f5b719e58cb",
+                    "cards": 38,
+                    "tab": "GA 324 Lecture 02"
+                },
+                {
+                    "name": "GA 324 Lecture 03",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 03",
+                    "version": "f8604424e5faf142b5a22fc3f2c50b10ca51a989a07b619e0eb43843fe77af9b",
+                    "cards": 42,
+                    "tab": "GA 324 Lecture 03"
+                },
+                {
+                    "name": "GA 324 Lecture 04",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 04",
+                    "version": "39c568ecce61a6ff30832b0166825dd668dd6edffcf10463a2432dcc577eb152",
+                    "cards": 48,
+                    "tab": "GA 324 Lecture 04"
+                },
+                {
+                    "name": "GA 324 Lecture 05",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 05",
+                    "version": "6cb76e78d4f63e68f3ebacc28f585ae3ffd1c67b338f9c033e8becc3118e5cc9",
+                    "cards": 53,
+                    "tab": "GA 324 Lecture 05"
+                },
+                {
+                    "name": "GA 324 Lecture 06",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 06",
+                    "version": "3974c2489d7a8c9e2b8920bcd2910d2769abb4c07222d18bfd8fd96beb3b4352",
+                    "cards": 48,
+                    "tab": "GA 324 Lecture 06"
+                },
+                {
+                    "name": "GA 324 Lecture 07",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 07",
+                    "version": "10382f6de2f16b8ffc128265a1eb141d4955c927773c93b7f84aa1dd568cd4b4",
+                    "cards": 51,
+                    "tab": "GA 324 Lecture 07"
+                },
+                {
+                    "name": "GA 324 Lecture 08",
+                    "source": "GA 324 Anthroposophy and Science.xlsx#GA 324 Lecture 08",
+                    "version": "24ec18c8aa5618d2dcb7d83a10a6155ed866c4c39d31e95e7f8cbf22ef59cd97",
+                    "cards": 25,
+                    "tab": "GA 324 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 326 Origins of Natural Science.xlsx",
+            "bytes": 29626,
+            "sha256": "0e0831f092af9ae5e652fbc905775ea5d5fc5794ff531e82ab57513161f1045c",
+            "group": [
+                "GA",
+                "GA 326 Origins of Natural Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 326 Lecture 01",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 01",
+                    "version": "ab75ebc3622a72147a6b72e27e231fc2f3055594d9628721df0224f4afd5aa63",
+                    "cards": 48,
+                    "tab": "GA 326 Lecture 01"
+                },
+                {
+                    "name": "GA 326 Lecture 02",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 02",
+                    "version": "5d2fcafa71466e7968afd001f4237c83fff5846bb1df6a77aacd75621ce99aff",
+                    "cards": 42,
+                    "tab": "GA 326 Lecture 02"
+                },
+                {
+                    "name": "GA 326 Lecture 03",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 03",
+                    "version": "5fd6abad4f71985d3f765d977e8bd40af8b2e5e8972c06999c8af33faa079446",
+                    "cards": 38,
+                    "tab": "GA 326 Lecture 03"
+                },
+                {
+                    "name": "GA 326 Lecture 04",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 04",
+                    "version": "1718c43386bdbdea1d684932713332f6d0d0bc06aae41e6cead147aeb33be708",
+                    "cards": 54,
+                    "tab": "GA 326 Lecture 04"
+                },
+                {
+                    "name": "GA 326 Lecture 05",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 05",
+                    "version": "3e9684ca69ec79f7c20c2c8bd8fe89090eccae2a63ab17d204507b83863342d2",
+                    "cards": 41,
+                    "tab": "GA 326 Lecture 05"
+                },
+                {
+                    "name": "GA 326 Lecture 06",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 06",
+                    "version": "fa44973888a03833de843e4d6e0b41cb7ae5739e4d62b86735bb1b4b7dc0f6d0",
+                    "cards": 38,
+                    "tab": "GA 326 Lecture 06"
+                },
+                {
+                    "name": "GA 326 Lecture 07",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 07",
+                    "version": "4ed4af86ec6525f5e4573448938d0d965736dfec77b929707b0a2acbfeee59ef",
+                    "cards": 41,
+                    "tab": "GA 326 Lecture 07"
+                },
+                {
+                    "name": "GA 326 Lecture 08",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 08",
+                    "version": "f97416f808433eb5e0db1c4db190072f99c6fc373995b5f217328066157878dd",
+                    "cards": 55,
+                    "tab": "GA 326 Lecture 08"
+                },
+                {
+                    "name": "GA 326 Lecture 09",
+                    "source": "GA 326 Origins of Natural Science.xlsx#GA 326 Lecture 09",
+                    "version": "df773b11b16953f3aff438bda1d140443d7b12dca0fd62481f6d4d2181bb86ec",
+                    "cards": 55,
+                    "tab": "GA 326 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 332a Social Future.xlsx",
+            "bytes": 47785,
+            "sha256": "c2e1cc2702464504630386ebfd5d6d914213839018a34426d3fa74ae41fe0027",
+            "group": [
+                "GA",
+                "GA 332a Social Future"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 332a Lecture 01",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 01",
+                    "version": "f99ff6e0e19b7b05f9d4b7ef3df243dc38715a7db159e80cbda09df003e40d87",
+                    "cards": 59,
+                    "tab": "GA 332a Lecture 01"
+                },
+                {
+                    "name": "GA 332a Lecture 02a",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 02a",
+                    "version": "b0d5ffcd0a704440ae3c7117715a8ca7e73a083f6320b362bfd84f77a82b40e8",
+                    "cards": 44,
+                    "tab": "GA 332a Lecture 02a"
+                },
+                {
+                    "name": "GA 332a Lecture 02b",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 02b",
+                    "version": "df45b37179abb0cddaacbab147aa5fc2d4a34f10c968d177e3b72af62422356c",
+                    "cards": 51,
+                    "tab": "GA 332a Lecture 02b"
+                },
+                {
+                    "name": "GA 332a Lecture 03",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 03",
+                    "version": "2d1ee9245bde8d0e1b19cf71ae3034514000125f100017690a4198d3b4ce3d35",
+                    "cards": 60,
+                    "tab": "GA 332a Lecture 03"
+                },
+                {
+                    "name": "GA 332a Lecture 04a",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 04a",
+                    "version": "bfca868e0a192793dcfa338c85006519f878a636ca0a3b28cb39bab81dcb0741",
+                    "cards": 48,
+                    "tab": "GA 332a Lecture 04a"
+                },
+                {
+                    "name": "GA 332a Lecture 04b",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 04b",
+                    "version": "9396c56ffdc51071506c271f64e54fca817bceca9f31ceaabe6d686c19df7ddf",
+                    "cards": 49,
+                    "tab": "GA 332a Lecture 04b"
+                },
+                {
+                    "name": "GA 332a Lecture 05",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 05",
+                    "version": "d2f3a3f197906ab1095e9aac9d696ec0c8354b36a606ea55a1a15881d515e1c0",
+                    "cards": 58,
+                    "tab": "GA 332a Lecture 05"
+                },
+                {
+                    "name": "GA 332a Lecture 06",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Lecture 06",
+                    "version": "2027688ad58df8dd2ca79851a18d9a6088cbffba999f0a7e8d6052d06cd468fa",
+                    "cards": 58,
+                    "tab": "GA 332a Lecture 06"
+                },
+                {
+                    "name": "GA 332a Questions 01",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Questions 01",
+                    "version": "c41c342d1ca5a9d585ae6f880e46374138e3edfa3ec0ccf490495af50428faf4",
+                    "cards": 29,
+                    "tab": "GA 332a Questions 01"
+                },
+                {
+                    "name": "GA 332a Questions 02",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Questions 02",
+                    "version": "e28bb39628aa7130723af335256d6afc92ea8d394e77838b1e8d2b8fc93c5dfd",
+                    "cards": 40,
+                    "tab": "GA 332a Questions 02"
+                },
+                {
+                    "name": "GA 332a Questions 03",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Questions 03",
+                    "version": "4e4095c28fef94f29e57eed777566f76199acdca6f3db9d0459c2f3eb2665428",
+                    "cards": 42,
+                    "tab": "GA 332a Questions 03"
+                },
+                {
+                    "name": "GA 332a Questions 04",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Questions 04",
+                    "version": "c61d61b5395a8896a1e71c34756a514965408129fd41ccd48b51d6685e5f5be8",
+                    "cards": 37,
+                    "tab": "GA 332a Questions 04"
+                },
+                {
+                    "name": "GA 332a Questions 05",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Questions 05",
+                    "version": "f7a40d2a3e4c17d84d5f0c9096a29f8f2e725b24a827cc30f67216da09e0c6ca",
+                    "cards": 40,
+                    "tab": "GA 332a Questions 05"
+                },
+                {
+                    "name": "GA 332a Questions 06",
+                    "source": "GA 332a Social Future.xlsx#GA 332a Questions 06",
+                    "version": "1abb2b2fbfcd60d577bcb4cb55e9fb01d67fb59741aaf99afb8c3d4822dfd62b",
+                    "cards": 41,
+                    "tab": "GA 332a Questions 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 339 Art of Lecturing.xlsx",
+            "bytes": 23504,
+            "sha256": "0ba07a6cd8f565790273c9db4aa91a2268550c5d6215259d2c1d5d19303e9ba0",
+            "group": [
+                "GA",
+                "GA 339 Art of Lecturing"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 339 Lecture 01",
+                    "source": "GA 339 Art of Lecturing.xlsx#GA 339 Lecture 01",
+                    "version": "bc0816396d05122ffcef6ea53363fae31dc6c91adc8af62eb3e4ecac8c071389",
+                    "cards": 54,
+                    "tab": "GA 339 Lecture 01"
+                },
+                {
+                    "name": "GA 339 Lecture 02",
+                    "source": "GA 339 Art of Lecturing.xlsx#GA 339 Lecture 02",
+                    "version": "0d77719959288d151f0b4d948b98fce53aedf5b4eefd56fa3ab6f6df4841fb3e",
+                    "cards": 58,
+                    "tab": "GA 339 Lecture 02"
+                },
+                {
+                    "name": "GA 339 Lecture 03",
+                    "source": "GA 339 Art of Lecturing.xlsx#GA 339 Lecture 03",
+                    "version": "19e2ff8e6669479315f4671b7c320faf33b77beed0de884964acdf7760e461bb",
+                    "cards": 56,
+                    "tab": "GA 339 Lecture 03"
+                },
+                {
+                    "name": "GA 339 Lecture 04",
+                    "source": "GA 339 Art of Lecturing.xlsx#GA 339 Lecture 04",
+                    "version": "20b11c4859a50d73fd7379679a28ab8bc44880b45dece09559e3cbae97300297",
+                    "cards": 58,
+                    "tab": "GA 339 Lecture 04"
+                },
+                {
+                    "name": "GA 339 Lecture 05",
+                    "source": "GA 339 Art of Lecturing.xlsx#GA 339 Lecture 05",
+                    "version": "9e67fce2cf0789d214ca03f09c4200f89fec6a53db04d7a540ec946542fa2f39",
+                    "cards": 53,
+                    "tab": "GA 339 Lecture 05"
+                },
+                {
+                    "name": "GA 339 Lecture 06",
+                    "source": "GA 339 Art of Lecturing.xlsx#GA 339 Lecture 06",
+                    "version": "135236450e5a09dcc082c2a085535156ce269da5acf3d5b4d095961b1256bae0",
+                    "cards": 52,
+                    "tab": "GA 339 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 340 World Economy.xlsx",
+            "bytes": 46057,
+            "sha256": "47bd92a9a51dca3c9a069c797ae44c13e9c46b0a4c968387e79f5615fe7a5a39",
+            "group": [
+                "GA",
+                "GA 340 World Economy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 340 Lecture 01",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 01",
+                    "version": "ae937110ca6aba0e4e9ee4788e43c16e1313e8e3533da9218c382115419bb16a",
+                    "cards": 48,
+                    "tab": "GA 340 Lecture 01"
+                },
+                {
+                    "name": "GA 340 Lecture 02",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 02",
+                    "version": "ae519fb9b459e2dd669a816f4437c3c9cd951b7f2d39afc30e9fb90ea310a5e4",
+                    "cards": 45,
+                    "tab": "GA 340 Lecture 02"
+                },
+                {
+                    "name": "GA 340 Lecture 03",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 03",
+                    "version": "b6795edd9b32efbac4ad7e452aaef8758d80de9022fdc01ee1523333f685e1f6",
+                    "cards": 40,
+                    "tab": "GA 340 Lecture 03"
+                },
+                {
+                    "name": "GA 340 Lecture 04",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 04",
+                    "version": "89135013c6706e39fa4b1bf11600c2b7627fb42a631aff84e0023516c7be653e",
+                    "cards": 49,
+                    "tab": "GA 340 Lecture 04"
+                },
+                {
+                    "name": "GA 340 Lecture 05",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 05",
+                    "version": "586af71842d27ad498149961166365b463d4e91a624a6501a48951b4cd7ff07f",
+                    "cards": 46,
+                    "tab": "GA 340 Lecture 05"
+                },
+                {
+                    "name": "GA 340 Lecture 06",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 06",
+                    "version": "de75666b436533295a32ab7f88dfffd75ad5f1dfe0550beaa6a55dc126ef4ea4",
+                    "cards": 44,
+                    "tab": "GA 340 Lecture 06"
+                },
+                {
+                    "name": "GA 340 Lecture 07",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 07",
+                    "version": "e96796e2be8f264080a5cc6ad3afac84c96b33615b9be2207ead664c339c8178",
+                    "cards": 45,
+                    "tab": "GA 340 Lecture 07"
+                },
+                {
+                    "name": "GA 340 Lecture 08",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 08",
+                    "version": "625f258a83912a5bae5ece850c276b37234416ff24aa3a258bdf5484fa2c72aa",
+                    "cards": 47,
+                    "tab": "GA 340 Lecture 08"
+                },
+                {
+                    "name": "GA 340 Lecture 09",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 09",
+                    "version": "f20313b43e3a93a1298ab0fc005cd5e2b3c63ef217755bee4e32889e87d41f0c",
+                    "cards": 49,
+                    "tab": "GA 340 Lecture 09"
+                },
+                {
+                    "name": "GA 340 Lecture 10",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 10",
+                    "version": "667d72890b2614fbc3f087d67d0cbbfad20048e126b44d1dca97af7c923b7f35",
+                    "cards": 47,
+                    "tab": "GA 340 Lecture 10"
+                },
+                {
+                    "name": "GA 340 Lecture 11",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 11",
+                    "version": "ba806a0e1491c7abd03b66b69740c6a3d080c5c1da9a21ca7944ecbc1d93bc3b",
+                    "cards": 50,
+                    "tab": "GA 340 Lecture 11"
+                },
+                {
+                    "name": "GA 340 Lecture 12",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 12",
+                    "version": "32c748ac419643a1d94a2bc4e7dfaefb1ce36662f00e9d39a9ce150b5276f6ad",
+                    "cards": 49,
+                    "tab": "GA 340 Lecture 12"
+                },
+                {
+                    "name": "GA 340 Lecture 13",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 13",
+                    "version": "74e5f400276a3a92b30dae84f991584365d323122180cc22cc7910ae57cd311f",
+                    "cards": 43,
+                    "tab": "GA 340 Lecture 13"
+                },
+                {
+                    "name": "GA 340 Lecture 14",
+                    "source": "GA 340 World Economy.xlsx#GA 340 Lecture 14",
+                    "version": "d5747541a3917f885c6db35cae093cdf73669707cfc5e66e0013e0f694f79742",
+                    "cards": 49,
+                    "tab": "GA 340 Lecture 14"
+                }
+            ]
+        },
+        {
             "file": "German reading 1 Short tales words.xlsx",
             "bytes": 23600,
             "sha256": "ad85f564d5bfe8c76574f869fcfa7655c3777f53d9db9fdb993608e6f6a1030e",

@@ -1,0 +1,24 @@
+{
+  "file": "GA 323 Astronomy Course.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA323/English/LR81/",
+  "tabs": [
+    {"id": "01", "name": "GA 323 Lecture 01", "page": "19210101p01.html"},
+    {"id": "02", "name": "GA 323 Lecture 02", "page": "19210102p01.html"},
+    {"id": "03", "name": "GA 323 Lecture 03", "page": "19210103p01.html"},
+    {"id": "04", "name": "GA 323 Lecture 04", "page": "19210104p01.html"},
+    {"id": "05", "name": "GA 323 Lecture 05", "page": "19210105p01.html"},
+    {"id": "06", "name": "GA 323 Lecture 06", "page": "19210106v01.html"},
+    {"id": "07", "name": "GA 323 Lecture 07", "page": "19210107p01.html"},
+    {"id": "08", "name": "GA 323 Lecture 08", "page": "19210108p01.html"},
+    {"id": "09", "name": "GA 323 Lecture 09", "page": "19210109p01.html"},
+    {"id": "10", "name": "GA 323 Lecture 10", "page": "19210110p01.html"},
+    {"id": "11", "name": "GA 323 Lecture 11", "page": "19210111p01.html"},
+    {"id": "12", "name": "GA 323 Lecture 12", "page": "19210112p01.html"},
+    {"id": "13", "name": "GA 323 Lecture 13", "page": "19210113p01.html"},
+    {"id": "14", "name": "GA 323 Lecture 14", "page": "19210114p01.html"},
+    {"id": "15", "name": "GA 323 Lecture 15", "page": "19210115p01.html"},
+    {"id": "16", "name": "GA 323 Lecture 16", "page": "19210116p01.html"},
+    {"id": "17", "name": "GA 323 Lecture 17", "page": "19210117p01.html"},
+    {"id": "18", "name": "GA 323 Lecture 18", "page": "19210118p01.html"}
+  ]
+}

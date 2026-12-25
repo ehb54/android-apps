@@ -1,0 +1,12 @@
+{
+  "file": "GA 339 Art of Lecturing.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA339/English/MP1984/",
+  "tabs": [
+    {"id": "01", "name": "GA 339 Lecture 01", "page": "19211011p02.html"},
+    {"id": "02", "name": "GA 339 Lecture 02", "page": "19211012p02.html#1-40 19211012p02.html#45-53"},
+    {"id": "03", "name": "GA 339 Lecture 03", "page": "19211013p02.html"},
+    {"id": "04", "name": "GA 339 Lecture 04", "page": "19211014v02.html"},
+    {"id": "05", "name": "GA 339 Lecture 05", "page": "19211015v02.html"},
+    {"id": "06", "name": "GA 339 Lecture 06", "page": "19211016v02.html#1-38 https://rsarchive.org/Lectures/GA339/English/SOL/19211016.html#38-42 19211016v02.html#39-45"}
+  ]
+}
