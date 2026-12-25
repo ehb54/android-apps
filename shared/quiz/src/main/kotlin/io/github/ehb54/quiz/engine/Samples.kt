@@ -63,6 +63,17 @@ fun sha256(bytes: ByteArray): String =
 fun sheetVersion(cards: List<QzxCard>, text: List<String>): String =
     sha256((formatQzx(cards) + text.joinToString("") { "\n$it" }).toByteArray())
 
+/** A workbook tab as a sample: its [entry] in the library, its cards, and the text to read with them. */
+class SampleTab(val entry: SampleEntry, val cards: List<QzxCard>, val text: List<String>)
+
+/** The tabs with cards of the workbook [file], unzipped to [entries]. */
+fun sampleTabs(file: String, entries: Map<String, ByteArray>): List<SampleTab> =
+    readXlsx(entries).mapNotNull { sheet ->
+        val cards = cardsFromSheet(sheet).takeIf { it.isNotEmpty() } ?: return@mapNotNull null
+        val text = textFromSheet(sheet)
+        SampleTab(SampleEntry(sheet.name, "$file#${sheet.name}", sheetVersion(cards, text), cards.size, tab = sheet.name), cards, text)
+    }
+
 /** The quizzes in one sample file: one per non-empty workbook tab, otherwise one named after the file. */
 fun sampleEntries(file: String, bytes: ByteArray): List<SampleEntry> {
     val name = file.substringBeforeLast('.').ifBlank { file }
@@ -70,13 +81,7 @@ fun sampleEntries(file: String, bytes: ByteArray): List<SampleEntry> {
         return listOf(SampleEntry(name, file, sha256(bytes), parseQzx(bytes.toString(Charsets.UTF_8)).size))
     }
     val entries = unzip(bytes.inputStream())
-    if (isXlsx(entries)) {
-        return readXlsx(entries).mapNotNull { sheet ->
-            val cards = cardsFromSheet(sheet).takeIf { it.isNotEmpty() } ?: return@mapNotNull null
-            val version = sheetVersion(cards, textFromSheet(sheet))
-            SampleEntry(sheet.name, "$file#${sheet.name}", version, cards.size, tab = sheet.name)
-        }
-    }
+    if (isXlsx(entries)) return sampleTabs(file, entries).map { it.entry }
     val bundle = quizBundle(entries)
     val cards = parseQzx(bundle.qzx)
     // Cards with a picture, and cards with a sound (a side's, or one for after the answer), on either side.

@@ -30,6 +30,7 @@ import io.github.ehb54.quiz.engine.MatchSession
 import io.github.ehb54.quiz.engine.MatchStep
 import io.github.ehb54.quiz.engine.Outcome
 import io.github.ehb54.quiz.engine.PairOutcome
+import io.github.ehb54.quiz.engine.Quizzes
 import io.github.ehb54.quiz.engine.QzxCard
 import io.github.ehb54.quiz.engine.QzxSide
 import io.github.ehb54.quiz.engine.SampleCatalog
@@ -59,9 +60,9 @@ import io.github.ehb54.quiz.engine.quizBundle
 import io.github.ehb54.quiz.engine.readLimited
 import io.github.ehb54.quiz.engine.readXlsx
 import io.github.ehb54.quiz.engine.revealAnswer
-import io.github.ehb54.quiz.engine.sampleEntries
 import io.github.ehb54.quiz.engine.textFromSheet
 import io.github.ehb54.quiz.engine.sampleGroup
+import io.github.ehb54.quiz.engine.sampleTabs
 import io.github.ehb54.quiz.engine.sha256
 import io.github.ehb54.quiz.engine.startMatch
 import io.github.ehb54.quiz.engine.startPickSession
@@ -88,6 +89,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.mapNotNull
 import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -173,7 +175,7 @@ data class Summary(
 )
 
 data class UiState(
-    val quizzes: List<Quiz> = emptyList(),
+    val quizzes: Quizzes = Quizzes(),
     val screen: Screen = Screen.Loading,
     val session: Session? = null,
     val feedback: Feedback? = null,
@@ -203,9 +205,9 @@ data class UiState(
      */
     val seen: List<Seen> = emptyList(),
 ) {
-    fun quiz(id: String?) = quizzes.find { it.id == id }
+    fun quiz(id: String?) = id?.let(quizzes::quiz)
 
-    fun quizFrom(source: String) = quizzes.find { it.source == source }
+    fun quizFrom(source: String) = quizzes.from(source)
 }
 
 /**
@@ -228,8 +230,9 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     private val _state = MutableStateFlow(UiState())
     val state: StateFlow<UiState> = _state.asStateFlow()
 
-    private val _messages = Channel<String>(Channel.BUFFERED)
-    val messages: Flow<String> = _messages.receiveAsFlow()
+    /** Messages to show one after another, each put in words when its turn comes; null for nothing to say after all. */
+    private val _messages = Channel<() -> String?>(Channel.BUFFERED)
+    val messages: Flow<String> = _messages.receiveAsFlow().mapNotNull { it() }
 
     private suspend fun load() {
         val (loaded, session, match) = withContext(diskDispatcher) {
@@ -243,8 +246,8 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         val waiting = withContext(diskDispatcher) { store.loadReports() }
         outbox = waiting + outbox
         sendReports()
-        val active = session?.takeIf { s -> !s.finished && loaded.quizzes.any { it.id == s.quizId } }
-        val activeMatch = match?.takeIf { m -> !m.finished && loaded.quizzes.any { it.id == m.quizId } }
+        val active = session?.takeIf { s -> !s.finished && loaded.quizzes.quiz(s.quizId) != null }
+        val activeMatch = match?.takeIf { m -> !m.finished && loaded.quizzes.quiz(m.quizId) != null }
         _state.value = UiState(
             quizzes = loaded.quizzes,
             session = active,
@@ -319,7 +322,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     fun deleteQuiz(id: String, showList: Boolean = true) {
         val quiz = _state.value.quiz(id) ?: return
         _state.update { s ->
-            s.copy(quizzes = s.quizzes.filterNot { it.id == id }, screen = if (showList) Screen.QuizList else s.screen)
+            s.copy(quizzes = s.quizzes.without(setOf(id)), screen = if (showList) Screen.QuizList else s.screen)
         }
         persist {
             store.deleteQuiz(id)
@@ -336,7 +339,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         val (gone, kept) = _state.value.quizzes.partition { it.path.isIn(path) }
         if (gone.isEmpty()) return
         val ids = gone.map { it.id }.toSet()
-        _state.update { s -> s.copy(quizzes = s.quizzes.filterNot { it.id in ids }) }
+        _state.update { s -> s.copy(quizzes = s.quizzes.without(ids)) }
         val unused = gone.flatMap { it.mediaFiles() }.toSet() - kept.flatMap { it.mediaFiles() }.toSet()
         persist {
             ids.forEach { store.deleteQuiz(it) }
@@ -345,16 +348,14 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     private fun addQuiz(quiz: Quiz) {
-        _state.update { s -> s.copy(quizzes = (s.quizzes + quiz).sortedBy { it.name.lowercase() }) }
+        _state.update { s -> s.copy(quizzes = s.quizzes + listOf(quiz)) }
         persist { store.saveQuiz(quiz) }
     }
 
     private fun changeQuiz(id: String, change: (Quiz) -> Quiz) {
         val old = _state.value.quiz(id) ?: return
         val new = change(old)
-        _state.update { s ->
-            s.copy(quizzes = s.quizzes.map { if (it.id == id) new else it }.sortedBy { it.name.lowercase() })
-        }
+        _state.update { s -> s.copy(quizzes = s.quizzes.with(new)) }
         val unused = old.mediaFiles() - new.mediaFiles()
         persist {
             store.saveQuiz(new)
@@ -362,8 +363,9 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    private fun uniqueName(name: String): String {
-        val taken = _state.value.quizzes.map { it.name }.toSet()
+    private fun takenNames(): MutableSet<String> = _state.value.quizzes.mapTo(HashSet()) { it.name }
+
+    private fun uniqueName(name: String, taken: Set<String> = takenNames()): String {
         if (name !in taken) return name
         return generateSequence(2) { it + 1 }.map { "$name $it" }.first { it !in taken }
     }
@@ -415,7 +417,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         val quiz = state.quiz(session.quizId) ?: return
         val step = check(quiz, session)
         if (step.outcome == Outcome.Ignored) return
-        val quizzes = state.quizzes.map { if (it.id == quiz.id) step.quiz else it }
+        val quizzes = if (step.quiz === quiz) state.quizzes else state.quizzes.with(step.quiz)
         val next = step.session
         val movedOn = next.finished || next.current != session.current || next.round != session.round
         val seen = session.current?.takeIf { movedOn }?.let { state.seen.with(Seen(it, session.direction)) } ?: state.seen
@@ -599,7 +601,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     private fun takeStep(state: UiState, quiz: Quiz, step: MatchStep, left: Long, right: Long) {
-        val quizzes = state.quizzes.map { if (it.id == quiz.id) step.quiz else it }
+        val quizzes = if (step.quiz === quiz) state.quizzes else state.quizzes.with(step.quiz)
         val next = step.session
         if (next.finished) {
             val summary = Summary(
@@ -713,58 +715,80 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         message(text(R.string.sample_removed, quiz.name))
     }
 
-    /** Adds, or with [update] replaces keeping progress, the sample quizzes [sources], one at a time. */
+    /** Adds, or with [update] replaces keeping progress, the sample quizzes [sources], a file at a time. */
     private fun runSamples(sources: Collection<String>, update: Boolean) {
         val library = _state.value.library
+        val asked = sources.toSet()
         val wanted = library.catalog?.files.orEmpty()
-            .flatMap { file -> file.quizzes.filter { it.source in sources && it.source !in library.busy }.map { file to it } }
+            .map { file -> file to file.quizzes.filter { it.source in asked && it.source !in library.busy } }
+            .filter { (_, entries) -> entries.isNotEmpty() }
         if (wanted.isEmpty()) {
             message(text(if (update) R.string.samples_up_to_date else R.string.samples_all_here))
             return
         }
-        _state.update { it.copy(library = it.library.copy(busy = it.library.busy + wanted.map { (_, e) -> e.source })) }
+        val waiting = wanted.flatMap { (_, entries) -> entries.map { it.source } }
+        _state.update { it.copy(library = it.library.copy(busy = it.library.busy + waiting)) }
         viewModelScope.launch {
-            var done = 0
+            val done = mutableListOf<String>()
             var failed = 0
-            // A file that can't be fetched is tried once, not once for each of its quizzes.
-            val unreachable = mutableSetOf<String>()
-            for ((file, entry) in wanted) {
-                val built = if (file.file in unreachable) {
-                    null
-                } else {
-                    withContext(Dispatchers.IO) { runCatching { buildSample(file, entry) } }
-                }
-                if (built?.exceptionOrNull() is IOException) unreachable += file.file
-                val quiz = built?.getOrNull()
-                val existing = _state.value.quizFrom(entry.source)
-                when {
-                    quiz == null -> failed++
-                    existing == null -> {
-                        addQuiz(quiz.copy(name = uniqueName(quiz.name)))
-                        done++
-                    }
-                    update -> {
+            for ((file, entries) in wanted) {
+                val built = withContext(Dispatchers.IO) { runCatching { buildSamples(file, entries) }.getOrDefault(emptyList()) }
+                failed += entries.size - built.size
+                // A file's quizzes come to the list together, in one change of it.
+                val quizzes = _state.value.quizzes
+                val taken = takenNames()
+                val added = mutableListOf<Quiz>()
+                for (quiz in built) {
+                    val existing = quizzes.from(quiz.source!!)
+                    if (existing == null) {
+                        added += quiz.copy(name = uniqueName(quiz.name, taken)).also { taken += it.name }
+                    } else if (update) {
                         changeQuiz(existing.id) { it.replacedBy(quiz) }
-                        done++
                     }
+                    if (existing == null || update) done += quiz.name
                 }
-                _state.update { it.copy(library = it.library.copy(busy = it.library.busy - entry.source)) }
+                _state.update {
+                    val busy = it.library.busy - entries.map { entry -> entry.source }.toSet()
+                    it.copy(quizzes = if (added.isEmpty()) it.quizzes else it.quizzes + added, library = it.library.copy(busy = busy))
+                }
+                for (quiz in added) persist { store.saveQuiz(quiz) }
             }
             when {
                 failed == 0 -> Unit
-                wanted.size == 1 -> message(text(R.string.sample_failed, wanted[0].second.name))
+                waiting.size == 1 -> message(text(R.string.sample_failed, wanted[0].second[0].name))
                 else -> message(plural(R.plurals.samples_failed, failed))
             }
-            when {
-                done == 0 -> Unit
-                wanted.size == 1 -> message(text(if (update) R.string.sample_updated_message else R.string.sample_added_message, wanted[0].second.name))
-                else -> message(plural(if (update) R.plurals.samples_updated else R.plurals.samples_added, done))
+            if (done.isNotEmpty()) tellSamples(done, update)
+        }
+    }
+
+    /** Samples added, and samples updated, that no message has told of yet. */
+    private val untoldAdded = mutableListOf<String>()
+    private val untoldUpdated = mutableListOf<String>()
+
+    /**
+     * Says which samples were added, or updated ([update]). One message tells of all
+     * that were ready while another was on show, so the messages never fall behind.
+     */
+    private fun tellSamples(names: List<String>, update: Boolean) {
+        val untold = if (update) untoldUpdated else untoldAdded
+        untold += names
+        _messages.trySend {
+            val told = untold.toList()
+            untold.clear()
+            when (told.size) {
+                0 -> null
+                1 -> text(if (update) R.string.sample_updated_message else R.string.sample_added_message, told[0])
+                else -> plural(if (update) R.plurals.samples_updated else R.plurals.samples_added, told.size)
             }
         }
     }
 
-    /** One quiz from a sample file: the built-in copy if it matches the catalog, otherwise downloaded. */
-    private fun buildSample(file: SampleFile, entry: SampleEntry): Quiz {
+    /**
+     * The quizzes [entries] of a sample file: the built-in copy if it matches the catalog,
+     * otherwise downloaded. The file is read once for all of them: a workbook has dozens.
+     */
+    private fun buildSamples(file: SampleFile, entries: List<SampleEntry>): List<Quiz> {
         val builtIn = if (file.builtIn) {
             runCatching { getApplication<Application>().assets.open("$SAMPLES/${file.file}").use { readLimited(it) } }
                 .getOrNull()
@@ -772,16 +796,19 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
             null
         }
         val bytes = builtIn?.takeIf { sha256(it) == file.sha256 } ?: library.download(file)
-        val actual = sampleEntries(file.file, bytes).first { it.source == entry.source }
-        val quiz = if (entry.tab != null) {
-            val sheet = readXlsx(unzip(bytes.inputStream())).first { it.name == entry.tab }
-            newQuiz(sheet.name, cardsFromSheet(sheet)).copy(text = textFromSheet(sheet))
+        val wanted = entries.map { it.source }.toSet()
+        val unzipped = if (isZip(bytes)) unzip(bytes.inputStream()) else emptyMap()
+        val quizzes = if (isXlsx(unzipped)) {
+            sampleTabs(file.file, unzipped).filter { it.entry.source in wanted }.map { tab ->
+                newQuiz(tab.entry.name, tab.cards).copy(text = tab.text, source = tab.entry.source, sourceVersion = tab.entry.version)
+            }
         } else {
-            readQuizzes(file.file, bytes).single()
+            // One quiz: the file is its source, and the file's fingerprint its version (see sampleEntries).
+            readQuizzes(file.file, bytes).map { it.copy(source = file.file, sourceVersion = file.sha256) }
         }
         // Only a group this version would not give the file by itself is kept with the quiz.
         val group = file.group?.takeIf { it != sampleGroup(file.file) }
-        return quiz.copy(source = actual.source, sourceVersion = actual.version, group = group)
+        return if (group == null) quizzes else quizzes.map { it.copy(group = group) }
     }
 
     /** A catalog of just the samples built into the app, for when the site was never reached. */
@@ -806,7 +833,12 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
                 return@launch
             }
             val group = openGroup()
-            val named = quizzes.map { it.copy(name = uniqueName(it.name), group = group).also(::addQuiz) }
+            val taken = takenNames()
+            val named = quizzes.map { quiz ->
+                quiz.copy(name = uniqueName(quiz.name, taken), group = group).also { taken += it.name }
+            }
+            _state.update { it.copy(quizzes = it.quizzes + named) }
+            for (quiz in named) persist { store.saveQuiz(quiz) }
             if (named.size == 1) {
                 openQuiz(named[0].id)
                 message(plural(R.plurals.imported, named[0].cards.size))
@@ -1056,7 +1088,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     private fun message(text: String) {
-        _messages.trySend(text)
+        _messages.trySend { text }
     }
 
     /** A card sound could not be played (its file is missing, or Android can't play its format). */

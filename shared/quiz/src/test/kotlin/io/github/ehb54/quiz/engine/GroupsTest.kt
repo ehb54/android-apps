@@ -90,13 +90,13 @@ class GroupsTest {
     @Test
     fun aSearchFindsEveryWordInTheNameOrTheGroup() {
         val path = listOf("German", "Children's books")
-        assertTrue(matchesQuery("nouns", "Children's books nouns", path))
-        assertTrue("any order, any case", matchesQuery("NOUNS childrens", "Children's books nouns", path))
-        assertTrue("the group counts", matchesQuery("german nouns", "Children's books nouns", path))
-        assertTrue("part of a word", matchesQuery("pict", "Core pictures", path))
-        assertTrue("a blank search finds all", matchesQuery("  ", "Core pictures", path))
-        assertTrue("umlauts as typed without them", matchesQuery("fuesse", "Füße", emptyList()))
-        assertFalse(matchesQuery("german verbs", "Children's books nouns", path))
+        assertTrue(NameSearch("nouns").finds("Children's books nouns", path))
+        assertTrue("any order, any case", NameSearch("NOUNS childrens").finds("Children's books nouns", path))
+        assertTrue("the group counts", NameSearch("german nouns").finds("Children's books nouns", path))
+        assertTrue("part of a word", NameSearch("pict").finds("Core pictures", path))
+        assertTrue("a blank search finds all", NameSearch("  ").finds("Core pictures", path))
+        assertTrue("umlauts as typed without them", NameSearch("fuesse").finds("Füße", emptyList()))
+        assertFalse(NameSearch("german verbs").finds("Children's books nouns", path))
     }
 
     @Test
