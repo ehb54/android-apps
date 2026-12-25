@@ -1,0 +1,27 @@
+{
+  "file": "GA 061 Human History.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA061/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 061 01 Supersensible Worlds", "page": "19111019p01.html"},
+    {"id": "02", "name": "GA 061 02 Death, Immortality", "page": "19111026p01.html"},
+    {"id": "03a", "name": "GA 061 03a Prophecy", "page": "19111109p01.html", "to": 19},
+    {"id": "03b", "name": "GA 061 03b Prophecy", "page": "19111109p01.html", "from": 20},
+    {"id": "04", "name": "GA 061 04 Paracelsus to Goethe", "page": "19111116p01.html"},
+    {"id": "05a", "name": "GA 061 05a Depths of the Soul", "page": "19111123p01.html", "to": 18},
+    {"id": "05b", "name": "GA 061 05b Depths of the Soul", "page": "19111123p01.html", "from": 19},
+    {"id": "06", "name": "GA 061 06 Happiness", "page": "19111207p01.html"},
+    {"id": "07a", "name": "GA 061 07a Elijah", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19111214p02.html", "to": 34},
+    {"id": "07b", "name": "GA 061 07b Elijah", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19111214p02.html", "from": 35, "to": 58},
+    {"id": "08", "name": "GA 061 08 Origin of Man", "page": "19120104p01.html"},
+    {"id": "09", "name": "GA 061 09 Origin of Animals", "page": "19120118p01.html"},
+    {"id": "10a", "name": "GA 061 10a Christ Today", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19120125p03.html", "to": 27},
+    {"id": "10b", "name": "GA 061 10b Christ Today", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19120125p03.html", "from": 28},
+    {"id": "11", "name": "GA 061 11 History and Future", "page": "19120201p01.html"},
+    {"id": "12", "name": "GA 061 12 Copernicus", "page": "19120215p01.html"},
+    {"id": "13a", "name": "GA 061 13a Death in Nature", "page": "19120229p01.html", "to": 13},
+    {"id": "13b", "name": "GA 061 13b Death in Nature", "page": "19120229p01.html", "from": 14},
+    {"id": "14", "name": "GA 061 14 Self-Education", "page": "19120314p01.html"},
+    {"id": "15", "name": "GA 061 15 Eternity", "page": "19120321p01.html"},
+    {"id": "16", "name": "GA 061 16 Darwin, Supersensible", "page": "19120328p01.html"}
+  ]
+}

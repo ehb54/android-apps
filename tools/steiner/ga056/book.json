@@ -1,0 +1,21 @@
+{
+  "file": "GA 056 Knowledge of Soul and Spirit.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA056/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 056 01 Esoteric Mission", "page": "19071010p01.html"},
+    {"id": "02", "name": "GA 056 02 Science at Crossroads", "page": "19071017p01.html"},
+    {"id": "03", "name": "GA 056 03 Soul and Spirit", "page": "19071024p01.html"},
+    {"id": "04", "name": "GA 056 04 Man and Woman", "page": "https://rsarchive.org/Lectures/GA056/English/Singles/19080318p01.html"},
+    {"id": "05", "name": "GA 056 05 Initiation", "page": "19071128p01.html"},
+    {"id": "06", "name": "GA 056 06 Dangers of Initiation", "page": "19071212p01.html"},
+    {"id": "07", "name": "GA 056 07 Man, Woman, Child", "page": "19080109p01.html"},
+    {"id": "08", "name": "GA 056 08 Soul of Animals", "page": "19080123p01.html"},
+    {"id": "09", "name": "GA 056 09 Illusory Illness", "page": "https://rsarchive.org/Lectures/GA056/English/AP1969/19071203p01.html"},
+    {"id": "10", "name": "GA 056 10 Pursuit of Health", "page": "https://rsarchive.org/Lectures/GA056/English/AP1969/19071205p01.html"},
+    {"id": "11", "name": "GA 056 11 Occupation, Earnings", "page": "19080312p01.html"},
+    {"id": "12", "name": "GA 056 12 Sun, Moon and Stars", "page": "19080326p01.html"},
+    {"id": "13", "name": "GA 056 13 Beginning and End", "page": "19080409p01.html"},
+    {"id": "14", "name": "GA 056 14 Hell", "page": "19080416p01.html"},
+    {"id": "15", "name": "GA 056 15 Heaven", "page": "19080514p01.html"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "file": "GA 063 Spiritual Science for Life.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA063/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 063 01a Spiritual World", "page": "19131030p01.html", "to": 18},
+    {"id": "01b", "name": "GA 063 01b Spiritual World", "page": "19131030p01.html", "from": 19},
+    {"id": "02", "name": "GA 063 02 Theosophy, Antisophy", "page": "19131106p01.html"},
+    {"id": "03a", "name": "GA 063 03a Religious Belief", "page": "19131120p01.html", "to": 19},
+    {"id": "03b", "name": "GA 063 03b Religious Belief", "page": "19131120p01.html", "from": 20},
+    {"id": "04", "name": "GA 063 04 Death", "page": "19131127p01.html"},
+    {"id": "05a", "name": "GA 063 05a Immortality", "page": "19131204p01.html", "to": 22},
+    {"id": "05b", "name": "GA 063 05b Immortality", "page": "19131204p01.html", "from": 23},
+    {"id": "06a", "name": "GA 063 06a Michelangelo", "page": "19140108p01.html", "to": 19},
+    {"id": "06b", "name": "GA 063 06b Michelangelo", "page": "19140108p01.html", "from": 20},
+    {"id": "07a", "name": "GA 063 07a Evil", "page": "https://rsarchive.org/Lectures/GA063/English/Singles/19140115p02.html", "to": 21},
+    {"id": "07b", "name": "GA 063 07b Evil", "page": "https://rsarchive.org/Lectures/GA063/English/Singles/19140115p02.html", "from": 22},
+    {"id": "08", "name": "GA 063 08 Moral Foundation", "page": "19140212p01.html"},
+    {"id": "09a", "name": "GA 063 09a Voltaire", "page": "19140226p01.html", "to": 17},
+    {"id": "09b", "name": "GA 063 09b Voltaire", "page": "19140226p01.html", "from": 18},
+    {"id": "10a", "name": "GA 063 10a Death to Rebirth", "page": "19140319p01.html", "to": 16},
+    {"id": "10b", "name": "GA 063 10b Death to Rebirth", "page": "19140319p01.html", "from": 17},
+    {"id": "11", "name": "GA 063 11 Homunculus", "page": "19140326p01.html"},
+    {"id": "12", "name": "GA 063 12 Essential in Life", "page": "19140423p01.html"}
+  ]
+}

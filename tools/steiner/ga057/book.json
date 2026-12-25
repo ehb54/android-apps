@@ -1,0 +1,25 @@
+{
+  "file": "GA 057 Where to Find the Spirit.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA057/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 057 01 Finding the Spirit", "page": "19081015p01.html"},
+    {"id": "02", "name": "GA 057 02 Fairy Tale Exoteric", "page": "https://rsarchive.org/Lectures/GA057/English/TP1980/19081022p01.html"},
+    {"id": "03", "name": "GA 057 03 Fairy Tale Esoteric", "page": "https://rsarchive.org/Lectures/GA057/English/TP1980/19081024p01.html"},
+    {"id": "04", "name": "GA 057 04 Bible and Wisdom 1", "page": "19081112p01.html"},
+    {"id": "05", "name": "GA 057 05 Bible and Wisdom 2", "page": "19081114p01.html"},
+    {"id": "06", "name": "GA 057 06 Superstition", "page": "19081210p01.html"},
+    {"id": "07", "name": "GA 057 07 Nutrition", "page": "19081217p01.html"},
+    {"id": "08", "name": "GA 057 08 Health", "page": "19090114p01.html"},
+    {"id": "09", "name": "GA 057 09 Tolstoy and Carnegie", "page": "19090128p01.html"},
+    {"id": "10", "name": "GA 057 10 Training of Thinking", "page": "19090211p01.html"},
+    {"id": "11", "name": "GA 057 11 Invisible Members", "page": "19090218p01.html"},
+    {"id": "12", "name": "GA 057 12 Temperaments", "page": "19090304p01.html"},
+    {"id": "13", "name": "GA 057 13 Faust Exoteric", "page": "https://rsarchive.org/Lectures/GA057/English/TP1980/19090311p01.html"},
+    {"id": "14a", "name": "GA 057 14a Faust Esoteric", "page": "https://rsarchive.org/Lectures/GA057/English/TP1980/19090312p01.html", "to": 42},
+    {"id": "14b", "name": "GA 057 14b Faust Esoteric", "page": "https://rsarchive.org/Lectures/GA057/English/TP1980/19090312p01.html", "from": 43},
+    {"id": "15", "name": "GA 057 15 Nietzsche", "page": "19090320p01.html"},
+    {"id": "16", "name": "GA 057 16 Isis and Madonna", "page": "19090429p01.html"},
+    {"id": "17", "name": "GA 057 17 European Clairvoyance", "page": "19090501p01.html"},
+    {"id": "18", "name": "GA 057 18 European Mysteries", "page": "19090506p01.html"}
+  ]
+}

@@ -5006,6 +5006,266 @@
             ]
         },
         {
+            "file": "GA 056 Knowledge of Soul and Spirit.xlsx",
+            "bytes": 50683,
+            "sha256": "1d1cf7b7f46307fae351928a9497ace0d5d572f0608eaa91b8cc79201fa18336",
+            "group": [
+                "GA",
+                "GA 056 Knowledge of Soul and Spirit"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 056 01 Esoteric Mission",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 01 Esoteric Mission",
+                    "version": "98236863e431c6771e5a0ed84a48dc8580fc2fc126298d148b6bc65c5d1c076b",
+                    "cards": 59,
+                    "tab": "GA 056 01 Esoteric Mission"
+                },
+                {
+                    "name": "GA 056 02 Science at Crossroads",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 02 Science at Crossroads",
+                    "version": "8212e489b7f14b2294449188256c02c3447ec32d8b11dd549ee31342e327211e",
+                    "cards": 58,
+                    "tab": "GA 056 02 Science at Crossroads"
+                },
+                {
+                    "name": "GA 056 03 Soul and Spirit",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 03 Soul and Spirit",
+                    "version": "3a89470ce446b3da5637b4808e6d5b6b97219db097b8cfb3f842a4c0c6f9922e",
+                    "cards": 58,
+                    "tab": "GA 056 03 Soul and Spirit"
+                },
+                {
+                    "name": "GA 056 04 Man and Woman",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 04 Man and Woman",
+                    "version": "dafdd5893c468ffa393cbac324e38335d4af2d8449613e06646f4fdca997a62b",
+                    "cards": 34,
+                    "tab": "GA 056 04 Man and Woman"
+                },
+                {
+                    "name": "GA 056 05 Initiation",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 05 Initiation",
+                    "version": "4eec0e8f2565b784caa254e200fc3bcbb5bd85bbd54e8073d3c1ae6659abc0f6",
+                    "cards": 60,
+                    "tab": "GA 056 05 Initiation"
+                },
+                {
+                    "name": "GA 056 06 Dangers of Initiation",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 06 Dangers of Initiation",
+                    "version": "fe001dbfbc8f1fbe0bf7f8397b5b4ef169bda6246cb56fae3d75a418c7733958",
+                    "cards": 57,
+                    "tab": "GA 056 06 Dangers of Initiation"
+                },
+                {
+                    "name": "GA 056 07 Man, Woman, Child",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 07 Man, Woman, Child",
+                    "version": "35c9db6e1a5d5fac2c78e9b4419f4c73b1f2d2d9e35a19d46d0e9e05eba42573",
+                    "cards": 32,
+                    "tab": "GA 056 07 Man, Woman, Child"
+                },
+                {
+                    "name": "GA 056 08 Soul of Animals",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 08 Soul of Animals",
+                    "version": "cb6b752d8727152a71ccf2b5d31f95d02c4df3dfed70ba92a2445a83f40fed69",
+                    "cards": 55,
+                    "tab": "GA 056 08 Soul of Animals"
+                },
+                {
+                    "name": "GA 056 09 Illusory Illness",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 09 Illusory Illness",
+                    "version": "30d7e5b2a40f6bc2805428028dcd95a209bba31b4985cf65b67dbd3c738e695e",
+                    "cards": 48,
+                    "tab": "GA 056 09 Illusory Illness"
+                },
+                {
+                    "name": "GA 056 10 Pursuit of Health",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 10 Pursuit of Health",
+                    "version": "e0733679200a5f925f8ebc996f28a0fa1f8bbbb4aba663e6f8ed24d5106dbc62",
+                    "cards": 45,
+                    "tab": "GA 056 10 Pursuit of Health"
+                },
+                {
+                    "name": "GA 056 11 Occupation, Earnings",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 11 Occupation, Earnings",
+                    "version": "f41dd4f7e4aae8e9aab2beea713ddd12e759472cbd706ffd0db986f49d51f908",
+                    "cards": 54,
+                    "tab": "GA 056 11 Occupation, Earnings"
+                },
+                {
+                    "name": "GA 056 12 Sun, Moon and Stars",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 12 Sun, Moon and Stars",
+                    "version": "12c287fe6e5319a988c70983b7b9531648846b32b0d5ce2f1eff96fa873504dd",
+                    "cards": 32,
+                    "tab": "GA 056 12 Sun, Moon and Stars"
+                },
+                {
+                    "name": "GA 056 13 Beginning and End",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 13 Beginning and End",
+                    "version": "2f493de823628539ba952642c4820d13e07cdcebd9ca00693c8b7ded8814de68",
+                    "cards": 51,
+                    "tab": "GA 056 13 Beginning and End"
+                },
+                {
+                    "name": "GA 056 14 Hell",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 14 Hell",
+                    "version": "c372e0c4804356f16f9c8a3f1fd6da103eba81c17492284094533384dfe12f60",
+                    "cards": 56,
+                    "tab": "GA 056 14 Hell"
+                },
+                {
+                    "name": "GA 056 15 Heaven",
+                    "source": "GA 056 Knowledge of Soul and Spirit.xlsx#GA 056 15 Heaven",
+                    "version": "1d6756e9ccb06d5df0e3d4197e473cf86b1252d8601d708d6f4647788817ba2c",
+                    "cards": 58,
+                    "tab": "GA 056 15 Heaven"
+                }
+            ]
+        },
+        {
+            "file": "GA 057 Where to Find the Spirit.xlsx",
+            "bytes": 64210,
+            "sha256": "e52c6377cab41676734f9403ef1796da539694b1509ea5ffd1c574fb8b27d34d",
+            "group": [
+                "GA",
+                "GA 057 Where to Find the Spirit"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 057 01 Finding the Spirit",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 01 Finding the Spirit",
+                    "version": "c3d8f95abba5682c1396cda935307f10abd16da19632431a266ff454d738a7c9",
+                    "cards": 37,
+                    "tab": "GA 057 01 Finding the Spirit"
+                },
+                {
+                    "name": "GA 057 02 Fairy Tale Exoteric",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 02 Fairy Tale Exoteric",
+                    "version": "70be3824761357cb3e39d393db8f7e4439cef767312d754f473326eb9e54f175",
+                    "cards": 59,
+                    "tab": "GA 057 02 Fairy Tale Exoteric"
+                },
+                {
+                    "name": "GA 057 03 Fairy Tale Esoteric",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 03 Fairy Tale Esoteric",
+                    "version": "9caeb02ec7a93dfe4a8764ab309df5b45ed1349dba5d03e934890cfc363b52dd",
+                    "cards": 61,
+                    "tab": "GA 057 03 Fairy Tale Esoteric"
+                },
+                {
+                    "name": "GA 057 04 Bible and Wisdom 1",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 04 Bible and Wisdom 1",
+                    "version": "16148c847b2488777b48a065ed4d80658d40d3749e23aa92d7324a76c5d9bc8f",
+                    "cards": 56,
+                    "tab": "GA 057 04 Bible and Wisdom 1"
+                },
+                {
+                    "name": "GA 057 05 Bible and Wisdom 2",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 05 Bible and Wisdom 2",
+                    "version": "34336bec6a987882059924fadb742767da530bfcb5155557552c97f8420c3da3",
+                    "cards": 59,
+                    "tab": "GA 057 05 Bible and Wisdom 2"
+                },
+                {
+                    "name": "GA 057 06 Superstition",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 06 Superstition",
+                    "version": "1126028db80ca741b051d2f2bc39efb5c3db475d6ca2f0a90dbd9861a001f519",
+                    "cards": 55,
+                    "tab": "GA 057 06 Superstition"
+                },
+                {
+                    "name": "GA 057 07 Nutrition",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 07 Nutrition",
+                    "version": "21d6a66fdf29a243639dac3ff298729f3c5ee9f0c8eaebec8680dac2a8f17aae",
+                    "cards": 42,
+                    "tab": "GA 057 07 Nutrition"
+                },
+                {
+                    "name": "GA 057 08 Health",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 08 Health",
+                    "version": "7c350bd87aebc73accb5277018d9a4e2313186caa2c018f60cfe35e852ada0f8",
+                    "cards": 57,
+                    "tab": "GA 057 08 Health"
+                },
+                {
+                    "name": "GA 057 09 Tolstoy and Carnegie",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 09 Tolstoy and Carnegie",
+                    "version": "8cb1468b3cda7badc3565f1391a38b0ad98942ab4140fd328053afdb81749549",
+                    "cards": 59,
+                    "tab": "GA 057 09 Tolstoy and Carnegie"
+                },
+                {
+                    "name": "GA 057 10 Training of Thinking",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 10 Training of Thinking",
+                    "version": "7ad13c1031426e895f23bc04c0379fbfe497902b4ee97b500aedec9b00ed4fb9",
+                    "cards": 49,
+                    "tab": "GA 057 10 Training of Thinking"
+                },
+                {
+                    "name": "GA 057 11 Invisible Members",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 11 Invisible Members",
+                    "version": "43978d451e553194125e9f7104c84ff679c8cb9eee76adde28beb52b4aaa3bfd",
+                    "cards": 39,
+                    "tab": "GA 057 11 Invisible Members"
+                },
+                {
+                    "name": "GA 057 12 Temperaments",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 12 Temperaments",
+                    "version": "1760b7c415ce1d8145d6a4ade9677600601381c4bfb45276720d3a4b88bd082f",
+                    "cards": 46,
+                    "tab": "GA 057 12 Temperaments"
+                },
+                {
+                    "name": "GA 057 13 Faust Exoteric",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 13 Faust Exoteric",
+                    "version": "9b4b799c74be6646f28ba906aa633d5145b2610ce8cb03c604551dd8db75fd89",
+                    "cards": 60,
+                    "tab": "GA 057 13 Faust Exoteric"
+                },
+                {
+                    "name": "GA 057 14a Faust Esoteric",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 14a Faust Esoteric",
+                    "version": "01bf7e5568c582f84423d30b34c83c0f158fff55ccb6657373ca45f1b807b2dc",
+                    "cards": 40,
+                    "tab": "GA 057 14a Faust Esoteric"
+                },
+                {
+                    "name": "GA 057 14b Faust Esoteric",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 14b Faust Esoteric",
+                    "version": "2629e469aa7fcae95d4426f0b4ccd2af98ee3e1bc1f3011960b1183e208ef2ec",
+                    "cards": 41,
+                    "tab": "GA 057 14b Faust Esoteric"
+                },
+                {
+                    "name": "GA 057 15 Nietzsche",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 15 Nietzsche",
+                    "version": "654e5d242f4c36d843cadf4de5a74315fba5eb52dd5a5ef610440d1ce25d54ab",
+                    "cards": 50,
+                    "tab": "GA 057 15 Nietzsche"
+                },
+                {
+                    "name": "GA 057 16 Isis and Madonna",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 16 Isis and Madonna",
+                    "version": "61e071a324f2bef02c3bfdf45ad70d899cd893911e0a7ffb43d2ef3cc7771d3a",
+                    "cards": 53,
+                    "tab": "GA 057 16 Isis and Madonna"
+                },
+                {
+                    "name": "GA 057 17 European Clairvoyance",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 17 European Clairvoyance",
+                    "version": "bad79f070a6277ec513293c426fa7f68f3e9f0495ab32f5dbe0728fe69c93e11",
+                    "cards": 52,
+                    "tab": "GA 057 17 European Clairvoyance"
+                },
+                {
+                    "name": "GA 057 18 European Mysteries",
+                    "source": "GA 057 Where to Find the Spirit.xlsx#GA 057 18 European Mysteries",
+                    "version": "672ebb45fd2b6baa1b5688bc5d362664a746dbfe72a794823247d120b9963947",
+                    "cards": 54,
+                    "tab": "GA 057 18 European Mysteries"
+                }
+            ]
+        },
+        {
             "file": "GA 058 Metamorphoses of the Soul I.xlsx",
             "bytes": 38453,
             "sha256": "3a9f59dcd38012a07eee9da97105f58bc370d8a2cb1c89a4d0e8d3dbb52a043b",
@@ -5157,6 +5417,610 @@
                     "version": "7a2c3dcfb05930075cf7a44e2b6feb833573df321db42f78c6ba884157e1df08",
                     "cards": 59,
                     "tab": "GA 059 09 Mission of Art"
+                }
+            ]
+        },
+        {
+            "file": "GA 060 Answers to the Great Questions.xlsx",
+            "bytes": 67319,
+            "sha256": "f7b30d6947790116023f3b59ee4257811449679e6c46531db5902c0b9e2483e0",
+            "group": [
+                "GA",
+                "GA 060 Answers to the Great Questions"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 060 01 Spiritual Science",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 01 Spiritual Science",
+                    "version": "2b144407a61379aef5128983e018b743c14034aa9cf92654ed0916db8e517217",
+                    "cards": 58,
+                    "tab": "GA 060 01 Spiritual Science"
+                },
+                {
+                    "name": "GA 060 02 Life and Death",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 02 Life and Death",
+                    "version": "cf4141b720be79b7cd60bafc9113e75a3b19b4785f1e4a12985d0e852ffef994",
+                    "cards": 58,
+                    "tab": "GA 060 02 Life and Death"
+                },
+                {
+                    "name": "GA 060 03 Human and Animal Soul",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 03 Human and Animal Soul",
+                    "version": "3305a8efc521b2ced3f69ea65b07d0276a11a724dff85be851c1de8cc6704963",
+                    "cards": 57,
+                    "tab": "GA 060 03 Human and Animal Soul"
+                },
+                {
+                    "name": "GA 060 04 Human, Animal Spirit",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 04 Human, Animal Spirit",
+                    "version": "298c95efe0ce2dda3aa384702ef72708e1570489ce2fea12f6ba26e97b600f35",
+                    "cards": 59,
+                    "tab": "GA 060 04 Human, Animal Spirit"
+                },
+                {
+                    "name": "GA 060 05 Sleep",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 05 Sleep",
+                    "version": "12cbb3d54adc31d6865bfc9584d42f1e284bd284342bb2b25610967ac8c01a76",
+                    "cards": 60,
+                    "tab": "GA 060 05 Sleep"
+                },
+                {
+                    "name": "GA 060 06 Spirit in the Plants",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 06 Spirit in the Plants",
+                    "version": "0792c9c494eded89f88343381dc37606a91e814e3cf5bbabb03de56bf520f761",
+                    "cards": 60,
+                    "tab": "GA 060 06 Spirit in the Plants"
+                },
+                {
+                    "name": "GA 060 07a Higher Knowledge",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 07a Higher Knowledge",
+                    "version": "278b2e900a02efe6828f4dec2ebe19868966bd4e86ced40736e180c80105b6ca",
+                    "cards": 37,
+                    "tab": "GA 060 07a Higher Knowledge"
+                },
+                {
+                    "name": "GA 060 07b Higher Knowledge",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 07b Higher Knowledge",
+                    "version": "29cff019adc92cdb96d0e4baa1221e1b5becbe91dff8b384d97ad9b084f9102f",
+                    "cards": 47,
+                    "tab": "GA 060 07b Higher Knowledge"
+                },
+                {
+                    "name": "GA 060 08 Talent and Education",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 08 Talent and Education",
+                    "version": "49414f396725eb06f2606d0752b8d056de9b293bb35b5b8be81d6d0437e77a6d",
+                    "cards": 60,
+                    "tab": "GA 060 08 Talent and Education"
+                },
+                {
+                    "name": "GA 060 09 Zarathustra",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 09 Zarathustra",
+                    "version": "5c1ada1e847d7f38229737c36516f33762e40dc0502b181d78752402723aad2a",
+                    "cards": 61,
+                    "tab": "GA 060 09 Zarathustra"
+                },
+                {
+                    "name": "GA 060 10 Galileo and Bruno",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 10 Galileo and Bruno",
+                    "version": "5a48e994aed84fd9a576832691e8ec461b5766acb5663ee73934e124fb1e5ec5",
+                    "cards": 60,
+                    "tab": "GA 060 10 Galileo and Bruno"
+                },
+                {
+                    "name": "GA 060 11 Geology",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 11 Geology",
+                    "version": "a3a2fc3b800a7da618484b59d8825cf065ac69c697221bcc898f1adf3e456baf",
+                    "cards": 58,
+                    "tab": "GA 060 11 Geology"
+                },
+                {
+                    "name": "GA 060 12a Hermes",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 12a Hermes",
+                    "version": "85de35e9a4410574f3984fa0e82d950d84990c4da9d860ceb770ffdfaa19ee70",
+                    "cards": 43,
+                    "tab": "GA 060 12a Hermes"
+                },
+                {
+                    "name": "GA 060 12b Hermes",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 12b Hermes",
+                    "version": "41842dbcd61d2ab9fe4b85cc9a8b7f5ab5138b345516e6aa8420dfbe4b91d340",
+                    "cards": 42,
+                    "tab": "GA 060 12b Hermes"
+                },
+                {
+                    "name": "GA 060 13a Buddha",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 13a Buddha",
+                    "version": "d1b4b9d7b2f3bd7e6452b400a1b005cfcfbe00e8e73cce9ef31f68cbd763410c",
+                    "cards": 40,
+                    "tab": "GA 060 13a Buddha"
+                },
+                {
+                    "name": "GA 060 13b Buddha",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 13b Buddha",
+                    "version": "b1d809a3b9aa862ade056030b29924373b6289238fd5628833633a9dcd5f9428",
+                    "cards": 47,
+                    "tab": "GA 060 13b Buddha"
+                },
+                {
+                    "name": "GA 060 14a Moses",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 14a Moses",
+                    "version": "15cb588b1a0ef111c16f9575da11ab4c8c3806fad817d12e6d490c5c4ebda6f0",
+                    "cards": 42,
+                    "tab": "GA 060 14a Moses"
+                },
+                {
+                    "name": "GA 060 14b Moses",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 14b Moses",
+                    "version": "f5406e06cdad6afab7d6c1484118dc03a0f67114df1f6ce7f34b6f703f08e459",
+                    "cards": 44,
+                    "tab": "GA 060 14b Moses"
+                },
+                {
+                    "name": "GA 060 15 Astronomy",
+                    "source": "GA 060 Answers to the Great Questions.xlsx#GA 060 15 Astronomy",
+                    "version": "869e0318c640ec9666d3259c63b37b5f5d79c20756dd0e24aca2efae1e52ba53",
+                    "cards": 60,
+                    "tab": "GA 060 15 Astronomy"
+                }
+            ]
+        },
+        {
+            "file": "GA 061 Human History.xlsx",
+            "bytes": 73297,
+            "sha256": "c3b719495f3fb3410dc4bcea6868184118ad8e405983a7c1df01fab5c67bf064",
+            "group": [
+                "GA",
+                "GA 061 Human History"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 061 01 Supersensible Worlds",
+                    "source": "GA 061 Human History.xlsx#GA 061 01 Supersensible Worlds",
+                    "version": "c93e1e2e99f8e8fd03d12b2482e6729113a8a76a48f2a3be8ae5dca1bc86582d",
+                    "cards": 54,
+                    "tab": "GA 061 01 Supersensible Worlds"
+                },
+                {
+                    "name": "GA 061 02 Death, Immortality",
+                    "source": "GA 061 Human History.xlsx#GA 061 02 Death, Immortality",
+                    "version": "a74f7376f0fa04cfde55147339f64b3635216ca3a70bc5896252d7c618910116",
+                    "cards": 55,
+                    "tab": "GA 061 02 Death, Immortality"
+                },
+                {
+                    "name": "GA 061 03a Prophecy",
+                    "source": "GA 061 Human History.xlsx#GA 061 03a Prophecy",
+                    "version": "b0785a1575795a814a3b5d817be88bfd631f5ab0560647389de48f8e47ee4d33",
+                    "cards": 44,
+                    "tab": "GA 061 03a Prophecy"
+                },
+                {
+                    "name": "GA 061 03b Prophecy",
+                    "source": "GA 061 Human History.xlsx#GA 061 03b Prophecy",
+                    "version": "3898398fdb4fbe339cb56406cc1c1d9ae9a1a62dff1122d17b38cf6c1c0d2489",
+                    "cards": 43,
+                    "tab": "GA 061 03b Prophecy"
+                },
+                {
+                    "name": "GA 061 04 Paracelsus to Goethe",
+                    "source": "GA 061 Human History.xlsx#GA 061 04 Paracelsus to Goethe",
+                    "version": "f4055a51ce0366861b4ecf2506fa875c3ea846fe24a23dd4c40329168675c2db",
+                    "cards": 56,
+                    "tab": "GA 061 04 Paracelsus to Goethe"
+                },
+                {
+                    "name": "GA 061 05a Depths of the Soul",
+                    "source": "GA 061 Human History.xlsx#GA 061 05a Depths of the Soul",
+                    "version": "7a709d9abfc782a3af8101482ace8c1e111af153e81604511aa4b2dea0ffac03",
+                    "cards": 45,
+                    "tab": "GA 061 05a Depths of the Soul"
+                },
+                {
+                    "name": "GA 061 05b Depths of the Soul",
+                    "source": "GA 061 Human History.xlsx#GA 061 05b Depths of the Soul",
+                    "version": "7d84e1a0e77e195f5631686431c5e2d5021794f561a37cc57a08e7f9004f8d79",
+                    "cards": 46,
+                    "tab": "GA 061 05b Depths of the Soul"
+                },
+                {
+                    "name": "GA 061 06 Happiness",
+                    "source": "GA 061 Human History.xlsx#GA 061 06 Happiness",
+                    "version": "eec28bef0343452d78b7fe73c8f762a336951d672a7019f0938cb5b248dbcb79",
+                    "cards": 58,
+                    "tab": "GA 061 06 Happiness"
+                },
+                {
+                    "name": "GA 061 07a Elijah",
+                    "source": "GA 061 Human History.xlsx#GA 061 07a Elijah",
+                    "version": "70f3041056bf3cc7cfe2425e8349b4ab8199f03e00827ca6a5224bd5d9c927c0",
+                    "cards": 49,
+                    "tab": "GA 061 07a Elijah"
+                },
+                {
+                    "name": "GA 061 07b Elijah",
+                    "source": "GA 061 Human History.xlsx#GA 061 07b Elijah",
+                    "version": "ceedb6bfa3559353d97080df7acf448a86a2fe5aee2bf9d7d3408f555cca9d11",
+                    "cards": 42,
+                    "tab": "GA 061 07b Elijah"
+                },
+                {
+                    "name": "GA 061 08 Origin of Man",
+                    "source": "GA 061 Human History.xlsx#GA 061 08 Origin of Man",
+                    "version": "6ccd0b3670a37f3619fe1f7616021baab28afec00a15012e2a1725edc833f8e7",
+                    "cards": 59,
+                    "tab": "GA 061 08 Origin of Man"
+                },
+                {
+                    "name": "GA 061 09 Origin of Animals",
+                    "source": "GA 061 Human History.xlsx#GA 061 09 Origin of Animals",
+                    "version": "eedf0be598d0bd1bd0fe73834b505311d7ff3bdfe5001c46be8a09d37315fa2f",
+                    "cards": 60,
+                    "tab": "GA 061 09 Origin of Animals"
+                },
+                {
+                    "name": "GA 061 10a Christ Today",
+                    "source": "GA 061 Human History.xlsx#GA 061 10a Christ Today",
+                    "version": "0bd0147dc7d1468617149c819e7f6a778c3c7554ff07fceb9ed603a3acf2e344",
+                    "cards": 41,
+                    "tab": "GA 061 10a Christ Today"
+                },
+                {
+                    "name": "GA 061 10b Christ Today",
+                    "source": "GA 061 Human History.xlsx#GA 061 10b Christ Today",
+                    "version": "9f7c2400c4279235fb0dca0eb8c8dcace51cb8ed408c1c3812a5c9a2e1cf481b",
+                    "cards": 43,
+                    "tab": "GA 061 10b Christ Today"
+                },
+                {
+                    "name": "GA 061 11 History and Future",
+                    "source": "GA 061 Human History.xlsx#GA 061 11 History and Future",
+                    "version": "faaff41746f703c0447036834932c20cb7509a0d8cbbb80de4f2d86c29aa9323",
+                    "cards": 59,
+                    "tab": "GA 061 11 History and Future"
+                },
+                {
+                    "name": "GA 061 12 Copernicus",
+                    "source": "GA 061 Human History.xlsx#GA 061 12 Copernicus",
+                    "version": "5820dda2b7b4090189653404ed8e4399a7b26bb5ff4dbd71b3a87ea84fe4f1fe",
+                    "cards": 60,
+                    "tab": "GA 061 12 Copernicus"
+                },
+                {
+                    "name": "GA 061 13a Death in Nature",
+                    "source": "GA 061 Human History.xlsx#GA 061 13a Death in Nature",
+                    "version": "6cbc56c992fb5bba2750f9d03f73b63952a6375a66a517dff219f914deb5f6d0",
+                    "cards": 40,
+                    "tab": "GA 061 13a Death in Nature"
+                },
+                {
+                    "name": "GA 061 13b Death in Nature",
+                    "source": "GA 061 Human History.xlsx#GA 061 13b Death in Nature",
+                    "version": "69af5c82f26f01223bebb4aa4e97b390964c35a1581dcd49d969bd68c1a998d7",
+                    "cards": 40,
+                    "tab": "GA 061 13b Death in Nature"
+                },
+                {
+                    "name": "GA 061 14 Self-Education",
+                    "source": "GA 061 Human History.xlsx#GA 061 14 Self-Education",
+                    "version": "e6df4c7dd763fb280d1cec2628cb61f717bd8abd8724d8acb3644b61a6e70cf2",
+                    "cards": 60,
+                    "tab": "GA 061 14 Self-Education"
+                },
+                {
+                    "name": "GA 061 15 Eternity",
+                    "source": "GA 061 Human History.xlsx#GA 061 15 Eternity",
+                    "version": "d92760fc1ef75a28179cafed11f6a296b2fb152dd42179653f70c2fa304dd11a",
+                    "cards": 60,
+                    "tab": "GA 061 15 Eternity"
+                },
+                {
+                    "name": "GA 061 16 Darwin, Supersensible",
+                    "source": "GA 061 Human History.xlsx#GA 061 16 Darwin, Supersensible",
+                    "version": "f8e3ed5c5950ca04504882e50eed42c9b082c34b91f5ca6bcddd5dc7f29e8958",
+                    "cards": 61,
+                    "tab": "GA 061 16 Darwin, Supersensible"
+                }
+            ]
+        },
+        {
+            "file": "GA 062 Results of Spiritual Research.xlsx",
+            "bytes": 71453,
+            "sha256": "2d0534eec509452a19a272a4992b51241491561b6a3aefb5f5a1686871580e1f",
+            "group": [
+                "GA",
+                "GA 062 Results of Spiritual Research"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 062 01a Refuting",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 01a Refuting",
+                    "version": "bbcfd8b1bc0f205dd9f7d5498d87662a5eea2fe0d56c5c47d195b4df8438848a",
+                    "cards": 43,
+                    "tab": "GA 062 01a Refuting"
+                },
+                {
+                    "name": "GA 062 01b Refuting",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 01b Refuting",
+                    "version": "f2eb95824cc809845a2547bbd3d6c7af9f700dc218984246c72baccf0705dcd0",
+                    "cards": 41,
+                    "tab": "GA 062 01b Refuting"
+                },
+                {
+                    "name": "GA 062 02a Justifying",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 02a Justifying",
+                    "version": "135f7d81892afffff55e5de47daf2a9fae2088b6462f48c350299111ba569e61",
+                    "cards": 43,
+                    "tab": "GA 062 02a Justifying"
+                },
+                {
+                    "name": "GA 062 02b Justifying",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 02b Justifying",
+                    "version": "6804dcebc39c7b8549f22863b2df4043868cbaf9114a4d060727a88277498fdc",
+                    "cards": 46,
+                    "tab": "GA 062 02b Justifying"
+                },
+                {
+                    "name": "GA 062 03 Tasks for the Future",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 03 Tasks for the Future",
+                    "version": "74c20a84f6b09e933c86498c6959e9c432fd7ef58ee2d39e5539b7a3af9db2f5",
+                    "cards": 60,
+                    "tab": "GA 062 03 Tasks for the Future"
+                },
+                {
+                    "name": "GA 062 04 Paths of Knowledge",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 04 Paths of Knowledge",
+                    "version": "cf383acfc26fb8a64e6227a1e44b196918a70331c44f0ad0d6aca1e09e13e4a5",
+                    "cards": 60,
+                    "tab": "GA 062 04 Paths of Knowledge"
+                },
+                {
+                    "name": "GA 062 05a Life and Death",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 05a Life and Death",
+                    "version": "2ba4fa1f5dcb775fa2fd9f5609764f12f4b9fb7828319a78aa8fe8a73b124a49",
+                    "cards": 41,
+                    "tab": "GA 062 05a Life and Death"
+                },
+                {
+                    "name": "GA 062 05b Life and Death",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 05b Life and Death",
+                    "version": "d15f31ac4e2448e86b0fa04b9c43afc57f9ccb0f2c984759cfae543856196554",
+                    "cards": 42,
+                    "tab": "GA 062 05b Life and Death"
+                },
+                {
+                    "name": "GA 062 06a Natural Science",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 06a Natural Science",
+                    "version": "02855022931f6e84f97b0b3d227088b12c00246cdec52cb4663b59ce4b2c9919",
+                    "cards": 39,
+                    "tab": "GA 062 06a Natural Science"
+                },
+                {
+                    "name": "GA 062 06b Natural Science",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 06b Natural Science",
+                    "version": "466270612a2eafdae3127c4ac1418320d747a17b1a2f4df765dbc328e815b569",
+                    "cards": 41,
+                    "tab": "GA 062 06b Natural Science"
+                },
+                {
+                    "name": "GA 062 07 Jakob Böhme",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 07 Jakob Böhme",
+                    "version": "33f423cd97822c95e6cd16fcdbdf56941cb27c8fd31ec10c827f2323d0f8c71b",
+                    "cards": 60,
+                    "tab": "GA 062 07 Jakob Böhme"
+                },
+                {
+                    "name": "GA 062 08a Herman Grimm",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 08a Herman Grimm",
+                    "version": "2b10a4c3aa48bb8378eed58440fb267916c5b826018fb265d5b3a9211828b8ab",
+                    "cards": 46,
+                    "tab": "GA 062 08a Herman Grimm"
+                },
+                {
+                    "name": "GA 062 08b Herman Grimm",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 08b Herman Grimm",
+                    "version": "f30f2a5723cbb2c97b40e97d59cb9ea90a8a7b25f9f7863d707a369355add417",
+                    "cards": 42,
+                    "tab": "GA 062 08b Herman Grimm"
+                },
+                {
+                    "name": "GA 062 09a Raphael",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 09a Raphael",
+                    "version": "a616e495dc8c3c7c7bdc84e35b25ca9f4d870a822f11b9ab0ea81d27a7838b50",
+                    "cards": 46,
+                    "tab": "GA 062 09a Raphael"
+                },
+                {
+                    "name": "GA 062 09b Raphael",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 09b Raphael",
+                    "version": "ba09e9de0e20336d89095aceb3dfca5734f11f92c40cee9dbf773bd1401fabbd",
+                    "cards": 41,
+                    "tab": "GA 062 09b Raphael"
+                },
+                {
+                    "name": "GA 062 10 Fairy Tales",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 10 Fairy Tales",
+                    "version": "5aa7dad59fc8876d17cf39ba2269ddc75b2af8553a2a9d9761163c848f6b05b9",
+                    "cards": 59,
+                    "tab": "GA 062 10 Fairy Tales"
+                },
+                {
+                    "name": "GA 062 11 Leonardo da Vinci",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 11 Leonardo da Vinci",
+                    "version": "a59840bbffa44bd3e1121a0268db0687adec88fbb57c75fd51000e8d8b25725c",
+                    "cards": 59,
+                    "tab": "GA 062 11 Leonardo da Vinci"
+                },
+                {
+                    "name": "GA 062 12 Errors",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 12 Errors",
+                    "version": "fc6519b42c03765c6144c6ad1b7550a5c8015a9c0b6f59c9ad938502c52e3725",
+                    "cards": 60,
+                    "tab": "GA 062 12 Errors"
+                },
+                {
+                    "name": "GA 062 13 Morality",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 13 Morality",
+                    "version": "b3d5d224a7048b496d06b7167f771888536a9d5eb35324e18b116d1b3514c56a",
+                    "cards": 58,
+                    "tab": "GA 062 13 Morality"
+                },
+                {
+                    "name": "GA 062 14a 19th Century",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 14a 19th Century",
+                    "version": "afbb23f121b4c3b76e148084bd8c61fd3114af6b710622d29e7e464574fbe23f",
+                    "cards": 44,
+                    "tab": "GA 062 14a 19th Century"
+                },
+                {
+                    "name": "GA 062 14b 19th Century",
+                    "source": "GA 062 Results of Spiritual Research.xlsx#GA 062 14b 19th Century",
+                    "version": "3662ae5027045696d21bca22a9fb8204770302418e95964681d81318f15d7133",
+                    "cards": 55,
+                    "tab": "GA 062 14b 19th Century"
+                }
+            ]
+        },
+        {
+            "file": "GA 063 Spiritual Science for Life.xlsx",
+            "bytes": 61748,
+            "sha256": "c5b53b2eccc20884de5d602aef57fd078f8f4d3d1c113259a18176ac30a27692",
+            "group": [
+                "GA",
+                "GA 063 Spiritual Science for Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 063 01a Spiritual World",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 01a Spiritual World",
+                    "version": "0622cc5c8ecae0cb58d5597fa56f69b337408d5f54d5212ae7a523846f0cc674",
+                    "cards": 47,
+                    "tab": "GA 063 01a Spiritual World"
+                },
+                {
+                    "name": "GA 063 01b Spiritual World",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 01b Spiritual World",
+                    "version": "a2740b8ee5fbe7c2e497186e35d0f5e7df19949c9740d54866602de176dff6e3",
+                    "cards": 45,
+                    "tab": "GA 063 01b Spiritual World"
+                },
+                {
+                    "name": "GA 063 02 Theosophy, Antisophy",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 02 Theosophy, Antisophy",
+                    "version": "9cd903b2d48d0310d4bf230b78f1b7aee77957688e978a38975b9e5494889298",
+                    "cards": 56,
+                    "tab": "GA 063 02 Theosophy, Antisophy"
+                },
+                {
+                    "name": "GA 063 03a Religious Belief",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 03a Religious Belief",
+                    "version": "31787f2d50f3fbe6b80b605538b38892cbb8579c21fbd0af200ea89e2a7003c8",
+                    "cards": 46,
+                    "tab": "GA 063 03a Religious Belief"
+                },
+                {
+                    "name": "GA 063 03b Religious Belief",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 03b Religious Belief",
+                    "version": "56c48d75f0f320b685111c00333a7dfa0dfd30922b97921c705474893607da55",
+                    "cards": 37,
+                    "tab": "GA 063 03b Religious Belief"
+                },
+                {
+                    "name": "GA 063 04 Death",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 04 Death",
+                    "version": "4c63381636ee1fb8a709ac3a4c00450912cbeff64d52b85e40cb6b88f9d62ac7",
+                    "cards": 60,
+                    "tab": "GA 063 04 Death"
+                },
+                {
+                    "name": "GA 063 05a Immortality",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 05a Immortality",
+                    "version": "9cfb38e49913b240ad928af692a760f222da82277124fbfcce3274cad05b45be",
+                    "cards": 45,
+                    "tab": "GA 063 05a Immortality"
+                },
+                {
+                    "name": "GA 063 05b Immortality",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 05b Immortality",
+                    "version": "7b9a58122ad50cfb0c9a0bbf89fb8eda47d45bbbb276de3c1adbd8698274d03b",
+                    "cards": 43,
+                    "tab": "GA 063 05b Immortality"
+                },
+                {
+                    "name": "GA 063 06a Michelangelo",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 06a Michelangelo",
+                    "version": "f0f019486c4aa178832466a550a5938ccc34c23e38c9debc7d8c7b9d3442be54",
+                    "cards": 47,
+                    "tab": "GA 063 06a Michelangelo"
+                },
+                {
+                    "name": "GA 063 06b Michelangelo",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 06b Michelangelo",
+                    "version": "c05c1a0e84f3111c6deb4c72bed013d71c6fec7c70390bafa055488a9514e17c",
+                    "cards": 49,
+                    "tab": "GA 063 06b Michelangelo"
+                },
+                {
+                    "name": "GA 063 07a Evil",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 07a Evil",
+                    "version": "22aea2e9a30730923883713085befda28ab161b46fb3aa191150a054092a0e29",
+                    "cards": 44,
+                    "tab": "GA 063 07a Evil"
+                },
+                {
+                    "name": "GA 063 07b Evil",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 07b Evil",
+                    "version": "db5f29f4a4301124408ae7b14a2d1705051e0769551342041a737748df996ebe",
+                    "cards": 45,
+                    "tab": "GA 063 07b Evil"
+                },
+                {
+                    "name": "GA 063 08 Moral Foundation",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 08 Moral Foundation",
+                    "version": "aa4ad94755b467fc65e4aed52c08e3865443e3eeb8fd5c1e745094b3bb55190b",
+                    "cards": 59,
+                    "tab": "GA 063 08 Moral Foundation"
+                },
+                {
+                    "name": "GA 063 09a Voltaire",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 09a Voltaire",
+                    "version": "7685c455166f01fc853a03d8d6d7ba62d6fa13d85fd1e9b719b7e8c7473bcab6",
+                    "cards": 43,
+                    "tab": "GA 063 09a Voltaire"
+                },
+                {
+                    "name": "GA 063 09b Voltaire",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 09b Voltaire",
+                    "version": "d8886cf4a326ca9979adafc71418b33db2711077258def152f2155044a56a3a0",
+                    "cards": 47,
+                    "tab": "GA 063 09b Voltaire"
+                },
+                {
+                    "name": "GA 063 10a Death to Rebirth",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 10a Death to Rebirth",
+                    "version": "2e83963899cb39366dff3ae8328db02a50f20a1d40c2e3cba795aafdd2a941e6",
+                    "cards": 41,
+                    "tab": "GA 063 10a Death to Rebirth"
+                },
+                {
+                    "name": "GA 063 10b Death to Rebirth",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 10b Death to Rebirth",
+                    "version": "d363c7bb6838ed17f4e03091e7f91738f1bef9602022d235ce1862c140527c3d",
+                    "cards": 42,
+                    "tab": "GA 063 10b Death to Rebirth"
+                },
+                {
+                    "name": "GA 063 11 Homunculus",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 11 Homunculus",
+                    "version": "957b4d7af5e555c931246c313ada72c6e91a55b439b56be5824b9771365c7aba",
+                    "cards": 60,
+                    "tab": "GA 063 11 Homunculus"
+                },
+                {
+                    "name": "GA 063 12 Essential in Life",
+                    "source": "GA 063 Spiritual Science for Life.xlsx#GA 063 12 Essential in Life",
+                    "version": "77939fca4c6d4f83066d547973320a55f7bc7ed4ba83a7d5fa6f2ea5c55318eb",
+                    "cards": 60,
+                    "tab": "GA 063 12 Essential in Life"
                 }
             ]
         },
