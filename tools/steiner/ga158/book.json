@@ -1,0 +1,13 @@
+{
+  "file": "GA 158 Man and the Elemental World.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA158/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 158 01 Kalevala 1", "page": "19141109p01.html", "places": "Dornach, 9 November 1914"},
+    {"id": "02", "name": "GA 158 02 Kalevala 2", "page": "19141114p01.html", "places": "Dornach, 14 November 1914"},
+    {"id": "03", "name": "GA 158 03 Kalevala 3", "page": "19141115p01.html", "places": "Dornach, 15 November 1914"},
+    {"id": "04", "name": "GA 158 04 World balance 1", "page": "../RSPC1948/19141120p01.html", "places": "Dornach, 20 November 1914, in the printed translation"},
+    {"id": "05", "name": "GA 158 05 World balance 2", "page": "../RSPC1948/19141121p01.html", "places": "Dornach, 21 November 1914, in the printed translation"},
+    {"id": "06", "name": "GA 158 06 World balance 3", "page": "../RSPC1948/19141122p01.html", "places": "Dornach, 22 November 1914, in the printed translation"},
+    {"id": "07", "name": "GA 158 07 Olaf Åsteson, Finland", "page": "19120101p01.html 19130107p01.html Undated.html 19120407p01.html", "places": "Three talks on the Dream Song of Olaf Åsteson (Hanover, 1 January 1912; Berlin, 7 January 1913; undated) and answers to questions on the Kalevala (Helsinki, 7 April 1912)"}
+  ]
+}

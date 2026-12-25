@@ -1,0 +1,20 @@
+{
+  "file": "GA 162 Questions of Art and Life.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA162/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 162 01 Whitsun in the year", "page": "../Singles/19150523p01.html", "places": "Dornach, 23 May 1915, in the printed translation"},
+    {"id": "02", "name": "GA 162 02 World-thoughts", "page": "19150524p01.html", "places": "Dornach, 24 May 1915"},
+    {"id": "03", "name": "GA 162 03 Memory and freedom", "page": "19150529p01.html", "places": "Dornach, 29 May 1915"},
+    {"id": "04", "name": "GA 162 04 Faust", "page": "19150530p01.html", "places": "Dornach, 30 May 1915 (also printed in GA 272)"},
+    {"id": "05", "name": "GA 162 05 Seeds of Jupiter", "page": "19150603p01.html", "places": "Dornach, 3 June 1915"},
+    {"id": "06", "name": "GA 162 06 Angels and speech", "page": "19150717p01.html", "places": "Dornach, 17 July 1915"},
+    {"id": "07", "name": "GA 162 07 Speaking and thinking", "page": "../Singles/19150718p01.html", "places": "Dornach, 18 July 1915, in the printed translation"},
+    {"id": "08", "name": "GA 162 08 Tree of Life 1", "page": "../TS1989/19150724p01.html", "places": "Dornach, 24 July 1915, in the printed translation"},
+    {"id": "09", "name": "GA 162 09 Tree of Life 2", "page": "../TS1989/19150725p01.html", "places": "Dornach, 25 July 1915, in the printed translation"},
+    {"id": "10", "name": "GA 162 10 The power of thought", "page": "../TS1989/19150731p01.html 19150731p01.html#52-57", "places": "Dornach, 31 July 1915, in the printed translation; the end, which it leaves out, from the archive's own"},
+    {"id": "11a", "name": "GA 162 11a Harmonizing soul 1", "page": "../TS1989/19150801p01.html#1-30", "places": "Dornach, 1 August 1915, in the printed translation"},
+    {"id": "11b", "name": "GA 162 11b Harmonizing soul 2", "page": "../TS1989/19150801p01.html#31-57 19150801p01.html#58-64", "places": "Dornach, 1 August 1915, continued; the end, which the printed translation leaves out, from the archive's own"},
+    {"id": "12", "name": "GA 162 12 Tree of Knowledge 1", "page": "../TS1989/19150807p01.html", "places": "Dornach, 7 August 1915, in the printed translation"},
+    {"id": "13", "name": "GA 162 13 Tree of Knowledge 2", "page": "../TS1989/19150808p01.html 19150808p01.html#37", "places": "Dornach, 8 August 1915, in the printed translation; the last paragraph from the archive's own"}
+  ]
+}

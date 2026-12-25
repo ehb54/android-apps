@@ -1,0 +1,19 @@
+{
+  "file": "GA 164 The Value of Thinking.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA164/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 164 01 Value of thinking 1", "page": "19150917p01.html", "places": "Dornach, 17 September 1915"},
+    {"id": "02", "name": "GA 164 02 Value of thinking 2", "page": "19150918p01.html", "places": "Dornach, 18 September 1915"},
+    {"id": "03", "name": "GA 164 03 Value of thinking 3", "page": "19150919p01.html", "places": "Dornach, 19 September 1915"},
+    {"id": "04", "name": "GA 164 04 Value of thinking 4", "page": "19150920p01.html", "places": "Dornach, 20 September 1915"},
+    {"id": "05", "name": "GA 164 05 Wrangell on science 1", "page": "19150926p01.html", "places": "Dornach, 26 September 1915"},
+    {"id": "06", "name": "GA 164 06 Wrangell on science 2", "page": "19150927p01.html", "places": "Dornach, 27 September 1915"},
+    {"id": "07a", "name": "GA 164 07a Wrangell 3, part 1", "page": "19151002p01.html", "from": 1, "to": 55, "places": "Dornach, 2 October 1915"},
+    {"id": "07b", "name": "GA 164 07b Wrangell 3, part 2", "page": "19151002p01.html", "from": 56, "to": 125, "places": "Dornach, 2 October 1915, continued"},
+    {"id": "08", "name": "GA 164 08 Wrangell on science 4", "page": "19151003p01.html", "places": "Dornach, 3 October 1915"},
+    {"id": "09a", "name": "GA 164 09a Wrangell 5, part 1", "page": "19151004p01.html", "from": 1, "to": 28, "places": "Dornach, 4 October 1915"},
+    {"id": "09b", "name": "GA 164 09b Wrangell 5, part 2", "page": "19151004p01.html", "from": 29, "to": 84, "places": "Dornach, 4 October 1915, continued"},
+    {"id": "10", "name": "GA 164 10 Wrangell on science 6", "page": "19151009p01.html", "places": "Dornach, 9 October 1915"},
+    {"id": "11", "name": "GA 164 11 Space, time, movement", "page": "19150820p01.html", "places": "Dornach, 20 August 1915"}
+  ]
+}

@@ -17056,6 +17056,87 @@
             ]
         },
         {
+            "file": "GA 152 Precursors to the Mystery of Golgotha.xlsx",
+            "bytes": 31572,
+            "sha256": "3b8d4aa414a71c49c9162ed429692d2c0378bbd145946175f3e2fb3d6963b9b7",
+            "group": [
+                "GA",
+                "GA 152 Precursors to the Mystery of Golgotha"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 152 01 Occult development",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 01 Occult development",
+                    "version": "29006e1bc092b63b1860c261b1284e669294f01cf18980570c86ddc66e66d4cb",
+                    "cards": 55,
+                    "tab": "GA 152 01 Occult development"
+                },
+                {
+                    "name": "GA 152 02 Christ then and now",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 02 Christ then and now",
+                    "version": "17b3070f0713fd8c8e737ce42c643d9f8b638f3fb15cbc11eafaaee027ace539",
+                    "cards": 47,
+                    "tab": "GA 152 02 Christ then and now"
+                },
+                {
+                    "name": "GA 152 03 Michael impulse 1",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 03 Michael impulse 1",
+                    "version": "fad31e2a7298296f6434fee285b618f8c1d8ff15241c6570c35687de6cca76c4",
+                    "cards": 42,
+                    "tab": "GA 152 03 Michael impulse 1"
+                },
+                {
+                    "name": "GA 152 04 Michael impulse 2",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 04 Michael impulse 2",
+                    "version": "aec337a53cbf34a843488f8f33302d8864019f3b3ddff8c8724aa0707d2f7736",
+                    "cards": 38,
+                    "tab": "GA 152 04 Michael impulse 2"
+                },
+                {
+                    "name": "GA 152 05 Path of Christ",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 05 Path of Christ",
+                    "version": "10b43afc76b4a6389d35772664b7cbd82694cd1f0d75876d1a06274df61e58fd",
+                    "cards": 44,
+                    "tab": "GA 152 05 Path of Christ"
+                },
+                {
+                    "name": "GA 152 06 Three stages",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 06 Three stages",
+                    "version": "59fed8fcf1c8c489012ba6c1edb98e3f174c587ff96cd23e85c3740eeadf592b",
+                    "cards": 27,
+                    "tab": "GA 152 06 Three stages"
+                },
+                {
+                    "name": "GA 152 07 Christ impulse, time",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 07 Christ impulse, time",
+                    "version": "8fd15564076f4d7da497cf0b5f1e7d0f66daa192bd67e3ea07ec59ce27d4ece7",
+                    "cards": 44,
+                    "tab": "GA 152 07 Christ impulse, time"
+                },
+                {
+                    "name": "GA 152 08 Christ, consciousness",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 08 Christ, consciousness",
+                    "version": "652ffe3d12e1fdc802e5f4f5f158ad65c9b750ca81a17e60347f6786f982692e",
+                    "cards": 48,
+                    "tab": "GA 152 08 Christ, consciousness"
+                },
+                {
+                    "name": "GA 152 09 The Fifth Gospel",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 09 The Fifth Gospel",
+                    "version": "ccc1d42793232ea2244d7a54fa79c4045b22ae55ba251d9358deca32600eeaad",
+                    "cards": 47,
+                    "tab": "GA 152 09 The Fifth Gospel"
+                },
+                {
+                    "name": "GA 152 10 The four sacrifices",
+                    "source": "GA 152 Precursors to the Mystery of Golgotha.xlsx#GA 152 10 The four sacrifices",
+                    "version": "dbf48704489d044b069ab19a34cd70dbd258e83a8038c0d1ef94175ffa899c4a",
+                    "cards": 41,
+                    "tab": "GA 152 10 The four sacrifices"
+                }
+            ]
+        },
+        {
             "file": "GA 153 Inner Nature of Man.xlsx",
             "bytes": 38118,
             "sha256": "876e93696a4268c988fb31e3d7129f577bd0b05347ce4add40e552785d8549f8",
@@ -17193,6 +17274,196 @@
                     "version": "619e5948dde1416efbb1db8cd66e6d53920487433290bac83643c3136fd4f92e",
                     "cards": 54,
                     "tab": "GA 154 07 Blessing of the dead"
+                }
+            ]
+        },
+        {
+            "file": "GA 155 Christ and the Human Soul.xlsx",
+            "bytes": 42749,
+            "sha256": "4d572ab3ce4e5b1e2e3bb2f0e79f3657f0f736dbbc2a1cea6058df1a247f7da8",
+            "group": [
+                "GA",
+                "GA 155 Christ and the Human Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 155 01 Meaning of life 1",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 01 Meaning of life 1",
+                    "version": "eed9be36b36af7c8e5dad60261cd4102d3ee5be27530740af5d3f24763d1ca68",
+                    "cards": 56,
+                    "tab": "GA 155 01 Meaning of life 1"
+                },
+                {
+                    "name": "GA 155 02a Meaning of life 2a",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 02a Meaning of life 2a",
+                    "version": "c7249697fb32c401491a66ff24142d18e8d336d2878ac0b8c0985db7733b45cc",
+                    "cards": 41,
+                    "tab": "GA 155 02a Meaning of life 2a"
+                },
+                {
+                    "name": "GA 155 02b Meaning of life 2b",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 02b Meaning of life 2b",
+                    "version": "301b752fe85b7b27cca2e30042285ea0b70eb712c0abe2b776f7735de1abbab3",
+                    "cards": 41,
+                    "tab": "GA 155 02b Meaning of life 2b"
+                },
+                {
+                    "name": "GA 155 03 Morality 1",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 03 Morality 1",
+                    "version": "1948f43258cb81f5ad300dcffd4c663ac9abc2b55792ba89923233c1110728a0",
+                    "cards": 51,
+                    "tab": "GA 155 03 Morality 1"
+                },
+                {
+                    "name": "GA 155 04 Morality 2",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 04 Morality 2",
+                    "version": "0bda42d09f9450be857aa2c8ce3c52512779d00d3489244107dccd86726ad620",
+                    "cards": 54,
+                    "tab": "GA 155 04 Morality 2"
+                },
+                {
+                    "name": "GA 155 05a Morality 3a",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 05a Morality 3a",
+                    "version": "bbfa70f020b5ee6a2cd3be49a9da58ac3576ebf501e2d4a50118c5246c2fb310",
+                    "cards": 39,
+                    "tab": "GA 155 05a Morality 3a"
+                },
+                {
+                    "name": "GA 155 05b Morality 3b",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 05b Morality 3b",
+                    "version": "4f3d85ba62a4bbd29721473fc63a4610d2bf135b36aa7fa4a4228da83b19a7ce",
+                    "cards": 45,
+                    "tab": "GA 155 05b Morality 3b"
+                },
+                {
+                    "name": "GA 155 06 Christ and soul 1",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 06 Christ and soul 1",
+                    "version": "cc3a32f154156c54ceaaa1e1ceb0aba647cc2146ea52d8173509a6d9c4591022",
+                    "cards": 53,
+                    "tab": "GA 155 06 Christ and soul 1"
+                },
+                {
+                    "name": "GA 155 07a Christianity 1",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 07a Christianity 1",
+                    "version": "cd2e7e52d5f87aaf3597df47844657e0af46bc2d4ee67bd8e61b26a11a1ea1a5",
+                    "cards": 41,
+                    "tab": "GA 155 07a Christianity 1"
+                },
+                {
+                    "name": "GA 155 07b Christianity 2",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 07b Christianity 2",
+                    "version": "0c69a704c0b1928c7e20d060889af23f9344002f0d677f603eabebfebd76aac9",
+                    "cards": 40,
+                    "tab": "GA 155 07b Christianity 2"
+                },
+                {
+                    "name": "GA 155 08 Christ and soul 2",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 08 Christ and soul 2",
+                    "version": "71534b6ae5a780e415903cedf55559e84850de7d14fbe24a1275e20ca5854876",
+                    "cards": 41,
+                    "tab": "GA 155 08 Christ and soul 2"
+                },
+                {
+                    "name": "GA 155 09 Christ and soul 3",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 09 Christ and soul 3",
+                    "version": "0702b88766a8b6ee85cd696f3a0460f34c66f189b92adfe05016965602363331",
+                    "cards": 52,
+                    "tab": "GA 155 09 Christ and soul 3"
+                },
+                {
+                    "name": "GA 155 10 Christ and soul 4",
+                    "source": "GA 155 Christ and the Human Soul.xlsx#GA 155 10 Christ and soul 4",
+                    "version": "c75fe6550a4ed7d601077511ce3d888bb067901fec02fc89ce79d8f11c5b545f",
+                    "cards": 52,
+                    "tab": "GA 155 10 Christ and soul 4"
+                }
+            ]
+        },
+        {
+            "file": "GA 156 Occult Reading and Occult Hearing.xlsx",
+            "bytes": 34945,
+            "sha256": "fe15bdbbad31a13588a714f618cc78cb155e90f68f8c8ef916aab65367d4b4ea",
+            "group": [
+                "GA",
+                "GA 156 Occult Reading and Occult Hearing"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 156 01 Man and the world",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 01 Man and the world",
+                    "version": "d26d3420bb5d43a8aae23cb39403b9329e83be40361198c91652df34110874ca",
+                    "cards": 46,
+                    "tab": "GA 156 01 Man and the world"
+                },
+                {
+                    "name": "GA 156 02 Signs and realities",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 02 Signs and realities",
+                    "version": "bc5cbe2b5425d8b237db60b11e61e119f3af297f6f3b28c1abf56ba0f2b047ac",
+                    "cards": 44,
+                    "tab": "GA 156 02 Signs and realities"
+                },
+                {
+                    "name": "GA 156 03 Vowels and consonants",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 03 Vowels and consonants",
+                    "version": "ba0e88bfb3b8c9ec06e04f655316b73ecb4bd4aa70d02d04a557e53a21664fc6",
+                    "cards": 45,
+                    "tab": "GA 156 03 Vowels and consonants"
+                },
+                {
+                    "name": "GA 156 04 Mobility of thought",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 04 Mobility of thought",
+                    "version": "d2e620895e6959b4c16e5bdc885e72dc67993febe15c3b16d97580a939a9a68c",
+                    "cards": 45,
+                    "tab": "GA 156 04 Mobility of thought"
+                },
+                {
+                    "name": "GA 156 05 Times of anticipation",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 05 Times of anticipation",
+                    "version": "1f6edb751d2cdc3ccba73cf06beb34e42ee946fa818c07e3fb2de349bb47baa1",
+                    "cards": 55,
+                    "tab": "GA 156 05 Times of anticipation"
+                },
+                {
+                    "name": "GA 156 06 Being and ideas 1",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 06 Being and ideas 1",
+                    "version": "7d0afb1b778a8e27ff9fc8594d02c6a75cddd399177689865ca7de6edaa313b5",
+                    "cards": 47,
+                    "tab": "GA 156 06 Being and ideas 1"
+                },
+                {
+                    "name": "GA 156 07 Being and ideas 2",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 07 Being and ideas 2",
+                    "version": "3f267e85df1136fd91481dc4d8996b9107a28f59ebc94379a1e67aae59bb5694",
+                    "cards": 48,
+                    "tab": "GA 156 07 Being and ideas 2"
+                },
+                {
+                    "name": "GA 156 08 Being and ideas 3",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 08 Being and ideas 3",
+                    "version": "7b49a8075f05cd980e27432b9417bcd20264445717866db76b885047f39f0ca5",
+                    "cards": 50,
+                    "tab": "GA 156 08 Being and ideas 3"
+                },
+                {
+                    "name": "GA 156 09 Being and ideas 4",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 09 Being and ideas 4",
+                    "version": "1f75b9d4912f006e6ee3802519150a217b3f045cb48b94832c2c763745233bc7",
+                    "cards": 44,
+                    "tab": "GA 156 09 Being and ideas 4"
+                },
+                {
+                    "name": "GA 156 10 Christmas 1",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 10 Christmas 1",
+                    "version": "91269a08e7ae6c08a28ce3ce580dec5dc4c00bca6300275f78c8e1175f98f8b6",
+                    "cards": 43,
+                    "tab": "GA 156 10 Christmas 1"
+                },
+                {
+                    "name": "GA 156 11 Christmas 2",
+                    "source": "GA 156 Occult Reading and Occult Hearing.xlsx#GA 156 11 Christmas 2",
+                    "version": "b736791a37e3b8b9c25379dc8d9b990729c4076e0d0c70cd0733d0867c5ee483",
+                    "cards": 30,
+                    "tab": "GA 156 11 Christmas 2"
                 }
             ]
         },
@@ -17366,6 +17637,463 @@
             ]
         },
         {
+            "file": "GA 158 Man and the Elemental World.xlsx",
+            "bytes": 23422,
+            "sha256": "9846d9c59830270949fe7877d6e228b60e668db46ae348d2800689dfc7829b0f",
+            "group": [
+                "GA",
+                "GA 158 Man and the Elemental World"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 158 01 Kalevala 1",
+                    "source": "GA 158 Man and the Elemental World.xlsx#GA 158 01 Kalevala 1",
+                    "version": "8e3a04c06c279a8af71467abca5859568801ab819d487249684707d82459e883",
+                    "cards": 48,
+                    "tab": "GA 158 01 Kalevala 1"
+                },
+                {
+                    "name": "GA 158 02 Kalevala 2",
+                    "source": "GA 158 Man and the Elemental World.xlsx#GA 158 02 Kalevala 2",
+                    "version": "b09f6e03d20f8cd2b15ab049fd23f81ece7ff79fe2317d0b95792583549b070b",
+                    "cards": 42,
+                    "tab": "GA 158 02 Kalevala 2"
+                },
+                {
+                    "name": "GA 158 03 Kalevala 3",
+                    "source": "GA 158 Man and the Elemental World.xlsx#GA 158 03 Kalevala 3",
+                    "version": "d44ebdefe98c2542ccf6dcf93740dc64ded0bef8ba801e3e7a4ff92b54cb6e25",
+                    "cards": 52,
+                    "tab": "GA 158 03 Kalevala 3"
+                },
+                {
+                    "name": "GA 158 04 World balance 1",
+                    "source": "GA 158 Man and the Elemental World.xlsx#GA 158 04 World balance 1",
+                    "version": "e5ccfd7a64c791c9c3ec7471e778211b02191768e6eb88301cd944eb296eb132",
+                    "cards": 46,
+                    "tab": "GA 158 04 World balance 1"
+                },
+                {
+                    "name": "GA 158 05 World balance 2",
+                    "source": "GA 158 Man and the Elemental World.xlsx#GA 158 05 World balance 2",
+                    "version": "1f664f3976fcba521ec54203aac653bd5d94c26de18ab8bbb3f8539d331b002f",
+                    "cards": 46,
+                    "tab": "GA 158 05 World balance 2"
+                },
+                {
+                    "name": "GA 158 06 World balance 3",
+                    "source": "GA 158 Man and the Elemental World.xlsx#GA 158 06 World balance 3",
+                    "version": "761cc92900db9be2146ed7d00d0daa0e2683d8ecb7481f7cdc298c36ffdcdebd",
+                    "cards": 47,
+                    "tab": "GA 158 06 World balance 3"
+                },
+                {
+                    "name": "GA 158 07 Olaf Åsteson, Finland",
+                    "source": "GA 158 Man and the Elemental World.xlsx#GA 158 07 Olaf Åsteson, Finland",
+                    "version": "23087a819def71e541eacccc199fc87adfc0facddac2a89d87fd47cc24e75401",
+                    "cards": 45,
+                    "tab": "GA 158 07 Olaf Åsteson, Finland"
+                }
+            ]
+        },
+        {
+            "file": "GA 159 The Mystery of Death.xlsx",
+            "bytes": 66706,
+            "sha256": "b37cd5ce1df229387412e71d2d9d0fcbb86eebcad2cc9f5d4d2be1f1f43fe2af",
+            "group": [
+                "GA",
+                "GA 159 The Mystery of Death"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 159 01 The four virtues",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 01 The four virtues",
+                    "version": "942c45afa84ce6dee4570d70f4135a9ebce95df0e4501153a0d95f0dadc32d1e",
+                    "cards": 54,
+                    "tab": "GA 159 01 The four virtues"
+                },
+                {
+                    "name": "GA 159 02a Gate of death 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 02a Gate of death 1",
+                    "version": "16cf96cd414687fe5d0f4d3a888fc149ed516e008fbc6938995884ab0268cdfe",
+                    "cards": 39,
+                    "tab": "GA 159 02a Gate of death 1"
+                },
+                {
+                    "name": "GA 159 02b Gate of death 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 02b Gate of death 2",
+                    "version": "001a49002daafb0a82b7478f92f0e16ab5ace29e46e1cdf6985e7141da1e79e5",
+                    "cards": 29,
+                    "tab": "GA 159 02b Gate of death 2"
+                },
+                {
+                    "name": "GA 159 03 Mysteries of death",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 03 Mysteries of death",
+                    "version": "5bd33edbe0e51f9a2ccfa5711a585b676b04147079e601a5ecabf22b1c5f0d81",
+                    "cards": 32,
+                    "tab": "GA 159 03 Mysteries of death"
+                },
+                {
+                    "name": "GA 159 04a Central Europe 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 04a Central Europe 1",
+                    "version": "aed9d6a094611264822553ec3a4020a6ac651073f138a2ab566115db6569f16f",
+                    "cards": 38,
+                    "tab": "GA 159 04a Central Europe 1"
+                },
+                {
+                    "name": "GA 159 04b Central Europe 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 04b Central Europe 2",
+                    "version": "8f972e08e1e7829627e77617a41693df4770a976c9bd0ba24e9b5cc50f9b55fc",
+                    "cards": 41,
+                    "tab": "GA 159 04b Central Europe 2"
+                },
+                {
+                    "name": "GA 159 05a Christ in history 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 05a Christ in history 1",
+                    "version": "cc8940cafaedd615d569b61152351331fdad4823af9292f3eb5223e5c6f64528",
+                    "cards": 31,
+                    "tab": "GA 159 05a Christ in history 1"
+                },
+                {
+                    "name": "GA 159 05b Christ in history 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 05b Christ in history 2",
+                    "version": "55cdee9d524e5bed7dad02bd37256fd6deb771b55792ecd332f51a26eb52cceb",
+                    "cards": 43,
+                    "tab": "GA 159 05b Christ in history 2"
+                },
+                {
+                    "name": "GA 159 06 Moral impulses",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 06 Moral impulses",
+                    "version": "e55d424fc5e23754add53225e2bd7bd354581f46a94e0ecb5873f505eb04c6d5",
+                    "cards": 55,
+                    "tab": "GA 159 06 Moral impulses"
+                },
+                {
+                    "name": "GA 159 07 Sleep and sacrifice",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 07 Sleep and sacrifice",
+                    "version": "4fc0eaf848d9507c150f1b2cff6f1c6002a58b066a45c13f7dbc7a0437bf947a",
+                    "cards": 50,
+                    "tab": "GA 159 07 Sleep and sacrifice"
+                },
+                {
+                    "name": "GA 159 08a War as illness 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 08a War as illness 1",
+                    "version": "f32ea6d807adeecd14eb3fe5bc637f75218497ea7a015aa2aef8ec72f1421fe4",
+                    "cards": 37,
+                    "tab": "GA 159 08a War as illness 1"
+                },
+                {
+                    "name": "GA 159 08b War as illness 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 08b War as illness 2",
+                    "version": "ad51e69d2229246bc7bb5fb69d162920b723c03c5989dfbd103e6cd1b258af51",
+                    "cards": 36,
+                    "tab": "GA 159 08b War as illness 2"
+                },
+                {
+                    "name": "GA 159 09a Man, hierarchies 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 09a Man, hierarchies 1",
+                    "version": "373de67f5b9213ba90c61725a1762ea8ace6993d7a19664f782abd19294a9958",
+                    "cards": 44,
+                    "tab": "GA 159 09a Man, hierarchies 1"
+                },
+                {
+                    "name": "GA 159 09b Man, hierarchies 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 09b Man, hierarchies 2",
+                    "version": "86ff8728fec45e8ba4234a972a56a2504b64d6d1e7e0c7a6f6fe423527b16e13",
+                    "cards": 37,
+                    "tab": "GA 159 09b Man, hierarchies 2"
+                },
+                {
+                    "name": "GA 159 10 Between East and West",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 10 Between East and West",
+                    "version": "83c79c4a888152a2ffb1de10af937ef4ad76b0990156c7e4d420ec2d56dba1eb",
+                    "cards": 44,
+                    "tab": "GA 159 10 Between East and West"
+                },
+                {
+                    "name": "GA 159 11a Lucifer, Ahriman 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 11a Lucifer, Ahriman 1",
+                    "version": "aa0b468c36d6dfcfd24eb11189fd4fabbf534491aa109d2193f6e57a77929446",
+                    "cards": 43,
+                    "tab": "GA 159 11a Lucifer, Ahriman 1"
+                },
+                {
+                    "name": "GA 159 11b Lucifer, Ahriman 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 11b Lucifer, Ahriman 2",
+                    "version": "a281c1b8d39821f0c675e5088933c81916093e737248da5ed11dd30f234976f1",
+                    "cards": 40,
+                    "tab": "GA 159 11b Lucifer, Ahriman 2"
+                },
+                {
+                    "name": "GA 159 12 The etheric body",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 12 The etheric body",
+                    "version": "56727258bcc099ec6614d8faa6d2671830a67d357a5309cb394e92bab2236573",
+                    "cards": 51,
+                    "tab": "GA 159 12 The etheric body"
+                },
+                {
+                    "name": "GA 159 13 Christ in us",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 13 Christ in us",
+                    "version": "da62b3bcf04f01750defa6bb6bb69fb72caf76c373caa2b85c2ba0de7d1917bf",
+                    "cards": 54,
+                    "tab": "GA 159 13 Christ in us"
+                },
+                {
+                    "name": "GA 159 14a After death 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 14a After death 1",
+                    "version": "47b71a6c97b4a0db7a7c959619a777f437d05377b288c75c56d470804163b60e",
+                    "cards": 34,
+                    "tab": "GA 159 14a After death 1"
+                },
+                {
+                    "name": "GA 159 14b After death 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 14b After death 2",
+                    "version": "ec5c4f7a2d0dd6eee6618181b960b3ba82bf2a183263c4cd3f6ad62cdb764bbe",
+                    "cards": 34,
+                    "tab": "GA 159 14b After death 2"
+                },
+                {
+                    "name": "GA 159 15a Overcoming death 1",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 15a Overcoming death 1",
+                    "version": "03592df4b384b75355ad48e5c18a2889417704d739eb1ab8734c60dd31a8c049",
+                    "cards": 34,
+                    "tab": "GA 159 15a Overcoming death 1"
+                },
+                {
+                    "name": "GA 159 15b Overcoming death 2",
+                    "source": "GA 159 The Mystery of Death.xlsx#GA 159 15b Overcoming death 2",
+                    "version": "0bf119169293cd3e40ffb0e7db239a5e163aea457337b8b4d67fbd33b2c9477e",
+                    "cards": 30,
+                    "tab": "GA 159 15b Overcoming death 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 161 Paths to Spiritual Insight.xlsx",
+            "bytes": 49023,
+            "sha256": "b7c2b2e969c8ea83ce2223f985597783af3e354136da96e5dd2b946e46dda4d3",
+            "group": [
+                "GA",
+                "GA 161 Paths to Spiritual Insight"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 161 01 The fourfold I",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 01 The fourfold I",
+                    "version": "0a5020c9abbb2238efcbc77fbe51ba85ab4355296e431e23fb72a85e8f18a83f",
+                    "cards": 45,
+                    "tab": "GA 161 01 The fourfold I"
+                },
+                {
+                    "name": "GA 161 02 The nature of thought",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 02 The nature of thought",
+                    "version": "b1b13940063ade564de8016f1123c0a8a43f68c58f2e886ace62ffac294eadf8",
+                    "cards": 51,
+                    "tab": "GA 161 02 The nature of thought"
+                },
+                {
+                    "name": "GA 161 03 Brunetto Latini",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 03 Brunetto Latini",
+                    "version": "3ab06d5576ca0908998d440bb0862a7a43b2de026ac1f54e9e216a8f1ee19c95",
+                    "cards": 45,
+                    "tab": "GA 161 03 Brunetto Latini"
+                },
+                {
+                    "name": "GA 161 04 Life as a mirror",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 04 Life as a mirror",
+                    "version": "51cc5bc3982ad47b5cd264cbb6cf031e5576a58b0592868aa163aeb56d7c8b7d",
+                    "cards": 44,
+                    "tab": "GA 161 04 Life as a mirror"
+                },
+                {
+                    "name": "GA 161 05 Maya of the self",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 05 Maya of the self",
+                    "version": "31bf9ef833b2921188c877740b826c04cb7635d51e60650be61d2a5c0c60e2a6",
+                    "cards": 54,
+                    "tab": "GA 161 05 Maya of the self"
+                },
+                {
+                    "name": "GA 161 06 Unlived karma",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 06 Unlived karma",
+                    "version": "2e64aad372745312d2059ce0318bd2d9553521eebcef9d3b86289e6d80f8ae7a",
+                    "cards": 53,
+                    "tab": "GA 161 06 Unlived karma"
+                },
+                {
+                    "name": "GA 161 07a Art and death 1",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 07a Art and death 1",
+                    "version": "d63cd5cff5d079b245923f7072685c803c5a14c8097108d170047c4cfb027b90",
+                    "cards": 35,
+                    "tab": "GA 161 07a Art and death 1"
+                },
+                {
+                    "name": "GA 161 07b Art and death 2",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 07b Art and death 2",
+                    "version": "acb17e11c39b6e8a9bd3d385763471f308c70807b08ecf3c7c0ed81307fd075f",
+                    "cards": 53,
+                    "tab": "GA 161 07b Art and death 2"
+                },
+                {
+                    "name": "GA 161 08 Head clairvoyance",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 08 Head clairvoyance",
+                    "version": "7523e98c0cdb51562195039128bd9200e10f6021b03960c0c85ba8df956ececa",
+                    "cards": 55,
+                    "tab": "GA 161 08 Head clairvoyance"
+                },
+                {
+                    "name": "GA 161 09 The Nibelungenlied",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 09 The Nibelungenlied",
+                    "version": "7aaf94d3373767508ceca1213fad3a294575e3d9c6873ca518333dcd7d5838a2",
+                    "cards": 55,
+                    "tab": "GA 161 09 The Nibelungenlied"
+                },
+                {
+                    "name": "GA 161 10 Baldur, Good Friday 1",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 10 Baldur, Good Friday 1",
+                    "version": "b783676a33145635c05f0bef573b6a2d7f4c7b480a73db0c5eb8ad4bf1f89aea",
+                    "cards": 48,
+                    "tab": "GA 161 10 Baldur, Good Friday 1"
+                },
+                {
+                    "name": "GA 161 11 Baldur, Good Friday 2",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 11 Baldur, Good Friday 2",
+                    "version": "737402e32a2d1b1797d7df2d2e75153c1e522dd905588eae538d87090c7596ca",
+                    "cards": 47,
+                    "tab": "GA 161 11 Baldur, Good Friday 2"
+                },
+                {
+                    "name": "GA 161 12 Brain and ganglia",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 12 Brain and ganglia",
+                    "version": "2a213c2237b0fc485dca3133745994b88d5f4866ac80e7df9e4455e55de08120",
+                    "cards": 52,
+                    "tab": "GA 161 12 Brain and ganglia"
+                },
+                {
+                    "name": "GA 161 13a Thought and will 1",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 13a Thought and will 1",
+                    "version": "826672a134c1a274fa1d1466a07c22d33f4f88daf1e597dfd5a438c30bc4eeaa",
+                    "cards": 41,
+                    "tab": "GA 161 13a Thought and will 1"
+                },
+                {
+                    "name": "GA 161 13b Thought and will 2",
+                    "source": "GA 161 Paths to Spiritual Insight.xlsx#GA 161 13b Thought and will 2",
+                    "version": "20310a4a749108a22a36c749d6db6512b4a5ccf794964125e3e7e2be76023c54",
+                    "cards": 38,
+                    "tab": "GA 161 13b Thought and will 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 162 Questions of Art and Life.xlsx",
+            "bytes": 46472,
+            "sha256": "03f2978af8d56504205ea6a3b58f8be56d5eda09c12411e4598c530d4fe35dda",
+            "group": [
+                "GA",
+                "GA 162 Questions of Art and Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 162 01 Whitsun in the year",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 01 Whitsun in the year",
+                    "version": "b4ff60ac0c23ef8913bc405ea78e178e21a3ce3a78091147ea9f99aecd12b5ba",
+                    "cards": 47,
+                    "tab": "GA 162 01 Whitsun in the year"
+                },
+                {
+                    "name": "GA 162 02 World-thoughts",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 02 World-thoughts",
+                    "version": "3b4dd45a0f19300afeb5cf5cff5a3376f91663d19a5610e76bff815ba7d8f4ed",
+                    "cards": 52,
+                    "tab": "GA 162 02 World-thoughts"
+                },
+                {
+                    "name": "GA 162 03 Memory and freedom",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 03 Memory and freedom",
+                    "version": "49fd5709b6148dd36f7f8be95f6fe41d20343bf43121b281e64ed7101394a655",
+                    "cards": 54,
+                    "tab": "GA 162 03 Memory and freedom"
+                },
+                {
+                    "name": "GA 162 04 Faust",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 04 Faust",
+                    "version": "cf7e6b6f4e681362d11e10df0a9ed759832626f30c7b4a7ff34cbea7c7242b6c",
+                    "cards": 56,
+                    "tab": "GA 162 04 Faust"
+                },
+                {
+                    "name": "GA 162 05 Seeds of Jupiter",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 05 Seeds of Jupiter",
+                    "version": "ae4905a2d03cdf67f267f531dd3fc23b89b171fc040889ac72834dceb5b1a8f5",
+                    "cards": 48,
+                    "tab": "GA 162 05 Seeds of Jupiter"
+                },
+                {
+                    "name": "GA 162 06 Angels and speech",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 06 Angels and speech",
+                    "version": "7a468b71f468527fef56d09a8496a0c138902a59fbcc16db5b963ee6c27e6fac",
+                    "cards": 55,
+                    "tab": "GA 162 06 Angels and speech"
+                },
+                {
+                    "name": "GA 162 07 Speaking and thinking",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 07 Speaking and thinking",
+                    "version": "0dd4118b7d1cfe8b0334f4c5c3b999193d0e93fdc82a07445d82db01f09ee480",
+                    "cards": 54,
+                    "tab": "GA 162 07 Speaking and thinking"
+                },
+                {
+                    "name": "GA 162 08 Tree of Life 1",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 08 Tree of Life 1",
+                    "version": "27b56701dbbd13b43ad8fa90502154dc6aa9ae38907e32a29670816e53253840",
+                    "cards": 48,
+                    "tab": "GA 162 08 Tree of Life 1"
+                },
+                {
+                    "name": "GA 162 09 Tree of Life 2",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 09 Tree of Life 2",
+                    "version": "a08cbb5dae50f3ebc79d70c9f4ac35bac0f7e99a4637655b91e21156aa44788e",
+                    "cards": 44,
+                    "tab": "GA 162 09 Tree of Life 2"
+                },
+                {
+                    "name": "GA 162 10 The power of thought",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 10 The power of thought",
+                    "version": "dc653983809956c1e4ec58e7b40de70d5780dd2e80194f153c8b04394f67374f",
+                    "cards": 57,
+                    "tab": "GA 162 10 The power of thought"
+                },
+                {
+                    "name": "GA 162 11a Harmonizing soul 1",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 11a Harmonizing soul 1",
+                    "version": "ef123ad3387bcf3c5457c52588d19f7231f8206784d05273cd017c2a6ed194c8",
+                    "cards": 33,
+                    "tab": "GA 162 11a Harmonizing soul 1"
+                },
+                {
+                    "name": "GA 162 11b Harmonizing soul 2",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 11b Harmonizing soul 2",
+                    "version": "875233fdaab1b17d39a6d582942f46670cbff602fe68450b3952633c54dc0eca",
+                    "cards": 48,
+                    "tab": "GA 162 11b Harmonizing soul 2"
+                },
+                {
+                    "name": "GA 162 12 Tree of Knowledge 1",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 12 Tree of Knowledge 1",
+                    "version": "55844375b56a873d63085a7904aa314ffafabc6719a97574bc2f87db9211a016",
+                    "cards": 55,
+                    "tab": "GA 162 12 Tree of Knowledge 1"
+                },
+                {
+                    "name": "GA 162 13 Tree of Knowledge 2",
+                    "source": "GA 162 Questions of Art and Life.xlsx#GA 162 13 Tree of Knowledge 2",
+                    "version": "9587edba05ecba2131520b93e7367240d01f4ce4f3380a007dc2ab19710aecb6",
+                    "cards": 33,
+                    "tab": "GA 162 13 Tree of Knowledge 2"
+                }
+            ]
+        },
+        {
             "file": "GA 163 Chance, Providence and Necessity.xlsx",
             "bytes": 28142,
             "sha256": "2545926b6090c93346f9b3323be714c77a4acc40beb013ae8573026c96266df7",
@@ -17429,6 +18157,108 @@
                     "version": "82ffbfedb252c5109ed16b55cd47a29702256dbe7f5651d789d4e7c61cfd0d2e",
                     "cards": 58,
                     "tab": "GA 163 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 164 The Value of Thinking.xlsx",
+            "bytes": 46460,
+            "sha256": "9ba502238298efb06ee408871b34811bfea4c38f7506881ff37e974b1bec9d67",
+            "group": [
+                "GA",
+                "GA 164 The Value of Thinking"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 164 01 Value of thinking 1",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 01 Value of thinking 1",
+                    "version": "a96a5b89bf369c1d088fc1440bb2c9ab90c971874abe736bee6dd3c1a71a156c",
+                    "cards": 44,
+                    "tab": "GA 164 01 Value of thinking 1"
+                },
+                {
+                    "name": "GA 164 02 Value of thinking 2",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 02 Value of thinking 2",
+                    "version": "7c557a3d5f00195a4fb4c286b5de306353906978a352e303ccd80000e689dd58",
+                    "cards": 50,
+                    "tab": "GA 164 02 Value of thinking 2"
+                },
+                {
+                    "name": "GA 164 03 Value of thinking 3",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 03 Value of thinking 3",
+                    "version": "1dbbd0eca59336e57424d8bc213212a7b37ad4d6e64c7239c638d6b76914f2f8",
+                    "cards": 46,
+                    "tab": "GA 164 03 Value of thinking 3"
+                },
+                {
+                    "name": "GA 164 04 Value of thinking 4",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 04 Value of thinking 4",
+                    "version": "8a4ae3dddc5bc03778b8e4f269ec0cff5f1ba08bb5bb4b685b7e1fab8b830c42",
+                    "cards": 47,
+                    "tab": "GA 164 04 Value of thinking 4"
+                },
+                {
+                    "name": "GA 164 05 Wrangell on science 1",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 05 Wrangell on science 1",
+                    "version": "fdd8564b19772d219b668bc4a905991e27eb41af9b58bd31884af13fb0238f30",
+                    "cards": 56,
+                    "tab": "GA 164 05 Wrangell on science 1"
+                },
+                {
+                    "name": "GA 164 06 Wrangell on science 2",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 06 Wrangell on science 2",
+                    "version": "28ac3f91d61ac1635a4471cb5d1d86b4143f2bc026bc21fd7872dda5bad4b992",
+                    "cards": 56,
+                    "tab": "GA 164 06 Wrangell on science 2"
+                },
+                {
+                    "name": "GA 164 07a Wrangell 3, part 1",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 07a Wrangell 3, part 1",
+                    "version": "1b1d19497ce3a8472c83abac510e901963ba9122bcc7dd80d4b2f287dd283a74",
+                    "cards": 39,
+                    "tab": "GA 164 07a Wrangell 3, part 1"
+                },
+                {
+                    "name": "GA 164 07b Wrangell 3, part 2",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 07b Wrangell 3, part 2",
+                    "version": "1f4dc0fcf5b9ba0b90d344019e508355290e11f0ec71a4a1bca5af6cbea38443",
+                    "cards": 52,
+                    "tab": "GA 164 07b Wrangell 3, part 2"
+                },
+                {
+                    "name": "GA 164 08 Wrangell on science 4",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 08 Wrangell on science 4",
+                    "version": "340f1f816001245103f8e88a09b96def42ce1b8cfe1fa446d20cb383cb13694a",
+                    "cards": 55,
+                    "tab": "GA 164 08 Wrangell on science 4"
+                },
+                {
+                    "name": "GA 164 09a Wrangell 5, part 1",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 09a Wrangell 5, part 1",
+                    "version": "477ce4788c4580e63e8a90794517c18092944cb130e8be11c6c64d1a1e157d89",
+                    "cards": 36,
+                    "tab": "GA 164 09a Wrangell 5, part 1"
+                },
+                {
+                    "name": "GA 164 09b Wrangell 5, part 2",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 09b Wrangell 5, part 2",
+                    "version": "d75c601f261898af7edcefcc31ef4b6ce9cdd99cb21b3e29d0f68cb6fa00584b",
+                    "cards": 47,
+                    "tab": "GA 164 09b Wrangell 5, part 2"
+                },
+                {
+                    "name": "GA 164 10 Wrangell on science 6",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 10 Wrangell on science 6",
+                    "version": "17337c1d9636ca8360adce1666e8939bff13a89f7872616966fb145569c854ee",
+                    "cards": 54,
+                    "tab": "GA 164 10 Wrangell on science 6"
+                },
+                {
+                    "name": "GA 164 11 Space, time, movement",
+                    "source": "GA 164 The Value of Thinking.xlsx#GA 164 11 Space, time, movement",
+                    "version": "34393a340f8301d554b252f5d50de8a8f2a77ef25378297a79c797282b16872e",
+                    "cards": 50,
+                    "tab": "GA 164 11 Space, time, movement"
                 }
             ]
         },

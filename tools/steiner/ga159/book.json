@@ -1,0 +1,29 @@
+{
+  "file": "GA 159 The Mystery of Death.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA159/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 159 01 The four virtues", "page": "19150131p01.html", "places": "Zurich, 31 January 1915"},
+    {"id": "02a", "name": "GA 159 02a Gate of death 1", "page": "19150219p01.html", "from": 1, "to": 35, "places": "Hanover, 19 February 1915"},
+    {"id": "02b", "name": "GA 159 02b Gate of death 2", "page": "19150219p01.html", "from": 36, "to": 69, "places": "Hanover, 19 February 1915, continued"},
+    {"id": "03", "name": "GA 159 03 Mysteries of death", "page": "19150221p01.html", "places": "Bremen, 21 February 1915"},
+    {"id": "04a", "name": "GA 159 04a Central Europe 1", "page": "19150307p01.html", "from": 1, "to": 14, "places": "Leipzig, 7 March 1915"},
+    {"id": "04b", "name": "GA 159 04b Central Europe 2", "page": "19150307p01.html", "from": 15, "to": 56, "places": "Leipzig, 7 March 1915, continued"},
+    {"id": "05a", "name": "GA 159 05a Christ in history 1", "page": "19150313p01.html", "from": 1, "to": 14, "places": "Nuremberg, 13 March 1915"},
+    {"id": "05b", "name": "GA 159 05b Christ in history 2", "page": "19150313p01.html", "from": 15, "to": 50, "places": "Nuremberg, 13 March 1915, continued"},
+    {"id": "06", "name": "GA 159 06 Moral impulses", "page": "19150314p01.html", "places": "Nuremberg, 14 March 1915"},
+    {"id": "07", "name": "GA 159 07 Sleep and sacrifice", "page": "19150507p01.html", "places": "Vienna, 7 May 1915"},
+    {"id": "08a", "name": "GA 159 08a War as illness 1", "page": "19150509p01.html", "from": 1, "to": 24, "places": "Vienna, 9 May 1915"},
+    {"id": "08b", "name": "GA 159 08b War as illness 2", "page": "19150509p01.html", "from": 25, "to": 48, "places": "Vienna, 9 May 1915, continued"},
+    {"id": "09a", "name": "GA 159 09a Man, hierarchies 1", "page": "19150513p01.html", "from": 1, "to": 21, "places": "Prague, 13 May 1915"},
+    {"id": "09b", "name": "GA 159 09b Man, hierarchies 2", "page": "19150513p01.html", "from": 22, "to": 44, "places": "Prague, 13 May 1915, continued"},
+    {"id": "10", "name": "GA 159 10 Between East and West", "page": "19150515p01.html", "places": "Prague, 15 May 1915"},
+    {"id": "11a", "name": "GA 159 11a Lucifer, Ahriman 1", "page": "../Singles/19150518p01.html", "from": 1, "to": 20, "places": "Linz, 18 May 1915, in the printed translation"},
+    {"id": "11b", "name": "GA 159 11b Lucifer, Ahriman 2", "page": "../Singles/19150518p01.html", "from": 21, "to": 40, "places": "Linz, 18 May 1915, continued"},
+    {"id": "12", "name": "GA 159 12 The etheric body", "page": "19150613p01.html", "places": "Elberfeld, 13 June 1915"},
+    {"id": "13", "name": "GA 159 13 Christ in us", "page": "19150615p01.html", "places": "Düsseldorf, 15 June 1915"},
+    {"id": "14a", "name": "GA 159 14a After death 1", "page": "19150617p01.html", "from": 1, "to": 16, "places": "Düsseldorf, 17 June 1915"},
+    {"id": "14b", "name": "GA 159 14b After death 2", "page": "19150617p01.html", "from": 17, "to": 48, "places": "Düsseldorf, 17 June 1915, continued"},
+    {"id": "15a", "name": "GA 159 15a Overcoming death 1", "page": "19150619p01.html", "from": 1, "to": 13, "places": "Cologne, 19 June 1915"},
+    {"id": "15b", "name": "GA 159 15b Overcoming death 2", "page": "19150619p01.html", "from": 14, "to": 50, "places": "Cologne, 19 June 1915, continued"}
+  ]
+}
