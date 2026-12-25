@@ -1,0 +1,15 @@
+{
+  "file": "GA 076 Stimulus to the Sciences.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA076/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 076 01 Opening address", "page": "19210403p01.html", "to": 26, "places": "Dornach, 3 April 1921"},
+    {"id": "02", "name": "GA 076 02 Philosophy", "page": "19210404p01.html", "places": "Dornach, 4 April 1921"},
+    {"id": "03", "name": "GA 076 03 Mathematics, physics", "page": "19210405p01.html", "places": "Dornach, 5 April 1921"},
+    {"id": "04", "name": "GA 076 04 Organic nature", "page": "19210406p01.html", "places": "Dornach, 6 April 1921"},
+    {"id": "05a", "name": "GA 076 05a Linguistics", "page": "19210407p01.html", "to": 36, "places": "Dornach, 7 April 1921"},
+    {"id": "05b", "name": "GA 076 05b Debate on 7 April", "page": "19210407p01.html", "from": 37, "places": "Dornach, 7 April 1921: the third debate evening"},
+    {"id": "06a", "name": "GA 076 06a Social science", "page": "19210408p01.html", "to": 39, "places": "Dornach, 8 April 1921"},
+    {"id": "06b", "name": "GA 076 06b Social practice", "page": "19210408p01.html", "from": 40, "places": "Dornach, 8 April 1921, with the words at the students' meeting of 9 April"},
+    {"id": "07", "name": "GA 076 07 Closing address", "page": "19210410p01.html", "places": "Dornach, 10 April 1921"}
+  ]
+}

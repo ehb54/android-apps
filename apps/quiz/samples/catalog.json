@@ -8648,6 +8648,136 @@
             ]
         },
         {
+            "file": "GA 072 Freedom and Immortality.xlsx",
+            "bytes": 51559,
+            "sha256": "393404ecff5cf1ff74344745446583d685b2d3e9162497e9d8f17c07a9cd4994",
+            "group": [
+                "GA",
+                "GA 072 Freedom and Immortality"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 072 01a Soul and body 1",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 01a Soul and body 1",
+                    "version": "e7388ce911e65dcfeed0b37aa2e21280dfa84bd02068ece1b0a1fb6232d82625",
+                    "cards": 46,
+                    "tab": "GA 072 01a Soul and body 1"
+                },
+                {
+                    "name": "GA 072 01b Soul and body 2",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 01b Soul and body 2",
+                    "version": "ac6a0f730915c242fd42ba08ddc766f8b17ebd5ad24bd792fbba46dee0a7b629",
+                    "cards": 51,
+                    "tab": "GA 072 01b Soul and body 2"
+                },
+                {
+                    "name": "GA 072 02a Religious belief 1",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 02a Religious belief 1",
+                    "version": "e718b1429fa36dbf2b6bad1c33490519bf19d2a611ee8db7ed47809cf94eb8a3",
+                    "cards": 43,
+                    "tab": "GA 072 02a Religious belief 1"
+                },
+                {
+                    "name": "GA 072 02b Religious belief 2",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 02b Religious belief 2",
+                    "version": "a325391c9815bab5b62d2db7bbfe5824f5754b2da57cffefe5a7f94d322c5331",
+                    "cards": 46,
+                    "tab": "GA 072 02b Religious belief 2"
+                },
+                {
+                    "name": "GA 072 03a Eternal, freedom 1",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 03a Eternal, freedom 1",
+                    "version": "6f4d085905eac616fec2848da7422e9af89fe75ec84f3fbc0882af2d53f94dd5",
+                    "cards": 31,
+                    "tab": "GA 072 03a Eternal, freedom 1"
+                },
+                {
+                    "name": "GA 072 03b Eternal, freedom 2",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 03b Eternal, freedom 2",
+                    "version": "dfc26f3b62e215e656c34ad285a3a5f03311974615180e76a11427cea2443cdc",
+                    "cards": 36,
+                    "tab": "GA 072 03b Eternal, freedom 2"
+                },
+                {
+                    "name": "GA 072 04a Moral-social ideas 1",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 04a Moral-social ideas 1",
+                    "version": "20d44ca6fd69f71aac87cd3f24c55bb98e7c1f77d2842a681a718ca630fac001",
+                    "cards": 42,
+                    "tab": "GA 072 04a Moral-social ideas 1"
+                },
+                {
+                    "name": "GA 072 04b Moral-social ideas 2",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 04b Moral-social ideas 2",
+                    "version": "d9fa0344a7c9128301b3c56229417b412d1b21896881bbfa499b4aed956f049b",
+                    "cards": 37,
+                    "tab": "GA 072 04b Moral-social ideas 2"
+                },
+                {
+                    "name": "GA 072 05a Eternal essence 1",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 05a Eternal essence 1",
+                    "version": "b5f7cb95184582c514aabd876c904ebd632a03b245940ec5c6ae24f6b4885d63",
+                    "cards": 48,
+                    "tab": "GA 072 05a Eternal essence 1"
+                },
+                {
+                    "name": "GA 072 05b Eternal essence 2",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 05b Eternal essence 2",
+                    "version": "8a67b18f22470d7f610866c111fe27eaaee6c36d2a257b389b86bf2fd7976850",
+                    "cards": 49,
+                    "tab": "GA 072 05b Eternal essence 2"
+                },
+                {
+                    "name": "GA 072 06 Freedom, moral life",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 06 Freedom, moral life",
+                    "version": "fc2350124d9079d238f88be3e01a2259c27418c600c198f5dd4c0ca04f9921d1",
+                    "cards": 40,
+                    "tab": "GA 072 06 Freedom, moral life"
+                },
+                {
+                    "name": "GA 072 07 Nature of soul, body",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 07 Nature of soul, body",
+                    "version": "a58370c4025f8df01a00f2bb4097299ec1b9e0bb4ca96ae8b628a70f207b086b",
+                    "cards": 46,
+                    "tab": "GA 072 07 Nature of soul, body"
+                },
+                {
+                    "name": "GA 072 08 Natural science",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 08 Natural science",
+                    "version": "6f4caf1a2de283cac24d90cf6b933996d9b5b74eb9b1191c2aeb8af7026369ec",
+                    "cards": 34,
+                    "tab": "GA 072 08 Natural science"
+                },
+                {
+                    "name": "GA 072 09a Science of soul 1",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 09a Science of soul 1",
+                    "version": "7406b3ed9c75ed8ee22e8191c7e72f99e6ec4e29060ef5fa7d0facb12ba688f9",
+                    "cards": 38,
+                    "tab": "GA 072 09a Science of soul 1"
+                },
+                {
+                    "name": "GA 072 09b Science of soul 2",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 09b Science of soul 2",
+                    "version": "7a3e77d24d94bb63a6b226316ac7accc3c3346795e1b1fc9074cf7e02da5099e",
+                    "cards": 39,
+                    "tab": "GA 072 09b Science of soul 2"
+                },
+                {
+                    "name": "GA 072 10a Moral, social life 1",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 10a Moral, social life 1",
+                    "version": "35d1cde7fa0fb588f3f0dac7d7594994cc46328b647e09a96b70eeafb8504fb1",
+                    "cards": 39,
+                    "tab": "GA 072 10a Moral, social life 1"
+                },
+                {
+                    "name": "GA 072 10b Moral, social life 2",
+                    "source": "GA 072 Freedom and Immortality.xlsx#GA 072 10b Moral, social life 2",
+                    "version": "fe652de190ed4c348649e18795eb9f99867d5c6aecfeda399eb06948a7b6c7b2",
+                    "cards": 42,
+                    "tab": "GA 072 10b Moral, social life 2"
+                }
+            ]
+        },
+        {
             "file": "GA 073 Anthroposophy and the Sciences.xlsx",
             "bytes": 61445,
             "sha256": "56d974b6858250ddb049215471c633e80a81d87e71a533e3365e27a9ce0655dd",
@@ -8771,6 +8901,143 @@
             ]
         },
         {
+            "file": "GA 073a Scientific Disciplines.xlsx",
+            "bytes": 57481,
+            "sha256": "e3c18198703774b6c52faf9f0ff8994455f3296208d4cfd83e421259feced38d",
+            "group": [
+                "GA",
+                "GA 073a Scientific Disciplines"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 073a 01a The sciences 1",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 01a The sciences 1",
+                    "version": "486831235427fe4e6f2f4e8f42906ea1e14e46cc8a6fcdcc9bb5e9bf01c42871",
+                    "cards": 40,
+                    "tab": "GA 073a 01a The sciences 1"
+                },
+                {
+                    "name": "GA 073a 01b The sciences 2",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 01b The sciences 2",
+                    "version": "1a0544fdc53823616293a7f1e19651d5f62439e5c15142e5f7d947c78ea47a1c",
+                    "cards": 39,
+                    "tab": "GA 073a 01b The sciences 2"
+                },
+                {
+                    "name": "GA 073a 02 Psychiatry",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 02 Psychiatry",
+                    "version": "72c184bb6a21ee39a1cebd76d205ccb151cc6b24bf9e75afa893863a44959316",
+                    "cards": 35,
+                    "tab": "GA 073a 02 Psychiatry"
+                },
+                {
+                    "name": "GA 073a 03 Modern science",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 03 Modern science",
+                    "version": "781c728efdfa116334caaa2020a48adb475916522313c97a3983389863fb852a",
+                    "cards": 42,
+                    "tab": "GA 073a 03 Modern science"
+                },
+                {
+                    "name": "GA 073a 04 Physiology, law",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 04 Physiology, law",
+                    "version": "dde3d8be65eb2f8a6b8ac5aaecdf7265829f1e8945f59fac12fa58a2ca1fb4d1",
+                    "cards": 42,
+                    "tab": "GA 073a 04 Physiology, law"
+                },
+                {
+                    "name": "GA 073a 05 Chemistry",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 05 Chemistry",
+                    "version": "402b598ceee11bfe8d490af456d7aa9a8c162e53ac0cb8c057a4fb747952eb1a",
+                    "cards": 40,
+                    "tab": "GA 073a 05 Chemistry"
+                },
+                {
+                    "name": "GA 073a 06 Physics and colors",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 06 Physics and colors",
+                    "version": "d4ba65f928f3ecc6749a56e091b8eb12d4a0175a0279ca74ed3a8d276c680d78",
+                    "cards": 43,
+                    "tab": "GA 073a 06 Physics and colors"
+                },
+                {
+                    "name": "GA 073a 07 Hygiene",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 07 Hygiene",
+                    "version": "aaa132c8e2f218cb1f9a7d656d4b78c69decc76d1483439568eef1adcc39fe9d",
+                    "cards": 51,
+                    "tab": "GA 073a 07 Hygiene"
+                },
+                {
+                    "name": "GA 073a 08 Hygiene, questions",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 08 Hygiene, questions",
+                    "version": "4e252686582f953c20f356ed674fb0fb259e07aa77cc8f1c99ddbdf1b71af85c",
+                    "cards": 45,
+                    "tab": "GA 073a 08 Hygiene, questions"
+                },
+                {
+                    "name": "GA 073a 09 Single sciences 1",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 09 Single sciences 1",
+                    "version": "52f4e34c5ad8695a0f8e4e23e4fe5d4817511675accf8902e2d321c3eaf783bf",
+                    "cards": 47,
+                    "tab": "GA 073a 09 Single sciences 1"
+                },
+                {
+                    "name": "GA 073a 10 Single sciences 2",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 10 Single sciences 2",
+                    "version": "4f1ee995ba4b72c5e2df49f9bcbca2224734c12921d0559f1ea7d92b583510de",
+                    "cards": 52,
+                    "tab": "GA 073a 10 Single sciences 2"
+                },
+                {
+                    "name": "GA 073a 11 Single sciences 3",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 11 Single sciences 3",
+                    "version": "667f0b8f1031be19e76a26aad009f43029f8b46a08c55c1d00170c3de99a076a",
+                    "cards": 55,
+                    "tab": "GA 073a 11 Single sciences 3"
+                },
+                {
+                    "name": "GA 073a 12a Single sciences 4",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 12a Single sciences 4",
+                    "version": "f8473c13acaf9d24edf2c24906656a979b3c98ae879a5ad896798b97ee6ab5e5",
+                    "cards": 55,
+                    "tab": "GA 073a 12a Single sciences 4"
+                },
+                {
+                    "name": "GA 073a 12b Sciences, answers",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 12b Sciences, answers",
+                    "version": "19b02f338fa5507caf34c94d9ddbbcbacdd24c7b51cd5d8839c7002ded9734d5",
+                    "cards": 35,
+                    "tab": "GA 073a 12b Sciences, answers"
+                },
+                {
+                    "name": "GA 073a 13 Task of philosophy",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 13 Task of philosophy",
+                    "version": "5f0273f59b78cf38371fd1444511bebac2295b6b7d9daaf183efe87e7e6e8059",
+                    "cards": 38,
+                    "tab": "GA 073a 13 Task of philosophy"
+                },
+                {
+                    "name": "GA 073a 14a University course 1",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 14a University course 1",
+                    "version": "af32caf818f408508604224192ba19cbf4445cfbbb13ee86738111cc98c985e9",
+                    "cards": 36,
+                    "tab": "GA 073a 14a University course 1"
+                },
+                {
+                    "name": "GA 073a 14b University course 2",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 14b University course 2",
+                    "version": "b8561b526bb448d60bda13eef5722c23586b28664d099dad0aa4de5e4a2e33eb",
+                    "cards": 38,
+                    "tab": "GA 073a 14b University course 2"
+                },
+                {
+                    "name": "GA 073a 15 University course 3",
+                    "source": "GA 073a Scientific Disciplines.xlsx#GA 073a 15 University course 3",
+                    "version": "a4f4fc01c208fecc1a0980c6e21a43c0608b94fa89548f11c2a7df46e33961e3",
+                    "cards": 55,
+                    "tab": "GA 073a 15 University course 3"
+                }
+            ]
+        },
+        {
             "file": "GA 074 Redemption of Thinking.xlsx",
             "bytes": 13178,
             "sha256": "6f3826c349c114c0396f782054a574d1579cac5f41902a5fc48e0b42af7b8925",
@@ -8799,6 +9066,517 @@
                     "version": "54e25599147a0349eb3b736a36eba31e71576089080a43b06c7bda811de53169",
                     "cards": 61,
                     "tab": "GA 074 03 Thomism Today"
+                }
+            ]
+        },
+        {
+            "file": "GA 075 Relation to Natural Science.xlsx",
+            "bytes": 39055,
+            "sha256": "5af7be63aecbc09382e477977ce700ca4d447083ac6d141574a18b82074a3111",
+            "group": [
+                "GA",
+                "GA 075 Relation to Natural Science"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 075 01a Science, technology",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 01a Science, technology",
+                    "version": "3ac7cae650aed2462ddd90e8993c046c8c138029b94ee591f67b7e4dae35e65e",
+                    "cards": 55,
+                    "tab": "GA 075 01a Science, technology"
+                },
+                {
+                    "name": "GA 075 01b Discussion 1920",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 01b Discussion 1920",
+                    "version": "573f2552b15f399f4765d9b8a098a49823067f771a8c360f5a185896cae974e7",
+                    "cards": 50,
+                    "tab": "GA 075 01b Discussion 1920"
+                },
+                {
+                    "name": "GA 075 02a Philosophy 1",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 02a Philosophy 1",
+                    "version": "c904f2ecc5834c2e930d8e642eee5a9b14dc1dd9a55f55d8a4556811d10ebcf2",
+                    "cards": 39,
+                    "tab": "GA 075 02a Philosophy 1"
+                },
+                {
+                    "name": "GA 075 02b Philosophy 2",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 02b Philosophy 2",
+                    "version": "50575e1fa8d6079b66b78e92c609dab0d481a22d75b8015fa2aa057bbea4ae53",
+                    "cards": 40,
+                    "tab": "GA 075 02b Philosophy 2"
+                },
+                {
+                    "name": "GA 075 03 Natural science",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 03 Natural science",
+                    "version": "1fe79e07e4b928b80bd14ae2f903646e07bddd2a81e0b43c623f35fe1c3d90a4",
+                    "cards": 57,
+                    "tab": "GA 075 03 Natural science"
+                },
+                {
+                    "name": "GA 075 04a Debate evening 1",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 04a Debate evening 1",
+                    "version": "b6bd2cbbd78bda90d87c558e9aceca7e533d99ab585af4fecbc2a5c2863933e2",
+                    "cards": 44,
+                    "tab": "GA 075 04a Debate evening 1"
+                },
+                {
+                    "name": "GA 075 04b Debate evening 2",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 04b Debate evening 2",
+                    "version": "fd0b48618389c8f2715e4190f6c99034c58ce71102f9dccc6aba3ae4ef0526d7",
+                    "cards": 35,
+                    "tab": "GA 075 04b Debate evening 2"
+                },
+                {
+                    "name": "GA 075 05a Science 1",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 05a Science 1",
+                    "version": "d39f5d592287cadbe5e17d074573e77523a8ce6aaa541367de9e4b0886b51705",
+                    "cards": 43,
+                    "tab": "GA 075 05a Science 1"
+                },
+                {
+                    "name": "GA 075 05b Science 2",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 05b Science 2",
+                    "version": "b8f94e1fdffd68835f1080ef72ea97d182bf0692ddfe3719f46c6d78a5be7bc7",
+                    "cards": 42,
+                    "tab": "GA 075 05b Science 2"
+                },
+                {
+                    "name": "GA 075 06a Agnosticism 1",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 06a Agnosticism 1",
+                    "version": "3e0265cd28d195c2292987b3c84addcf40531b56e6d39c9079ff41335ba8e14b",
+                    "cards": 42,
+                    "tab": "GA 075 06a Agnosticism 1"
+                },
+                {
+                    "name": "GA 075 06b Agnosticism 2",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 06b Agnosticism 2",
+                    "version": "93311fffd440519c9ac0756dd00c49bfd2083052bb0123ff755f791d87f44a45",
+                    "cards": 51,
+                    "tab": "GA 075 06b Agnosticism 2"
+                },
+                {
+                    "name": "GA 075 06c Discussion 1922",
+                    "source": "GA 075 Relation to Natural Science.xlsx#GA 075 06c Discussion 1922",
+                    "version": "f3f1045616a42c1f4384a6a6b91a301fa3e38e688892530dc6623a1acedc9650",
+                    "cards": 33,
+                    "tab": "GA 075 06c Discussion 1922"
+                }
+            ]
+        },
+        {
+            "file": "GA 076 Stimulus to the Sciences.xlsx",
+            "bytes": 31507,
+            "sha256": "3f84ca6aedfbe6c3bbec82fc096975eb983ff36d3316b90462b770e78de45282",
+            "group": [
+                "GA",
+                "GA 076 Stimulus to the Sciences"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 076 01 Opening address",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 01 Opening address",
+                    "version": "e7fc48a2e78ce273af85b74817078ffbbc2aa3ebac88f342340fe326113525fa",
+                    "cards": 33,
+                    "tab": "GA 076 01 Opening address"
+                },
+                {
+                    "name": "GA 076 02 Philosophy",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 02 Philosophy",
+                    "version": "a60e85509c1d2c98026e2069c1a9c806843deebddec43aee8bd830863b086cd4",
+                    "cards": 57,
+                    "tab": "GA 076 02 Philosophy"
+                },
+                {
+                    "name": "GA 076 03 Mathematics, physics",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 03 Mathematics, physics",
+                    "version": "9a19479877c7b10e2c064cbe83f9b66119160c937a676221b8e43c97bc6f1d52",
+                    "cards": 56,
+                    "tab": "GA 076 03 Mathematics, physics"
+                },
+                {
+                    "name": "GA 076 04 Organic nature",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 04 Organic nature",
+                    "version": "a94be44a3d59575f542e556f7ec4b69b16f7c4236fe16ada9f1607401737b0e2",
+                    "cards": 44,
+                    "tab": "GA 076 04 Organic nature"
+                },
+                {
+                    "name": "GA 076 05a Linguistics",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 05a Linguistics",
+                    "version": "b2c350f02fdfa99c9680c043e43aafc5452482999ca08f0b59aa1da9ca127a8b",
+                    "cards": 45,
+                    "tab": "GA 076 05a Linguistics"
+                },
+                {
+                    "name": "GA 076 05b Debate on 7 April",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 05b Debate on 7 April",
+                    "version": "b78b2467389a5c6a5ac9973b60fc2216f896104faf78f45dcd2f91fa58899233",
+                    "cards": 52,
+                    "tab": "GA 076 05b Debate on 7 April"
+                },
+                {
+                    "name": "GA 076 06a Social science",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 06a Social science",
+                    "version": "f7040003f0e5a31c0664d302cc7f4c47adfed93b73fc7996335b8d06ffe9048b",
+                    "cards": 52,
+                    "tab": "GA 076 06a Social science"
+                },
+                {
+                    "name": "GA 076 06b Social practice",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 06b Social practice",
+                    "version": "0fafdf1b625749f46e2445ff974b14949de84e4509132479724b70c7793344ab",
+                    "cards": 45,
+                    "tab": "GA 076 06b Social practice"
+                },
+                {
+                    "name": "GA 076 07 Closing address",
+                    "source": "GA 076 Stimulus to the Sciences.xlsx#GA 076 07 Closing address",
+                    "version": "e19c13251f3b9643fa929c7bf309fca0af413c22734b0dca377626492211e47b",
+                    "cards": 44,
+                    "tab": "GA 076 07 Closing address"
+                }
+            ]
+        },
+        {
+            "file": "GA 077a Task of Anthroposophy.xlsx",
+            "bytes": 22818,
+            "sha256": "14b4a673f7429235c00d85005ad3285f50fc24fc87b6f735cb2f4f1af23084f8",
+            "group": [
+                "GA",
+                "GA 077a Task of Anthroposophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 077a 01 Nature and spirit",
+                    "source": "GA 077a Task of Anthroposophy.xlsx#GA 077a 01 Nature and spirit",
+                    "version": "c0250267865f99362f4d86f0269704449027856a96bf3ea311dc630c75e2d373",
+                    "cards": 51,
+                    "tab": "GA 077a 01 Nature and spirit"
+                },
+                {
+                    "name": "GA 077a 02 Technology, schools",
+                    "source": "GA 077a Task of Anthroposophy.xlsx#GA 077a 02 Technology, schools",
+                    "version": "a1c59b31ccd8acc6b45bd346b510602d332dbbd92973170b36ef12d7aa683574",
+                    "cards": 53,
+                    "tab": "GA 077a 02 Technology, schools"
+                },
+                {
+                    "name": "GA 077a 03 The present age",
+                    "source": "GA 077a Task of Anthroposophy.xlsx#GA 077a 03 The present age",
+                    "version": "33c60d64ba16bfa6770f9fcbdd7646a65753b69e85c9672de690ef89bd01e988",
+                    "cards": 57,
+                    "tab": "GA 077a 03 The present age"
+                },
+                {
+                    "name": "GA 077a 04 Architecture",
+                    "source": "GA 077a Task of Anthroposophy.xlsx#GA 077a 04 Architecture",
+                    "version": "0d67a21144ca2183f850e3889b2104d7d93bddfd3f2a9902e3e7fc43515314c8",
+                    "cards": 56,
+                    "tab": "GA 077a 04 Architecture"
+                },
+                {
+                    "name": "GA 077a 05 Science and life",
+                    "source": "GA 077a Task of Anthroposophy.xlsx#GA 077a 05 Science and life",
+                    "version": "61f5bc01109bdb23fac54e042ee458901d61d74389663496edcdacc74a40dfc9",
+                    "cards": 56,
+                    "tab": "GA 077a 05 Science and life"
+                },
+                {
+                    "name": "GA 077a 06 Closing words",
+                    "source": "GA 077a Task of Anthroposophy.xlsx#GA 077a 06 Closing words",
+                    "version": "2cabf47d7752e5d8ae53f6a9d1885ab25d358868dd345321b5aa89c84e03a7f2",
+                    "cards": 39,
+                    "tab": "GA 077a 06 Closing words"
+                }
+            ]
+        },
+        {
+            "file": "GA 077b Art and Anthroposophy.xlsx",
+            "bytes": 20732,
+            "sha256": "69d8356cdacbd77d24ff57c6a682c18dc73499fe61b40b3512b56f8bde9e5954",
+            "group": [
+                "GA",
+                "GA 077b Art and Anthroposophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 077b 01 Opening and closing",
+                    "source": "GA 077b Art and Anthroposophy.xlsx#GA 077b 01 Opening and closing",
+                    "version": "4f7bfeddc3eece5b21df3e7e0fd7480f73b3400a50b72e0e97a76a51440f1ea7",
+                    "cards": 42,
+                    "tab": "GA 077b 01 Opening and closing"
+                },
+                {
+                    "name": "GA 077b 02 Art",
+                    "source": "GA 077b Art and Anthroposophy.xlsx#GA 077b 02 Art",
+                    "version": "673325400db24f11012c3bd990714204a2a821584c0d1233b02a96660f9606be",
+                    "cards": 38,
+                    "tab": "GA 077b 02 Art"
+                },
+                {
+                    "name": "GA 077b 03 Science of man",
+                    "source": "GA 077b Art and Anthroposophy.xlsx#GA 077b 03 Science of man",
+                    "version": "eb90ca65b9429dc5af8e2782b4714fd6de1df84bf1e91accbcd9ad5971ecbd39",
+                    "cards": 50,
+                    "tab": "GA 077b 03 Science of man"
+                },
+                {
+                    "name": "GA 077b 04 Moral impulse",
+                    "source": "GA 077b Art and Anthroposophy.xlsx#GA 077b 04 Moral impulse",
+                    "version": "a844f4e117b29c30601b1fc78096c9745a0be733460098c6a719b83c90b554a4",
+                    "cards": 55,
+                    "tab": "GA 077b 04 Moral impulse"
+                },
+                {
+                    "name": "GA 077b 05 Goetheanum building",
+                    "source": "GA 077b Art and Anthroposophy.xlsx#GA 077b 05 Goetheanum building",
+                    "version": "e9f4f1d5b93b460c4a078d6ad3982e330b82a9a67d2d355c75706b215150695d",
+                    "cards": 55,
+                    "tab": "GA 077b 05 Goetheanum building"
+                },
+                {
+                    "name": "GA 077b 06 Eurythmy",
+                    "source": "GA 077b Art and Anthroposophy.xlsx#GA 077b 06 Eurythmy",
+                    "version": "5c9f0b3f9de08050acc8e66d6d0e45a0f5cfbae2c326927b39205369068f48b8",
+                    "cards": 38,
+                    "tab": "GA 077b 06 Eurythmy"
+                }
+            ]
+        },
+        {
+            "file": "GA 078 Fruits of Anthroposophy.xlsx",
+            "bytes": 27213,
+            "sha256": "623f9233ba8847656b619caaced21f943b42825670edf7bc5878097ff11b77ad",
+            "group": [
+                "GA",
+                "GA 078 Fruits of Anthroposophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 078 Lecture 01",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 01",
+                    "version": "b1eca197fbae1f6f91bcf28e3f3f5d26ec069b98d49b3f55745dc956eaa7da18",
+                    "cards": 37,
+                    "tab": "GA 078 Lecture 01"
+                },
+                {
+                    "name": "GA 078 Lecture 02",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 02",
+                    "version": "93c38df904765fd37db9aa89be95efa9dc52984e64fc497aa8d0092c0c382c41",
+                    "cards": 43,
+                    "tab": "GA 078 Lecture 02"
+                },
+                {
+                    "name": "GA 078 Lecture 03",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 03",
+                    "version": "b813bf06a902449fef5b54eab511930ed9c38d4d34bf940698bdf4db21833ee1",
+                    "cards": 45,
+                    "tab": "GA 078 Lecture 03"
+                },
+                {
+                    "name": "GA 078 Lecture 04",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 04",
+                    "version": "979e3d658bebcd7ba96788c0e1f9019c14a8444d4fed5d573d4133b8cb74a684",
+                    "cards": 43,
+                    "tab": "GA 078 Lecture 04"
+                },
+                {
+                    "name": "GA 078 Lecture 05",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 05",
+                    "version": "79c5f3ab83d4f12627c884b17bd94f592c9211c17a4c33da0cd3cac23d300bc1",
+                    "cards": 49,
+                    "tab": "GA 078 Lecture 05"
+                },
+                {
+                    "name": "GA 078 Lecture 06",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 06",
+                    "version": "5d32bb50e328264f1c1da82b6f08ed759a18efb8ed0090db8c2ab5747df673d4",
+                    "cards": 44,
+                    "tab": "GA 078 Lecture 06"
+                },
+                {
+                    "name": "GA 078 Lecture 07",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 07",
+                    "version": "35140c0cd236a6e629a4b42f68495cf89f8e113484dbf228a1a01e40c2251bce",
+                    "cards": 47,
+                    "tab": "GA 078 Lecture 07"
+                },
+                {
+                    "name": "GA 078 Lecture 08",
+                    "source": "GA 078 Fruits of Anthroposophy.xlsx#GA 078 Lecture 08",
+                    "version": "dd67681d455cf3826ada3c9c6e37cc3e502ec273c5a2f32c1034a9baa211b5f9",
+                    "cards": 49,
+                    "tab": "GA 078 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 079 Reality of the Higher Worlds.xlsx",
+            "bytes": 36905,
+            "sha256": "e58cc3dbc3da91fbd7ec3221684a1035a29a3c3236cd33b46d13f1b440729f67",
+            "group": [
+                "GA",
+                "GA 079 Reality of the Higher Worlds"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 079 01a Free spirit life 1",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 01a Free spirit life 1",
+                    "version": "37c65fc419757a63b62362ff9677706f5c0584e645e7358c0eac6149fb1d72d9",
+                    "cards": 37,
+                    "tab": "GA 079 01a Free spirit life 1"
+                },
+                {
+                    "name": "GA 079 01b Free spirit life 2",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 01b Free spirit life 2",
+                    "version": "7ed4ec28a40da1500b59414103740c2d4516a9095bf9001887c1ee789943011a",
+                    "cards": 42,
+                    "tab": "GA 079 01b Free spirit life 2"
+                },
+                {
+                    "name": "GA 079 02 Paths of knowledge",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 02 Paths of knowledge",
+                    "version": "4237575b68dc771307a2530eea057406a1e98e371f9394c006c4d619be79a678",
+                    "cards": 57,
+                    "tab": "GA 079 02 Paths of knowledge"
+                },
+                {
+                    "name": "GA 079 03 Foundations",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 03 Foundations",
+                    "version": "6e6b3b902204363bad50cff97a9c5071aec20df4ab420d54e8bb1352a5c11246",
+                    "cards": 55,
+                    "tab": "GA 079 03 Foundations"
+                },
+                {
+                    "name": "GA 079 04a Man 1",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 04a Man 1",
+                    "version": "db5822b579daa54e658262a61a57f272baf2b05e0836de57075744ee9f348941",
+                    "cards": 33,
+                    "tab": "GA 079 04a Man 1"
+                },
+                {
+                    "name": "GA 079 04b Man 2",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 04b Man 2",
+                    "version": "13fb5b700033a287d77e589ef242b5e6492be97731f44922584966c586ff2632",
+                    "cards": 35,
+                    "tab": "GA 079 04b Man 2"
+                },
+                {
+                    "name": "GA 079 05a World development 1",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 05a World development 1",
+                    "version": "c71fc7330f3a0cbcfab3561ad90ee9b0fb003b7044f75d65e7d2e862390b9786",
+                    "cards": 35,
+                    "tab": "GA 079 05a World development 1"
+                },
+                {
+                    "name": "GA 079 05b World development 2",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 05b World development 2",
+                    "version": "2c05b7599179e5f891c465d763ebe8dfa4116c9053492d5b89bc0ad4f0990065",
+                    "cards": 34,
+                    "tab": "GA 079 05b World development 2"
+                },
+                {
+                    "name": "GA 079 06 Renewal of culture",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 06 Renewal of culture",
+                    "version": "71f0fd355410da4dd36aea02b316b715f698e46e955b2519d57468c113d34591",
+                    "cards": 55,
+                    "tab": "GA 079 06 Renewal of culture"
+                },
+                {
+                    "name": "GA 079 07 Jesus or Christ",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 07 Jesus or Christ",
+                    "version": "fbf38a9de5eb8a29fe152a7e32c32f0e55e3db6ee1a5e6bb06199a1cb3d98746",
+                    "cards": 56,
+                    "tab": "GA 079 07 Jesus or Christ"
+                },
+                {
+                    "name": "GA 079 08a Economic life 1",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 08a Economic life 1",
+                    "version": "3c876ac2999365558e57f64c86d3cae6874d6c725277fb9217e13c21da4f5d2a",
+                    "cards": 38,
+                    "tab": "GA 079 08a Economic life 1"
+                },
+                {
+                    "name": "GA 079 08b Economic life 2",
+                    "source": "GA 079 Reality of the Higher Worlds.xlsx#GA 079 08b Economic life 2",
+                    "version": "b7d8b267580c90ad7fa906c73db05391a0eeda07466b6c470ef9a73c63adfd00",
+                    "cards": 37,
+                    "tab": "GA 079 08b Economic life 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 080a Essence of Anthroposophy.xlsx",
+            "bytes": 28016,
+            "sha256": "a5bde61e04a817fc190907fea0df941697cd13003a73eb026cf6dfad1cd24772",
+            "group": [
+                "GA",
+                "GA 080a Essence of Anthroposophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 080a 01 Spiritual science",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 01 Spiritual science",
+                    "version": "544ad4cd3a2093d8ea47584e48d3a5eb9eb669777b3ea6e34de5eac548c6f41e",
+                    "cards": 51,
+                    "tab": "GA 080a 01 Spiritual science"
+                },
+                {
+                    "name": "GA 080a 02a Essence 1",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 02a Essence 1",
+                    "version": "f64c21e9022e83e4bdc956d5b1f895b6f2d1d2ff6faa5096d824bc59a93375b3",
+                    "cards": 38,
+                    "tab": "GA 080a 02a Essence 1"
+                },
+                {
+                    "name": "GA 080a 02b Essence 2",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 02b Essence 2",
+                    "version": "c7af3cc50a2eb45b804e329f8b42e0d2c2bd7f17f51a20e5056d863fc9b972d2",
+                    "cards": 44,
+                    "tab": "GA 080a 02b Essence 2"
+                },
+                {
+                    "name": "GA 080a 03 Essence, 4 cities",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 03 Essence, 4 cities",
+                    "version": "1fdf89693069a7a76bc90646c6bb0230ddc35e836ad4cf2bfc30665a74891e43",
+                    "cards": 39,
+                    "tab": "GA 080a 03 Essence, 4 cities"
+                },
+                {
+                    "name": "GA 080a 04 Riddles of soul 1",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 04 Riddles of soul 1",
+                    "version": "9a7e68f372524cca5f9002361f4ce0c66815e6e88ccbfe26a1daa5536aabecb9",
+                    "cards": 51,
+                    "tab": "GA 080a 04 Riddles of soul 1"
+                },
+                {
+                    "name": "GA 080a 05 Riddles of soul 2",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 05 Riddles of soul 2",
+                    "version": "112081fa46cfff47a1b0f325145e19a7f1c0fcb87281b54017281c04993f3e3e",
+                    "cards": 42,
+                    "tab": "GA 080a 05 Riddles of soul 2"
+                },
+                {
+                    "name": "GA 080a 06a Knowledge 1",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 06a Knowledge 1",
+                    "version": "344e9fdcd19af9edd01c6b960f3104a4b89ec8a4b95a4a0b9495e95b845e0710",
+                    "cards": 43,
+                    "tab": "GA 080a 06a Knowledge 1"
+                },
+                {
+                    "name": "GA 080a 06b Knowledge 2",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 06b Knowledge 2",
+                    "version": "2e52b69c01a8bc0d21eb7581b1aba706c0cee5c38544be63b850ea15cbd38f78",
+                    "cards": 38,
+                    "tab": "GA 080a 06b Knowledge 2"
+                },
+                {
+                    "name": "GA 080a 07 Knowledge, 2 cities",
+                    "source": "GA 080a Essence of Anthroposophy.xlsx#GA 080a 07 Knowledge, 2 cities",
+                    "version": "a9acd8cd4f5e176d63cfc990ffe687acbc0e69a7a980e6046a0d64c2bba4a8a0",
+                    "cards": 28,
+                    "tab": "GA 080a 07 Knowledge, 2 cities"
                 }
             ]
         },

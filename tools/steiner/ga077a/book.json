@@ -1,0 +1,12 @@
+{
+  "file": "GA 077a Task of Anthroposophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA077a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 077a 01 Nature and spirit", "page": "19210727p01.html", "places": "Darmstadt, 27 July 1921"},
+    {"id": "02", "name": "GA 077a 02 Technology, schools", "page": "19210728a01.html 19210728t01.html", "places": "Darmstadt, 28 July 1921: closing words after Carl Unger's lecture, and the answers at the evening on education"},
+    {"id": "03", "name": "GA 077a 03 The present age", "page": "19210728p01.html", "places": "Darmstadt, 28 July 1921"},
+    {"id": "04", "name": "GA 077a 04 Architecture", "page": "19210729a01.html", "places": "Darmstadt, 29 July 1921: additions to Alexander Strakosch's lecture, with answers"},
+    {"id": "05", "name": "GA 077a 05 Science and life", "page": "19210729p01.html", "places": "Darmstadt, 29 July 1921"},
+    {"id": "06", "name": "GA 077a 06 Closing words", "page": "19210730p01.html", "places": "Darmstadt, 30 July 1921"}
+  ]
+}

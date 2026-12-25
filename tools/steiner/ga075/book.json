@@ -1,0 +1,18 @@
+{
+  "file": "GA 075 Relation to Natural Science.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA075/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 075 01a Science, technology", "page": "19200617p01.html", "to": 50, "places": "Stuttgart, 17 June 1920 (also printed in GA 73a)"},
+    {"id": "01b", "name": "GA 075 01b Discussion 1920", "page": "19200617p01.html", "from": 51, "places": "Stuttgart, 17 June 1920: the discussion"},
+    {"id": "02a", "name": "GA 075 02a Philosophy 1", "page": "19200708p01.html", "to": 19, "places": "Bern, 8 July 1920"},
+    {"id": "02b", "name": "GA 075 02b Philosophy 2", "page": "19200708p01.html", "from": 20, "places": "Bern, 8 July 1920"},
+    {"id": "03", "name": "GA 075 03 Natural science", "page": "19210604a01.html", "from": 4, "places": "Zurich, 4 June 1921"},
+    {"id": "04a", "name": "GA 075 04a Debate evening 1", "page": "19210604p01.html", "from": 2, "to": 34, "places": "Zurich, 4 June 1921: the debate"},
+    {"id": "04b", "name": "GA 075 04b Debate evening 2", "page": "19210604p01.html", "from": 35, "to": 60, "places": "Zurich, 4 June 1921: the debate"},
+    {"id": "05a", "name": "GA 075 05a Science 1", "page": "19211102p01.html", "to": 30, "places": "Basel, 2 November 1921"},
+    {"id": "05b", "name": "GA 075 05b Science 2", "page": "19211102p01.html", "from": 31, "places": "Basel, 2 November 1921, with the closing words"},
+    {"id": "06a", "name": "GA 075 06a Agnosticism 1", "page": "19220511p01.html", "to": 32, "places": "Leipzig, 11 May 1922"},
+    {"id": "06b", "name": "GA 075 06b Agnosticism 2", "page": "19220511p01.html", "from": 33, "to": 68, "places": "Leipzig, 11 May 1922"},
+    {"id": "06c", "name": "GA 075 06c Discussion 1922", "page": "19220511p01.html", "from": 70, "places": "Leipzig, 11 May 1922: the discussion"}
+  ]
+}

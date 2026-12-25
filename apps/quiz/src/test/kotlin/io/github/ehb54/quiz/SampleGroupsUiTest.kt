@@ -55,9 +55,10 @@ class SampleGroupsUiTest : QuizUiTest() {
             compose.onNode(hasText("Core dictation") and hasText("German › Core")).assertExists()
             compose.onNodeWithText("Sounds").performClick()
 
-            // Search and filters together; a sample can be added from there.
-            search("chem")
-            compose.waitForText("2 quizzes")
+            // Search and filters together; a sample can be added from there. One word is
+            // the group's and one the quiz's, so quizzes on chemistry elsewhere don't count.
+            search("amino chem")
+            compose.waitForText("1 quiz")
             compose.onNodeWithText("Not added").performClick()
             compose.waitForText("Nothing matches.")
             compose.onNodeWithContentDescription("Clear search").performClick()

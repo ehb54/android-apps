@@ -1,0 +1,24 @@
+{
+  "file": "GA 073a Scientific Disciplines.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA073a/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 073a 01a The sciences 1", "page": "19200324p01.html", "from": 16, "to": 39, "places": "Dornach, 24 March 1920"},
+    {"id": "01b", "name": "GA 073a 01b The sciences 2", "page": "19200324p01.html", "from": 40, "places": "Dornach, 24 March 1920, with the closing remarks"},
+    {"id": "02", "name": "GA 073a 02 Psychiatry", "page": "19200325p01.html 19200326p01.html", "places": "Dornach, 25 and 26 March 1920: answers after lectures by Carl Unger and Friedrich Husemann"},
+    {"id": "03", "name": "GA 073a 03 Modern science", "page": "19200327p01.html", "places": "Dornach, 27 March 1920"},
+    {"id": "04", "name": "GA 073a 04 Physiology, law", "page": "19200329p01.html 19200406p01.html", "places": "Dornach, 29 March and 6 April 1920: answers after lectures by Walter Johannes Stein and Roman Boos"},
+    {"id": "05", "name": "GA 073a 05 Chemistry", "page": "19200330p01.html 19200313p01.html", "places": "Dornach, 30 March, and Stuttgart, 13 March 1920: answers after lectures by Eugen Kolisko"},
+    {"id": "06", "name": "GA 073a 06 Physics and colors", "page": "19200331p01.html 19200401p01.html", "places": "Dornach, 31 March and 1 April 1920: answers after lectures by E.A.K. Stockmeyer and Oskar Schmiedel"},
+    {"id": "07", "name": "GA 073a 07 Hygiene", "page": "https://rsarchive.org/Lectures/19200407p01.html", "from": 2, "places": "Dornach, 7 April 1920, in the printed translation Hygiene - a Social Problem"},
+    {"id": "08", "name": "GA 073a 08 Hygiene, questions", "page": "19200407p01.html", "from": 35, "places": "Dornach, 7 April 1920: the discussion"},
+    {"id": "09", "name": "GA 073a 09 Single sciences 1", "page": "19210111p01.html", "places": "Stuttgart, 11 January 1921"},
+    {"id": "10", "name": "GA 073a 10 Single sciences 2", "page": "19210112p01.html", "places": "Stuttgart, 12 January 1921"},
+    {"id": "11", "name": "GA 073a 11 Single sciences 3", "page": "19210114p01.html", "places": "Stuttgart, 14 January 1921"},
+    {"id": "12a", "name": "GA 073a 12a Single sciences 4", "page": "19210115p01.html", "to": 38, "places": "Stuttgart, 15 January 1921"},
+    {"id": "12b", "name": "GA 073a 12b Sciences, answers", "page": "19210115p01.html", "from": 39, "places": "Stuttgart, 15 January 1921: questions and answers"},
+    {"id": "13", "name": "GA 073a 13 Task of philosophy", "page": "19200511p01.html", "places": "Dornach, 11 May 1920: closing words after a lecture by Paula Matthes"},
+    {"id": "14a", "name": "GA 073a 14a University course 1", "page": "19201004p01.html", "to": 18, "places": "Dornach, 4 October 1920: questions and answers"},
+    {"id": "14b", "name": "GA 073a 14b University course 2", "page": "19201004p01.html", "from": 19, "places": "Dornach, 4 October 1920: questions and answers"},
+    {"id": "15", "name": "GA 073a 15 University course 3", "page": "19201006p01.html 19201015p01.html 19210902p01.html", "places": "Dornach, 6 and 15 October 1920, and Stuttgart, 2 September 1921: questions and answers"}
+  ]
+}
