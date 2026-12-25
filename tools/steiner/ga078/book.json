@@ -1,0 +1,14 @@
+{
+  "file": "GA 078 Fruits of Anthroposophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA078/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 078 Lecture 01", "page": "19210829p01.html", "places": "Stuttgart, 29 August 1921"},
+    {"id": "02", "name": "GA 078 Lecture 02", "page": "19210830p01.html", "places": "Stuttgart, 30 August 1921"},
+    {"id": "03", "name": "GA 078 Lecture 03", "page": "19210831p01.html", "places": "Stuttgart, 31 August 1921"},
+    {"id": "04", "name": "GA 078 Lecture 04", "page": "19210901p01.html", "places": "Stuttgart, 1 September 1921"},
+    {"id": "05", "name": "GA 078 Lecture 05", "page": "https://rsarchive.org/Lectures/19210902p01.html", "places": "Stuttgart, 2 September 1921, in the printed translation Fruits of Anthroposophy"},
+    {"id": "06", "name": "GA 078 Lecture 06", "page": "19210903p01.html", "places": "Stuttgart, 3 September 1921"},
+    {"id": "07", "name": "GA 078 Lecture 07", "page": "19210905p01.html", "places": "Stuttgart, 5 September 1921"},
+    {"id": "08", "name": "GA 078 Lecture 08", "page": "19210906p01.html", "places": "Stuttgart, 6 September 1921"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "file": "GA 072 Freedom and Immortality.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA072/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 072 01a Soul and body 1", "page": "19171018p01.html", "to": 42, "places": "Basel, 18 October 1917"},
+    {"id": "01b", "name": "GA 072 01b Soul and body 2", "page": "19171018p01.html", "from": 43, "places": "Basel, 18 October 1917"},
+    {"id": "02a", "name": "GA 072 02a Religious belief 1", "page": "19171019p01.html", "to": 29, "places": "Basel, 19 October 1917"},
+    {"id": "02b", "name": "GA 072 02b Religious belief 2", "page": "19171019p01.html", "from": 30, "places": "Basel, 19 October 1917"},
+    {"id": "03a", "name": "GA 072 03a Eternal, freedom 1", "page": "19171123p01.html#7-16 19171123p01.html#19-26 19171123p01.html#30-38", "places": "Basel, 23 November 1917: what it has beside the lecture of 28 November (05)"},
+    {"id": "03b", "name": "GA 072 03b Eternal, freedom 2", "page": "19171123p01.html#39-51 19171123p01.html#54-68 19171123p01.html#74-75", "places": "Basel, 23 November 1917: what it has beside the lecture of 28 November (05)"},
+    {"id": "04a", "name": "GA 072 04a Moral-social ideas 1", "page": "19171124p01.html", "to": 30, "places": "Basel, 24 November 1917"},
+    {"id": "04b", "name": "GA 072 04b Moral-social ideas 2", "page": "19171124p01.html", "from": 31, "places": "Basel, 24 November 1917"},
+    {"id": "05a", "name": "GA 072 05a Eternal essence 1", "page": "19171128p01.html", "to": 28, "places": "Bern, 28 November 1917"},
+    {"id": "05b", "name": "GA 072 05b Eternal essence 2", "page": "19171128p01.html", "from": 29, "places": "Bern, 28 November 1917"},
+    {"id": "06", "name": "GA 072 06 Freedom, moral life", "page": "19171130p01.html#1-14 19171130p01.html#19-22 19171130p01.html#25-29 19171130p01.html#46-60 19171130p01.html#82-92", "places": "Bern, 30 November 1917: what it adds to the lecture of 24 November (04)"},
+    {"id": "07", "name": "GA 072 07 Nature of soul, body", "page": "19181030p01.html#1-39 19181030p01.html#47-54 19181030p01.html#59-63 19181030p01.html#72-80", "places": "Basel, 30 October 1918: what it has beside the lecture of 9 December (09)"},
+    {"id": "08", "name": "GA 072 08 Natural science", "page": "19181031p01.html#1-8 19181031p01.html#16-18 19181031p01.html#21-23 19181031p01.html#35-52 19181031p01.html#56-59 19181031p01.html#63-68", "places": "Basel, 31 October 1918: what it has beside the lecture of 9 December (09)"},
+    {"id": "09a", "name": "GA 072 09a Science of soul 1", "page": "19181209p01.html", "to": 34, "places": "Bern, 9 December 1918"},
+    {"id": "09b", "name": "GA 072 09b Science of soul 2", "page": "19181209p01.html", "from": 35, "places": "Bern, 9 December 1918"},
+    {"id": "10a", "name": "GA 072 10a Moral, social life 1", "page": "19181211p01.html", "to": 31, "places": "Bern, 11 December 1918"},
+    {"id": "10b", "name": "GA 072 10b Moral, social life 2", "page": "19181211p01.html", "from": 32, "places": "Bern, 11 December 1918"}
+  ]
+}

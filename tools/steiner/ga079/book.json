@@ -1,0 +1,18 @@
+{
+  "file": "GA 079 Reality of the Higher Worlds.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA079/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 079 01a Free spirit life 1", "page": "19211125p01.html", "to": 26, "places": "Oslo, 25 November 1921"},
+    {"id": "01b", "name": "GA 079 01b Free spirit life 2", "page": "19211125p01.html", "from": 27, "places": "Oslo, 25 November 1921"},
+    {"id": "02", "name": "GA 079 02 Paths of knowledge", "page": "19211126p01.html", "places": "Oslo, 26 November 1921"},
+    {"id": "03", "name": "GA 079 03 Foundations", "page": "https://rsarchive.org/Lectures/GA079/English/APC1947/19211128p02.html", "places": "Oslo, 28 November 1921, in the printed translation Foundations of Anthroposophy"},
+    {"id": "04a", "name": "GA 079 04a Man 1", "page": "https://rsarchive.org/Lectures/GA079/English/APC1947/19211129p01.html", "to": 22, "places": "Oslo, 29 November 1921, in the printed translation Foundations of Anthroposophy"},
+    {"id": "04b", "name": "GA 079 04b Man 2", "page": "https://rsarchive.org/Lectures/GA079/English/APC1947/19211129p01.html", "from": 23, "places": "Oslo, 29 November 1921, in the printed translation Foundations of Anthroposophy"},
+    {"id": "05a", "name": "GA 079 05a World development 1", "page": "https://rsarchive.org/Lectures/GA079/English/APC1947/19211201p02.html", "to": 20, "places": "Oslo, 1 December 1921, in the printed translation Foundations of Anthroposophy"},
+    {"id": "05b", "name": "GA 079 05b World development 2", "page": "https://rsarchive.org/Lectures/GA079/English/APC1947/19211201p02.html", "from": 21, "places": "Oslo, 1 December 1921, in the printed translation Foundations of Anthroposophy"},
+    {"id": "06", "name": "GA 079 06 Renewal of culture", "page": "19211202p01.html", "places": "Oslo, 2 December 1921"},
+    {"id": "07", "name": "GA 079 07 Jesus or Christ", "page": "19211129a01.html", "places": "Oslo, 29 November 1921"},
+    {"id": "08a", "name": "GA 079 08a Economic life 1", "page": "19211130p01.html", "to": 24, "places": "Oslo, 30 November 1921"},
+    {"id": "08b", "name": "GA 079 08b Economic life 2", "page": "19211130p01.html", "from": 25, "places": "Oslo, 30 November 1921"}
+  ]
+}

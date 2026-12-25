@@ -1,0 +1,15 @@
+{
+  "file": "GA 080a Essence of Anthroposophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA080a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 080a 01 Spiritual science", "page": "19211119p01.html#1-2 19211119p01.html#6-11 19211119p01.html#15-19 19211119p01.html#23-30 19211119p01.html#33-45 19211119p01.html#53-55", "places": "Berlin, 19 November 1921: what it has beside the lecture of January 1922 (02)"},
+    {"id": "02a", "name": "GA 080a 02a Essence 1", "page": "https://rsarchive.org/Lectures/ReinImmort/19220124p01.html", "from": 2, "to": 24, "places": "Elberfeld, 24 January 1922, in the printed translation Reincarnation and Immortality"},
+    {"id": "02b", "name": "GA 080a 02b Essence 2", "page": "https://rsarchive.org/Lectures/ReinImmort/19220124p01.html 19220124p01.html#45", "from": 25, "places": "Elberfeld, 24 January 1922, in the printed translation Reincarnation and Immortality; a passage left out there (its 45) from the SOL translation"},
+    {"id": "03", "name": "GA 080a 03 Essence, 4 cities", "page": "19220116p01.html#18-20 19220116p01.html#27-28 19220116p01.html#35-36 19220116p01.html#49-51 19220118p01.html#32-33 19220120p01.html#30-31 19220123p01.html#1-3 19220123p01.html#13-14 19220123p01.html#17-21 19220123p01.html#28-29 19220123p01.html#46-50", "places": "Munich, Frankfurt, Mannheim and Cologne, 16, 18, 20 and 23 January 1922: what they add to Elberfeld (02)"},
+    {"id": "04", "name": "GA 080a 04 Riddles of soul 1", "page": "19220117p01.html#1-3 19220117p01.html#7-22 19220117p01.html#25-28 19220117p01.html#32-36 19220117p01.html#41-62", "places": "Stuttgart, 17 January 1922: what it has beside the lecture of 24 January (02)"},
+    {"id": "05", "name": "GA 080a 05 Riddles of soul 2", "page": "19220126p01.html#1-2 19220126p01.html#5-15 19220126p01.html#19-21 19220126p01.html#30-32 19220126p01.html#35-51", "places": "Berlin, 26 January 1922: what it adds to Stuttgart (04)"},
+    {"id": "06a", "name": "GA 080a 06a Knowledge 1", "page": "19220518p01.html", "to": 28, "places": "Cologne, 18 May 1922"},
+    {"id": "06b", "name": "GA 080a 06b Knowledge 2", "page": "19220518p01.html", "from": 29, "places": "Cologne, 18 May 1922"},
+    {"id": "07", "name": "GA 080a 07 Knowledge, 2 cities", "page": "19220512p01.html#1-9 19220512p01.html#14-17 19220512p01.html#26-27 19220512p01.html#31-32 19220512p01.html#35 19220514p01.html#7-10 19220514p01.html#30-32", "places": "Berlin and Wrocław, 12 and 14 May 1922: what they add to Cologne (06); Munich and Mannheim, 15 and 16 May, add nothing new"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "file": "GA 077b Art and Anthroposophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA077b/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 077b 01 Opening and closing", "page": "19210821p01.html 19210827z01.html", "places": "Dornach, 21 and 27 August 1921"},
+    {"id": "02", "name": "GA 077b 02 Art", "page": "19210823p01.html", "places": "Dornach, 23 August 1921"},
+    {"id": "03", "name": "GA 077b 03 Science of man", "page": "19210824p01.html", "places": "Dornach, 24 August 1921"},
+    {"id": "04", "name": "GA 077b 04 Moral impulse", "page": "19210826p01.html", "places": "Dornach, 26 August 1921, with the discussion"},
+    {"id": "05", "name": "GA 077b 05 Goetheanum building", "page": "19210825p01.html 19210827p01.html", "places": "Dornach, 25 August 1921 (guided tour) and 27 August 1921 (introduction to a slide lecture)"},
+    {"id": "06", "name": "GA 077b 06 Eurythmy", "page": "19210822e01.html 19210824e01.html 19210826e01.html", "places": "Dornach, 22, 24 and 26 August 1921: words before eurythmy performances"}
+  ]
+}
