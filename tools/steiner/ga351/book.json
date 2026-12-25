@@ -1,0 +1,21 @@
+{
+  "file": "GA 351 Man and World, Bees.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA351/English/SGP1975/",
+  "tabs": [
+    {"id": "01", "name": "GA 351 Lecture 01", "page": "../SOL/19231008.html"},
+    {"id": "02", "name": "GA 351 Lecture 02", "page": "../SOL/19231010.html"},
+    {"id": "03", "name": "GA 351 Lecture 03", "page": "../SOL/19231013.html"},
+    {"id": "04", "name": "GA 351 Lecture 04", "page": "../SOL/19231020.html"},
+    {"id": "05", "name": "GA 351 Lecture 05", "page": "../SOL/19231024.html"},
+    {"id": "06", "name": "GA 351 Lecture 06", "page": "https://rsarchive.org/Lectures/CosmicWorks/19231027v01.html"},
+    {"id": "07", "name": "GA 351 Lecture 07", "page": "https://rsarchive.org/Lectures/CosmicWorks/19231031p01.html"},
+    {"id": "08", "name": "GA 351 Lectures 08-09", "page": "../SOL/19231110.html 19231126p01.html"},
+    {"id": "09", "name": "GA 351 Lecture 10", "page": "19231128p01.html"},
+    {"id": "10", "name": "GA 351 Lecture 11", "page": "19231201a01.html"},
+    {"id": "11", "name": "GA 351 Lecture 12", "page": "19231205p01.html ../SOL/19231205.html#34-37"},
+    {"id": "12", "name": "GA 351 Lecture 13", "page": "19231210p01.html ../SOL/19231210.html#47-48"},
+    {"id": "13", "name": "GA 351 Lecture 14", "page": "19231212p01.html"},
+    {"id": "14", "name": "GA 351 Lecture 15", "page": "19231215a01.html"},
+    {"id": "15", "name": "GA 351 Lecture 16", "page": "19231222a01.html"}
+  ]
+}
