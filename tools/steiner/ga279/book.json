@@ -1,0 +1,21 @@
+{
+  "file": "GA 279 Eurythmy as Visible Speech.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA279/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 279 Lecture 01", "page": "19240624.html", "places": "Dornach, 24 June 1924"},
+    {"id": "02", "name": "GA 279 Lecture 02", "page": "19240625.html", "places": "Dornach, 25 June 1924"},
+    {"id": "03", "name": "GA 279 Lecture 03", "page": "19240626.html", "places": "Dornach, 26 June 1924"},
+    {"id": "04", "name": "GA 279 Lecture 04", "page": "19240627.html", "places": "Dornach, 27 June 1924"},
+    {"id": "05", "name": "GA 279 Lecture 05", "page": "19240630.html", "places": "Dornach, 30 June 1924"},
+    {"id": "06", "name": "GA 279 Lecture 06", "page": "19240701.html", "places": "Dornach, 1 July 1924"},
+    {"id": "07", "name": "GA 279 Lecture 07", "page": "19240702.html", "places": "Dornach, 2 July 1924"},
+    {"id": "08", "name": "GA 279 Lecture 08", "page": "19240703.html", "places": "Dornach, 3 July 1924"},
+    {"id": "09", "name": "GA 279 Lecture 09", "page": "19240704.html", "places": "Dornach, 4 July 1924"},
+    {"id": "10", "name": "GA 279 Lecture 10", "page": "19240707.html", "places": "Dornach, 7 July 1924"},
+    {"id": "11", "name": "GA 279 Lecture 11", "page": "19240708.html", "places": "Dornach, 8 July 1924"},
+    {"id": "12", "name": "GA 279 Lecture 12", "page": "19240709.html", "places": "Dornach, 9 July 1924"},
+    {"id": "13", "name": "GA 279 Lecture 13", "page": "19240710.html", "places": "Dornach, 10 July 1924"},
+    {"id": "14", "name": "GA 279 Lecture 14", "page": "19240711.html", "places": "Dornach, 11 July 1924"},
+    {"id": "15", "name": "GA 279 Lecture 15", "page": "19240712.html", "places": "Dornach, 12 July 1924"}
+  ]
+}

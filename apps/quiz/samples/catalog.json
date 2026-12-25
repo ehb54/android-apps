@@ -25202,6 +25202,122 @@
             ]
         },
         {
+            "file": "GA 279 Eurythmy as Visible Speech.xlsx",
+            "bytes": 35935,
+            "sha256": "7696b29107a105f7699e7be050502aa44647db1f7c4c4c694d2425c40a0972df",
+            "group": [
+                "GA",
+                "GA 279 Eurythmy as Visible Speech"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 279 Lecture 01",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 01",
+                    "version": "2aa13c118261715f96410c2bd1a1f8ccac2abb382657b02bf84fb1717a385bd8",
+                    "cards": 46,
+                    "tab": "GA 279 Lecture 01"
+                },
+                {
+                    "name": "GA 279 Lecture 02",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 02",
+                    "version": "ddab70019668f3958ee73ac2f9faf1dddd548112ec180ad5aed99e57f7b28b13",
+                    "cards": 40,
+                    "tab": "GA 279 Lecture 02"
+                },
+                {
+                    "name": "GA 279 Lecture 03",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 03",
+                    "version": "f9aec80118e127524aa25e41c682d6a297aa72b0b36dbf7e58ddc14e4d228138",
+                    "cards": 41,
+                    "tab": "GA 279 Lecture 03"
+                },
+                {
+                    "name": "GA 279 Lecture 04",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 04",
+                    "version": "5644cbd12e8392bc9a96272c3040e99c6da8cec54d765c12a25b66b8097afeb3",
+                    "cards": 40,
+                    "tab": "GA 279 Lecture 04"
+                },
+                {
+                    "name": "GA 279 Lecture 05",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 05",
+                    "version": "0026f00d7f7d0982ad3e2e970c56251f0004f0ad4e44cbe8bf1c4b247620b4ac",
+                    "cards": 25,
+                    "tab": "GA 279 Lecture 05"
+                },
+                {
+                    "name": "GA 279 Lecture 06",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 06",
+                    "version": "554c2fa4621e6388f335435a1db34217f988785a468dcffc0d352f124113cfd0",
+                    "cards": 37,
+                    "tab": "GA 279 Lecture 06"
+                },
+                {
+                    "name": "GA 279 Lecture 07",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 07",
+                    "version": "a48ffcbe79ac71014da69cd01d76ed7abe2e566102fc262aa84495693feafda9",
+                    "cards": 36,
+                    "tab": "GA 279 Lecture 07"
+                },
+                {
+                    "name": "GA 279 Lecture 08",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 08",
+                    "version": "d65d38dbb3dcdaeb02bb585afe98364376ab065108550f9c3d1b1b0426a77b0d",
+                    "cards": 33,
+                    "tab": "GA 279 Lecture 08"
+                },
+                {
+                    "name": "GA 279 Lecture 09",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 09",
+                    "version": "911e2e6661cc62286fa56abe9c30682605f4dc8a54025940a8a5c762bf7f4ffc",
+                    "cards": 37,
+                    "tab": "GA 279 Lecture 09"
+                },
+                {
+                    "name": "GA 279 Lecture 10",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 10",
+                    "version": "b4b125e7e98cbbc151e6f74cc67d559a1e1d607ce7cf741b91b7b48a1545a6fe",
+                    "cards": 36,
+                    "tab": "GA 279 Lecture 10"
+                },
+                {
+                    "name": "GA 279 Lecture 11",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 11",
+                    "version": "ed287a1c0b975ff92fee3598b8d8fb53516ca732b1dd7985d59e506e81ddfb68",
+                    "cards": 30,
+                    "tab": "GA 279 Lecture 11"
+                },
+                {
+                    "name": "GA 279 Lecture 12",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 12",
+                    "version": "1b48423ba080526e286201464a2b42219f788f261304824f9954113f38e624d4",
+                    "cards": 30,
+                    "tab": "GA 279 Lecture 12"
+                },
+                {
+                    "name": "GA 279 Lecture 13",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 13",
+                    "version": "2a80c165d13a55c5451b13edf68343572665694bc6a5999f0d909470df51ed3e",
+                    "cards": 26,
+                    "tab": "GA 279 Lecture 13"
+                },
+                {
+                    "name": "GA 279 Lecture 14",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 14",
+                    "version": "912a1553447c96ab68ca3e77fd98f5f46d616b6db17ff08f02c4749ccf075f2e",
+                    "cards": 30,
+                    "tab": "GA 279 Lecture 14"
+                },
+                {
+                    "name": "GA 279 Lecture 15",
+                    "source": "GA 279 Eurythmy as Visible Speech.xlsx#GA 279 Lecture 15",
+                    "version": "7d9dbcf800852f852c607c11cdb86e3d2bb744785481ff3c3086c6fd5c1eb541",
+                    "cards": 39,
+                    "tab": "GA 279 Lecture 15"
+                }
+            ]
+        },
+        {
             "file": "GA 281 Poetry and the Art of Speech.xlsx",
             "bytes": 26689,
             "sha256": "63c08e4b9c316e3f9820a3ec2993783c59adc0b3a40b8813240bd2fad9194572",
@@ -25279,6 +25395,164 @@
                     "version": "8e113e60c35947a804c10943f1fac0f4c9412a9049b7decde902fc184f84a393",
                     "cards": 37,
                     "tab": "GA 281 Lienhard and Jordan"
+                }
+            ]
+        },
+        {
+            "file": "GA 282 Speech Formation and Dramatic Art.xlsx",
+            "bytes": 58924,
+            "sha256": "5e6f8223963dc9fdb647d59f697f4fc0e382d7a5d37c3f252683c1849c8660fb",
+            "group": [
+                "GA",
+                "GA 282 Speech Formation and Dramatic Art"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 282 01 Art of acting",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 01 Art of acting",
+                    "version": "e98a0637424e80e78180cf23c82e91f8f4e5a773852d6bbe54b8f9e434a266dd",
+                    "cards": 55,
+                    "tab": "GA 282 01 Art of acting"
+                },
+                {
+                    "name": "GA 282 02 Marie Steiner",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 02 Marie Steiner",
+                    "version": "6517f6baf433aedd4a97c9dc68c63730e7997f0f247f54ba02bb4205c1b7f1bb",
+                    "cards": 35,
+                    "tab": "GA 282 02 Marie Steiner"
+                },
+                {
+                    "name": "GA 282 03 Speech as an art",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 03 Speech as an art",
+                    "version": "899ccdf9106e377c7df26d23dcfab2fc2fb9e75fe51c9ccbde4ae32562923f86",
+                    "cards": 52,
+                    "tab": "GA 282 03 Speech as an art"
+                },
+                {
+                    "name": "GA 282 04 Six revelations",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 04 Six revelations",
+                    "version": "bc6d6575eeffa8d611865b8f0b7e1f22cf317e134bd5abe9b94121389e40ed2a",
+                    "cards": 43,
+                    "tab": "GA 282 04 Six revelations"
+                },
+                {
+                    "name": "GA 282 05 Speech and gesture",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 05 Speech and gesture",
+                    "version": "9a226a56bdb354ff187177f707b447ad4d01dba964ff64f33d57f666740bd0f3",
+                    "cards": 41,
+                    "tab": "GA 282 05 Speech and gesture"
+                },
+                {
+                    "name": "GA 282 06 Style from speech",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 06 Style from speech",
+                    "version": "f390198aba89052e6c3ddb6e597e86177015df7d5bfedda77656dcd93f302aae",
+                    "cards": 36,
+                    "tab": "GA 282 06 Style from speech"
+                },
+                {
+                    "name": "GA 282 07 Matter and form",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 07 Matter and form",
+                    "version": "0f88ab395bed63d67bec0d6a3902ff79cd9b530c35136b006cb848f30e8b40cb",
+                    "cards": 35,
+                    "tab": "GA 282 07 Matter and form"
+                },
+                {
+                    "name": "GA 282 08 Sound and meaning",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 08 Sound and meaning",
+                    "version": "b8ef890f98c6129a89303656d244c8644865c71e8bcf3f63449c0ff434d5b808",
+                    "cards": 41,
+                    "tab": "GA 282 08 Sound and meaning"
+                },
+                {
+                    "name": "GA 282 09 Dramatic speech",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 09 Dramatic speech",
+                    "version": "9f5988f677dc8041a8aa84a0715294ac0dfe428d90840bd4f46a456e5e97da60",
+                    "cards": 35,
+                    "tab": "GA 282 09 Dramatic speech"
+                },
+                {
+                    "name": "GA 282 10 Images in language",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 10 Images in language",
+                    "version": "26f857e418b1138ceafdb8aed67ad258fb10214cb385424e8dd4570a74c945ed",
+                    "cards": 43,
+                    "tab": "GA 282 10 Images in language"
+                },
+                {
+                    "name": "GA 282 11 Style in gesture",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 11 Style in gesture",
+                    "version": "9ba85eb453e367569643c16ddc78ee5e3822791d0cdc425cf4cc1b4321c87736",
+                    "cards": 51,
+                    "tab": "GA 282 11 Style in gesture"
+                },
+                {
+                    "name": "GA 282 12 Nature of drama",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 12 Nature of drama",
+                    "version": "def98177707b4f7c831ef4923c12a73cc33d6a63cb19063cb39741f4ca8bcfcc",
+                    "cards": 41,
+                    "tab": "GA 282 12 Nature of drama"
+                },
+                {
+                    "name": "GA 282 13 Gesture and face",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 13 Gesture and face",
+                    "version": "e8840fe07453fca0aea057010514f44e22521f7afd05ab1c0df33a60789f17e4",
+                    "cards": 39,
+                    "tab": "GA 282 13 Gesture and face"
+                },
+                {
+                    "name": "GA 282 14 Stylized moods",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 14 Stylized moods",
+                    "version": "02f5e08fcad03b8a1f969bc30dc3be335dbbc50807c96cbcdca867954e815874",
+                    "cards": 39,
+                    "tab": "GA 282 14 Stylized moods"
+                },
+                {
+                    "name": "GA 282 15 Shaping the play",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 15 Shaping the play",
+                    "version": "c87a6ee916a4b7bf991bd21bced396a9bbfbf66fa6246cb1ca64285a99fb2527",
+                    "cards": 40,
+                    "tab": "GA 282 15 Shaping the play"
+                },
+                {
+                    "name": "GA 282 16 Light and color",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 16 Light and color",
+                    "version": "7a56d65ae07928efd8214171eddc345e3adab928a844da0a470370a21059126d",
+                    "cards": 38,
+                    "tab": "GA 282 16 Light and color"
+                },
+                {
+                    "name": "GA 282 17 The actor's path",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 17 The actor's path",
+                    "version": "31adc21ba602ed4f93e2277af6a3e53c19bf2cab936eff6ceabc444690d1a747",
+                    "cards": 44,
+                    "tab": "GA 282 17 The actor's path"
+                },
+                {
+                    "name": "GA 282 18 Fate and character",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 18 Fate and character",
+                    "version": "4cfb76ac6aa1a265b156dbc0820b846f03b01144fec33afd56b9432995dc9292",
+                    "cards": 43,
+                    "tab": "GA 282 18 Fate and character"
+                },
+                {
+                    "name": "GA 282 19 Feeling the sound",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 19 Feeling the sound",
+                    "version": "dfc7c4baa11bba695d5c0f770ec05c6db7d292f99a876ec3acbf92a72688e86b",
+                    "cards": 37,
+                    "tab": "GA 282 19 Feeling the sound"
+                },
+                {
+                    "name": "GA 282 20 Breath and form",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 20 Breath and form",
+                    "version": "5b9f1d5c90eaaaa68ce019222d8cabe1f51de2b8c8be648f022f3a0411c144ea",
+                    "cards": 39,
+                    "tab": "GA 282 20 Breath and form"
+                },
+                {
+                    "name": "GA 282 21 The Word as creator",
+                    "source": "GA 282 Speech Formation and Dramatic Art.xlsx#GA 282 21 The Word as creator",
+                    "version": "3332031ac7c79c8183e7c2817ce649faddeba10112f442aa404c19fb513b796b",
+                    "cards": 48,
+                    "tab": "GA 282 21 The Word as creator"
                 }
             ]
         },
@@ -25378,6 +25652,87 @@
             ]
         },
         {
+            "file": "GA 284 Occult Seals and Columns.xlsx",
+            "bytes": 29638,
+            "sha256": "a8c0c97265f57189d7743ced2a17d3fbc293370459e928d13cdf7f933c2530b2",
+            "group": [
+                "GA",
+                "GA 284 Occult Seals and Columns"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 284 01 Rosicrucian training",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 01 Rosicrucian training",
+                    "version": "fc077bdf10f9706ef4a2463515f6ac82c6f65145337cbadd462c93d2e87207bc",
+                    "cards": 52,
+                    "tab": "GA 284 01 Rosicrucian training"
+                },
+                {
+                    "name": "GA 284 02 Planetary evolution",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 02 Planetary evolution",
+                    "version": "3e5188122fbd354563dbb9bbc1f8678050e3d56597687de210a40a03c901b6fa",
+                    "cards": 52,
+                    "tab": "GA 284 02 Planetary evolution"
+                },
+                {
+                    "name": "GA 284 03 The congress hall",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 03 The congress hall",
+                    "version": "29f9377928f6b83a69ccaecfb8661a90e3b0397dcfc3eaf81c335e73c32f1850",
+                    "cards": 46,
+                    "tab": "GA 284 03 The congress hall"
+                },
+                {
+                    "name": "GA 284 04 Chaos and cosmos",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 04 Chaos and cosmos",
+                    "version": "1d0752bd1aa2d65d28bf652b697af6083411b13684b314e13e99b8f47871bc86",
+                    "cards": 43,
+                    "tab": "GA 284 04 Chaos and cosmos"
+                },
+                {
+                    "name": "GA 284 05 Seals and columns",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 05 Seals and columns",
+                    "version": "9e460995b650024411b6a9c0e333305639918ebf508c4999cc7dcdd9701c89cc",
+                    "cards": 43,
+                    "tab": "GA 284 05 Seals and columns"
+                },
+                {
+                    "name": "GA 284 06 Foundation stones",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 06 Foundation stones",
+                    "version": "8fc22c5c531d34b993e0ea8ad0942134dce1caf553daed1a12ba9e91fa0a6347",
+                    "cards": 37,
+                    "tab": "GA 284 06 Foundation stones"
+                },
+                {
+                    "name": "GA 284 07 The new branch room",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 07 The new branch room",
+                    "version": "3d895e93ee16d29f993a99732e03884ff0a48310d1a2971f6e10ccbeaa1de70a",
+                    "cards": 53,
+                    "tab": "GA 284 07 The new branch room"
+                },
+                {
+                    "name": "GA 284 08 Stuttgart building",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 08 Stuttgart building",
+                    "version": "3712196c985788dc429bb2b6199b15d49dc503b167a98eba2b2b7a9b0bd18a3f",
+                    "cards": 31,
+                    "tab": "GA 284 08 Stuttgart building"
+                },
+                {
+                    "name": "GA 284 09 Rosicrucians",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 09 Rosicrucians",
+                    "version": "a2758b5bcc9b615c8bcdca37d7b0947e130bd4d31ff4c15159763b97963ddf9b",
+                    "cards": 35,
+                    "tab": "GA 284 09 Rosicrucians"
+                },
+                {
+                    "name": "GA 284 10 The future of art",
+                    "source": "GA 284 Occult Seals and Columns.xlsx#GA 284 10 The future of art",
+                    "version": "0d5c90369e67dc25f95bf7eae73deb5fa22ad17c323eabd6646f83637ecd3643",
+                    "cards": 23,
+                    "tab": "GA 284 10 The future of art"
+                }
+            ]
+        },
+        {
             "file": "GA 286 Ways to a New Style in Architecture.xlsx",
             "bytes": 27223,
             "sha256": "fe5d37b9649ec8d6ae480f141e81f2d58cdbe95bafe9692254d56330d4d94183",
@@ -25445,6 +25800,207 @@
             ]
         },
         {
+            "file": "GA 287 The Dornach Building.xlsx",
+            "bytes": 20396,
+            "sha256": "aad15a57972586de7950d73adbe3ec90c4992f8c354cdf5e9f212937c7923c31",
+            "group": [
+                "GA",
+                "GA 287 The Dornach Building"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 287 Lecture 01",
+                    "source": "GA 287 The Dornach Building.xlsx#GA 287 Lecture 01",
+                    "version": "c7617d01c1e35fd339edd49f84c6e9b7044fd8309eb2ebbd0e30dcdc67fd2dcc",
+                    "cards": 47,
+                    "tab": "GA 287 Lecture 01"
+                },
+                {
+                    "name": "GA 287 Lecture 02",
+                    "source": "GA 287 The Dornach Building.xlsx#GA 287 Lecture 02",
+                    "version": "88b35a625f09ea7cea5492aeef561b35ced9e021c993ced596e4408d36c2337a",
+                    "cards": 51,
+                    "tab": "GA 287 Lecture 02"
+                },
+                {
+                    "name": "GA 287 Lecture 03",
+                    "source": "GA 287 The Dornach Building.xlsx#GA 287 Lecture 03",
+                    "version": "64925dba776807fd48af63e1b5232c9c5198118d751763ce61259c82fd2bd313",
+                    "cards": 57,
+                    "tab": "GA 287 Lecture 03"
+                },
+                {
+                    "name": "GA 287 Lecture 04",
+                    "source": "GA 287 The Dornach Building.xlsx#GA 287 Lecture 04",
+                    "version": "4c02ada049115f8f5f48029ab121dcc2d2f3467457c2aab540037a8881bc67e1",
+                    "cards": 46,
+                    "tab": "GA 287 Lecture 04"
+                },
+                {
+                    "name": "GA 287 Lecture 05a",
+                    "source": "GA 287 The Dornach Building.xlsx#GA 287 Lecture 05a",
+                    "version": "db85c48e2b88568da634d6207bf5e0f85475866eac862ea1848ef7f4d6ddee64",
+                    "cards": 39,
+                    "tab": "GA 287 Lecture 05a"
+                },
+                {
+                    "name": "GA 287 Lecture 05b",
+                    "source": "GA 287 The Dornach Building.xlsx#GA 287 Lecture 05b",
+                    "version": "3389523435e785d11db2dbeea09f43c5075f103e98a303fa3e2f17990ac8a773",
+                    "cards": 37,
+                    "tab": "GA 287 Lecture 05b"
+                }
+            ]
+        },
+        {
+            "file": "GA 288 Art of the First Goetheanum.xlsx",
+            "bytes": 28278,
+            "sha256": "d9d20c4c940daed8bc1e92f02873bdf1bef070b2213184deb77b4b47196fcf74",
+            "group": [
+                "GA",
+                "GA 288 Art of the First Goetheanum"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 288 01a The new building 1",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 01a The new building 1",
+                    "version": "db2fdb7bad62cac43945ccefa16c6fc80f6dca840d151195496cc1526f9660f5",
+                    "cards": 45,
+                    "tab": "GA 288 01a The new building 1"
+                },
+                {
+                    "name": "GA 288 01b The new building 2",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 01b The new building 2",
+                    "version": "0b26d882591dcacf64810854de3cf411e88890aca53a8ce04e9f579ebdc742da",
+                    "cards": 42,
+                    "tab": "GA 288 01b The new building 2"
+                },
+                {
+                    "name": "GA 288 02 Forms and feelings",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 02 Forms and feelings",
+                    "version": "322a57b6e5d7a3b131ed7305db3c85e1d6944f820ec69741c1b1a2ea73a1dc4d",
+                    "cards": 40,
+                    "tab": "GA 288 02 Forms and feelings"
+                },
+                {
+                    "name": "GA 288 03 The building 1",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 03 The building 1",
+                    "version": "d39d6e704e9dfc0006fcedcb27b04b4bc197de0eb0ed72c6583f6d3a839cc8ab",
+                    "cards": 40,
+                    "tab": "GA 288 03 The building 1"
+                },
+                {
+                    "name": "GA 288 04 The building 2",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 04 The building 2",
+                    "version": "66634f29f70bad8d431e89b40170726c1d1430483eb7e590ff9bd253cb771767",
+                    "cards": 43,
+                    "tab": "GA 288 04 The building 2"
+                },
+                {
+                    "name": "GA 288 05 The building 3",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 05 The building 3",
+                    "version": "c35f51c21bcabbf67f6df3faa0c85212b964543d7e60c802eb5ab1ce07b0fabf",
+                    "cards": 53,
+                    "tab": "GA 288 05 The building 3"
+                },
+                {
+                    "name": "GA 288 06 Hieroglyph 1",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 06 Hieroglyph 1",
+                    "version": "96c6b5b1f30a2b98efd8634782e1eb53cec9eaacd9ce1b4a2af1bdd36b46c273",
+                    "cards": 35,
+                    "tab": "GA 288 06 Hieroglyph 1"
+                },
+                {
+                    "name": "GA 288 07 Hieroglyph 2",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 07 Hieroglyph 2",
+                    "version": "0b01d22a2dd2f292b6b8bbc9eb4d537622330fe3aec9f17936695a6227a15fb3",
+                    "cards": 46,
+                    "tab": "GA 288 07 Hieroglyph 2"
+                },
+                {
+                    "name": "GA 288 08 Goetheanum, Stuttgart",
+                    "source": "GA 288 Art of the First Goetheanum.xlsx#GA 288 08 Goetheanum, Stuttgart",
+                    "version": "4027862bb01350e3b74277adc8669ed2adc506ff1fa8c7428cef9ce19d107f15",
+                    "cards": 45,
+                    "tab": "GA 288 08 Goetheanum, Stuttgart"
+                }
+            ]
+        },
+        {
+            "file": "GA 289 Architecture of the Goetheanum.xlsx",
+            "bytes": 28148,
+            "sha256": "4ff73a13467648961b763cdb89a8ba1b0fd5a7c141ada358f52e6b00d6dd521f",
+            "group": [
+                "GA",
+                "GA 289 Architecture of the Goetheanum"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 289 01 Mystery plays",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 01 Mystery plays",
+                    "version": "a183c74b1258bd8aed91199aa7db1de3003eba7fe5034ca6560fdc6f32cdbe10",
+                    "cards": 33,
+                    "tab": "GA 289 01 Mystery plays"
+                },
+                {
+                    "name": "GA 289 02 Artistic impulses",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 02 Artistic impulses",
+                    "version": "490b6f010410032e6e1b89376b55cab9f606a6a8c449d9cb958c3ea7866c05ec",
+                    "cards": 38,
+                    "tab": "GA 289 02 Artistic impulses"
+                },
+                {
+                    "name": "GA 289 03 The double dome",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 03 The double dome",
+                    "version": "114cf7104745fe4000f4e04debb5e9d211e36abe482e632a8accc0587e2f62ad",
+                    "cards": 46,
+                    "tab": "GA 289 03 The double dome"
+                },
+                {
+                    "name": "GA 289 04 The Hague",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 04 The Hague",
+                    "version": "8e919a21fc7d3831b10f15d4c0b990d983952b59bbfdf79eee759bd268fd54b1",
+                    "cards": 38,
+                    "tab": "GA 289 04 The Hague"
+                },
+                {
+                    "name": "GA 289 05a Bern 1",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 05a Bern 1",
+                    "version": "e57518a1d554d4591b5b6486b27cbb8bab12cb248c7445c64879ec87ea96b948",
+                    "cards": 48,
+                    "tab": "GA 289 05a Bern 1"
+                },
+                {
+                    "name": "GA 289 05b Bern 2",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 05b Bern 2",
+                    "version": "b72ce10ff274abde71e40a32c5e22b253de5d9879a1936e2c726a472b1cd1f8b",
+                    "cards": 46,
+                    "tab": "GA 289 05b Bern 2"
+                },
+                {
+                    "name": "GA 289 06 Stuttgart",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 06 Stuttgart",
+                    "version": "e772c5be1ab84759fabe69f6d653dc09573d02d505d09f18cfdc7f8a0c5a0973",
+                    "cards": 37,
+                    "tab": "GA 289 06 Stuttgart"
+                },
+                {
+                    "name": "GA 289 07 Nature's forces",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 07 Nature's forces",
+                    "version": "b5f32d16cf81bf64a4ffbe888991a9bf96383dcd4d990ab6791acc3d8291c54e",
+                    "cards": 45,
+                    "tab": "GA 289 07 Nature's forces"
+                },
+                {
+                    "name": "GA 289 08 Art and nature's laws",
+                    "source": "GA 289 Architecture of the Goetheanum.xlsx#GA 289 08 Art and nature's laws",
+                    "version": "b4af7a5dbfae1ac26385b6950b3ee9da6b0cd316cacc0f04708de8fdbca96ccb",
+                    "cards": 50,
+                    "tab": "GA 289 08 Art and nature's laws"
+                }
+            ]
+        },
+        {
             "file": "GA 291 Colour.xlsx",
             "bytes": 9787,
             "sha256": "3813aaa5620c205458d2599daf2b36c776da80fbcbac099f6bfed2c0e029d5df",
@@ -25473,6 +26029,122 @@
                     "version": "37c4cf0bb64fb9bac045663aedb8713473c68d3b6069eb215d4a987eb41a0fae",
                     "cards": 52,
                     "tab": "GA 291 Lecture 03"
+                }
+            ]
+        },
+        {
+            "file": "GA 292 The History of Art.xlsx",
+            "bytes": 49279,
+            "sha256": "276ece10481a77306e553e130522f7e6715f52a252c6794471980909226c61e0",
+            "group": [
+                "GA",
+                "GA 292 The History of Art"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 292 01a Cimabue and Giotto 1",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 01a Cimabue and Giotto 1",
+                    "version": "c6f6beab652fdd8a64b049fc5c6cef291181e0be5c6fe0def9ad05a3a3538d1d",
+                    "cards": 40,
+                    "tab": "GA 292 01a Cimabue and Giotto 1"
+                },
+                {
+                    "name": "GA 292 01b Cimabue and Giotto 2",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 01b Cimabue and Giotto 2",
+                    "version": "36b1c813d2093e2733c3f0cf594a89978d3b865ef4045548b5092df50b08949d",
+                    "cards": 35,
+                    "tab": "GA 292 01b Cimabue and Giotto 2"
+                },
+                {
+                    "name": "GA 292 02a Leonardo",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 02a Leonardo",
+                    "version": "5beea7ee8c44b041efad6abce20399be4f5004404a261e16630a59f6e56025ef",
+                    "cards": 44,
+                    "tab": "GA 292 02a Leonardo"
+                },
+                {
+                    "name": "GA 292 02b Michelangelo",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 02b Michelangelo",
+                    "version": "85268480b711166027bfb4a3bee546a92038df403239ec958f8837fa6c73b763",
+                    "cards": 38,
+                    "tab": "GA 292 02b Michelangelo"
+                },
+                {
+                    "name": "GA 292 03 Dürer and Holbein",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 03 Dürer and Holbein",
+                    "version": "64914cfcddf9f23dafde57b4006556c521e0fabb92abf93e004df2d78b9f11c1",
+                    "cards": 48,
+                    "tab": "GA 292 03 Dürer and Holbein"
+                },
+                {
+                    "name": "GA 292 04 German sculpture",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 04 German sculpture",
+                    "version": "d9c42c9b16080549706fd86cd20a91832caeb65a269162fc2b930f2e81926976",
+                    "cards": 42,
+                    "tab": "GA 292 04 German sculpture"
+                },
+                {
+                    "name": "GA 292 05 Rembrandt",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 05 Rembrandt",
+                    "version": "b595df0914c1efa0aa91ef9691b224187473321c24836700351c00c9940efffc",
+                    "cards": 43,
+                    "tab": "GA 292 05 Rembrandt"
+                },
+                {
+                    "name": "GA 292 06 Dutch and Flemish",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 06 Dutch and Flemish",
+                    "version": "61de42289109dbc3976d3859c094fc690e6b77ca316e796345bf167f76cf6ac9",
+                    "cards": 48,
+                    "tab": "GA 292 06 Dutch and Flemish"
+                },
+                {
+                    "name": "GA 292 07 The Nativity",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 07 The Nativity",
+                    "version": "15c6aebc91594cfa439b8b64e3a0556b101c8991c5403823e4d17d03255a90d0",
+                    "cards": 26,
+                    "tab": "GA 292 07 The Nativity"
+                },
+                {
+                    "name": "GA 292 08 Raphael and the North",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 08 Raphael and the North",
+                    "version": "d148546f727596b1aecf3e5b456e96bee6f671ad8fabade1fea312a392cb24d5",
+                    "cards": 55,
+                    "tab": "GA 292 08 Raphael and the North"
+                },
+                {
+                    "name": "GA 292 09 Greek sculpture",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 09 Greek sculpture",
+                    "version": "719b2af57d19b5b5c4b7edc931fda740c97fe008162b00719ee56d6001f28472",
+                    "cards": 49,
+                    "tab": "GA 292 09 Greek sculpture"
+                },
+                {
+                    "name": "GA 292 10 Disputa, Athens",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 10 Disputa, Athens",
+                    "version": "3a24bec01ec88c9a5c4d56963790af00ac41ea830d53216d98423f8b55cc897e",
+                    "cards": 56,
+                    "tab": "GA 292 10 Disputa, Athens"
+                },
+                {
+                    "name": "GA 292 11 Medieval art",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 11 Medieval art",
+                    "version": "26c77d2f5a3e3cb36eebd5f0d8404ab5f31d4dd5cf0feb0bac91ea664f1a2db3",
+                    "cards": 44,
+                    "tab": "GA 292 11 Medieval art"
+                },
+                {
+                    "name": "GA 292 12 Early Christian art",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 12 Early Christian art",
+                    "version": "f1c8994bf793d5403d5d701886aeafc1b4339192d3ad2e453f7b4bd7f9438419",
+                    "cards": 50,
+                    "tab": "GA 292 12 Early Christian art"
+                },
+                {
+                    "name": "GA 292 13 Images of Christ",
+                    "source": "GA 292 The History of Art.xlsx#GA 292 13 Images of Christ",
+                    "version": "b752356b831c2d71a9fb74e2810e0414e20594a12a9990fc05463d3a930e1b5d",
+                    "cards": 49,
+                    "tab": "GA 292 13 Images of Christ"
                 }
             ]
         },
@@ -25969,6 +26641,59 @@
                     "version": "58c897f25c776e53dfa9d7e41da0eef363fcb5fe8fdf886ee972c5316d9acf7d",
                     "cards": 57,
                     "tab": "GA 297 Lecture 10b"
+                }
+            ]
+        },
+        {
+            "file": "GA 297a Education for Life.xlsx",
+            "bytes": 19170,
+            "sha256": "4b0030db42ad6604e615dd550799ebc1fda8e45331a318f64264268767d70087",
+            "group": [
+                "GA",
+                "GA 297a Education for Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 297a 01a Education, life 1",
+                    "source": "GA 297a Education for Life.xlsx#GA 297a 01a Education, life 1",
+                    "version": "e1a38c96ffceabc3b81ec2f5a4fd9c14ce6d4393287057bd5fd18eb5dd0ab058",
+                    "cards": 41,
+                    "tab": "GA 297a 01a Education, life 1"
+                },
+                {
+                    "name": "GA 297a 01b Education, life 2",
+                    "source": "GA 297a Education for Life.xlsx#GA 297a 01b Education, life 2",
+                    "version": "8f32d1a38c868d2c3c5a19ad5925ea888bb4992d8de88825e02fdcc772c161fa",
+                    "cards": 38,
+                    "tab": "GA 297a 01b Education, life 2"
+                },
+                {
+                    "name": "GA 297a 02 Education, life 3",
+                    "source": "GA 297a Education for Life.xlsx#GA 297a 02 Education, life 3",
+                    "version": "049f35be81eb036f2b4ebcaceafd44169c0dc46e182ca762e20aed5a08e3853c",
+                    "cards": 44,
+                    "tab": "GA 297a 02 Education, life 3"
+                },
+                {
+                    "name": "GA 297a 03 The supersensible",
+                    "source": "GA 297a Education for Life.xlsx#GA 297a 03 The supersensible",
+                    "version": "1a0cc8531ad2972c1e93af6b5d4c88c9629da7f627d02ff2af1297dff1cf274e",
+                    "cards": 53,
+                    "tab": "GA 297a 03 The supersensible"
+                },
+                {
+                    "name": "GA 297a 04a Religious, moral 1",
+                    "source": "GA 297a Education for Life.xlsx#GA 297a 04a Religious, moral 1",
+                    "version": "d1ada642009e94c539d7b33a23504b08b0a5a986a71169e5403fa567e28567e8",
+                    "cards": 32,
+                    "tab": "GA 297a 04a Religious, moral 1"
+                },
+                {
+                    "name": "GA 297a 04b Religious, moral 2",
+                    "source": "GA 297a Education for Life.xlsx#GA 297a 04b Religious, moral 2",
+                    "version": "85fda919639dbd4ac96de00841815460beb4e5c3a36d671382190972702115c6",
+                    "cards": 42,
+                    "tab": "GA 297a 04b Religious, moral 2"
                 }
             ]
         },

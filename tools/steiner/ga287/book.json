@@ -1,0 +1,12 @@
+{
+  "file": "GA 287 The Dornach Building.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA287/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 287 Lecture 01", "page": "19141010.html", "places": "Dornach, 10 October 1914"},
+    {"id": "02", "name": "GA 287 Lecture 02", "page": "19141018.html", "places": "Dornach, 18 October 1914"},
+    {"id": "03", "name": "GA 287 Lecture 03", "page": "19141019.html", "places": "Dornach, 19 October 1914"},
+    {"id": "04", "name": "GA 287 Lecture 04", "page": "19141024.html", "places": "Dornach, 24 October 1914"},
+    {"id": "05a", "name": "GA 287 Lecture 05a", "page": "19141025.html", "places": "Dornach, 25 October 1914", "from": 1, "to": 37},
+    {"id": "05b", "name": "GA 287 Lecture 05b", "page": "19141025.html", "places": "Dornach, 25 October 1914, continued", "from": 38, "to": 80}
+  ]
+}

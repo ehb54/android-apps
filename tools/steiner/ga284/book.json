@@ -1,0 +1,16 @@
+{
+  "file": "GA 284 Occult Seals and Columns.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA284/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 284 01 Rosicrucian training", "page": "19070519.html", "places": "Munich, 19 May 1907"},
+    {"id": "02", "name": "GA 284 02 Planetary evolution", "page": "19070520.html", "places": "Munich, 20 May 1907"},
+    {"id": "03", "name": "GA 284 03 The congress hall", "page": "19070521.html", "places": "Munich, 21 May 1907"},
+    {"id": "04", "name": "GA 284 04 Chaos and cosmos", "page": "19071019.html", "places": "Berlin, 19 October 1907 (the printed translation, On Chaos and Cosmos, is of a shorter report)"},
+    {"id": "05", "name": "GA 284 05 Seals and columns", "page": "19071019a.html", "places": "Berlin, October 1907 (Steiner's introduction to the portfolio of fourteen plates)"},
+    {"id": "06", "name": "GA 284 06 Foundation stones", "page": "19090405.html 19110103.html 19111015.html", "places": "Malsch, 5 April 1909, Stuttgart, 3 January 1911, and Stuttgart, 15 October 1911 (opening of the building)"},
+    {"id": "07", "name": "GA 284 07 The new branch room", "page": "19090505.html", "places": "Berlin, 5 May 1909"},
+    {"id": "08", "name": "GA 284 08 Stuttgart building", "page": "https://rsarchive.org/Lectures/19111015p01.html", "places": "Stuttgart, 15 October 1911, in a printed translation (translator unknown)"},
+    {"id": "09", "name": "GA 284 09 Rosicrucians", "page": "19111016.html", "places": "Stuttgart, 16 October 1911"},
+    {"id": "10", "name": "GA 284 10 The future of art", "page": "19230824.html", "places": "Penmaenmawr, 24 August 1923"}
+  ]
+}
