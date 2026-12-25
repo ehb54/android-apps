@@ -1,0 +1,13 @@
+{
+  "file": "GA 081 Renewal of Science.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA081/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 081 01 Natural science", "page": "19220306a01.html", "places": "Berlin, 6 March 1922, morning"},
+    {"id": "02", "name": "GA 081 02 Human and animal", "page": "19220306p01.html", "places": "Berlin, 6 March 1922, evening"},
+    {"id": "03", "name": "GA 081 03 Philosophy", "page": "19220307p01.html", "places": "Berlin, 7 March 1922"},
+    {"id": "04", "name": "GA 081 04 Pedagogy", "page": "19220308p01.html", "places": "Berlin, 8 March 1922"},
+    {"id": "05", "name": "GA 081 05 Social science", "page": "19220309p01.html", "places": "Berlin, 9 March 1922"},
+    {"id": "06", "name": "GA 081 06 Theology", "page": "19220310p01.html", "places": "Berlin, 10 March 1922"},
+    {"id": "07", "name": "GA 081 07 Linguistics", "page": "19220311p01.html", "places": "Berlin, 11 March 1922"}
+  ]
+}

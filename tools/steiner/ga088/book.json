@@ -1,0 +1,22 @@
+{
+  "file": "GA 088 Astral World and Devachan.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA088/English/SOL2022/",
+  "tabs": [
+    {"id": "01", "name": "GA 088 01 Birth and death", "page": "19031028p01.html", "places": "Berlin, 28 October 1903"},
+    {"id": "02", "name": "GA 088 02 The higher worlds", "page": "19031104p01.html", "places": "Berlin, 4 November 1903"},
+    {"id": "03", "name": "GA 088 03 Origin of humanity", "page": "19031111p01.html", "places": "Berlin, 11 November 1903"},
+    {"id": "04", "name": "GA 088 04 Astral beings", "page": "19031118p01.html", "places": "Berlin, 18 November 1903"},
+    {"id": "05", "name": "GA 088 05 Astral processes", "page": "19031125p01.html", "places": "Berlin, 25 November 1903"},
+    {"id": "06", "name": "GA 088 06 Kamaloca", "page": "19031202p01.html", "places": "Berlin, 2 December 1903"},
+    {"id": "07", "name": "GA 088 07 Devachan I", "page": "19040128p01.html", "places": "Berlin, 28 January 1904"},
+    {"id": "08", "name": "GA 088 08 Devachan II", "page": "19040204p01.html", "places": "Berlin, 4 February 1904"},
+    {"id": "09", "name": "GA 088 09 Devachan III", "page": "19040211p01.html", "places": "Berlin, 11 February 1904"},
+    {"id": "10", "name": "GA 088 10 Devachan IV", "page": "19040225p01.html", "places": "Berlin, 25 February 1904"},
+    {"id": "11", "name": "GA 088 11 Avatars and the Gita", "page": "19030817p01.html 19030818p01.html", "places": "Berlin, 17 August 1903 and 18 August 1903"},
+    {"id": "12", "name": "GA 088 12 Logos, higher man", "page": "19030819p01.html 19030820p01.html", "places": "Berlin, 19 August 1903 and 20 August 1903"},
+    {"id": "13", "name": "GA 088 13 Rebirth and history", "page": "19030824p01.html 19030901p01.html 19031018p01.html", "places": "Berlin, 24 August 1903, 1 September 1903 and 18 October 1903"},
+    {"id": "14", "name": "GA 088 14 Illness, ideas of God", "page": "19031027p01.html 19031102p01.html", "places": "Berlin, 27 October 1903 and 2 November 1903"},
+    {"id": "15", "name": "GA 088 15 Fall of Man, Genesis", "page": "19031124p01.html 19031208p01.html", "places": "Berlin, 24 November 1903 and 8 December 1903"},
+    {"id": "16", "name": "GA 088 16 Law, destiny, stages", "page": "19031221p01.html 19031229p01.html", "places": "Berlin, 21 December 1903 and 29 December 1903"}
+  ]
+}

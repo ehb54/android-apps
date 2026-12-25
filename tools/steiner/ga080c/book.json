@@ -1,0 +1,19 @@
+{
+  "file": "GA 080c Questions of Civilization.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA080c/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 080c 01a Modern questions 1", "page": "https://rsarchive.org/Lectures/ManAsBeing/19210220p01.html#1-17", "places": "Hilversum, 20 February 1921, in the printed translation (Man as a Being of Spirit and Soul)"},
+    {"id": "01b", "name": "GA 080c 01b Modern questions 2", "page": "https://rsarchive.org/Lectures/ManAsBeing/19210220p01.html#18-47 19210220p01.html#48-53", "places": "Hilversum, 20 February 1921, continued, with the questions, which only the archive's own translation has"},
+    {"id": "02", "name": "GA 080c 02 Modern questions 3", "page": "19210219p01.html#14-21 19210219p01.html#36-37 19210219p01.html#42-52", "places": "Amsterdam, 19 February 1921 (what it adds to the lecture in Hilversum)"},
+    {"id": "03", "name": "GA 080c 03 Modern questions 4", "page": "19210221p01.html#18-23 19210221p01.html#35-41 19210221p01.html#45-58", "places": "Utrecht, 21 February 1921 (what it adds to the lecture in Hilversum)"},
+    {"id": "05a", "name": "GA 080c 05a Economic life 1", "page": "19210225p01.html", "from": 1, "to": 33, "places": "Delft, 25 February 1921"},
+    {"id": "05b", "name": "GA 080c 05b Economic life 2", "page": "19210225p01.html", "from": 34, "to": 63, "places": "Delft, 25 February 1921, continued"},
+    {"id": "06a", "name": "GA 080c 06a Philosophy 1", "page": "19210301p01.html", "from": 2, "to": 35, "places": "Amsterdam, 1 March 1921"},
+    {"id": "06b", "name": "GA 080c 06b Philosophy 2", "page": "19210301p01.html", "from": 36, "to": 64, "places": "Amsterdam, 1 March 1921, continued, with the discussion with Leo Polak"},
+    {"id": "07a", "name": "GA 080c 07a Spirit of man 1", "page": "19221031p01.html", "from": 1, "to": 39, "places": "The Hague, 31 October 1922"},
+    {"id": "07b", "name": "GA 080c 07b Spirit of man 2", "page": "19221031p01.html", "from": 40, "to": 67, "places": "The Hague, 31 October 1922, continued"},
+    {"id": "08a", "name": "GA 080c 08a World's spirit 1", "page": "19221103p01.html", "from": 1, "to": 35, "places": "The Hague, 3 November 1922"},
+    {"id": "08b", "name": "GA 080c 08b World's spirit 2", "page": "19221103p01.html", "from": 36, "to": 64, "places": "The Hague, 3 November 1922, continued"},
+    {"id": "09", "name": "GA 080c 09 Modern science", "page": "19221106p01.html", "places": "Delft, 6 November 1922"}
+  ]
+}

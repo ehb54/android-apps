@@ -1,0 +1,19 @@
+{
+  "file": "GA 084 Purpose of the Goetheanum.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA084/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 084 01a The Goetheanum 1", "page": "19230409p01.html", "from": 1, "to": 30, "places": "Basel, 9 April 1923"},
+    {"id": "01b", "name": "GA 084 01b The Goetheanum 2", "page": "19230409p01.html", "from": 31, "to": 70, "places": "Basel, 9 April 1923, continued"},
+    {"id": "02", "name": "GA 084 02 Enhanced knowledge", "page": "19230414p01.html", "places": "Dornach, 14 April 1923"},
+    {"id": "03", "name": "GA 084 03 Life of the soul", "page": "19230415p01.html", "places": "Dornach, 15 April 1923"},
+    {"id": "04", "name": "GA 084 04 Living thinking", "page": "https://rsarchive.org/Lectures/GA084/English/LZ0290/19230420p01.html", "places": "Dornach, 20 April 1923, in an older translation (The Spiritual Development of Man)"},
+    {"id": "05", "name": "GA 084 05 Moral impulses", "page": "https://rsarchive.org/Lectures/GA084/English/LZ0290/19230421p01.html", "places": "Dornach, 21 April 1923, in an older translation (The Spiritual Development of Man)"},
+    {"id": "06", "name": "GA 084 06 The etheric world", "page": "https://rsarchive.org/Lectures/GA084/English/LZ0290/19230422p01.html#1-31 19230422p01.html#32-34 https://rsarchive.org/Lectures/GA084/English/LZ0290/19230422p01.html#32-38", "places": "Dornach, 22 April 1923, in an older translation (The Spiritual Development of Man), with the three paragraphs it leaves out from the archive's own"},
+    {"id": "07", "name": "GA 084 07 The soul's eternity", "page": "19230427p01.html", "places": "Prague, 27 April 1923"},
+    {"id": "08", "name": "GA 084 08 Education", "page": "19230430p01.html", "places": "Prague, 30 April 1923"},
+    {"id": "09", "name": "GA 084 09 A demand of the age", "page": "https://rsarchive.org/Lectures/GA084/English/AP1943/19230926p02.html", "places": "Vienna, 26 September 1923, in the printed translation (Supersensible Knowledge)"},
+    {"id": "10a", "name": "GA 084 10a Ethics, religion 1", "page": "https://rsarchive.org/Lectures/GA084/English/AP1943/19230929p01.html", "from": 1, "to": 15, "places": "Vienna, 29 September 1923, in the printed translation (Supersensible Knowledge)"},
+    {"id": "10b", "name": "GA 084 10b Ethics, religion 2", "page": "https://rsarchive.org/Lectures/GA084/English/AP1943/19230929p01.html", "from": 16, "to": 30, "places": "Vienna, 29 September 1923, continued"},
+    {"id": "11", "name": "GA 084 11 Insight, how gained", "page": "19240526p01.html", "places": "Paris, 26 May 1924"}
+  ]
+}

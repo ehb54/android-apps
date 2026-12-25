@@ -1,0 +1,30 @@
+{
+  "file": "GA 087 Ancient Mysteries.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA087/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 087 01 Heraclitus", "page": "19011019p01.html", "places": "Berlin, 19 October 1901"},
+    {"id": "02", "name": "GA 087 02 Greek mythology", "page": "19011026p01.html", "places": "Berlin, 26 October 1901"},
+    {"id": "03", "name": "GA 087 03 Toward Pythagoras", "page": "19011102p01.html", "places": "Berlin, 2 November 1901"},
+    {"id": "04", "name": "GA 087 04 Pythagorean doctrine", "page": "19011109p01.html", "places": "Berlin, 9 November 1901"},
+    {"id": "05", "name": "GA 087 05 The Pythagoreans", "page": "19011116p01.html", "places": "Berlin, 16 November 1901"},
+    {"id": "06", "name": "GA 087 06 Spirit and world", "page": "19011123p01.html", "places": "Berlin, 23 November 1901"},
+    {"id": "07", "name": "GA 087 07 Book of the Dead", "page": "19011130p01.html", "places": "Berlin, 30 November 1901"},
+    {"id": "08", "name": "GA 087 08 Heracles", "page": "19011228p01.html", "places": "Berlin, 28 December 1901"},
+    {"id": "09", "name": "GA 087 09 Plato and mysticism", "page": "19020104p01.html", "places": "Berlin, 4 January 1902"},
+    {"id": "10", "name": "GA 087 10 Phaedo and Timaeus", "page": "19020111p01.html", "places": "Berlin, 11 January 1902"},
+    {"id": "11", "name": "GA 087 11 Plato's worldview", "page": "19020117p01.html", "places": "Berlin, 17 January 1902"},
+    {"id": "12", "name": "GA 087 12 Plato, Christianity", "page": "19020124p01.html", "places": "Berlin, 24 January 1902"},
+    {"id": "13", "name": "GA 087 13 Philo", "page": "19020201p01.html", "places": "Berlin, 1 February 1902"},
+    {"id": "14", "name": "GA 087 14 Therapeutae, Essenes", "page": "19020208p01.html", "places": "Berlin, 8 February 1902"},
+    {"id": "15", "name": "GA 087 15 The Gospels", "page": "19020215p01.html", "places": "Berlin, 15 February 1902"},
+    {"id": "16", "name": "GA 087 16 The Christ idea 1", "page": "19020222p01.html", "places": "Berlin, 22 February 1902"},
+    {"id": "17", "name": "GA 087 17 The Christ idea 2", "page": "19020301p01.html", "places": "Berlin, 1 March 1902"},
+    {"id": "18", "name": "GA 087 18 Gospel of Matthew", "page": "19020308p01.html", "places": "Berlin, 8 March 1902"},
+    {"id": "19", "name": "GA 087 19 Initiation", "page": "19020315p01.html", "places": "Berlin, 15 March 1902"},
+    {"id": "20", "name": "GA 087 20 The Apocalypse", "page": "19020322p01.html", "places": "Berlin, 22 March 1902"},
+    {"id": "21", "name": "GA 087 21 Gnosis", "page": "19020329p01.html", "places": "Berlin, 29 March 1902"},
+    {"id": "22", "name": "GA 087 22 Paul and John", "page": "19020405p01.html", "places": "Berlin, 5 April 1902"},
+    {"id": "23", "name": "GA 087 23 Augustine", "page": "19020419p01.html", "places": "Berlin, 19 April 1902"},
+    {"id": "24", "name": "GA 087 24 Scotus Eriugena", "page": "19020426p01.html", "places": "Berlin, 26 April 1902"}
+  ]
+}
