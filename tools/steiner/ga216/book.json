@@ -1,0 +1,14 @@
+{
+  "file": "GA 216 Supersensible Influences.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA216/English/RSPC1956/",
+  "tabs": [
+    {"id": "01", "name": "GA 216 Lecture 01", "page": "19220922p01.html"},
+    {"id": "02", "name": "GA 216 Lecture 02", "page": "19220923p01.html"},
+    {"id": "03", "name": "GA 216 Lecture 03", "page": "19220924p01.html"},
+    {"id": "04", "name": "GA 216 Lecture 04", "page": "19220929p01.html"},
+    {"id": "05", "name": "GA 216 Lecture 05", "page": "19220930p01.html"},
+    {"id": "06", "name": "GA 216 Lecture 06", "page": "19221001p01.html"},
+    {"id": "07", "name": "GA 216 16 September 1922", "page": "../SOL/19220916p01.html"},
+    {"id": "08", "name": "GA 216 17 September 1922", "page": "../SOL/19220917p01.html"}
+  ]
+}

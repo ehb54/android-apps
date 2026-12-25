@@ -1,0 +1,16 @@
+{
+  "file": "GA 212 Human Soul and World Evolution.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA212/English/AP1984/",
+  "tabs": [
+    {"id": "01", "name": "GA 212 Lecture 01", "page": "19220429p01.html"},
+    {"id": "02", "name": "GA 212 Lecture 02", "page": "19220430p01.html"},
+    {"id": "03", "name": "GA 212 Lecture 03", "page": "19220505p01.html"},
+    {"id": "04", "name": "GA 212 Lecture 04", "page": "19220506p01.html"},
+    {"id": "05", "name": "GA 212 Lecture 05", "page": "19220507p01.html"},
+    {"id": "06", "name": "GA 212 Lecture 06", "page": "19220526p02.html"},
+    {"id": "07", "name": "GA 212 Lecture 07", "page": "19220527p02.html"},
+    {"id": "08", "name": "GA 212 Lecture 08", "page": "19220528p02.html"},
+    {"id": "08b", "name": "GA 212 Lecture 08 conclusion", "page": "../SOL/19220528p02.html", "from": 30, "to": 66},
+    {"id": "09", "name": "GA 212 Lecture 09", "page": "19220617p02.html"}
+  ]
+}
