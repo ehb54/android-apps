@@ -1,0 +1,23 @@
+{
+  "file": "GA 236 Karmic Relationships II.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA236/English/RSP1974/",
+  "tabs": [
+    {"id": "01", "name": "GA 236 Lecture 01", "page": "19240406p01.html"},
+    {"id": "02", "name": "GA 236 Lecture 02", "page": "19240412p01.html"},
+    {"id": "03", "name": "GA 236 Lecture 03", "page": "19240423a01.html"},
+    {"id": "04", "name": "GA 236 Lecture 04", "page": "19240426p01.html"},
+    {"id": "05", "name": "GA 236 Lecture 05", "page": "19240427p01.html"},
+    {"id": "06", "name": "GA 236 Lecture 06", "page": "19240504p01.html"},
+    {"id": "07", "name": "GA 236 Lecture 07", "page": "19240509p01.html"},
+    {"id": "08", "name": "GA 236 Lecture 08", "page": "19240510p01.html"},
+    {"id": "09", "name": "GA 236 Lecture 09", "page": "19240511p01.html"},
+    {"id": "10", "name": "GA 236 Lecture 10", "page": "19240516p01.html"},
+    {"id": "11", "name": "GA 236 Lecture 11", "page": "19240518p01.html"},
+    {"id": "12", "name": "GA 236 Lecture 12", "page": "19240529p01.html"},
+    {"id": "13", "name": "GA 236 Lecture 13", "page": "19240530p01.html"},
+    {"id": "14", "name": "GA 236 Lecture 14", "page": "19240622p01.html"},
+    {"id": "15", "name": "GA 236 Lecture 15", "page": "19240627a01.html"},
+    {"id": "16", "name": "GA 236 Lecture 16", "page": "19240629p01.html"},
+    {"id": "17", "name": "GA 236 4 June 1924", "page": "https://rsarchive.org/Lectures/GA236/English/SOL/19240604p01.html"}
+  ]
+}

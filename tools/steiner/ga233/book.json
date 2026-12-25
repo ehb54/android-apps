@@ -1,0 +1,15 @@
+{
+  "file": "GA 233 World History.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA233/English/RSP1977/",
+  "tabs": [
+    {"id": "01", "name": "GA 233 Lecture 01", "page": "19231224d01.html"},
+    {"id": "02", "name": "GA 233 Lecture 02", "page": "19231225d01.html"},
+    {"id": "03", "name": "GA 233 Lecture 03", "page": "19231226d01.html"},
+    {"id": "04", "name": "GA 233 Lecture 04", "page": "19231227d01.html"},
+    {"id": "05", "name": "GA 233 Lecture 05", "page": "19231228d01.html"},
+    {"id": "06", "name": "GA 233 Lecture 06", "page": "19231229d01.html"},
+    {"id": "07", "name": "GA 233 Lecture 07", "page": "19231230d01.html"},
+    {"id": "08", "name": "GA 233 Lecture 08", "page": "19231231d01.html"},
+    {"id": "09", "name": "GA 233 Lecture 09", "page": "19240101d01.html"}
+  ]
+}

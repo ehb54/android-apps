@@ -1,0 +1,23 @@
+{
+  "file": "GA 239 Karmic Relationships V, VII.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA239/English/RSP1966/",
+  "tabs": [
+    {"id": "01", "name": "GA 239 Lecture 01", "page": "19240329p01.html"},
+    {"id": "02", "name": "GA 239 Lecture 02", "page": "19240330p01.html"},
+    {"id": "03", "name": "GA 239 Lecture 03", "page": "19240331p01.html"},
+    {"id": "04", "name": "GA 239 Lecture 04", "page": "19240405p01.html"},
+    {"id": "05", "name": "GA 239 Lecture 05", "page": "19240523p01.html"},
+    {"id": "06", "name": "GA 239 Lecture 06", "page": "19240524p01.html"},
+    {"id": "07", "name": "GA 239 Lecture 07", "page": "19240525p01.html"},
+    {"id": "08", "name": "GA 239 Lecture 08", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240607a01.html"},
+    {"id": "09", "name": "GA 239 Lecture 09", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240608p01.html"},
+    {"id": "10", "name": "GA 239 Lecture 10", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240609a01.html"},
+    {"id": "11", "name": "GA 239 Lecture 11", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240610a01.html"},
+    {"id": "12", "name": "GA 239 Lecture 12", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240611a01.html"},
+    {"id": "13", "name": "GA 239 Lecture 13", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240612a01.html"},
+    {"id": "14", "name": "GA 239 Lecture 14", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240613a01.html"},
+    {"id": "15", "name": "GA 239 Lecture 15", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240614a01.html"},
+    {"id": "16", "name": "GA 239 Lecture 16", "page": "https://rsarchive.org/Lectures/GA239/English/RSP1973/19240615a01.html"},
+    {"id": "17", "name": "GA 239 Opening Remarks", "page": "https://rsarchive.org/Lectures/GA239/English/SOL/19240329p01.html#1-15 https://rsarchive.org/Lectures/GA239/English/SOL/19240523p01.html#1-2"}
+  ]
+}
