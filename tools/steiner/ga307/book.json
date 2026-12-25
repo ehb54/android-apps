@@ -1,0 +1,21 @@
+{
+  "file": "GA 307 A Modern Art of Education.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA307/English/RSPC1943/",
+  "tabs": [
+    {"id": "01", "name": "GA 307 Lecture 01", "page": "19230805p01.html"},
+    {"id": "02", "name": "GA 307 Lecture 02", "page": "19230806p01.html"},
+    {"id": "03", "name": "GA 307 Lecture 03", "page": "19230807p01.html"},
+    {"id": "04", "name": "GA 307 Lecture 04", "page": "19230808p01.html"},
+    {"id": "05", "name": "GA 307 Lecture 05", "page": "19230809p01.html"},
+    {"id": "06", "name": "GA 307 Lecture 06", "page": "19230810p01.html"},
+    {"id": "07", "name": "GA 307 Lecture 07", "page": "19230811p01.html"},
+    {"id": "09", "name": "GA 307 Lecture 09", "page": "19230813p01.html"},
+    {"id": "10", "name": "GA 307 Lecture 10", "page": "19230814p01.html"},
+    {"id": "11", "name": "GA 307 Lecture 11", "page": "19230815p01.html"},
+    {"id": "12", "name": "GA 307 Lecture 12", "page": "19230816p01.html"},
+    {"id": "08", "name": "GA 307 Lecture 08", "page": "https://rsarchive.org/Lectures/GA307/English/SOL/19230812.html"},
+    {"id": "13", "name": "GA 307 Lecture 13", "page": "https://rsarchive.org/Lectures/GA307/English/SOL/19230817a.html"},
+    {"id": "14", "name": "GA 307 Lecture 14", "page": "https://rsarchive.org/Lectures/GA307/English/SOL/19230817p.html"},
+    {"id": "15", "name": "GA 307 Questions, Exhibition", "page": "https://rsarchive.org/Lectures/GA307/English/SOL/19230807.html#65-73 https://rsarchive.org/Lectures/GA307/English/SOL/19230808.html#74-89 https://rsarchive.org/Lectures/GA307/English/SOL/19230816.html#45-50"}
+  ]
+}

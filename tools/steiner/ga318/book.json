@@ -1,0 +1,17 @@
+{
+  "file": "GA 318 Pastoral Medicine.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA318/English/AP1987/",
+  "tabs": [
+    {"id": "01", "name": "GA 318 Lecture 01", "page": "19240908p01.html"},
+    {"id": "02", "name": "GA 318 Lecture 02", "page": "19240909a01.html"},
+    {"id": "03", "name": "GA 318 Lecture 03", "page": "19240910p01.html"},
+    {"id": "04", "name": "GA 318 Lecture 04", "page": "19240911p01.html"},
+    {"id": "05", "name": "GA 318 Lecture 05", "page": "19240912p01.html"},
+    {"id": "06", "name": "GA 318 Lecture 06", "page": "19240913a01.html"},
+    {"id": "07", "name": "GA 318 Lecture 07", "page": "19240914p01.html"},
+    {"id": "08", "name": "GA 318 Lecture 08", "page": "19240915p01.html"},
+    {"id": "09", "name": "GA 318 Lecture 09", "page": "19240916p01.html"},
+    {"id": "10", "name": "GA 318 Lecture 10", "page": "19240917p01.html"},
+    {"id": "11", "name": "GA 318 Lecture 11", "page": "19240918a01.html"}
+  ]
+}

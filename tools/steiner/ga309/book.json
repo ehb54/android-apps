@@ -1,0 +1,12 @@
+{
+  "file": "GA 309 The Roots of Education.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA309/English/AP1997/",
+  "tabs": [
+    {"id": "01", "name": "GA 309 Lecture 01", "page": "19240413d01.html"},
+    {"id": "02", "name": "GA 309 Lecture 02", "page": "19240414d01.html"},
+    {"id": "03", "name": "GA 309 Lecture 03", "page": "19240415d01.html"},
+    {"id": "04", "name": "GA 309 Lecture 04", "page": "19240416d01.html"},
+    {"id": "05", "name": "GA 309 Lecture 05", "page": "19240417d01.html"},
+    {"id": "06", "name": "GA 309 Answers to Questions", "page": "https://rsarchive.org/Lectures/GA309/English/SOL/19240415.html#26-41 https://rsarchive.org/Lectures/GA309/English/SOL/19240416.html#24-32 https://rsarchive.org/Lectures/GA309/English/SOL/19240417.html#22-29"}
+  ]
+}
