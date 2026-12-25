@@ -1,0 +1,16 @@
+{
+  "file": "GA 281 Poetry and the Art of Speech.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA281/English/LSF1981/",
+  "tabs": [
+    {"id": "01", "name": "GA 281 Lecture 01", "page": "19200929a01.html"},
+    {"id": "02", "name": "GA 281 Lecture 02", "page": "19201006p01.html"},
+    {"id": "03", "name": "GA 281 Lecture 03", "page": "19201013p01.html"},
+    {"id": "04", "name": "GA 281 Lecture 04", "page": "19210406p01.html"},
+    {"id": "05", "name": "GA 281 Lecture 05", "page": "19220607p01.html"},
+    {"id": "06", "name": "GA 281 Lecture 06", "page": "19210730p01.html"},
+    {"id": "07", "name": "GA 281 Lectures 07-09", "page": "19230329p1a.html 19230329p1b.html 19230329p1c.html"},
+    {"id": "08", "name": "GA 281 Uhland and Folk Song", "page": "https://rsarchive.org/Lectures/GA281/English/SOL2024/19121201r01.html#1-22 https://rsarchive.org/Lectures/GA281/English/SOL2024/19130209r01.html#1-11"},
+    {"id": "09", "name": "GA 281 Christian Morgenstern", "page": "https://rsarchive.org/Lectures/GA281/English/SOL2024/19131124r01.html#1-12 https://rsarchive.org/Lectures/GA281/English/SOL2024/19131231r01.html#1-7"},
+    {"id": "10", "name": "GA 281 Lienhard and Jordan", "page": "https://rsarchive.org/Lectures/GA281/English/SOL2024/19150216r01.html#1-8 https://rsarchive.org/Lectures/GA281/English/SOL2024/19151003r01.html#37-54 https://rsarchive.org/Lectures/GA281/English/SOL2024/19151126r01.html#1-6 https://rsarchive.org/Lectures/GA281/English/SOL2024/19151126r01.html#36-37"}
+  ]
+}

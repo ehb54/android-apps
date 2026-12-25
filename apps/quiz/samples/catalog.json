@@ -10441,6 +10441,756 @@
             ]
         },
         {
+            "file": "GA 276 The Arts and Their Mission.xlsx",
+            "bytes": 25771,
+            "sha256": "45a67a55f5ad148a72ec960f1172a8745dcd7b2ac50ea4d21f389389d2913fdd",
+            "group": [
+                "GA",
+                "GA 276 The Arts and Their Mission"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 276 Lecture 01",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 01",
+                    "version": "0aa5cdfb95c128717667ae48583b0b778b717e25604316e82724031961e36541",
+                    "cards": 44,
+                    "tab": "GA 276 Lecture 01"
+                },
+                {
+                    "name": "GA 276 Lecture 02",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 02",
+                    "version": "c202d302eeb1cffd102631c7d4c3ba6a1d3e5fe24763702f837958bd4233aa38",
+                    "cards": 44,
+                    "tab": "GA 276 Lecture 02"
+                },
+                {
+                    "name": "GA 276 Lecture 03",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 03",
+                    "version": "39596b3d4170602f0d78d458e31d938ca4c9766099291fce4a64f3e1b6c6368d",
+                    "cards": 45,
+                    "tab": "GA 276 Lecture 03"
+                },
+                {
+                    "name": "GA 276 Lecture 04",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 04",
+                    "version": "2cc7f6bef74a9dae3d8f060f0267aa7cb463fbab6594ada9d42212904596f6f1",
+                    "cards": 44,
+                    "tab": "GA 276 Lecture 04"
+                },
+                {
+                    "name": "GA 276 Lecture 05",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 05",
+                    "version": "d828f567ddc4f8e57e458170daee9e8fa0c4e08d6d79404424259e5dd1b5e94d",
+                    "cards": 44,
+                    "tab": "GA 276 Lecture 05"
+                },
+                {
+                    "name": "GA 276 Lecture 06",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 06",
+                    "version": "ca8505197320eb73d43454e6c10e33af988aa994ff78bb68132f22ac9482f79d",
+                    "cards": 52,
+                    "tab": "GA 276 Lecture 06"
+                },
+                {
+                    "name": "GA 276 Lecture 07",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 07",
+                    "version": "7ecadbdcb47b95038c64581059d985bfe3066e37e38d35224e2a06a3e073c466",
+                    "cards": 56,
+                    "tab": "GA 276 Lecture 07"
+                },
+                {
+                    "name": "GA 276 Lecture 08",
+                    "source": "GA 276 The Arts and Their Mission.xlsx#GA 276 Lecture 08",
+                    "version": "8f5251160d2dbda1951129b284fa8ce1c680e51a44ba925cfda3ec7757d3fb27",
+                    "cards": 57,
+                    "tab": "GA 276 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 278 Eurythmy as Visible Singing.xlsx",
+            "bytes": 22945,
+            "sha256": "c336542d655ce1ebb3923331271f5c36a26280fec2e39e2d468dda78d97c7b1f",
+            "group": [
+                "GA",
+                "GA 278 Eurythmy as Visible Singing"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 278 Lecture 01",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 01",
+                    "version": "3664c994f9d1a9675fd26ab8775b956ae87f422a65bf832164e3118c1891c840",
+                    "cards": 43,
+                    "tab": "GA 278 Lecture 01"
+                },
+                {
+                    "name": "GA 278 Lecture 02",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 02",
+                    "version": "d9ecf0d8bb393ca493649312c30c5c27786861767a161825579b2020d3ef0091",
+                    "cards": 42,
+                    "tab": "GA 278 Lecture 02"
+                },
+                {
+                    "name": "GA 278 Lecture 03",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 03",
+                    "version": "53b1ca2c2578d5249f44e34666bf6f0c633a8dbc9c5fccb17cbedab4ee0e499f",
+                    "cards": 44,
+                    "tab": "GA 278 Lecture 03"
+                },
+                {
+                    "name": "GA 278 Lecture 04",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 04",
+                    "version": "18cc55cf861dc2418da7c46ebcba7738af838b6215b3d1973ec515368a5f877b",
+                    "cards": 45,
+                    "tab": "GA 278 Lecture 04"
+                },
+                {
+                    "name": "GA 278 Lecture 05",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 05",
+                    "version": "416e5914c8fcab19a22e6232c60df43a8689d370a0494feaf7d2d6fddf39fd62",
+                    "cards": 47,
+                    "tab": "GA 278 Lecture 05"
+                },
+                {
+                    "name": "GA 278 Lecture 06",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 06",
+                    "version": "6a19d3d317f01f984de7dfa75edf0213d84fda67ffa4e7dd46cc1ad4a16094e2",
+                    "cards": 41,
+                    "tab": "GA 278 Lecture 06"
+                },
+                {
+                    "name": "GA 278 Lecture 07",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 07",
+                    "version": "2af7b671395c54bb7df4b1344aa4a23057f906424ca8f1ebecb3703de0a916ff",
+                    "cards": 43,
+                    "tab": "GA 278 Lecture 07"
+                },
+                {
+                    "name": "GA 278 Lecture 08",
+                    "source": "GA 278 Eurythmy as Visible Singing.xlsx#GA 278 Lecture 08",
+                    "version": "8fc5b5fb295596315e004876d50caf7a5574f17e991ac112bccae9ba45dd45ad",
+                    "cards": 44,
+                    "tab": "GA 278 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 281 Poetry and the Art of Speech.xlsx",
+            "bytes": 26689,
+            "sha256": "63c08e4b9c316e3f9820a3ec2993783c59adc0b3a40b8813240bd2fad9194572",
+            "group": [
+                "GA",
+                "GA 281 Poetry and the Art of Speech"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 281 Lecture 01",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lecture 01",
+                    "version": "9ebe37ecac336f149bbfd062bd2d91ec96eebbdbc9f7177ed5e21e78d1ab5718",
+                    "cards": 28,
+                    "tab": "GA 281 Lecture 01"
+                },
+                {
+                    "name": "GA 281 Lecture 02",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lecture 02",
+                    "version": "3fbc92dbd6156019626e5b3a58af5a544cfab85266f7ff9e899fc5b0904dd269",
+                    "cards": 31,
+                    "tab": "GA 281 Lecture 02"
+                },
+                {
+                    "name": "GA 281 Lecture 03",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lecture 03",
+                    "version": "7fd31841726e53d58faad0e4d7eb5c6a03c995e59ef6d5501ebaa4220ea33e73",
+                    "cards": 34,
+                    "tab": "GA 281 Lecture 03"
+                },
+                {
+                    "name": "GA 281 Lecture 04",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lecture 04",
+                    "version": "01995735dcb066c085cb3618d0c473cb73cde69f73407aa89ff471830ca9bcf3",
+                    "cards": 44,
+                    "tab": "GA 281 Lecture 04"
+                },
+                {
+                    "name": "GA 281 Lecture 05",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lecture 05",
+                    "version": "af5ed1cfdef6d6791d59ff338a40d7bfbbd1da82d5f852dd04e4d1e9ac65c0da",
+                    "cards": 40,
+                    "tab": "GA 281 Lecture 05"
+                },
+                {
+                    "name": "GA 281 Lecture 06",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lecture 06",
+                    "version": "6d3f5535ca168c5d74a18a355fed413d4ec22ff0ea5cb181583579444b1d0979",
+                    "cards": 41,
+                    "tab": "GA 281 Lecture 06"
+                },
+                {
+                    "name": "GA 281 Lectures 07-09",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lectures 07-09",
+                    "version": "00c376acf9ea7ed4558dfee3e2bb0520c91462e7a9a7c7cdec9a5ff456de8fd0",
+                    "cards": 46,
+                    "tab": "GA 281 Lectures 07-09"
+                },
+                {
+                    "name": "GA 281 Uhland and Folk Song",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Uhland and Folk Song",
+                    "version": "b46ba8458c012f19346e00b81d5ee8276488dc055a0d01b2ae5468f25f31ffc9",
+                    "cards": 33,
+                    "tab": "GA 281 Uhland and Folk Song"
+                },
+                {
+                    "name": "GA 281 Christian Morgenstern",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Christian Morgenstern",
+                    "version": "184c7d7873040ec7727d5de03fb82c558b4b6a09e819d56af7dd8307935757f4",
+                    "cards": 20,
+                    "tab": "GA 281 Christian Morgenstern"
+                },
+                {
+                    "name": "GA 281 Lienhard and Jordan",
+                    "source": "GA 281 Poetry and the Art of Speech.xlsx#GA 281 Lienhard and Jordan",
+                    "version": "8e113e60c35947a804c10943f1fac0f4c9412a9049b7decde902fc184f84a393",
+                    "cards": 37,
+                    "tab": "GA 281 Lienhard and Jordan"
+                }
+            ]
+        },
+        {
+            "file": "GA 283 The Inner Nature of Music.xlsx",
+            "bytes": 31811,
+            "sha256": "eefe3f9be4478307737cebacdb813781a8d35fbd0bf81e97b5bb3e5e5cfe24a3",
+            "group": [
+                "GA",
+                "GA 283 The Inner Nature of Music"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 283 Lecture 01",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Lecture 01",
+                    "version": "be9cf8bcca032c6fc09d6f583886a6782db0d4a3f217d225cae31d72b6ec8030",
+                    "cards": 29,
+                    "tab": "GA 283 Lecture 01"
+                },
+                {
+                    "name": "GA 283 Lecture 02",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Lecture 02",
+                    "version": "2a621fc7a104e9049f6ad36c456c0369d350406ab94a8f7efcc3d29154aad372",
+                    "cards": 36,
+                    "tab": "GA 283 Lecture 02"
+                },
+                {
+                    "name": "GA 283 Lecture 03",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Lecture 03",
+                    "version": "7b9e302e4b73d7bf3730d78ac07d9ebc31570aa7f6e361ab0a41f0758fe086e7",
+                    "cards": 28,
+                    "tab": "GA 283 Lecture 03"
+                },
+                {
+                    "name": "GA 283 Lecture 04",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Lecture 04",
+                    "version": "c1019bee44dcce312d1879e9ff40817eaa88e2e33d25a586aa87baddbebcc978",
+                    "cards": 40,
+                    "tab": "GA 283 Lecture 04"
+                },
+                {
+                    "name": "GA 283 Lecture 05",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Lecture 05",
+                    "version": "9a5d2b5560e6e8488eaac78e9fe2d41e68827097a9ddb7190cf40aaaf49e55e4",
+                    "cards": 45,
+                    "tab": "GA 283 Lecture 05"
+                },
+                {
+                    "name": "GA 283 Lecture 06",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Lecture 06",
+                    "version": "1de77c1285357d5d33bcd35441f44235e529a18a626d687a70bfb439f31027e3",
+                    "cards": 45,
+                    "tab": "GA 283 Lecture 06"
+                },
+                {
+                    "name": "GA 283 Lecture 07",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Lecture 07",
+                    "version": "86de1f74496822c6ac756ad7dbcf838a5f457d04b12b305e200ac33f4b33db8e",
+                    "cards": 44,
+                    "tab": "GA 283 Lecture 07"
+                },
+                {
+                    "name": "GA 283 Berlin, 10 November 1906",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Berlin, 10 November 1906",
+                    "version": "6b2c0b54aa563bd5046671a429b8b8f666354981dd44b7d114e9ec65d5b2e9f3",
+                    "cards": 30,
+                    "tab": "GA 283 Berlin, 10 November 1906"
+                },
+                {
+                    "name": "GA 283 Questions 29 Sept 1920",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Questions 29 Sept 1920",
+                    "version": "74e1dfd3716d19e8a7b7fdff5a81243481c946e93e795f0bc24d54dcea9982cf",
+                    "cards": 38,
+                    "tab": "GA 283 Questions 29 Sept 1920"
+                },
+                {
+                    "name": "GA 283 Questions 30 Sept 1920 A",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Questions 30 Sept 1920 A",
+                    "version": "816230964d628eed8f0a6194018fa73285c805a5a47f24171a5860c1f6693357",
+                    "cards": 52,
+                    "tab": "GA 283 Questions 30 Sept 1920 A"
+                },
+                {
+                    "name": "GA 283 Questions 30 Sept 1920 B",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Questions 30 Sept 1920 B",
+                    "version": "022b60856305a572d12a0a5b754759be9fbaa0f2183c59a50376dbf820c44014",
+                    "cards": 36,
+                    "tab": "GA 283 Questions 30 Sept 1920 B"
+                },
+                {
+                    "name": "GA 283 Closing Remarks 1920-21",
+                    "source": "GA 283 The Inner Nature of Music.xlsx#GA 283 Closing Remarks 1920-21",
+                    "version": "514e4e1952993441893168e1321540f25b4a45d1da07bc3c44e0cd9114d5ac0a",
+                    "cards": 35,
+                    "tab": "GA 283 Closing Remarks 1920-21"
+                }
+            ]
+        },
+        {
+            "file": "GA 286 Ways to a New Style in Architecture.xlsx",
+            "bytes": 27223,
+            "sha256": "fe5d37b9649ec8d6ae480f141e81f2d58cdbe95bafe9692254d56330d4d94183",
+            "group": [
+                "GA",
+                "GA 286 Ways to a New Style in Architecture"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 286 The Acanthus Leaf",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 The Acanthus Leaf",
+                    "version": "a0409ab7d9dc4a6148e3f2cf1413bf06e6e1309458589dd52a81edc7832f88f1",
+                    "cards": 55,
+                    "tab": "GA 286 The Acanthus Leaf"
+                },
+                {
+                    "name": "GA 286 The House of Speech",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 The House of Speech",
+                    "version": "8bb6e1ea60aee57e34af558a4b2c0e8ed19bfd15455a86978228356746331f4d",
+                    "cards": 54,
+                    "tab": "GA 286 The House of Speech"
+                },
+                {
+                    "name": "GA 286 The New Conception",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 The New Conception",
+                    "version": "ed2d43f43560ba2013f2d4d5550ead07fe9313713b9f993a08c5cacb1ee9b52f",
+                    "cards": 50,
+                    "tab": "GA 286 The New Conception"
+                },
+                {
+                    "name": "GA 286 True Laws of Form",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 True Laws of Form",
+                    "version": "733fa941c9d62059274f32d97ed66e10d3b2be6d91d26ecec48ea00f77beb980",
+                    "cards": 47,
+                    "tab": "GA 286 True Laws of Form"
+                },
+                {
+                    "name": "GA 286 Creative World of Colour",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 Creative World of Colour",
+                    "version": "091816944a130adf4369367bfb0185bd96a5331eeaa3889c250ce79b61f55dcf",
+                    "cards": 55,
+                    "tab": "GA 286 Creative World of Colour"
+                },
+                {
+                    "name": "GA 286 Origin of Architecture 1",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 Origin of Architecture 1",
+                    "version": "019dafd926260dce3a93736a528cdf36d13a1d5ff1c8783ec7e85eaca68c3c57",
+                    "cards": 56,
+                    "tab": "GA 286 Origin of Architecture 1"
+                },
+                {
+                    "name": "GA 286 Origin of Architecture 2",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 Origin of Architecture 2",
+                    "version": "ec6c03be23d54df361ead5e22fcfdd0cf83279d968b182295a7db923a73d28bf",
+                    "cards": 44,
+                    "tab": "GA 286 Origin of Architecture 2"
+                },
+                {
+                    "name": "GA 286 The Dornach Colony",
+                    "source": "GA 286 Ways to a New Style in Architecture.xlsx#GA 286 The Dornach Colony",
+                    "version": "a72218c104f21d694e71fa3604cd2258b54c512aa250a6086238174babea193a",
+                    "cards": 31,
+                    "tab": "GA 286 The Dornach Colony"
+                }
+            ]
+        },
+        {
+            "file": "GA 291 Colour.xlsx",
+            "bytes": 9787,
+            "sha256": "3813aaa5620c205458d2599daf2b36c776da80fbcbac099f6bfed2c0e029d5df",
+            "group": [
+                "GA",
+                "GA 291 Colour"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 291 Lecture 01",
+                    "source": "GA 291 Colour.xlsx#GA 291 Lecture 01",
+                    "version": "fd16ffccc46d7d642a65dfdac81f2c200f5e25a8ecd4e652630ba863e003dbd6",
+                    "cards": 46,
+                    "tab": "GA 291 Lecture 01"
+                },
+                {
+                    "name": "GA 291 Lecture 02",
+                    "source": "GA 291 Colour.xlsx#GA 291 Lecture 02",
+                    "version": "b01ca428e41b279ad27de41674fdd73dbb2fde9778273fcc6d946f646132ce6d",
+                    "cards": 45,
+                    "tab": "GA 291 Lecture 02"
+                },
+                {
+                    "name": "GA 291 Lecture 03",
+                    "source": "GA 291 Colour.xlsx#GA 291 Lecture 03",
+                    "version": "37c4cf0bb64fb9bac045663aedb8713473c68d3b6069eb215d4a987eb41a0fae",
+                    "cards": 52,
+                    "tab": "GA 291 Lecture 03"
+                }
+            ]
+        },
+        {
+            "file": "GA 293 The Study of Man.xlsx",
+            "bytes": 42630,
+            "sha256": "ff8edb255063c1c2b5f6bbf5b06044f790beaeb00464c15de22695c42826225c",
+            "group": [
+                "GA",
+                "GA 293 The Study of Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 293 Lecture 01",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 01",
+                    "version": "7cad59a36c8550805498de6b234d4d22ccaf4be9f818bda9392349bd61595e02",
+                    "cards": 40,
+                    "tab": "GA 293 Lecture 01"
+                },
+                {
+                    "name": "GA 293 Lecture 02",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 02",
+                    "version": "11269477d44fc6801ead0e9abe47708e8f16fa7395e505c4cf30ec25a77ffc57",
+                    "cards": 44,
+                    "tab": "GA 293 Lecture 02"
+                },
+                {
+                    "name": "GA 293 Lecture 03",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 03",
+                    "version": "84c4371a15f17bcb10867d0cf4fb93f6ad61a05d841d610329deb2580ff020bf",
+                    "cards": 50,
+                    "tab": "GA 293 Lecture 03"
+                },
+                {
+                    "name": "GA 293 Lecture 04",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 04",
+                    "version": "939e89405ac83d52bed154b643bc419af62a2c684a8ab04d39bdc4c397327a6a",
+                    "cards": 49,
+                    "tab": "GA 293 Lecture 04"
+                },
+                {
+                    "name": "GA 293 Lecture 05",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 05",
+                    "version": "65fc812cd84a4aa1ca16cc6dca29df70a9d9c587114c3630397b3c6df5d491d8",
+                    "cards": 44,
+                    "tab": "GA 293 Lecture 05"
+                },
+                {
+                    "name": "GA 293 Lecture 06",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 06",
+                    "version": "e1db5064cc5374c63b031ad42edd5be089f2d0c6989a0e54aa9699ea3bd4d0d8",
+                    "cards": 45,
+                    "tab": "GA 293 Lecture 06"
+                },
+                {
+                    "name": "GA 293 Lecture 07",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 07",
+                    "version": "626b43cc9dba865f98e6d13762631fd556d4ae2d2b361826cc035984e0d324d0",
+                    "cards": 48,
+                    "tab": "GA 293 Lecture 07"
+                },
+                {
+                    "name": "GA 293 Lecture 08",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 08",
+                    "version": "10165f7334fda4f528f3c158f044c5ff941d2bd9931ea8015b15fe6c8588374a",
+                    "cards": 48,
+                    "tab": "GA 293 Lecture 08"
+                },
+                {
+                    "name": "GA 293 Lecture 09",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 09",
+                    "version": "b35864dc3338e43f4e2f326f52d2e95922d35f5195410ab7f654963d9d0fe976",
+                    "cards": 37,
+                    "tab": "GA 293 Lecture 09"
+                },
+                {
+                    "name": "GA 293 Lecture 10",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 10",
+                    "version": "9b4d2589301bcb17974b650c97cfded0ecedc3c8f81635bd383d68e35b9be14e",
+                    "cards": 41,
+                    "tab": "GA 293 Lecture 10"
+                },
+                {
+                    "name": "GA 293 Lecture 11",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 11",
+                    "version": "bd04cc5da7f3c80500b486b4518baa60b6256eb11a22161762898b8546c7e78b",
+                    "cards": 40,
+                    "tab": "GA 293 Lecture 11"
+                },
+                {
+                    "name": "GA 293 Lecture 12",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 12",
+                    "version": "643398c53c3759deefc293da1e9f1237c128cbc0e8bd248d6ae78875bb401c68",
+                    "cards": 35,
+                    "tab": "GA 293 Lecture 12"
+                },
+                {
+                    "name": "GA 293 Lecture 13",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 13",
+                    "version": "1b2d0c7da9d52f69ff19f5e916428048e37bd0e6fcc684ddee78497b2a77acdb",
+                    "cards": 39,
+                    "tab": "GA 293 Lecture 13"
+                },
+                {
+                    "name": "GA 293 Lecture 14",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Lecture 14",
+                    "version": "f1c2acdcb36bd618b786951406ff3cfd0021b52ba10c3788f2c57cd007fff72b",
+                    "cards": 40,
+                    "tab": "GA 293 Lecture 14"
+                },
+                {
+                    "name": "GA 293 Opening Addresses",
+                    "source": "GA 293 The Study of Man.xlsx#GA 293 Opening Addresses",
+                    "version": "7f29c7feb6c157741e15a5caacabe77d85bfe4e1c0acc45fcf2fa1ecb4f0d0c8",
+                    "cards": 24,
+                    "tab": "GA 293 Opening Addresses"
+                }
+            ]
+        },
+        {
+            "file": "GA 294 Practical Course for Teachers.xlsx",
+            "bytes": 42077,
+            "sha256": "4c7c2a1d994b189cf8169c9dcc5d1df1dc289a7261b0a8a9d5ab48dd364f3fba",
+            "group": [
+                "GA",
+                "GA 294 Practical Course for Teachers"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 294 Lecture 01",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 01",
+                    "version": "1e8fae563d06e44b1b119f1bc9b1b02f0dfe5c97cf38ebfe73757015aba78c4f",
+                    "cards": 48,
+                    "tab": "GA 294 Lecture 01"
+                },
+                {
+                    "name": "GA 294 Lecture 02",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 02",
+                    "version": "d1231397c9c54737cc00d77d5e0e5fe9281a7a0a11d5da8be16a3b5aa0928aca",
+                    "cards": 48,
+                    "tab": "GA 294 Lecture 02"
+                },
+                {
+                    "name": "GA 294 Lecture 03",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 03",
+                    "version": "b9f9e7850b66bd4d44dc26084f165f901e4c3ae1eeaf2b43a9a83780150ec959",
+                    "cards": 48,
+                    "tab": "GA 294 Lecture 03"
+                },
+                {
+                    "name": "GA 294 Lecture 04",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 04",
+                    "version": "db4533660cf900a9a03ac4c484637f7d6100d886166afb7c315c5f511720a0bc",
+                    "cards": 46,
+                    "tab": "GA 294 Lecture 04"
+                },
+                {
+                    "name": "GA 294 Lecture 05",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 05",
+                    "version": "4e9a7cfe0bd08c24ff0b1c12a3a9a7cc0796741a6df9cc20515912df2a21df33",
+                    "cards": 44,
+                    "tab": "GA 294 Lecture 05"
+                },
+                {
+                    "name": "GA 294 Lecture 06",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 06",
+                    "version": "1075117f309aaa58245b1470e79756df791fa62d573cfa2f254e1a9cf342e92b",
+                    "cards": 44,
+                    "tab": "GA 294 Lecture 06"
+                },
+                {
+                    "name": "GA 294 Lecture 07",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 07",
+                    "version": "1bcf8b816e2031c83ca30585e012d4f78b4c86f5d5a5e13b98bb90c3daef120f",
+                    "cards": 45,
+                    "tab": "GA 294 Lecture 07"
+                },
+                {
+                    "name": "GA 294 Lecture 08",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 08",
+                    "version": "10b1af6c80af30219b0f55aeb97b5cd492fec79f9f60cf7ecfdbbae8afec067b",
+                    "cards": 46,
+                    "tab": "GA 294 Lecture 08"
+                },
+                {
+                    "name": "GA 294 Lecture 09",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 09",
+                    "version": "d147918dd9a5b1f75157db55e4e17f0b98655f902c93e8aaa2837a1d02415a12",
+                    "cards": 38,
+                    "tab": "GA 294 Lecture 09"
+                },
+                {
+                    "name": "GA 294 Lecture 10",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 10",
+                    "version": "802bafd606b7dd3a5f306044f8c538d37656a35717d5284bf933cc275c28d36b",
+                    "cards": 39,
+                    "tab": "GA 294 Lecture 10"
+                },
+                {
+                    "name": "GA 294 Lecture 11",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 11",
+                    "version": "641ed2005c77a24a8ac2930b030f77276ebaef99d30a7e808ca37ce167e2a1f5",
+                    "cards": 38,
+                    "tab": "GA 294 Lecture 11"
+                },
+                {
+                    "name": "GA 294 Lecture 12",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 12",
+                    "version": "23e83519d61b5c880104a951aa1d26e44b5cd49855b5ddf1a4b14ad39a8b9643",
+                    "cards": 35,
+                    "tab": "GA 294 Lecture 12"
+                },
+                {
+                    "name": "GA 294 Lecture 13",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 13",
+                    "version": "9bfeb29da3d05506207a8a2d4add7162512955dacf075e91d4e394ec92b2c2f5",
+                    "cards": 37,
+                    "tab": "GA 294 Lecture 13"
+                },
+                {
+                    "name": "GA 294 Lecture 14 and Close",
+                    "source": "GA 294 Practical Course for Teachers.xlsx#GA 294 Lecture 14 and Close",
+                    "version": "8e680c407609268cabc8573f9f35501b17a8ad96d311e24d8ff5ca8c30e5e83a",
+                    "cards": 41,
+                    "tab": "GA 294 Lecture 14 and Close"
+                }
+            ]
+        },
+        {
+            "file": "GA 295 Discussions with Teachers.xlsx",
+            "bytes": 42110,
+            "sha256": "cef52439fc1f2c9833c5a5b4cd8146483596f2fb9728a843bdc59a3c6cb64d3d",
+            "group": [
+                "GA",
+                "GA 295 Discussions with Teachers"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 295 Discussion 01",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 01",
+                    "version": "1d67a3b5fc3e331e0e9794c985f455af670caced69a612040e59df9f812b769e",
+                    "cards": 50,
+                    "tab": "GA 295 Discussion 01"
+                },
+                {
+                    "name": "GA 295 Discussion 02",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 02",
+                    "version": "4690bfdcb973596a59973fc9c84105b23c4d09b54db35f32eab3ccd62b77c3df",
+                    "cards": 46,
+                    "tab": "GA 295 Discussion 02"
+                },
+                {
+                    "name": "GA 295 Discussions 03-04",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussions 03-04",
+                    "version": "88a82d252208524cbd093206055110eb66ca69e36404b7cabce0a7b0c2c04ff2",
+                    "cards": 49,
+                    "tab": "GA 295 Discussions 03-04"
+                },
+                {
+                    "name": "GA 295 Discussion 05",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 05",
+                    "version": "9e0035d505ccab7d49853e8fdb34caf315eaa1788684883ba6ddf17d3bce5e27",
+                    "cards": 49,
+                    "tab": "GA 295 Discussion 05"
+                },
+                {
+                    "name": "GA 295 Discussion 06",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 06",
+                    "version": "62e2ef89f837584c6bcf40ccb018763d366170a9a3a39f27376760142b8a2f59",
+                    "cards": 37,
+                    "tab": "GA 295 Discussion 06"
+                },
+                {
+                    "name": "GA 295 Discussion 07",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 07",
+                    "version": "359f8577da8769b6a7e31650bbe740964b254f92cc5a48e73dcd9ce3a7f7ec30",
+                    "cards": 51,
+                    "tab": "GA 295 Discussion 07"
+                },
+                {
+                    "name": "GA 295 Discussion 08",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 08",
+                    "version": "edb36676759886897a11407be540e649f2f6c5b77ab5a2b3acb309d0d49ba00e",
+                    "cards": 37,
+                    "tab": "GA 295 Discussion 08"
+                },
+                {
+                    "name": "GA 295 Discussion 09",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 09",
+                    "version": "8180b8f215fcc8e22946fe40338488abd3f5d2982bfeec1cb99ac960691f26be",
+                    "cards": 35,
+                    "tab": "GA 295 Discussion 09"
+                },
+                {
+                    "name": "GA 295 Discussion 10",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 10",
+                    "version": "a69658d58d2dcc9080b6e9cc076f906d790dbdab945b66d8e457d557fb142f0d",
+                    "cards": 34,
+                    "tab": "GA 295 Discussion 10"
+                },
+                {
+                    "name": "GA 295 Discussion 11",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 11",
+                    "version": "2f6878aefbb5550bb87e699e78f55829edc86cc99d2b938f9864675311b707b8",
+                    "cards": 37,
+                    "tab": "GA 295 Discussion 11"
+                },
+                {
+                    "name": "GA 295 Discussions 12-13",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussions 12-13",
+                    "version": "9bb38e0e9128efd8cacdc754f588b401043036d6d0d5c08ac2c7296cdf880dcd",
+                    "cards": 29,
+                    "tab": "GA 295 Discussions 12-13"
+                },
+                {
+                    "name": "GA 295 Discussion 14",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 14",
+                    "version": "0de27aa5e1e2724ec6737217c9d030305338bd339c492bbae1e3db1867b1654f",
+                    "cards": 35,
+                    "tab": "GA 295 Discussion 14"
+                },
+                {
+                    "name": "GA 295 Discussion 15",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Discussion 15",
+                    "version": "d0c00f2b08c8fb4c359c681a261ac778eb14b2e6e39b042d6eb680027acec3e4",
+                    "cards": 38,
+                    "tab": "GA 295 Discussion 15"
+                },
+                {
+                    "name": "GA 295 Curriculum 1",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Curriculum 1",
+                    "version": "3fd46cd2ccfe28dbe7999b54b5d0239a629cb672a43a3b0cf12bb91add737391",
+                    "cards": 41,
+                    "tab": "GA 295 Curriculum 1"
+                },
+                {
+                    "name": "GA 295 Curriculum 2 and Close",
+                    "source": "GA 295 Discussions with Teachers.xlsx#GA 295 Curriculum 2 and Close",
+                    "version": "69df67279bcc190ef1aadfa6b87f2930cc14ebefefccec12e43ffe9e1adf40f0",
+                    "cards": 44,
+                    "tab": "GA 295 Curriculum 2 and Close"
+                }
+            ]
+        },
+        {
             "file": "GA 312 Spiritual Science and Medicine.xlsx",
             "bytes": 64213,
             "sha256": "334a81a241b0aa10615eea1cc4355101b36f7136f605968e7563697451912a99",

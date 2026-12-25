@@ -1,0 +1,18 @@
+{
+  "file": "GA 283 The Inner Nature of Music.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA283/English/AP1983/",
+  "tabs": [
+    {"id": "01", "name": "GA 283 Lecture 01", "page": "19061203p02.html"},
+    {"id": "02", "name": "GA 283 Lecture 02", "page": "19061112p01.html"},
+    {"id": "03", "name": "GA 283 Lecture 03", "page": "19061126p01.html"},
+    {"id": "04", "name": "GA 283 Lecture 04", "page": "19221202p01.html"},
+    {"id": "05", "name": "GA 283 Lecture 05", "page": "19230307p01.html"},
+    {"id": "06", "name": "GA 283 Lecture 06", "page": "19230308p01.html"},
+    {"id": "07", "name": "GA 283 Lecture 07", "page": "19230316p01.html"},
+    {"id": "08", "name": "GA 283 Berlin, 10 November 1906", "page": "https://rsarchive.org/Lectures/GA283/English/SOL/19061110.html"},
+    {"id": "09", "name": "GA 283 Questions 29 Sept 1920", "page": "https://rsarchive.org/Lectures/GA283/English/SOL/19200929.html"},
+    {"id": "10a", "name": "GA 283 Questions 30 Sept 1920 A", "page": "https://rsarchive.org/Lectures/GA283/English/SOL/19200930.html", "from": 1, "to": 41},
+    {"id": "10b", "name": "GA 283 Questions 30 Sept 1920 B", "page": "https://rsarchive.org/Lectures/GA283/English/SOL/19200930.html", "from": 42, "to": 75},
+    {"id": "11", "name": "GA 283 Closing Remarks 1920-21", "page": "https://rsarchive.org/Lectures/GA283/English/SOL/19201220.html https://rsarchive.org/Lectures/GA283/English/SOL/19210207.html"}
+  ]
+}

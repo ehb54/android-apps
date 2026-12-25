@@ -1,0 +1,21 @@
+{
+  "file": "GA 293 The Study of Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA293/English/RSP1966/",
+  "tabs": [
+    {"id": "01", "name": "GA 293 Lecture 01", "page": "19190821a01.html"},
+    {"id": "02", "name": "GA 293 Lecture 02", "page": "19190822a01.html"},
+    {"id": "03", "name": "GA 293 Lecture 03", "page": "19190823a01.html"},
+    {"id": "04", "name": "GA 293 Lecture 04", "page": "19190825a01.html"},
+    {"id": "05", "name": "GA 293 Lecture 05", "page": "19190826a01.html"},
+    {"id": "06", "name": "GA 293 Lecture 06", "page": "19190827a01.html"},
+    {"id": "07", "name": "GA 293 Lecture 07", "page": "19190828a01.html"},
+    {"id": "08", "name": "GA 293 Lecture 08", "page": "19190829a01.html"},
+    {"id": "09", "name": "GA 293 Lecture 09", "page": "19190830a01.html"},
+    {"id": "10", "name": "GA 293 Lecture 10", "page": "19190901a01.html"},
+    {"id": "11", "name": "GA 293 Lecture 11", "page": "19190902a01.html"},
+    {"id": "12", "name": "GA 293 Lecture 12", "page": "19190903a01.html"},
+    {"id": "13", "name": "GA 293 Lecture 13", "page": "19190904a01.html"},
+    {"id": "14", "name": "GA 293 Lecture 14", "page": "19190905a01.html"},
+    {"id": "15", "name": "GA 293 Opening Addresses", "page": "https://rsarchive.org/Lectures/GA293/English/SOL/19190820.html https://rsarchive.org/Lectures/GA293/English/SOL/19190821.html#1-13"}
+  ]
+}

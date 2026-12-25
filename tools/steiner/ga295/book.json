@@ -1,0 +1,21 @@
+{
+  "file": "GA 295 Discussions with Teachers.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA295/English/AP1997/",
+  "tabs": [
+    {"id": "01", "name": "GA 295 Discussion 01", "page": "19190821d01.html"},
+    {"id": "02", "name": "GA 295 Discussion 02", "page": "19190822d02.html"},
+    {"id": "03", "name": "GA 295 Discussions 03-04", "page": "19190823d03.html 19190825d04.html"},
+    {"id": "05", "name": "GA 295 Discussion 05", "page": "19190826d05.html"},
+    {"id": "06", "name": "GA 295 Discussion 06", "page": "19190827d06.html"},
+    {"id": "07", "name": "GA 295 Discussion 07", "page": "19190828d07.html"},
+    {"id": "08", "name": "GA 295 Discussion 08", "page": "19190829d08.html"},
+    {"id": "09", "name": "GA 295 Discussion 09", "page": "19190830d09.html"},
+    {"id": "10", "name": "GA 295 Discussion 10", "page": "19190901d10.html"},
+    {"id": "11", "name": "GA 295 Discussion 11", "page": "19190902d11.html"},
+    {"id": "12", "name": "GA 295 Discussions 12-13", "page": "19190903d12.html 19190904d13.html"},
+    {"id": "14", "name": "GA 295 Discussion 14", "page": "19190905d14.html"},
+    {"id": "15", "name": "GA 295 Discussion 15", "page": "19190906d15.html"},
+    {"id": "16", "name": "GA 295 Curriculum 1", "page": "19190906d16.html"},
+    {"id": "17", "name": "GA 295 Curriculum 2 and Close", "page": "19190906d17.html 19190907d19.html"}
+  ]
+}

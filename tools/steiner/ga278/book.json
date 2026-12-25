@@ -1,0 +1,14 @@
+{
+  "file": "GA 278 Eurythmy as Visible Singing.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA278/English/AMTRP1996/",
+  "tabs": [
+    {"id": "01", "name": "GA 278 Lecture 01", "page": "19240219p01.html"},
+    {"id": "02", "name": "GA 278 Lecture 02", "page": "19240220p01.html"},
+    {"id": "03", "name": "GA 278 Lecture 03", "page": "19240221p01.html"},
+    {"id": "04", "name": "GA 278 Lecture 04", "page": "19240222p01.html"},
+    {"id": "05", "name": "GA 278 Lecture 05", "page": "19240223n01.html"},
+    {"id": "06", "name": "GA 278 Lecture 06", "page": "19240225p01.html"},
+    {"id": "07", "name": "GA 278 Lecture 07", "page": "19240226p01.html"},
+    {"id": "08", "name": "GA 278 Lecture 08", "page": "19240227p01.html"}
+  ]
+}
