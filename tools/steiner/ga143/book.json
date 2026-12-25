@@ -1,0 +1,19 @@
+{
+  "file": "GA 143 Three Paths to Christ.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA143/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 143 01 Nervousness, the ego", "page": "19120111p01.html", "places": "Munich, 11 January 1912"},
+    {"id": "02", "name": "GA 143 02 Activity in the ages", "page": "19120114p01.html", "places": "Winterthur, 14 January 1912"},
+    {"id": "03", "name": "GA 143 03 Knowledge, morality", "page": "19120115p01.html", "places": "Zurich, 15 January 1912"},
+    {"id": "04", "name": "GA 143 04 Feeling and knowledge", "page": "19120203p01.html", "places": "Wrocław (Breslau), 3 February 1912"},
+    {"id": "05", "name": "GA 143 05 The subconscious", "page": "https://rsarchive.org/Lectures/Psych/English/AP1946/19120225p02.html", "places": "Munich, 25 February 1912"},
+    {"id": "06", "name": "GA 143 06 Hidden soul powers", "page": "https://rsarchive.org/Lectures/Psych/English/AP1946/19120227p02.html", "places": "Munich, 27 February 1912"},
+    {"id": "07", "name": "GA 143 07 Gospels, inner path", "page": "https://rsarchive.org/Lectures/GA143/English/AP1942/19120416p01.html", "places": "Stockholm, 16 April 1912"},
+    {"id": "08", "name": "GA 143 08 Path of initiation", "page": "https://rsarchive.org/Lectures/GA143/English/AP1942/19120417p01.html", "places": "Stockholm, 17 April 1912"},
+    {"id": "09", "name": "GA 143 09 Calendar of the Soul", "page": "https://rsarchive.org/Lectures/GA143/English/Singles/19120507p01.html", "places": "Cologne, 7 May 1912"},
+    {"id": "10", "name": "GA 143 10 Heralds of Christ", "page": "https://rsarchive.org/Lectures/GA143/English/Singles/19120508p01.html", "places": "Cologne, 8 May 1912"},
+    {"id": "11", "name": "GA 143 11 Fourfold mission", "page": "19120516p01.html", "places": "Munich, 16 May 1912"},
+    {"id": "12", "name": "GA 143 12 Love in the world", "page": "https://rsarchive.org/Lectures/GA143/English/Singles/19121217p01.html https://rsarchive.org/Lectures/GA143/English/SOL/19121217p01.html#19", "places": "Zurich, 17 December 1912"},
+    {"id": "13", "name": "GA 143 13 Christmas, Novalis", "page": "https://rsarchive.org/Lectures/19121224p01.html#1-32 https://rsarchive.org/Lectures/GA143/English/SOL/19121229p01.html", "places": "Berlin, 24 December 1912, and Cologne, 29 December 1912"}
+  ]
+}

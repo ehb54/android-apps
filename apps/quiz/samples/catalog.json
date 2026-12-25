@@ -14084,6 +14084,263 @@
             ]
         },
         {
+            "file": "GA 117 Deeper Secrets of the Gospels.xlsx",
+            "bytes": 44582,
+            "sha256": "15f40a5134a342b75a56bd2237c1c64ead6242404e888d499e3c81020122d5f0",
+            "group": [
+                "GA",
+                "GA 117 Deeper Secrets of the Gospels"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 117 01 The two Jesus boys",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 01 The two Jesus boys",
+                    "version": "d0d4fdc846fc534d90305652464982dfc95c83700fd6430fdb59e4a2c457b3e4",
+                    "cards": 55,
+                    "tab": "GA 117 01 The two Jesus boys"
+                },
+                {
+                    "name": "GA 117 02 Four views of Christ",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 02 Four views of Christ",
+                    "version": "5e1ffba5e0ae7b062182651c569fabc4d93147d03de645e4ef307040ba514e4b",
+                    "cards": 39,
+                    "tab": "GA 117 02 Four views of Christ"
+                },
+                {
+                    "name": "GA 117 03 The Hebrew people",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 03 The Hebrew people",
+                    "version": "0470a3b5a94c7871aef2523520601c4d30c6b15fc7b5e0789f658e4a3b49d4a8",
+                    "cards": 58,
+                    "tab": "GA 117 03 The Hebrew people"
+                },
+                {
+                    "name": "GA 117 04a Tasks and aims 1",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 04a Tasks and aims 1",
+                    "version": "1b64017c6fd8346e97158b985b0142291dfbb23025c229ab3a9a1e180d25cb0b",
+                    "cards": 41,
+                    "tab": "GA 117 04a Tasks and aims 1"
+                },
+                {
+                    "name": "GA 117 04b Tasks and aims 2",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 04b Tasks and aims 2",
+                    "version": "eae5d721f7c3eeea0363a3ae26e0331880ca6918b114e65a06aa425cd5b9583a",
+                    "cards": 41,
+                    "tab": "GA 117 04b Tasks and aims 2"
+                },
+                {
+                    "name": "GA 117 05a The Gospels 1",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 05a The Gospels 1",
+                    "version": "b3e70028b0084ba1ca735da196e598cc21575f7b075b66b366ce77887c0a4475",
+                    "cards": 45,
+                    "tab": "GA 117 05a The Gospels 1"
+                },
+                {
+                    "name": "GA 117 05b The Gospels 2",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 05b The Gospels 2",
+                    "version": "b1b494cdb5f6e56c9b6a70d05802834979f2defa1e83f94722c170c877e185bb",
+                    "cards": 44,
+                    "tab": "GA 117 05b The Gospels 2"
+                },
+                {
+                    "name": "GA 117 06 Matthew and Christ",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 06 Matthew and Christ",
+                    "version": "0ba9cef642a40799700bdfbede35532a429db132306a6a4528a1f412ccac045a",
+                    "cards": 59,
+                    "tab": "GA 117 06 Matthew and Christ"
+                },
+                {
+                    "name": "GA 117 07 Preparing for Christ",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 07 Preparing for Christ",
+                    "version": "3b1618e693df6555794eea322deca8ace043180ac33d53fedc3fb57e1b6c9cef",
+                    "cards": 52,
+                    "tab": "GA 117 07 Preparing for Christ"
+                },
+                {
+                    "name": "GA 117 08 Group soul and ego",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 08 Group soul and ego",
+                    "version": "ce3fb3ec9a0c1fd27870e5df4c30e67df21e0b220ee1edaf53c4c2a6bccd1afe",
+                    "cards": 58,
+                    "tab": "GA 117 08 Group soul and ego"
+                },
+                {
+                    "name": "GA 117 09 The God within",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 09 The God within",
+                    "version": "e69c19b5edd6f0b4ca5d51c69e379b69e965585149ae712966985f3ed051e43b",
+                    "cards": 58,
+                    "tab": "GA 117 09 The God within"
+                },
+                {
+                    "name": "GA 117 10 The Christmas tree",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 10 The Christmas tree",
+                    "version": "777697d10ef98743c90f9527b963c959e01b57db2642c69949ce45ec091d5f60",
+                    "cards": 53,
+                    "tab": "GA 117 10 The Christmas tree"
+                },
+                {
+                    "name": "GA 117 11 Christmas spirit",
+                    "source": "GA 117 Deeper Secrets of the Gospels.xlsx#GA 117 11 Christmas spirit",
+                    "version": "56df597fef85488c723c47bb0f6954bf838ac3f679971379dff9b1f9b0fc8829",
+                    "cards": 50,
+                    "tab": "GA 117 11 Christmas spirit"
+                }
+            ]
+        },
+        {
+            "file": "GA 117a John and the Other Gospels.xlsx",
+            "bytes": 21723,
+            "sha256": "f9aab067fa0d90297d02ad7de13d8a84328f4beef0ad5485b9e109a553651435",
+            "group": [
+                "GA",
+                "GA 117a John and the Other Gospels"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 117a 01 Lectures 1 and 2",
+                    "source": "GA 117a John and the Other Gospels.xlsx#GA 117a 01 Lectures 1 and 2",
+                    "version": "afe1e18dfac60e17edcab3709648e099130858b8d309ee38299c864ee264c18a",
+                    "cards": 55,
+                    "tab": "GA 117a 01 Lectures 1 and 2"
+                },
+                {
+                    "name": "GA 117a 02 Lectures 3 and 4",
+                    "source": "GA 117a John and the Other Gospels.xlsx#GA 117a 02 Lectures 3 and 4",
+                    "version": "3c3df084cf9d70747144a15e74c12d92cc01bb82818f7311064581df1891574b",
+                    "cards": 52,
+                    "tab": "GA 117a 02 Lectures 3 and 4"
+                },
+                {
+                    "name": "GA 117a 03 5, Druid Mysteries",
+                    "source": "GA 117a John and the Other Gospels.xlsx#GA 117a 03 5, Druid Mysteries",
+                    "version": "ca1c688a8c53ecef8bd6ed5cbe28f513207a86a01726358cd51f099518e8408b",
+                    "cards": 44,
+                    "tab": "GA 117a 03 5, Druid Mysteries"
+                },
+                {
+                    "name": "GA 117a 04 Lectures 6 and 7",
+                    "source": "GA 117a John and the Other Gospels.xlsx#GA 117a 04 Lectures 6 and 7",
+                    "version": "e3a8972de4588e529841e7da67dc672a340b8c507780c394491f04819bfe579c",
+                    "cards": 58,
+                    "tab": "GA 117a 04 Lectures 6 and 7"
+                },
+                {
+                    "name": "GA 117a 05 Lectures 8 and 9",
+                    "source": "GA 117a John and the Other Gospels.xlsx#GA 117a 05 Lectures 8 and 9",
+                    "version": "ca8a387a87fd52af3468f31ec39248080c0680740a24f92dbd2f59c58f77e201",
+                    "cards": 50,
+                    "tab": "GA 117a 05 Lectures 8 and 9"
+                },
+                {
+                    "name": "GA 117a 06 Lectures 10 and 11",
+                    "source": "GA 117a John and the Other Gospels.xlsx#GA 117a 06 Lectures 10 and 11",
+                    "version": "230574826474ccd1d3944a2e2d64151b16904efa5e1807c703f18495a81a0e86",
+                    "cards": 59,
+                    "tab": "GA 117a 06 Lectures 10 and 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 118 Reappearance of Christ.xlsx",
+            "bytes": 44935,
+            "sha256": "c7a6734a3c6ebee6859423d02d1f08cd60cd339bdbace086d6105d8e7fa53c28",
+            "group": [
+                "GA",
+                "GA 118 Reappearance of Christ"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 118 01 Christ in the etheric",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 01 Christ in the etheric",
+                    "version": "ef68bf09575e74c65544d6e8eb36904a6eec05a87bc6a1935dc17b6488a363a6",
+                    "cards": 58,
+                    "tab": "GA 118 01 Christ in the etheric"
+                },
+                {
+                    "name": "GA 118 02 New etheric vision",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 02 New etheric vision",
+                    "version": "86c07688baa4ec2150875cddc4707f562e367275a543b10f49fad7770da310b9",
+                    "cards": 57,
+                    "tab": "GA 118 02 New etheric vision"
+                },
+                {
+                    "name": "GA 118 03 Inner evolution",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 03 Inner evolution",
+                    "version": "253a7d7d07f503f4b70159b01a1c153e78ca284a2d11e51e2e6c53201d93ed9b",
+                    "cards": 56,
+                    "tab": "GA 118 03 Inner evolution"
+                },
+                {
+                    "name": "GA 118 04 New age, Buddha, Paul",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 04 New age, Buddha, Paul",
+                    "version": "8ea3bb32d9ac6e380dcf8fda37f1c0a48f1b49ab747dbcf4ced836c158106296",
+                    "cards": 56,
+                    "tab": "GA 118 04 New age, Buddha, Paul"
+                },
+                {
+                    "name": "GA 118 05 Comets and the Moon",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 05 Comets and the Moon",
+                    "version": "aa7d72908c386036cec03bb4d11f68f8155bf8a9310a577996e20c66780cdfd1",
+                    "cards": 50,
+                    "tab": "GA 118 05 Comets and the Moon"
+                },
+                {
+                    "name": "GA 118 06 Christ reappearing",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 06 Christ reappearing",
+                    "version": "b52e72362cbe294fba6c95171d45c0d2a0ceaa698fe3e34e9c4a8c7116325c80",
+                    "cards": 55,
+                    "tab": "GA 118 06 Christ reappearing"
+                },
+                {
+                    "name": "GA 118 07 Comets and life",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 07 Comets and life",
+                    "version": "85353c48bb991114c61a0c8f42c75aaace9dca0af6c0bda290872609213c012d",
+                    "cards": 36,
+                    "tab": "GA 118 07 Comets and life"
+                },
+                {
+                    "name": "GA 118 08 Sermon on the Mount",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 08 Sermon on the Mount",
+                    "version": "24c909ad49ea1a6e351bc4a4abecafba0ac0eed57a907782e11555d046258809",
+                    "cards": 45,
+                    "tab": "GA 118 08 Sermon on the Mount"
+                },
+                {
+                    "name": "GA 118 09 The return of Christ",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 09 The return of Christ",
+                    "version": "cf3f791254f3079f914526ce7987cf12cf5f35be674f01ed80431369ae9e0efb",
+                    "cards": 58,
+                    "tab": "GA 118 09 The return of Christ"
+                },
+                {
+                    "name": "GA 118 10 The nature of man",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 10 The nature of man",
+                    "version": "a2f544616a7d0a96ab8bf6ecc4221b3916725c9cbcd89609b649cc487da9ae1b",
+                    "cards": 34,
+                    "tab": "GA 118 10 The nature of man"
+                },
+                {
+                    "name": "GA 118 11 Higher worlds",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 11 Higher worlds",
+                    "version": "c64ab0c70a5c325a63a3b65829ad63e0dc40e5f7772485e81fd5742abc11efbe",
+                    "cards": 33,
+                    "tab": "GA 118 11 Higher worlds"
+                },
+                {
+                    "name": "GA 118 12 Heralds of Christ",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 12 Heralds of Christ",
+                    "version": "3c128fee87397340e898840c33d5a727333ae18dd9a1e69f35c766b2419d9a4d",
+                    "cards": 37,
+                    "tab": "GA 118 12 Heralds of Christ"
+                },
+                {
+                    "name": "GA 118 13 Whitsun",
+                    "source": "GA 118 Reappearance of Christ.xlsx#GA 118 13 Whitsun",
+                    "version": "c910bb57a21072f75c2d0b11fd950787090a721ffac5343871dcc1d91ebf54c9",
+                    "cards": 56,
+                    "tab": "GA 118 13 Whitsun"
+                }
+            ]
+        },
+        {
             "file": "GA 119 Macrocosm and Microcosm.xlsx",
             "bytes": 46402,
             "sha256": "b43dd9369d54edf974154bab5f6ed44c44e7bdb2a296644d08a242fbe4a49424",
@@ -14640,6 +14897,108 @@
             ]
         },
         {
+            "file": "GA 125 Paths and Goals of Man.xlsx",
+            "bytes": 45747,
+            "sha256": "9ef697f71fe021bf92274b19b7c945b89777c5e2cdd976ffe8a2832eb3255509",
+            "group": [
+                "GA",
+                "GA 125 Paths and Goals of Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 125 01 Novalis",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 01 Novalis",
+                    "version": "1d549c67448d409bc49751d83a312b38fca4d5cae64a604250d167bcc89edf8d",
+                    "cards": 48,
+                    "tab": "GA 125 01 Novalis"
+                },
+                {
+                    "name": "GA 125 02 Hegel",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 02 Hegel",
+                    "version": "b54a36a0f11b7be2ce99e002ac08a96b580123b6353e76a5114e12192e2f60fb",
+                    "cards": 55,
+                    "tab": "GA 125 02 Hegel"
+                },
+                {
+                    "name": "GA 125 03 Paths and goals 1",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 03 Paths and goals 1",
+                    "version": "977ae01303dbd166d7457ba242a915a3532a9198a1d0fdb5c180025cd3ea84d0",
+                    "cards": 33,
+                    "tab": "GA 125 03 Paths and goals 1"
+                },
+                {
+                    "name": "GA 125 04 Paths and goals 2, 3",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 04 Paths and goals 2, 3",
+                    "version": "e823f2e4180624abe890e468bf792603c163de7713151d92bf7616516ae0eda1",
+                    "cards": 47,
+                    "tab": "GA 125 04 Paths and goals 2, 3"
+                },
+                {
+                    "name": "GA 125 05 Philosophy, science",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 05 Philosophy, science",
+                    "version": "dfae32f67705bb7d0751858bde4f25ae72c303ae4430cc9089d8932fbc1ad6a1",
+                    "cards": 58,
+                    "tab": "GA 125 05 Philosophy, science"
+                },
+                {
+                    "name": "GA 125 06 Self-knowledge",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 06 Self-knowledge",
+                    "version": "2d4bd8df89df63f179f5d0e2d8f6ff1c7a270696623727107a3024d0cd4e65a7",
+                    "cards": 58,
+                    "tab": "GA 125 06 Self-knowledge"
+                },
+                {
+                    "name": "GA 125 07 Portal of Initiation",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 07 Portal of Initiation",
+                    "version": "6cfa99384d5d54bd10553aa805b1d0654afa07c157a6d1427079ada7e5d0eb1b",
+                    "cards": 55,
+                    "tab": "GA 125 07 Portal of Initiation"
+                },
+                {
+                    "name": "GA 125 08 Old texts, Gospels",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 08 Old texts, Gospels",
+                    "version": "1785a1c906efb6c849f2d4f053c7a3be0c77cc71177a0080e8340b86620d6ed3",
+                    "cards": 55,
+                    "tab": "GA 125 08 Old texts, Gospels"
+                },
+                {
+                    "name": "GA 125 09 Imagination",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 09 Imagination",
+                    "version": "62e834d30ad65148a901f0b144b9fedec9f49218eb396706aa8674f4af704990",
+                    "cards": 42,
+                    "tab": "GA 125 09 Imagination"
+                },
+                {
+                    "name": "GA 125 10 Reincarnation, karma",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 10 Reincarnation, karma",
+                    "version": "f7c96b0cff6ad6c15e9d95af2e67a6569171043122e9603890843b14fe87bcf0",
+                    "cards": 44,
+                    "tab": "GA 125 10 Reincarnation, karma"
+                },
+                {
+                    "name": "GA 125 11 Karmic effects",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 11 Karmic effects",
+                    "version": "542c872d12b7266ebb9e91c82b0d35c69562a990439b861f55ae2a8cc81a7707",
+                    "cards": 55,
+                    "tab": "GA 125 11 Karmic effects"
+                },
+                {
+                    "name": "GA 125 12 Christmas in the ages",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 12 Christmas in the ages",
+                    "version": "5dda78b7d54fb689312c71040903ed4a5c945d36837f6d9b73a2b7b11b9fbe65",
+                    "cards": 52,
+                    "tab": "GA 125 12 Christmas in the ages"
+                },
+                {
+                    "name": "GA 125 13 Yuletide",
+                    "source": "GA 125 Paths and Goals of Man.xlsx#GA 125 13 Yuletide",
+                    "version": "07a6663d95dfe90c33dc45dca063fe732db8605418084df081b9f31c54a4d887",
+                    "cards": 46,
+                    "tab": "GA 125 13 Yuletide"
+                }
+            ]
+        },
+        {
             "file": "GA 126 Occult History.xlsx",
             "bytes": 23408,
             "sha256": "44244dfbc4721bfa4babab89edd337b860d6f5c0b054a3bd59445ef7d273c306",
@@ -14689,6 +15048,122 @@
                     "version": "d655d8d51d175ebd50f024b283a7696dcc940a889e166b8e1a733d619c8ad084",
                     "cards": 45,
                     "tab": "GA 126 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 127 Mission of the New Revelation.xlsx",
+            "bytes": 47830,
+            "sha256": "18366e2b53fb808210ccb8fe88330ffb5625704ed09568b0ebdf5b4ac3218c6e",
+            "group": [
+                "GA",
+                "GA 127 Mission of the New Revelation"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 127 01 Ages of humanity",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 01 Ages of humanity",
+                    "version": "a8c21bdff829966467f679775abf4684079539fccc9e60c0c19e45d2f69c9c26",
+                    "cards": 54,
+                    "tab": "GA 127 01 Ages of humanity"
+                },
+                {
+                    "name": "GA 127 02 Morality and karma",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 02 Morality and karma",
+                    "version": "d854e05aef839720f9633c9a87f252d8ed77d94be7ae1c1180a261665de39136",
+                    "cards": 37,
+                    "tab": "GA 127 02 Morality and karma"
+                },
+                {
+                    "name": "GA 127 03 The inner life",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 03 The inner life",
+                    "version": "60d22811c98b8e65a959727782ceaaefa939af5265d700a8944176fe9677f285",
+                    "cards": 45,
+                    "tab": "GA 127 03 The inner life"
+                },
+                {
+                    "name": "GA 127 04 Members of man",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 04 Members of man",
+                    "version": "a7e2b956b6cea725aa82e91edc9ca764e2d37bd1256e319004cc36852ed32891",
+                    "cards": 57,
+                    "tab": "GA 127 04 Members of man"
+                },
+                {
+                    "name": "GA 127 05 Wisdom and piety",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 05 Wisdom and piety",
+                    "version": "629413ee2273a0aa2e750acf2f2360515362c94b3220efa10fcdfa37198ca9e1",
+                    "cards": 45,
+                    "tab": "GA 127 05 Wisdom and piety"
+                },
+                {
+                    "name": "GA 127 06 The ego in childhood",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 06 The ego in childhood",
+                    "version": "0fb3ce7161d4263c96124325cc3ce782650099940e03296c0b98f5000aba611f",
+                    "cards": 55,
+                    "tab": "GA 127 06 The ego in childhood"
+                },
+                {
+                    "name": "GA 127 07 Insight in daily life",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 07 Insight in daily life",
+                    "version": "89270f787c58fdb050e98e63c9c22ff41f1c69bf843c2e4e4e6dde6108fa3119",
+                    "cards": 52,
+                    "tab": "GA 127 07 Insight in daily life"
+                },
+                {
+                    "name": "GA 127 08 Ossian and the Call",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 08 Ossian and the Call",
+                    "version": "a3b86e8ebd9f33da70b834cc59b7ed7b7caa26f5833a4b10e9b819f98adb4d78",
+                    "cards": 46,
+                    "tab": "GA 127 08 Ossian and the Call"
+                },
+                {
+                    "name": "GA 127 09 Moral action",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 09 Moral action",
+                    "version": "5bfef120111849dd0b9870c980b40426eb6e91231f54606fdb6d1cbaece1a10b",
+                    "cards": 41,
+                    "tab": "GA 127 09 Moral action"
+                },
+                {
+                    "name": "GA 127 10 Theosophy, philosophy",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 10 Theosophy, philosophy",
+                    "version": "0fd9cd35fa09ff116e5c3bf5b8eaabb4317e352bde718bd184f8cd8618c976f2",
+                    "cards": 42,
+                    "tab": "GA 127 10 Theosophy, philosophy"
+                },
+                {
+                    "name": "GA 127 11 Original sin, grace",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 11 Original sin, grace",
+                    "version": "d79f617cc7d0315c5a3601e752dc25160f27ee03daabb179c66fc1ac1a79d88c",
+                    "cards": 50,
+                    "tab": "GA 127 11 Original sin, grace"
+                },
+                {
+                    "name": "GA 127 12 Faith, love, hope",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 12 Faith, love, hope",
+                    "version": "52b0559740017bf38598d6421ead5785362e28f25d7a592dfbebbf7e02a8dec7",
+                    "cards": 39,
+                    "tab": "GA 127 12 Faith, love, hope"
+                },
+                {
+                    "name": "GA 127 13 The Soul's Probation",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 13 The Soul's Probation",
+                    "version": "6d4a41873e19b576e2e72090358e1c3f4c5a32ea577c80ad7c4556a0b0024aa0",
+                    "cards": 52,
+                    "tab": "GA 127 13 The Soul's Probation"
+                },
+                {
+                    "name": "GA 127 14 Christmas festival",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 14 Christmas festival",
+                    "version": "07461358b71ea38878c727dab63f6cc8ae6a2310ba28976f09ca47d6a3436192",
+                    "cards": 32,
+                    "tab": "GA 127 14 Christmas festival"
+                },
+                {
+                    "name": "GA 127 15 The Sun Spirit",
+                    "source": "GA 127 Mission of the New Revelation.xlsx#GA 127 15 The Sun Spirit",
+                    "version": "4e487d091805124137cf4b27c5846f7f661c63306d24c985d43793db8008ac65",
+                    "cards": 36,
+                    "tab": "GA 127 15 The Sun Spirit"
                 }
             ]
         },
@@ -15915,6 +16390,108 @@
             ]
         },
         {
+            "file": "GA 143 Three Paths to Christ.xlsx",
+            "bytes": 46742,
+            "sha256": "1b7bef065c62b56fe44da8c8cb9c51551ca0d111f084d33acc222ca00b8f5829",
+            "group": [
+                "GA",
+                "GA 143 Three Paths to Christ"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 143 01 Nervousness, the ego",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 01 Nervousness, the ego",
+                    "version": "dd05067f6eb23c9e5624d674ab5faa3dc42bf4406c12e809f97ee7a3c0e9ea8a",
+                    "cards": 55,
+                    "tab": "GA 143 01 Nervousness, the ego"
+                },
+                {
+                    "name": "GA 143 02 Activity in the ages",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 02 Activity in the ages",
+                    "version": "d57f9bf7ec20b3109c56c37ff88a793a273d4b7f7c51f268cb29899fc6efa5a4",
+                    "cards": 40,
+                    "tab": "GA 143 02 Activity in the ages"
+                },
+                {
+                    "name": "GA 143 03 Knowledge, morality",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 03 Knowledge, morality",
+                    "version": "60ed64dec64eea89a6e4bc67836d80e9e9932c97286aadde72800643d947cc9a",
+                    "cards": 53,
+                    "tab": "GA 143 03 Knowledge, morality"
+                },
+                {
+                    "name": "GA 143 04 Feeling and knowledge",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 04 Feeling and knowledge",
+                    "version": "c1a3d40e8b2673cebc1e1d32230786419d7b21d84136d496e185d750ded24ac2",
+                    "cards": 52,
+                    "tab": "GA 143 04 Feeling and knowledge"
+                },
+                {
+                    "name": "GA 143 05 The subconscious",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 05 The subconscious",
+                    "version": "0b1e5742a5d1b94911424a845d331d5f84935e93b1753e9f7b167216c7b8b8a9",
+                    "cards": 57,
+                    "tab": "GA 143 05 The subconscious"
+                },
+                {
+                    "name": "GA 143 06 Hidden soul powers",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 06 Hidden soul powers",
+                    "version": "3d5e7b20cf55fd609fa9bf9d4c16a28d20cdf48b267702eea52539e02b90d46d",
+                    "cards": 39,
+                    "tab": "GA 143 06 Hidden soul powers"
+                },
+                {
+                    "name": "GA 143 07 Gospels, inner path",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 07 Gospels, inner path",
+                    "version": "abe496e809900e40dfc8db15b13180db705a90091934ae83bf359bf8e142dac7",
+                    "cards": 54,
+                    "tab": "GA 143 07 Gospels, inner path"
+                },
+                {
+                    "name": "GA 143 08 Path of initiation",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 08 Path of initiation",
+                    "version": "6a1a24554794d11b9329592d86510001887bb11a50634540113db8716abc9c5a",
+                    "cards": 56,
+                    "tab": "GA 143 08 Path of initiation"
+                },
+                {
+                    "name": "GA 143 09 Calendar of the Soul",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 09 Calendar of the Soul",
+                    "version": "0fd4d674cbb9bf2fd0b54300c9fba249999ca2d4a0ae2ff24c3ad54a4191dcc3",
+                    "cards": 47,
+                    "tab": "GA 143 09 Calendar of the Soul"
+                },
+                {
+                    "name": "GA 143 10 Heralds of Christ",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 10 Heralds of Christ",
+                    "version": "90fe181f79e8f1d1c9ec5501f6611366338e2d11fb6ee78c706db02070b5f835",
+                    "cards": 55,
+                    "tab": "GA 143 10 Heralds of Christ"
+                },
+                {
+                    "name": "GA 143 11 Fourfold mission",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 11 Fourfold mission",
+                    "version": "36475dfae2d44b4c84108b09d5e681a346880655fd90853f3af422dfb99874c7",
+                    "cards": 50,
+                    "tab": "GA 143 11 Fourfold mission"
+                },
+                {
+                    "name": "GA 143 12 Love in the world",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 12 Love in the world",
+                    "version": "435b084ae4053f1fae49e83d29acba7925a890c560af329c31238e94790635a8",
+                    "cards": 38,
+                    "tab": "GA 143 12 Love in the world"
+                },
+                {
+                    "name": "GA 143 13 Christmas, Novalis",
+                    "source": "GA 143 Three Paths to Christ.xlsx#GA 143 13 Christmas, Novalis",
+                    "version": "28a8fcccd5981471d60b57b952c87ca2580eace9cabe8a05153df75af07248a8",
+                    "cards": 58,
+                    "tab": "GA 143 13 Christmas, Novalis"
+                }
+            ]
+        },
+        {
             "file": "GA 144 Mysteries of the East.xlsx",
             "bytes": 14928,
             "sha256": "8d8a30107398730d2bec9287992ed7c4965b80a84305a622eb7cc3f623cbc2d0",
@@ -16369,6 +16946,73 @@
                     "version": "db46ca04d2d301984f1ca8c11fdc3eeee389e3b2a74073844779c77fbf16d12a",
                     "cards": 58,
                     "tab": "GA 149 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 150 Spirit World and Physical World.xlsx",
+            "bytes": 25733,
+            "sha256": "2041c7599117b4335220a9781c3ed1f5d391fb209f826cf06f6b2f164dc62f41",
+            "group": [
+                "GA",
+                "GA 150 Spirit World and Physical World"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 150 01 Two currents",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 01 Two currents",
+                    "version": "f44206d8c3ff93879a37567976dc74ab94bd509f47877346a12255fb6bf5bc82",
+                    "cards": 60,
+                    "tab": "GA 150 01 Two currents"
+                },
+                {
+                    "name": "GA 150 02 World of the dead",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 02 World of the dead",
+                    "version": "32a6087de9bdc7718167631a1f5cb19a219aa1e55c955952377723758d19703f",
+                    "cards": 37,
+                    "tab": "GA 150 02 World of the dead"
+                },
+                {
+                    "name": "GA 150 03 Influence of the dead",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 03 Influence of the dead",
+                    "version": "026a80815639a44a0ff017a207a7dfee8164a6314d64655e2e9a5abbb4f24eb7",
+                    "cards": 37,
+                    "tab": "GA 150 03 Influence of the dead"
+                },
+                {
+                    "name": "GA 150 04 Macrocosm, microcosm",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 04 Macrocosm, microcosm",
+                    "version": "4d7a42ada2c0006186ab783635a4eac7c1e8b679186fd27cf52a1b5c124abba0",
+                    "cards": 40,
+                    "tab": "GA 150 04 Macrocosm, microcosm"
+                },
+                {
+                    "name": "GA 150 05 Nature and spirit",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 05 Nature and spirit",
+                    "version": "b3f0320b34e4e81a94e54de5416d83afe18811d66b0faf67c4423acc17b0fc88",
+                    "cards": 42,
+                    "tab": "GA 150 05 Nature and spirit"
+                },
+                {
+                    "name": "GA 150 06 Freedom of the soul",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 06 Freedom of the soul",
+                    "version": "18e3d92678369b0ad450979bab54bf320fc133c3191e1a8571a598d02a93acb7",
+                    "cards": 57,
+                    "tab": "GA 150 06 Freedom of the soul"
+                },
+                {
+                    "name": "GA 150 07 Earth winter, Sun",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 07 Earth winter, Sun",
+                    "version": "fefe80ad251b5c9a4eef972dda64346579806136b2ec72a7ba3e2122f7a1a7e5",
+                    "cards": 45,
+                    "tab": "GA 150 07 Earth winter, Sun"
+                },
+                {
+                    "name": "GA 150 08 Power of childhood",
+                    "source": "GA 150 Spirit World and Physical World.xlsx#GA 150 08 Power of childhood",
+                    "version": "5873adbb15579735fc2478b252be73a9191ec6d1d60accad9de3647fa4d8eccd",
+                    "cards": 39,
+                    "tab": "GA 150 08 Power of childhood"
                 }
             ]
         },
