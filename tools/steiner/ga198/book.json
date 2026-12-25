@@ -1,0 +1,25 @@
+{
+  "file": "GA 198 Healing Factors.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA198/English/SOL/",
+  "places": "Dornach, 20 March to 18 July 1920, except 12 (Bern, 9 July)",
+  "tabs": [
+    {"id": "01", "name": "GA 198 Lecture 01", "page": "https://rsarchive.org/Lectures/GA198/English/UNK1956/19200320p01.html"},
+    {"id": "02", "name": "GA 198 Lecture 02", "page": "https://rsarchive.org/Lectures/GA198/English/UNK1956/19200321v01.html"},
+    {"id": "03", "name": "GA 198 Lecture 03", "page": "19200328p01.html"},
+    {"id": "04", "name": "GA 198 Lecture 04", "page": "https://rsarchive.org/Lectures/Easter/19200402a01.html"},
+    {"id": "05", "name": "GA 198 Lecture 05", "page": "https://rsarchive.org/Lectures/Easter/19200403a01.html"},
+    {"id": "06", "name": "GA 198 Lecture 06", "page": "https://rsarchive.org/Lectures/GA198/English/UNK1969/19200530p01.html"},
+    {"id": "07", "name": "GA 198 Lecture 07", "page": "https://rsarchive.org/Lectures/GA198/English/UNK1969/19200603p01.html"},
+    {"id": "08", "name": "GA 198 Lecture 08", "page": "https://rsarchive.org/Lectures/GA198/English/UNK1969/19200606p01.html"},
+    {"id": "09", "name": "GA 198 Lecture 09", "page": "https://rsarchive.org/Lectures/OSpengler/AP1949/19200702p01.html"},
+    {"id": "10", "name": "GA 198 Lecture 10", "page": "19200703p01.html"},
+    {"id": "11", "name": "GA 198 Lecture 11", "page": "19200704p01.html"},
+    {"id": "12a", "name": "GA 198 Lecture 12, I", "page": "19200709p01.html", "from": 1, "to": 18},
+    {"id": "12b", "name": "GA 198 Lecture 12, II", "page": "19200709p01.html", "from": 19},
+    {"id": "13", "name": "GA 198 Lecture 13", "page": "19200710p01.html"},
+    {"id": "14", "name": "GA 198 Lecture 14", "page": "19200711p01.html"},
+    {"id": "15", "name": "GA 198 Lecture 15", "page": "19200716p01.html"},
+    {"id": "16", "name": "GA 198 Lecture 16", "page": "19200717p01.html"},
+    {"id": "17", "name": "GA 198 Lecture 17", "page": "19200718p01.html"}
+  ]
+}

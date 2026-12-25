@@ -1,0 +1,25 @@
+{
+  "file": "GA 196 Spiritual and Social Transformations.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA196/English/SOL/",
+  "places": "Dornach, 9 January to 22 February 1920; 16 to 18 from The History and Actuality of Imperialism (2011), the others SOL",
+  "tabs": [
+    {"id": "01", "name": "GA 196 Lecture 01", "page": "19200109p01.html"},
+    {"id": "02", "name": "GA 196 Lecture 02", "page": "19200110p01.html"},
+    {"id": "03", "name": "GA 196 Lecture 03", "page": "19200111p01.html"},
+    {"id": "04", "name": "GA 196 Lecture 04", "page": "19200116p01.html"},
+    {"id": "05", "name": "GA 196 Lecture 05", "page": "19200117p01.html"},
+    {"id": "06", "name": "GA 196 Lecture 06", "page": "19200118p01.html"},
+    {"id": "07", "name": "GA 196 Lecture 07", "page": "19200130p01.html"},
+    {"id": "08", "name": "GA 196 Lecture 08", "page": "19200131p01.html"},
+    {"id": "09", "name": "GA 196 Lecture 09", "page": "19200201p01.html"},
+    {"id": "10", "name": "GA 196 Lecture 10", "page": "19200206p01.html"},
+    {"id": "11", "name": "GA 196 Lecture 11", "page": "19200207p01.html"},
+    {"id": "12", "name": "GA 196 Lecture 12", "page": "19200208p01.html"},
+    {"id": "13", "name": "GA 196 Lecture 13", "page": "19200213p01.html"},
+    {"id": "14", "name": "GA 196 Lecture 14", "page": "19200214p01.html"},
+    {"id": "15", "name": "GA 196 Lecture 15", "page": "19200215p01.html"},
+    {"id": "16", "name": "GA 196 Lecture 16", "page": "https://rsarchive.org/Lectures/GA196/English/SCR2011/19200220p01.html#1-30 19200220p01.html#31 https://rsarchive.org/Lectures/GA196/English/SCR2011/19200220p01.html#31-34"},
+    {"id": "17", "name": "GA 196 Lecture 17", "page": "https://rsarchive.org/Lectures/GA196/English/SCR2011/19200221p01.html"},
+    {"id": "18", "name": "GA 196 Lecture 18", "page": "https://rsarchive.org/Lectures/GA196/English/SCR2011/19200222p01.html"}
+  ]
+}

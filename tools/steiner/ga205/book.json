@@ -1,0 +1,20 @@
+{
+  "file": "GA 205 World Soul and World Spirit I.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA205/English/SOL/",
+  "places": "Stuttgart, 16 June 1921 (01); Bern, 28 June (02); Dornach, 24 June to 17 July 1921 (03 to 13)",
+  "tabs": [
+    {"id": "01", "name": "GA 205 Lecture 01", "page": "19210616p01.html"},
+    {"id": "02", "name": "GA 205 Lecture 02", "page": "19210628p01.html"},
+    {"id": "03", "name": "GA 205 Lecture 03", "page": "https://rsarchive.org/Lectures/GA205/English/MP1984/19210624p01.html"},
+    {"id": "04", "name": "GA 205 Lecture 04", "page": "https://rsarchive.org/Lectures/GA205/English/MP1984/19210626p01.html"},
+    {"id": "05", "name": "GA 205 Lecture 05", "page": "https://rsarchive.org/Lectures/GA205/English/MP1984/19210701p01.html"},
+    {"id": "06", "name": "GA 205 Lecture 06", "page": "https://rsarchive.org/Lectures/GA205/English/MP1984/19210702p01.html"},
+    {"id": "07", "name": "GA 205 Lecture 07", "page": "https://rsarchive.org/Lectures/GA205/English/MP1984/19210703p01.html 19210703p01.html#28"},
+    {"id": "08", "name": "GA 205 Lecture 08", "page": "19210708p01.html"},
+    {"id": "09", "name": "GA 205 Lecture 09", "page": "19210709p01.html"},
+    {"id": "10", "name": "GA 205 Lecture 10", "page": "19210710p01.html"},
+    {"id": "11", "name": "GA 205 Lecture 11", "page": "19210715p01.html"},
+    {"id": "12", "name": "GA 205 Lecture 12", "page": "19210716p01.html"},
+    {"id": "13", "name": "GA 205 Lecture 13", "page": "19210717p01.html"}
+  ]
+}

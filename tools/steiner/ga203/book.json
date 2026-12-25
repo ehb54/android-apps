@@ -1,0 +1,25 @@
+{
+  "file": "GA 203 Responsibility for World Evolution.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA203/English/SOL/",
+  "places": "Stuttgart, 1 to 16 January (01 to 04), 29 January to 6 February 1921 (08 to 11); Dornach, 21 to 23 January (05 to 07), 8 February (12), 11 March to 1 April (14 to 18); The Hague, 27 February (13)",
+  "tabs": [
+    {"id": "01", "name": "GA 203 Lecture 01", "page": "https://rsarchive.org/Lectures/Christmas/19210101a01.html#1-35 19210101p01.html#36-39 https://rsarchive.org/Lectures/Christmas/19210101a01.html#36"},
+    {"id": "02", "name": "GA 203 Lecture 02", "page": "19210106p01.html"},
+    {"id": "03", "name": "GA 203 Lecture 03", "page": "19210109p01.html"},
+    {"id": "04", "name": "GA 203 Lecture 04", "page": "19210116p01.html"},
+    {"id": "05", "name": "GA 203 Lecture 05", "page": "19210121p01.html"},
+    {"id": "06", "name": "GA 203 Lecture 06", "page": "19210122p01.html"},
+    {"id": "07", "name": "GA 203 Lecture 07", "page": "19210123p01.html"},
+    {"id": "08", "name": "GA 203 Lecture 08", "page": "19210129p01.html"},
+    {"id": "09", "name": "GA 203 Lecture 09", "page": "19210130p01.html"},
+    {"id": "10", "name": "GA 203 Lecture 10", "page": "19210205p01.html"},
+    {"id": "11", "name": "GA 203 Lecture 11", "page": "19210206p01.html"},
+    {"id": "12", "name": "GA 203 Lecture 12", "page": "19210208p01.html"},
+    {"id": "13", "name": "GA 203 Lecture 13", "page": "19210227p01.html"},
+    {"id": "14", "name": "GA 203 Lecture 14", "page": "19210311p01.html"},
+    {"id": "15", "name": "GA 203 Lecture 15", "page": "19210313p01.html"},
+    {"id": "16", "name": "GA 203 Lecture 16", "page": "https://rsarchive.org/Lectures/EastPent/19210327p02.html"},
+    {"id": "17", "name": "GA 203 Lecture 17", "page": "https://rsarchive.org/Lectures/GA203/English/Singles/19210328p01.html#1-13 19210328p01.html#14-23"},
+    {"id": "18", "name": "GA 203 Lecture 18", "page": "19210401p01.html"}
+  ]
+}
