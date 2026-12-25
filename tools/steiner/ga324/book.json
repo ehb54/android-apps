@@ -1,0 +1,14 @@
+{
+  "file": "GA 324 Anthroposophy and Science.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA324/English/MP1991/",
+  "tabs": [
+    {"id": "01", "name": "GA 324 Lecture 01", "page": "19210316p01.html"},
+    {"id": "02", "name": "GA 324 Lecture 02", "page": "19210317p01.html"},
+    {"id": "03", "name": "GA 324 Lecture 03", "page": "19210318p01.html"},
+    {"id": "04", "name": "GA 324 Lecture 04", "page": "19210319p01.html"},
+    {"id": "05", "name": "GA 324 Lecture 05", "page": "19210321p01.html"},
+    {"id": "06", "name": "GA 324 Lecture 06", "page": "19210322p01.html"},
+    {"id": "07", "name": "GA 324 Lecture 07", "page": "19210323a01.html"},
+    {"id": "08", "name": "GA 324 Lecture 08", "page": "19210323p01.html"}
+  ]
+}

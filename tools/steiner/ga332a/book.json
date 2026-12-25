@@ -1,0 +1,20 @@
+{
+  "file": "GA 332a Social Future.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA332a/English/AP1945/",
+  "tabs": [
+    {"id": "01", "name": "GA 332a Lecture 01", "page": "19191024p01.html"},
+    {"id": "02a", "name": "GA 332a Lecture 02a", "page": "19191025p01.html", "from": 1, "to": 28},
+    {"id": "02b", "name": "GA 332a Lecture 02b", "page": "19191025p01.html", "from": 29, "to": 61},
+    {"id": "03", "name": "GA 332a Lecture 03", "page": "19191026p01.html"},
+    {"id": "04a", "name": "GA 332a Lecture 04a", "page": "19191028p01.html", "from": 1, "to": 27},
+    {"id": "04b", "name": "GA 332a Lecture 04b", "page": "19191028p01.html", "from": 28, "to": 54},
+    {"id": "05", "name": "GA 332a Lecture 05", "page": "19191029p01.html"},
+    {"id": "06", "name": "GA 332a Lecture 06", "page": "19191030p01.html"},
+    {"id": "07", "name": "GA 332a Questions 01", "page": "https://rsarchive.org/Lectures/GA332a/English/SOL/19191024.html#51-71"},
+    {"id": "08", "name": "GA 332a Questions 02", "page": "https://rsarchive.org/Lectures/GA332a/English/SOL/19191025.html#62-98"},
+    {"id": "09", "name": "GA 332a Questions 03", "page": "https://rsarchive.org/Lectures/GA332a/English/SOL/19191026.html#50-81"},
+    {"id": "10", "name": "GA 332a Questions 04", "page": "https://rsarchive.org/Lectures/GA332a/English/SOL/19191028.html#56-85"},
+    {"id": "11", "name": "GA 332a Questions 05", "page": "https://rsarchive.org/Lectures/GA332a/English/SOL/19191029.html#47-76"},
+    {"id": "12", "name": "GA 332a Questions 06", "page": "https://rsarchive.org/Lectures/GA332a/English/SOL/19191030.html#48-81"}
+  ]
+}
