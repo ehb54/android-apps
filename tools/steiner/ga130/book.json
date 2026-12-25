@@ -1,0 +1,24 @@
+{
+  "file": "GA 130 Esoteric Christianity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA130/English/RSP1984/",
+  "tabs": [
+    {"id": "01", "name": "GA 130 01 Christ Impulse I", "page": "19110917p01.html"},
+    {"id": "02", "name": "GA 130 02 Christ Impulse II", "page": "19110919p01.html"},
+    {"id": "03", "name": "GA 130 03 Rosicrucian I", "page": "19110927p01.html"},
+    {"id": "04", "name": "GA 130 04 Rosicrucian II", "page": "19110928p01.html"},
+    {"id": "05", "name": "GA 130 05 Jeshu ben Pandira I", "page": "19111104p01.html"},
+    {"id": "06", "name": "GA 130 06 Jeshu ben Pandira II", "page": "19111105p01.html"},
+    {"id": "07", "name": "GA 130 07 Living Christ Impulse", "page": "19111118p02.html 19111120p01.html"},
+    {"id": "08", "name": "GA 130 08 Dawn of occultism", "page": "19120127p02.html 19120129p02.html"},
+    {"id": "09", "name": "GA 130 09 Attitude to karma", "page": "19120208p03.html"},
+    {"id": "10", "name": "GA 130 10 Workings of karma", "page": "19120209p02.html"},
+    {"id": "11", "name": "GA 130 11 Christian Rosenkreutz", "page": "19121218p02.html"},
+    {"id": "12", "name": "GA 130 12 Buddha and Christ", "page": "../Singles/19110921p01.html"},
+    {"id": "13", "name": "GA 130 13 Etherization of blood", "page": "../SOL/19111001p01.html"},
+    {"id": "14", "name": "GA 130 14 Faith, love, hope 1", "page": "../GB1964/19111202p01.html"},
+    {"id": "15", "name": "GA 130 15 Faith, love, hope 2", "page": "../GB1964/19111203p01.html"},
+    {"id": "16", "name": "GA 130 16 Cosmic and human ego", "page": "../Singles/19120109p01.html"},
+    {"id": "17", "name": "GA 130 17 May and June 1912", "page": "../SOL/19120505p01.html ../SOL/19120617p01.html"},
+    {"id": "18", "name": "GA 130 18 Three short lectures", "page": "../SOL/19110129p01.html ../SOL/19111128p01.html ../SOL/19121219p01.html"}
+  ]
+}

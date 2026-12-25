@@ -1,0 +1,12 @@
+{
+  "file": "GA 134 World of the Senses.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA134/English/RSPC1947/",
+  "tabs": [
+    {"id": "01", "name": "GA 134 Lecture 01", "page": "19111227p01.html"},
+    {"id": "02", "name": "GA 134 Lecture 02", "page": "19111228p01.html"},
+    {"id": "03", "name": "GA 134 Lecture 03", "page": "19111229p01.html"},
+    {"id": "04", "name": "GA 134 Lecture 04", "page": "19111230p01.html"},
+    {"id": "05", "name": "GA 134 Lecture 05", "page": "19111231p01.html"},
+    {"id": "06", "name": "GA 134 Lecture 06", "page": "19120101p01.html#1-21"}
+  ]
+}

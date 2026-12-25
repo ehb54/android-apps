@@ -1,0 +1,12 @@
+{
+  "file": "GA 126 Occult History.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA126/English/RSP1982/",
+  "tabs": [
+    {"id": "01", "name": "GA 126 Lecture 01", "page": "19101227p01.html"},
+    {"id": "02", "name": "GA 126 Lecture 02", "page": "19101228p01.html"},
+    {"id": "03", "name": "GA 126 Lecture 03", "page": "19101229p01.html"},
+    {"id": "04", "name": "GA 126 Lecture 04", "page": "19101230p01.html"},
+    {"id": "05", "name": "GA 126 Lecture 05", "page": "19101231p01.html"},
+    {"id": "06", "name": "GA 126 Lecture 06", "page": "19110101p01.html"}
+  ]
+}

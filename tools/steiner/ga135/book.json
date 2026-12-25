@@ -1,0 +1,11 @@
+{
+  "file": "GA 135 Reincarnation and Karma.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA135/English/SBC1977/",
+  "tabs": [
+    {"id": "01", "name": "GA 135 Lecture 01", "page": "19120123p01.html"},
+    {"id": "02", "name": "GA 135 Lecture 02", "page": "19120130p01.html"},
+    {"id": "03", "name": "GA 135 Lecture 03", "page": "19120220p01.html"},
+    {"id": "04", "name": "GA 135 Lecture 04", "page": "19120221p01.html"},
+    {"id": "05", "name": "GA 135 Lecture 05", "page": "19120305p01.html"}
+  ]
+}
