@@ -1,0 +1,17 @@
+{
+  "file": "GA 156 Occult Reading and Occult Hearing.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA156/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 156 01 Man and the world", "page": "../RSP1975/19141003p01.html", "places": "Dornach, 3 October 1914, in the printed translation"},
+    {"id": "02", "name": "GA 156 02 Signs and realities", "page": "../RSP1975/19141004p01.html", "places": "Dornach, 4 October 1914, in the printed translation"},
+    {"id": "03", "name": "GA 156 03 Vowels and consonants", "page": "../RSP1975/19141005p01.html", "places": "Dornach, 5 October 1914, in the printed translation"},
+    {"id": "04", "name": "GA 156 04 Mobility of thought", "page": "../RSP1975/19141006p01.html", "places": "Dornach, 6 October 1914, in the printed translation"},
+    {"id": "05", "name": "GA 156 05 Times of anticipation", "page": "19141007p01.html", "places": "Dornach, 7 October 1914"},
+    {"id": "06", "name": "GA 156 06 Being and ideas 1", "page": "19141212p01.html", "places": "Dornach, 12 December 1914"},
+    {"id": "07", "name": "GA 156 07 Being and ideas 2", "page": "19141213p01.html", "places": "Dornach, 13 December 1914"},
+    {"id": "08", "name": "GA 156 08 Being and ideas 3", "page": "19141219p01.html", "places": "Dornach, 19 December 1914"},
+    {"id": "09", "name": "GA 156 09 Being and ideas 4", "page": "19141220p01.html", "places": "Dornach, 20 December 1914"},
+    {"id": "10", "name": "GA 156 10 Christmas 1", "page": "https://rsarchive.org/Lectures/Festivals/19141226f01.html", "places": "Dornach, 26 December 1914, in the printed translation (Festivals of the Seasons)"},
+    {"id": "11", "name": "GA 156 11 Christmas 2", "page": "https://rsarchive.org/Lectures/Christmas/19141227a01.html", "places": "Dornach, 27 December 1914, in the printed translation (The Festivals and Their Meaning I)"}
+  ]
+}

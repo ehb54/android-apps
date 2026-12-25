@@ -1,0 +1,21 @@
+{
+  "file": "GA 161 Paths to Spiritual Insight.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA161/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 161 01 The fourfold I", "page": "19150109p01.html", "places": "Dornach, 9 January 1915"},
+    {"id": "02", "name": "GA 161 02 The nature of thought", "page": "../Singles/19150110p01.html", "places": "Dornach, 10 January 1915, in the printed translation (Perception of the Nature of Thought)"},
+    {"id": "03", "name": "GA 161 03 Brunetto Latini", "page": "../Singles/19150130p01.html", "places": "Dornach, 30 January 1915, in the printed translation"},
+    {"id": "04", "name": "GA 161 04 Life as a mirror", "page": "../Singles/19150202p01.html", "places": "Dornach, 2 February 1915, in the printed translation"},
+    {"id": "05", "name": "GA 161 05 Maya of the self", "page": "19150205p01.html", "places": "Dornach, 5 February 1915"},
+    {"id": "06", "name": "GA 161 06 Unlived karma", "page": "19150206p01.html", "places": "Dornach, 6 February 1915"},
+    {"id": "07a", "name": "GA 161 07a Art and death 1", "page": "19150207p01.html", "from": 1, "to": 30, "places": "Dornach, 7 February 1915"},
+    {"id": "07b", "name": "GA 161 07b Art and death 2", "page": "19150207p01.html", "from": 31, "to": 81, "places": "Dornach, 7 February 1915, continued"},
+    {"id": "08", "name": "GA 161 08 Head clairvoyance", "page": "19150327p01.html", "places": "Dornach, 27 March 1915"},
+    {"id": "09", "name": "GA 161 09 The Nibelungenlied", "page": "19150328p01.html", "places": "Dornach, 28 March 1915"},
+    {"id": "10", "name": "GA 161 10 Baldur, Good Friday 1", "page": "https://rsarchive.org/Lectures/Festivals/19150402f01.html", "places": "Dornach, 2 April 1915, in the printed translation (Festivals of the Seasons)"},
+    {"id": "11", "name": "GA 161 11 Baldur, Good Friday 2", "page": "https://rsarchive.org/Lectures/Festivals/19150403f01.html", "places": "Dornach, 3 April 1915, in the printed translation (Festivals of the Seasons)"},
+    {"id": "12", "name": "GA 161 12 Brain and ganglia", "page": "19150501p01.html", "places": "Dornach, 1 May 1915"},
+    {"id": "13a", "name": "GA 161 13a Thought and will 1", "page": "19150502p01.html", "from": 1, "to": 40, "places": "Dornach, 2 May 1915"},
+    {"id": "13b", "name": "GA 161 13b Thought and will 2", "page": "19150502p01.html", "from": 41, "to": 71, "places": "Dornach, 2 May 1915, continued"}
+  ]
+}

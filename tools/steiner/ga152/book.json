@@ -1,0 +1,16 @@
+{
+  "file": "GA 152 Precursors to the Mystery of Golgotha.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA152/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 152 01 Occult development", "page": "../RSP1966/19130501p01.html", "places": "London, 1 May 1913, in the printed translation"},
+    {"id": "02", "name": "GA 152 02 Christ then and now", "page": "../RSP1966/19130502p01.html", "places": "London, 2 May 1913, in the printed translation"},
+    {"id": "03", "name": "GA 152 03 Michael impulse 1", "page": "19130518p01.html#1-13 https://rsarchive.org/Lectures/Michaelmas/19130518p01.html", "places": "Stuttgart, 18 May 1913: paragraphs 1 to 13 from the archive's own translation, the rest in the printed one (The Festivals and Their Meaning IV)"},
+    {"id": "04", "name": "GA 152 04 Michael impulse 2", "page": "https://rsarchive.org/Lectures/Michaelmas/19130520p01.html", "places": "Stuttgart, 20 May 1913, in the printed translation (The Festivals and Their Meaning IV)"},
+    {"id": "05", "name": "GA 152 05 Path of Christ", "page": "../Singles/19131014p01.html", "places": "Copenhagen, 14 October 1913, in the printed translation"},
+    {"id": "06", "name": "GA 152 06 Three stages", "page": "19140305p01.html", "places": "Stuttgart, 5 March 1914"},
+    {"id": "07", "name": "GA 152 07 Christ impulse, time", "page": "19140307p01.html", "places": "Pforzheim, 7 March 1914"},
+    {"id": "08", "name": "GA 152 08 Christ, consciousness", "page": "19140330p01.html", "places": "Munich, 30 March 1914"},
+    {"id": "09", "name": "GA 152 09 The Fifth Gospel", "page": "19140527p01.html", "places": "Paris, 27 May 1914"},
+    {"id": "10", "name": "GA 152 10 The four sacrifices", "page": "../Singles/19140601p01.html", "places": "Basel, 1 June 1914, in the printed translation"}
+  ]
+}

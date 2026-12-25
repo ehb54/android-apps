@@ -1,0 +1,19 @@
+{
+  "file": "GA 155 Christ and the Human Soul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA155/English/RSP1972/",
+  "tabs": [
+    {"id": "01", "name": "GA 155 01 Meaning of life 1", "page": "../RSPC1946/19120523p01.html", "places": "Copenhagen, 23 May 1912 (On the Meaning of Life)"},
+    {"id": "02a", "name": "GA 155 02a Meaning of life 2a", "page": "../RSPC1946/19120524p01.html", "from": 1, "to": 31, "places": "Copenhagen, 24 May 1912"},
+    {"id": "02b", "name": "GA 155 02b Meaning of life 2b", "page": "../RSPC1946/19120524p01.html", "from": 32, "to": 64, "places": "Copenhagen, 24 May 1912, continued"},
+    {"id": "03", "name": "GA 155 03 Morality 1", "page": "../SBC1970/19120528p01.html", "places": "Norrköping, 28 May 1912 (The Spiritual Foundation of Morality)"},
+    {"id": "04", "name": "GA 155 04 Morality 2", "page": "../SBC1970/19120529p01.html", "places": "Norrköping, 29 May 1912"},
+    {"id": "05a", "name": "GA 155 05a Morality 3a", "page": "../SBC1970/19120530p01.html", "from": 1, "to": 32, "places": "Norrköping, 30 May 1912"},
+    {"id": "05b", "name": "GA 155 05b Morality 3b", "page": "../SBC1970/19120530p01.html", "from": 33, "to": 62, "places": "Norrköping, 30 May 1912, continued"},
+    {"id": "06", "name": "GA 155 06 Christ and soul 1", "page": "19140712p01.html ../SOL/19140712p01.html#46-47", "places": "Norrköping, 12 July 1914; the last paragraphs, left out of the printed translation, from the archive's own"},
+    {"id": "07a", "name": "GA 155 07a Christianity 1", "page": "../SOL/19140713p01.html", "from": 1, "to": 23, "places": "Norrköping, 13 July 1914, public lecture Anthroposophy and Christianity, from the archive's own translation (SOL)"},
+    {"id": "07b", "name": "GA 155 07b Christianity 2", "page": "../SOL/19140713p01.html", "from": 24, "to": 43, "places": "Norrköping, 13 July 1914, continued"},
+    {"id": "08", "name": "GA 155 08 Christ and soul 2", "page": "19140714p01.html", "places": "Norrköping, 14 July 1914"},
+    {"id": "09", "name": "GA 155 09 Christ and soul 3", "page": "19140715p01.html#1-37 ../SOL/19140715p01.html#38-40 19140715p01.html#38-40", "places": "Norrköping, 15 July 1914; three paragraphs left out of the printed translation from the archive's own"},
+    {"id": "10", "name": "GA 155 10 Christ and soul 4", "page": "19140716p01.html", "places": "Norrköping, 16 July 1914"}
+  ]
+}
