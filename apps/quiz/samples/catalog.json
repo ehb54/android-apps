@@ -8986,6 +8986,234 @@
             ]
         },
         {
+            "file": "GA 090a Self- and God-Knowledge I.xlsx",
+            "bytes": 89610,
+            "sha256": "dc40b9b8d6f59204c17c3e0646f193d8a0435a0a372cf89803d656f101e4c1ec",
+            "group": [
+                "GA",
+                "GA 090a Self- and God-Knowledge I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 090a 01 Wisdom, unity",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 01 Wisdom, unity",
+                    "version": "6e2a55f34942c1ee393b9ef7cef39a9dab1df77d4702a9745aa42ada01f9c4cb",
+                    "cards": 41,
+                    "tab": "GA 090a 01 Wisdom, unity"
+                },
+                {
+                    "name": "GA 090a 02 Races, planets",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 02 Races, planets",
+                    "version": "dae84467377b2ef31574baa32573e4076d1a6246fe202f6f75bdb518ab1109fc",
+                    "cards": 45,
+                    "tab": "GA 090a 02 Races, planets"
+                },
+                {
+                    "name": "GA 090a 03 Pitris, the Logos",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 03 Pitris, the Logos",
+                    "version": "029c4d5282c886a7faf738a465d926c2aab449203b5bc0951bf5723c40dcd322",
+                    "cards": 53,
+                    "tab": "GA 090a 03 Pitris, the Logos"
+                },
+                {
+                    "name": "GA 090a 04 The aura",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 04 The aura",
+                    "version": "5cfd748a5ea7988044a570aa904471b8eac585c06b225d779b5754941ce1db03",
+                    "cards": 39,
+                    "tab": "GA 090a 04 The aura"
+                },
+                {
+                    "name": "GA 090a 05 Devachan",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 05 Devachan",
+                    "version": "37286132d173f9b95f573f6bbcd0669063c66c5cab9b7c3d78e46f7a3a855e3d",
+                    "cards": 41,
+                    "tab": "GA 090a 05 Devachan"
+                },
+                {
+                    "name": "GA 090a 06 Genesis and rounds",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 06 Genesis and rounds",
+                    "version": "0dd4fb5b53efcae1f7f1c34be8322a7daef195cb6d4a59e8b7cd1f12533a711b",
+                    "cards": 46,
+                    "tab": "GA 090a 06 Genesis and rounds"
+                },
+                {
+                    "name": "GA 090a 07 The path, Buddha",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 07 The path, Buddha",
+                    "version": "bc3f9f374ee824aac9d041df408c79aba517cca32c963ae444bcca0523db09f1",
+                    "cards": 52,
+                    "tab": "GA 090a 07 The path, Buddha"
+                },
+                {
+                    "name": "GA 090a 08 Genesis",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 08 Genesis",
+                    "version": "4859b67a01a326e42a403d59112287e2603f1563f52cef4b847ce16f6db5a568",
+                    "cards": 39,
+                    "tab": "GA 090a 08 Genesis"
+                },
+                {
+                    "name": "GA 090a 09 Apocalypse I, II",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 09 Apocalypse I, II",
+                    "version": "9d36bd3b00dc2416a838f9a9421b90a106e4e0a40905b128c14d058a35fb3aaf",
+                    "cards": 41,
+                    "tab": "GA 090a 09 Apocalypse I, II"
+                },
+                {
+                    "name": "GA 090a 10 Old Testament",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 10 Old Testament",
+                    "version": "42211c700ee7e084d369cf062ee7bef89c2ffc1989d0e7c4bebdf5d408ae690e",
+                    "cards": 28,
+                    "tab": "GA 090a 10 Old Testament"
+                },
+                {
+                    "name": "GA 090a 11 Coming rounds",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 11 Coming rounds",
+                    "version": "caaff77e2f833b0f23c0114c335d5d3d07d7ad6c035716f89e4b44ade12ef1c7",
+                    "cards": 51,
+                    "tab": "GA 090a 11 Coming rounds"
+                },
+                {
+                    "name": "GA 090a 12 Senses, evil",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 12 Senses, evil",
+                    "version": "700577bc3fb69a95608f1589ccab15dc9c849fa2078f61bde2e6899029d7fd2b",
+                    "cards": 44,
+                    "tab": "GA 090a 12 Senses, evil"
+                },
+                {
+                    "name": "GA 090a 13 Karma",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 13 Karma",
+                    "version": "026d28b115a6e425627500a50e18a0862d6759842a13ebe7d7220441b111a74c",
+                    "cards": 38,
+                    "tab": "GA 090a 13 Karma"
+                },
+                {
+                    "name": "GA 090a 14 Past, knowledge",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 14 Past, knowledge",
+                    "version": "7ebf1999b48fa31c2ae8256d2159a402c39b5973e2a8228eb6e3966216a3139b",
+                    "cards": 46,
+                    "tab": "GA 090a 14 Past, knowledge"
+                },
+                {
+                    "name": "GA 090a 15 Atlantis, fire",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 15 Atlantis, fire",
+                    "version": "ad3a0d675ba50fcd9fe43e6d9efe1bca15d15c23f8e6fc711346af996899ac14",
+                    "cards": 49,
+                    "tab": "GA 090a 15 Atlantis, fire"
+                },
+                {
+                    "name": "GA 090a 16 Bible research",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 16 Bible research",
+                    "version": "6ce29b8c8dc5448d5f60cd81303c027c00f4bfa32776e83084d1e97736003a96",
+                    "cards": 44,
+                    "tab": "GA 090a 16 Bible research"
+                },
+                {
+                    "name": "GA 090a 17 Gospels, initiation",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 17 Gospels, initiation",
+                    "version": "7920c5f820f80d4630f522fa25dfdb8ad8238274a317da6eb3dbe6f7426058f3",
+                    "cards": 56,
+                    "tab": "GA 090a 17 Gospels, initiation"
+                },
+                {
+                    "name": "GA 090a 18 Development",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 18 Development",
+                    "version": "ea90b13b76d03f6417c0d88e3931c61ae87be4cfbd03bbdd2a50a3fb822b5b1f",
+                    "cards": 33,
+                    "tab": "GA 090a 18 Development"
+                },
+                {
+                    "name": "GA 090a 19 Man's structure",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 19 Man's structure",
+                    "version": "a25b8f5b2f2a7f6a3bd2f378c7b9ee5a130dfadc0afad9503fd62f84b53306d9",
+                    "cards": 46,
+                    "tab": "GA 090a 19 Man's structure"
+                },
+                {
+                    "name": "GA 090a 20 Rounds, planets",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 20 Rounds, planets",
+                    "version": "5434e75adc8db8652a7380f5b32e558cafcc68918745cb5efc2335929a4f64b0",
+                    "cards": 54,
+                    "tab": "GA 090a 20 Rounds, planets"
+                },
+                {
+                    "name": "GA 090a 21 Medieval wisdom",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 21 Medieval wisdom",
+                    "version": "fcfac067d593cc9afcaea4f5354ca113cf71e90ecb4c5dd27168c75e8b271aab",
+                    "cards": 37,
+                    "tab": "GA 090a 21 Medieval wisdom"
+                },
+                {
+                    "name": "GA 090a 22 Apocalypse, Oct 10",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 22 Apocalypse, Oct 10",
+                    "version": "1005f55986a51208faaa47a700a58551d288f1d58ceb811a4588854cc4522e40",
+                    "cards": 38,
+                    "tab": "GA 090a 22 Apocalypse, Oct 10"
+                },
+                {
+                    "name": "GA 090a 23 Apocalypse, Oct 17",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 23 Apocalypse, Oct 17",
+                    "version": "42dde931bcc9379750671314d48e7fa4913733a26ce013a0eb3fb087e43f1a48",
+                    "cards": 27,
+                    "tab": "GA 090a 23 Apocalypse, Oct 17"
+                },
+                {
+                    "name": "GA 090a 24 Apocalypse, Oct 24",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 24 Apocalypse, Oct 24",
+                    "version": "2aa71d7565a854be664795da045acb0817b2facad57c6eea8d0f8ba97b18821e",
+                    "cards": 34,
+                    "tab": "GA 090a 24 Apocalypse, Oct 24"
+                },
+                {
+                    "name": "GA 090a 25 Clairvoyance",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 25 Clairvoyance",
+                    "version": "40f150d596a5ad58ac79579434dc2bcd2e243e4723f9f44451f28c3d70a7b36f",
+                    "cards": 34,
+                    "tab": "GA 090a 25 Clairvoyance"
+                },
+                {
+                    "name": "GA 090a 26 Apocalypse, Nov 1",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 26 Apocalypse, Nov 1",
+                    "version": "dffd7e5ec6e285f8da2cff8313dff0abc56c61fb2369031709e7f5ef11e81d3d",
+                    "cards": 41,
+                    "tab": "GA 090a 26 Apocalypse, Nov 1"
+                },
+                {
+                    "name": "GA 090a 27 Apocalypse, Nov 7-14",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 27 Apocalypse, Nov 7-14",
+                    "version": "e762c02b696827bf7018417767849dc81afaacfa0ea71fae30f7999a64ad0fa8",
+                    "cards": 29,
+                    "tab": "GA 090a 27 Apocalypse, Nov 7-14"
+                },
+                {
+                    "name": "GA 090a 28 Sub-races, culture",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 28 Sub-races, culture",
+                    "version": "1fad7998ee2d4f13d5fed8dc1e996dbd98ec345e4edde6b5ab88f1c5777c4784",
+                    "cards": 51,
+                    "tab": "GA 090a 28 Sub-races, culture"
+                },
+                {
+                    "name": "GA 090a 29 Birth of the Light",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 29 Birth of the Light",
+                    "version": "251411614d91bd669b72764056db1b0084ab44e4bf795677acbe52923f631cfd",
+                    "cards": 42,
+                    "tab": "GA 090a 29 Birth of the Light"
+                },
+                {
+                    "name": "GA 090a 30 Races, the sexes",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 30 Races, the sexes",
+                    "version": "695725a4d4e763147e2e634fe8cb32424056c24f87d9b96d366bde5baea61a4b",
+                    "cards": 49,
+                    "tab": "GA 090a 30 Races, the sexes"
+                },
+                {
+                    "name": "GA 090a 31 The Three Magi",
+                    "source": "GA 090a Self- and God-Knowledge I.xlsx#GA 090a 31 The Three Magi",
+                    "version": "3428a39f73da15bf48b1fc8987431bbecc9352e2aec5a24959a6de04961fe65f",
+                    "cards": 30,
+                    "tab": "GA 090a 31 The Three Magi"
+                }
+            ]
+        },
+        {
             "file": "GA 093 Temple Legend.xlsx",
             "bytes": 72939,
             "sha256": "8bb6c06c5e3f81303e4b79c232a8d2f6e90f4a8699f456458cf71f6e92f8ddfb",
