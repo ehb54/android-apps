@@ -1,0 +1,24 @@
+{
+  "file": "GA 067 The Eternal in the Human Soul.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA067/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 067 Lecture 01", "page": "19180124p01.html"},
+    {"id": "02", "name": "GA 067 Lecture 02", "page": "19180207p01.html"},
+    {"id": "03a", "name": "GA 067 Lecture 03a", "page": "19180221p01.html", "from": 1, "to": 17},
+    {"id": "03b", "name": "GA 067 Lecture 03b", "page": "19180221p01.html", "from": 18, "to": 48},
+    {"id": "04a", "name": "GA 067 Lecture 04a", "page": "19180228p01.html", "from": 1, "to": 15},
+    {"id": "04b", "name": "GA 067 Lecture 04b", "page": "19180228p01.html", "from": 16, "to": 29},
+    {"id": "05a", "name": "GA 067 Lecture 05a", "page": "19180307p01.html", "from": 1, "to": 18},
+    {"id": "05b", "name": "GA 067 Lecture 05b", "page": "19180307p01.html", "from": 19, "to": 34},
+    {"id": "06a", "name": "GA 067 Lecture 06a", "page": "19180314p01.html", "from": 1, "to": 17},
+    {"id": "06b", "name": "GA 067 Lecture 06b", "page": "19180314p01.html", "from": 18, "to": 33},
+    {"id": "07a", "name": "GA 067 Lecture 07a", "page": "../Singles/19180321p01.html", "from": 1, "to": 21},
+    {"id": "07b", "name": "GA 067 Lecture 07b", "page": "../Singles/19180321p01.html", "from": 22, "to": 37},
+    {"id": "08a", "name": "GA 067 Lecture 08a", "page": "19180415p01.html", "from": 1, "to": 26},
+    {"id": "08b", "name": "GA 067 Lecture 08b", "page": "19180415p01.html", "from": 27, "to": 43},
+    {"id": "09a", "name": "GA 067 Lecture 09a", "page": "19180418p01.html", "from": 1, "to": 13},
+    {"id": "09b", "name": "GA 067 Lecture 09b", "page": "19180418p01.html", "from": 14, "to": 28},
+    {"id": "10a", "name": "GA 067 Lecture 10a", "page": "19180420p01.html", "from": 1, "to": 17},
+    {"id": "10b", "name": "GA 067 Lecture 10b", "page": "19180420p01.html", "from": 18, "to": 35}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "file": "GA 064 From a Fateful Time.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA064/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 064 Lecture 01a", "page": "19141029p01.html", "from": 1, "to": 42},
+    {"id": "01b", "name": "GA 064 Lecture 01b", "page": "19141029p01.html", "from": 43, "to": 86},
+    {"id": "02a", "name": "GA 064 Lecture 02a", "page": "19141105p01.html", "from": 1, "to": 42},
+    {"id": "02b", "name": "GA 064 Lecture 02b", "page": "19141105p01.html", "from": 43, "to": 79},
+    {"id": "03", "name": "GA 064 Lecture 03", "page": "19141126p01.html"},
+    {"id": "04a", "name": "GA 064 Lecture 04a", "page": "19141127p01.html", "from": 1, "to": 17},
+    {"id": "04b", "name": "GA 064 Lecture 04b", "page": "19141127p01.html", "from": 18, "to": 39},
+    {"id": "05", "name": "GA 064 Lecture 05", "page": "19150114p01.html"},
+    {"id": "06", "name": "GA 064 Lecture 06", "page": "19150115p01.html"},
+    {"id": "07a", "name": "GA 064 Lecture 07a", "page": "19150225p01.html", "from": 1, "to": 27},
+    {"id": "07b", "name": "GA 064 Lecture 07b", "page": "19150225p01.html", "from": 28, "to": 79},
+    {"id": "08a", "name": "GA 064 Lecture 08a", "page": "19150226p01.html", "from": 1, "to": 25},
+    {"id": "08b", "name": "GA 064 Lecture 08b", "page": "19150226p01.html", "from": 26, "to": 46},
+    {"id": "09a", "name": "GA 064 Lecture 09a", "page": "19150304p01.html", "from": 1, "to": 31},
+    {"id": "09b", "name": "GA 064 Lecture 09b", "page": "19150304p01.html", "from": 32, "to": 63},
+    {"id": "10a", "name": "GA 064 Lecture 10a", "page": "19150312p01.html", "from": 1, "to": 17},
+    {"id": "10b", "name": "GA 064 Lecture 10b", "page": "19150312p01.html", "from": 18, "to": 45},
+    {"id": "11a", "name": "GA 064 Lecture 11a", "page": "19151128p01.html", "from": 1, "to": 17},
+    {"id": "11b", "name": "GA 064 Lecture 11b", "page": "19151128p01.html", "from": 18, "to": 34},
+    {"id": "12a", "name": "GA 064 Lecture 12a", "page": "19150422p01.html", "from": 1, "to": 19},
+    {"id": "12b", "name": "GA 064 Lecture 12b", "page": "19150422p01.html", "from": 20, "to": 47},
+    {"id": "13", "name": "GA 064 Lecture 13", "page": "19150416p01.html"},
+    {"id": "14", "name": "GA 064 Lecture 14", "page": "19150423p01.html"}
+  ]
+}

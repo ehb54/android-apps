@@ -1,0 +1,19 @@
+{
+  "file": "GA 066 Mind and Matter.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA066/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 066 Lecture 01", "page": "19170215p01.html"},
+    {"id": "02a", "name": "GA 066 Lecture 02a", "page": "19170217p01.html", "from": 1, "to": 14},
+    {"id": "02b", "name": "GA 066 Lecture 02b", "page": "19170217p01.html", "from": 15, "to": 30},
+    {"id": "03a", "name": "GA 066 Lecture 03a", "page": "19170301p01.html", "from": 1, "to": 13},
+    {"id": "03b", "name": "GA 066 Lecture 03b", "page": "19170301p01.html", "from": 14, "to": 30},
+    {"id": "04a", "name": "GA 066 Lecture 04a", "page": "../PS1995/19170315p02.html", "from": 1, "to": 16},
+    {"id": "04b", "name": "GA 066 Lecture 04b", "page": "../PS1995/19170315p02.html", "from": 17, "to": 46},
+    {"id": "05a", "name": "GA 066 Lecture 05a", "page": "../PS1995/19170317p02.html", "from": 1, "to": 32},
+    {"id": "05b", "name": "GA 066 Lecture 05b", "page": "../PS1995/19170317p02.html", "from": 33, "to": 58},
+    {"id": "06a", "name": "GA 066 Lecture 06a", "page": "19170322p01.html", "from": 1, "to": 17},
+    {"id": "06b", "name": "GA 066 Lecture 06b", "page": "19170322p01.html", "from": 18, "to": 45},
+    {"id": "07a", "name": "GA 066 Lecture 07a", "page": "19170331p01.html", "from": 1, "to": 27},
+    {"id": "07b", "name": "GA 066 Lecture 07b", "page": "19170331p01.html", "from": 28, "to": 45}
+  ]
+}

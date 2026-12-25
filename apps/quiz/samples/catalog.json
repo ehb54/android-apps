@@ -4508,6 +4508,638 @@
             ]
         },
         {
+            "file": "GA 064 From a Fateful Time.xlsx",
+            "bytes": 77885,
+            "sha256": "ce7133bc0b7222f7675835c12c1829df6752866054d93f412b231b45c8e4bdbb",
+            "group": [
+                "GA",
+                "GA 064 From a Fateful Time"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 064 Lecture 01a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 01a",
+                    "version": "285ac139c166a31c57d21918418774e00d4b675e4d208e5932b90e00ed59f531",
+                    "cards": 47,
+                    "tab": "GA 064 Lecture 01a"
+                },
+                {
+                    "name": "GA 064 Lecture 01b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 01b",
+                    "version": "ab0fa21e44122118e2d1a7c4fbfd9d0697e2e06b9d1bfaa6d84e26e6c474502a",
+                    "cards": 46,
+                    "tab": "GA 064 Lecture 01b"
+                },
+                {
+                    "name": "GA 064 Lecture 02a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 02a",
+                    "version": "357e652626265d33826063ec47ebdf6f42b6a3dcbc7b98e147e0cb2383e27aaa",
+                    "cards": 47,
+                    "tab": "GA 064 Lecture 02a"
+                },
+                {
+                    "name": "GA 064 Lecture 02b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 02b",
+                    "version": "071d41fe0cbfe5423e7cd36295ca2cfb97b4105410862602fb771bd9f72e64ad",
+                    "cards": 48,
+                    "tab": "GA 064 Lecture 02b"
+                },
+                {
+                    "name": "GA 064 Lecture 03",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 03",
+                    "version": "7efd71ed3878b02b4b173f1ca807a1ef3b25f5fdfeef0d1929869c4242a2d702",
+                    "cards": 57,
+                    "tab": "GA 064 Lecture 03"
+                },
+                {
+                    "name": "GA 064 Lecture 04a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 04a",
+                    "version": "8f7fbc3be1035bfe403a3e94eda553b90b18cac7673b010b2164c94e3be8f91b",
+                    "cards": 45,
+                    "tab": "GA 064 Lecture 04a"
+                },
+                {
+                    "name": "GA 064 Lecture 04b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 04b",
+                    "version": "622b9650bc363033c346da835eaceb5ec3da76ed46c779ebbe09bbdfba980e52",
+                    "cards": 56,
+                    "tab": "GA 064 Lecture 04b"
+                },
+                {
+                    "name": "GA 064 Lecture 05",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 05",
+                    "version": "d42ca5f02377e62ec9004fe36b1d689ae2089c75f57f8385b80cf6552229e07e",
+                    "cards": 59,
+                    "tab": "GA 064 Lecture 05"
+                },
+                {
+                    "name": "GA 064 Lecture 06",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 06",
+                    "version": "80fc8507a30862fb45c2f5e2566686f74cb7c99a8fa8b66be38acf2b0066074d",
+                    "cards": 58,
+                    "tab": "GA 064 Lecture 06"
+                },
+                {
+                    "name": "GA 064 Lecture 07a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 07a",
+                    "version": "893d5810be6fd893497f89b93db77b932c4f4f78a162586d9727b5dc2f16b1a6",
+                    "cards": 47,
+                    "tab": "GA 064 Lecture 07a"
+                },
+                {
+                    "name": "GA 064 Lecture 07b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 07b",
+                    "version": "c53727a3963969edf8c717fd671f5825b2dcade4cc00c892121e3edf2ef0616e",
+                    "cards": 50,
+                    "tab": "GA 064 Lecture 07b"
+                },
+                {
+                    "name": "GA 064 Lecture 08a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 08a",
+                    "version": "0d5af9fb34d9883ad5de06c78e85518ac4f6f23ce5207178cd06619e2290c682",
+                    "cards": 45,
+                    "tab": "GA 064 Lecture 08a"
+                },
+                {
+                    "name": "GA 064 Lecture 08b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 08b",
+                    "version": "b0b2a004f1fa1ea86a86f676876b4fb27207cd31bc28fd483f2fe0e933997b5b",
+                    "cards": 47,
+                    "tab": "GA 064 Lecture 08b"
+                },
+                {
+                    "name": "GA 064 Lecture 09a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 09a",
+                    "version": "927d1d088d3a85248a7364b42f6e50746e21e8b80fe779eb348e8bb322967c41",
+                    "cards": 51,
+                    "tab": "GA 064 Lecture 09a"
+                },
+                {
+                    "name": "GA 064 Lecture 09b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 09b",
+                    "version": "5b7b12ed2def548acf149ef34bbbb8598c2a6c75ace899e912713060e74cc049",
+                    "cards": 45,
+                    "tab": "GA 064 Lecture 09b"
+                },
+                {
+                    "name": "GA 064 Lecture 10a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 10a",
+                    "version": "1317f59408eb3248dbd1a91ca8316b6fb881bd8ea65faa9ef47552121dd5779f",
+                    "cards": 47,
+                    "tab": "GA 064 Lecture 10a"
+                },
+                {
+                    "name": "GA 064 Lecture 10b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 10b",
+                    "version": "312354300bc47b12a20a7ab79f012c3c2ad64f4263abe649109ad643f8612bca",
+                    "cards": 49,
+                    "tab": "GA 064 Lecture 10b"
+                },
+                {
+                    "name": "GA 064 Lecture 11a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 11a",
+                    "version": "ff849e8f2e3613edcf1817c2d6b2c03839e1606829005d931e49b6c7a2e153d8",
+                    "cards": 51,
+                    "tab": "GA 064 Lecture 11a"
+                },
+                {
+                    "name": "GA 064 Lecture 11b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 11b",
+                    "version": "80dbd9b9d1e8b9f8e61e7447ab87636e1c18577ccd49d65541ec6d8640c7786a",
+                    "cards": 52,
+                    "tab": "GA 064 Lecture 11b"
+                },
+                {
+                    "name": "GA 064 Lecture 12a",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 12a",
+                    "version": "e814726f509fb6ed26ef6625b3ce0e1c13957cdbd7d967d51ecd2d111a598379",
+                    "cards": 52,
+                    "tab": "GA 064 Lecture 12a"
+                },
+                {
+                    "name": "GA 064 Lecture 12b",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 12b",
+                    "version": "0230b531a6a1f0321bee2cfe2c85e4fc7318c002e6770b628b0935ab1bd4f9fa",
+                    "cards": 58,
+                    "tab": "GA 064 Lecture 12b"
+                },
+                {
+                    "name": "GA 064 Lecture 13",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 13",
+                    "version": "518e3ba9cd79bc2a7586fc1eb2ff27481664cac53bf760cf8c5a31e5d8378ff6",
+                    "cards": 35,
+                    "tab": "GA 064 Lecture 13"
+                },
+                {
+                    "name": "GA 064 Lecture 14",
+                    "source": "GA 064 From a Fateful Time.xlsx#GA 064 Lecture 14",
+                    "version": "5cef4e8a92bbfe99f06bcd83807edbb51d12880ad0f10ab8cb1470ca30135106",
+                    "cards": 39,
+                    "tab": "GA 064 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 065 Central European Spiritual Life.xlsx",
+            "bytes": 103939,
+            "sha256": "34d72419384eb36dd7a870a1e2f7772b0d90459054ce6cb8e2c65c7db074e4f9",
+            "group": [
+                "GA",
+                "GA 065 Central European Spiritual Life"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 065 Lecture 01a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 01a",
+                    "version": "36438583c5cf4726c96e873e8abfdafe6fc8e5a27bea373f31681915b1f5dd9b",
+                    "cards": 47,
+                    "tab": "GA 065 Lecture 01a"
+                },
+                {
+                    "name": "GA 065 Lecture 01b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 01b",
+                    "version": "5280c6cff7b51a8d3b42aceb9f39eb8415fd391660bcc9cae5fa95c8cb0203da",
+                    "cards": 48,
+                    "tab": "GA 065 Lecture 01b"
+                },
+                {
+                    "name": "GA 065 Lecture 02a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 02a",
+                    "version": "69a5ab9b8f97eb6cb7effa469c10aad379d81ea725d392787ea7f01c1c98b501",
+                    "cards": 46,
+                    "tab": "GA 065 Lecture 02a"
+                },
+                {
+                    "name": "GA 065 Lecture 02b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 02b",
+                    "version": "5eeb11b55816410f878b7f0a0ee438321bf25c9061ee073166146fe4720b77ae",
+                    "cards": 47,
+                    "tab": "GA 065 Lecture 02b"
+                },
+                {
+                    "name": "GA 065 Lecture 03a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 03a",
+                    "version": "5e9439ac6fd6abb9c897d66687725dabb09307012069e784d473b4c5dd41e453",
+                    "cards": 53,
+                    "tab": "GA 065 Lecture 03a"
+                },
+                {
+                    "name": "GA 065 Lecture 03b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 03b",
+                    "version": "501723f54d1dc5be797f09eba7b38ccf3bfc70e07c33b4faea57fcd94b167350",
+                    "cards": 53,
+                    "tab": "GA 065 Lecture 03b"
+                },
+                {
+                    "name": "GA 065 Lecture 04a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 04a",
+                    "version": "f5a71a77cdbd947947e0626744719d572ff85b9510e536683a3cb9c52a3a4dc9",
+                    "cards": 49,
+                    "tab": "GA 065 Lecture 04a"
+                },
+                {
+                    "name": "GA 065 Lecture 04b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 04b",
+                    "version": "fc39089e1e8d0701b6aaed229601a8eed9a14040ce24dd8383f7e90994cd448d",
+                    "cards": 49,
+                    "tab": "GA 065 Lecture 04b"
+                },
+                {
+                    "name": "GA 065 Lecture 05a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 05a",
+                    "version": "fdac2a08b8dbf05448e06e0b35323600ea25ea3cee45260450a84c86c14e91ed",
+                    "cards": 54,
+                    "tab": "GA 065 Lecture 05a"
+                },
+                {
+                    "name": "GA 065 Lecture 05b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 05b",
+                    "version": "cc368cb6ee186b7ccc5c9dc71f5c5819df831786e2ee0495a793f455093357b0",
+                    "cards": 52,
+                    "tab": "GA 065 Lecture 05b"
+                },
+                {
+                    "name": "GA 065 Lecture 06a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 06a",
+                    "version": "568bddf8cdb5dfe0edbaab256d3b5ad91eace3cc18a602194e0e82c333c1c261",
+                    "cards": 47,
+                    "tab": "GA 065 Lecture 06a"
+                },
+                {
+                    "name": "GA 065 Lecture 06b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 06b",
+                    "version": "d0f7c883dac72e4d876ce4eb15e68c82ad74918e1c4f1e7c3d2c20325745b6d3",
+                    "cards": 48,
+                    "tab": "GA 065 Lecture 06b"
+                },
+                {
+                    "name": "GA 065 Lecture 07a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 07a",
+                    "version": "530ca812ba5ef46bc39fe035586cc00904635edb8a8711917dcfbe50106e29fb",
+                    "cards": 43,
+                    "tab": "GA 065 Lecture 07a"
+                },
+                {
+                    "name": "GA 065 Lecture 07b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 07b",
+                    "version": "8e2ad42d37dd04ced81cab805e83bcc8424ce720b086e908a1b837c749f968f2",
+                    "cards": 48,
+                    "tab": "GA 065 Lecture 07b"
+                },
+                {
+                    "name": "GA 065 Lecture 08a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 08a",
+                    "version": "0c02a31a41b1ffcadef81053b302aa0eafcc73a538bfc68586bbf04c1bb671ea",
+                    "cards": 55,
+                    "tab": "GA 065 Lecture 08a"
+                },
+                {
+                    "name": "GA 065 Lecture 08b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 08b",
+                    "version": "878c83bf439447fcd758777667bf1049e3870da0918b317119831a36aac93f63",
+                    "cards": 56,
+                    "tab": "GA 065 Lecture 08b"
+                },
+                {
+                    "name": "GA 065 Lecture 09a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 09a",
+                    "version": "6a698dc14660515d05325a0b2bc1ba6cb32977ab0d454a3672c16c33bd046473",
+                    "cards": 52,
+                    "tab": "GA 065 Lecture 09a"
+                },
+                {
+                    "name": "GA 065 Lecture 09b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 09b",
+                    "version": "a649f8e1dd3f0b61aafb503592c239d575ced3480ab0ea89f26afe1bce4f9f67",
+                    "cards": 51,
+                    "tab": "GA 065 Lecture 09b"
+                },
+                {
+                    "name": "GA 065 Lecture 10a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 10a",
+                    "version": "494a2d8d86680a1ecdaa2ea0a99692730d22b3adc1eec5ddffd307dc9b8d88a8",
+                    "cards": 57,
+                    "tab": "GA 065 Lecture 10a"
+                },
+                {
+                    "name": "GA 065 Lecture 10b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 10b",
+                    "version": "2db97741ed221ef3cdbb65d0ea0b8419fec36ee357ea1b0fb7a640f8f78aba02",
+                    "cards": 57,
+                    "tab": "GA 065 Lecture 10b"
+                },
+                {
+                    "name": "GA 065 Lecture 11a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 11a",
+                    "version": "dbbd96ae55add1039a099af6041a9e3379b01c7850a25ac2d3562ee143994ac8",
+                    "cards": 43,
+                    "tab": "GA 065 Lecture 11a"
+                },
+                {
+                    "name": "GA 065 Lecture 11b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 11b",
+                    "version": "2e3f68cc6c9ddc2cd89b21351b5b50c94b9d072760cd84d7d56181e75b5ca238",
+                    "cards": 48,
+                    "tab": "GA 065 Lecture 11b"
+                },
+                {
+                    "name": "GA 065 Lecture 12a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 12a",
+                    "version": "e57896c6bdf867bd9a1c0d4e7c6a6ab2f2b460fdf7934015f027ccdeff3886e9",
+                    "cards": 53,
+                    "tab": "GA 065 Lecture 12a"
+                },
+                {
+                    "name": "GA 065 Lecture 12b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 12b",
+                    "version": "99bb3db8a603d6553438254bfed7b412b1a7e960ef495beeabb49c057161b9a4",
+                    "cards": 54,
+                    "tab": "GA 065 Lecture 12b"
+                },
+                {
+                    "name": "GA 065 Lecture 13a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 13a",
+                    "version": "f4038348a518076b771adafcc3c62ca802860f9fcf83bf4d09853c737ff25d18",
+                    "cards": 52,
+                    "tab": "GA 065 Lecture 13a"
+                },
+                {
+                    "name": "GA 065 Lecture 13b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 13b",
+                    "version": "2c5596049490e237d8974d2d643a1f757bf70d944468762f71906b36ad9424a2",
+                    "cards": 56,
+                    "tab": "GA 065 Lecture 13b"
+                },
+                {
+                    "name": "GA 065 Lecture 14a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 14a",
+                    "version": "3ea84fda210ea4d780df726921cb0051a411aa1127b81291c57c304f9f64e840",
+                    "cards": 48,
+                    "tab": "GA 065 Lecture 14a"
+                },
+                {
+                    "name": "GA 065 Lecture 14b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 14b",
+                    "version": "dfdc76a086525a14763c4b08598066459651f511e84799db09968832ae3ad308",
+                    "cards": 53,
+                    "tab": "GA 065 Lecture 14b"
+                },
+                {
+                    "name": "GA 065 Lecture 15a",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 15a",
+                    "version": "13630c9453d3ae109b5245f724f49ea4fc5232792ae85cf7f932d4b8d9e784f2",
+                    "cards": 51,
+                    "tab": "GA 065 Lecture 15a"
+                },
+                {
+                    "name": "GA 065 Lecture 15b",
+                    "source": "GA 065 Central European Spiritual Life.xlsx#GA 065 Lecture 15b",
+                    "version": "e995f9abd95c8275216b3629046adeb9d6c6b0bf7928132ef19aaf4339963baa",
+                    "cards": 52,
+                    "tab": "GA 065 Lecture 15b"
+                }
+            ]
+        },
+        {
+            "file": "GA 066 Mind and Matter.xlsx",
+            "bytes": 42744,
+            "sha256": "f2b46ec4d16d4e823fc5540424a727ae239c5796e48bb2de1619d4fc98476c55",
+            "group": [
+                "GA",
+                "GA 066 Mind and Matter"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 066 Lecture 01",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 01",
+                    "version": "934e6b2acc9ddc2d8d3207154e8c6cfa73d39f2080b4153eb7f8dfa5a2e876bd",
+                    "cards": 59,
+                    "tab": "GA 066 Lecture 01"
+                },
+                {
+                    "name": "GA 066 Lecture 02a",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 02a",
+                    "version": "d9b21e5ee0edba80a11ed1d230c60f3bd514982f047d94a1605ab8fabf8cadcb",
+                    "cards": 43,
+                    "tab": "GA 066 Lecture 02a"
+                },
+                {
+                    "name": "GA 066 Lecture 02b",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 02b",
+                    "version": "0ea3973045db19ce952b53fb8e668be0e9926ad5272db257ded726e1ec0ec242",
+                    "cards": 50,
+                    "tab": "GA 066 Lecture 02b"
+                },
+                {
+                    "name": "GA 066 Lecture 03a",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 03a",
+                    "version": "16eba13b0bcbe41086091fb8e1e7a78e01f5929870751fe1bc83caf2a17870ce",
+                    "cards": 46,
+                    "tab": "GA 066 Lecture 03a"
+                },
+                {
+                    "name": "GA 066 Lecture 03b",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 03b",
+                    "version": "1f01d0ce33235ce04b316c4175e148fe75e253e64ee1ee2f9064f6059b37ee59",
+                    "cards": 43,
+                    "tab": "GA 066 Lecture 03b"
+                },
+                {
+                    "name": "GA 066 Lecture 04a",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 04a",
+                    "version": "c260fe091540db0d323925fff097569ad84c612f0da374316554dce26c22b68c",
+                    "cards": 50,
+                    "tab": "GA 066 Lecture 04a"
+                },
+                {
+                    "name": "GA 066 Lecture 04b",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 04b",
+                    "version": "5fcc40ac9406f39ec76ba9b492bcb2f4a1ff421489534731015e5bdd8102e967",
+                    "cards": 50,
+                    "tab": "GA 066 Lecture 04b"
+                },
+                {
+                    "name": "GA 066 Lecture 05a",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 05a",
+                    "version": "2eec7c1496bdbab06d3909db49b52f20e28d6d516c3fb01c157d76938907fc4d",
+                    "cards": 52,
+                    "tab": "GA 066 Lecture 05a"
+                },
+                {
+                    "name": "GA 066 Lecture 05b",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 05b",
+                    "version": "0ffb5c568eef592875f569a90014a55d466dc84add01d83d8c16a4e6386dec85",
+                    "cards": 50,
+                    "tab": "GA 066 Lecture 05b"
+                },
+                {
+                    "name": "GA 066 Lecture 06a",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 06a",
+                    "version": "76de8050e2197c3a376e7b488667d03b7db94a56fdf3ed05f2fe5a91d1ff7dfc",
+                    "cards": 42,
+                    "tab": "GA 066 Lecture 06a"
+                },
+                {
+                    "name": "GA 066 Lecture 06b",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 06b",
+                    "version": "6a341941143697ae95d800f598b1b65616fcef0563d6514bcf71ab5008ad6c7c",
+                    "cards": 49,
+                    "tab": "GA 066 Lecture 06b"
+                },
+                {
+                    "name": "GA 066 Lecture 07a",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 07a",
+                    "version": "2ce1c46eabcccca2411c94285356024f69bd85d77e6acbdefb8f96deaadfe731",
+                    "cards": 44,
+                    "tab": "GA 066 Lecture 07a"
+                },
+                {
+                    "name": "GA 066 Lecture 07b",
+                    "source": "GA 066 Mind and Matter.xlsx#GA 066 Lecture 07b",
+                    "version": "af4169f45bb8018189a340ff5e6908b43c67d8a76d75a94a5b3422b2ecb82022",
+                    "cards": 45,
+                    "tab": "GA 066 Lecture 07b"
+                }
+            ]
+        },
+        {
+            "file": "GA 067 The Eternal in the Human Soul.xlsx",
+            "bytes": 58292,
+            "sha256": "466ed24fa912c9113346e094fa09780dc49506327c5f33a6406ce207249b3a73",
+            "group": [
+                "GA",
+                "GA 067 The Eternal in the Human Soul"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 067 Lecture 01",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 01",
+                    "version": "c637bbf106870175e94a6a224814a41521ae54e3629a1f4bc73d8ea30e7d36a4",
+                    "cards": 59,
+                    "tab": "GA 067 Lecture 01"
+                },
+                {
+                    "name": "GA 067 Lecture 02",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 02",
+                    "version": "e3f88badeb973509d6fb09dea5ad85e9299d4590661aae1e9afa860acd86016d",
+                    "cards": 58,
+                    "tab": "GA 067 Lecture 02"
+                },
+                {
+                    "name": "GA 067 Lecture 03a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 03a",
+                    "version": "53ff32d83f6971f39fa338a39d855d64de5d117aab722fc81543a441cd34376b",
+                    "cards": 45,
+                    "tab": "GA 067 Lecture 03a"
+                },
+                {
+                    "name": "GA 067 Lecture 03b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 03b",
+                    "version": "1b480a6a0319bb499103dd413577ac0ce32316bbc2995d6c405d05f841d5e90b",
+                    "cards": 42,
+                    "tab": "GA 067 Lecture 03b"
+                },
+                {
+                    "name": "GA 067 Lecture 04a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 04a",
+                    "version": "5fe33e66a885d4dae9ce9d177405a97f182cc26fdbaa36669e5e4acea6dba972",
+                    "cards": 40,
+                    "tab": "GA 067 Lecture 04a"
+                },
+                {
+                    "name": "GA 067 Lecture 04b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 04b",
+                    "version": "d45c40847a68164233f171acc91be3e25baa6163d7d63435c20e03bfca66db45",
+                    "cards": 44,
+                    "tab": "GA 067 Lecture 04b"
+                },
+                {
+                    "name": "GA 067 Lecture 05a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 05a",
+                    "version": "0415b949ff2a1ed30292f63af57231531c8259a24722acaf3b61a6949f000165",
+                    "cards": 47,
+                    "tab": "GA 067 Lecture 05a"
+                },
+                {
+                    "name": "GA 067 Lecture 05b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 05b",
+                    "version": "31e6172b40e922af40017e1edaaa5b5edddd5f52ca97d655bc63e49150fb48d3",
+                    "cards": 44,
+                    "tab": "GA 067 Lecture 05b"
+                },
+                {
+                    "name": "GA 067 Lecture 06a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 06a",
+                    "version": "2a720d3fd49c0f1a32d3ce0d7aaeccd697a054f3932611cd0dd46d3e142f97aa",
+                    "cards": 45,
+                    "tab": "GA 067 Lecture 06a"
+                },
+                {
+                    "name": "GA 067 Lecture 06b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 06b",
+                    "version": "b40032877ea3aafa2f95678be0493f0e27ab3248487b8813cce9f004af7617b5",
+                    "cards": 43,
+                    "tab": "GA 067 Lecture 06b"
+                },
+                {
+                    "name": "GA 067 Lecture 07a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 07a",
+                    "version": "2dd5cd16e188331b6843c866e97b476b4060955667aca654a80d83125bb2de37",
+                    "cards": 47,
+                    "tab": "GA 067 Lecture 07a"
+                },
+                {
+                    "name": "GA 067 Lecture 07b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 07b",
+                    "version": "bfa69160c7b1540f8999efb2eb428309ae2b2446dea906da3a20debeb25e864c",
+                    "cards": 47,
+                    "tab": "GA 067 Lecture 07b"
+                },
+                {
+                    "name": "GA 067 Lecture 08a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 08a",
+                    "version": "21e7258197f3609acd79a2dd3142b552d596a51d7b9d59f6151d71f20dda75c9",
+                    "cards": 45,
+                    "tab": "GA 067 Lecture 08a"
+                },
+                {
+                    "name": "GA 067 Lecture 08b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 08b",
+                    "version": "39fd4459846c0389f3a13554f6918ad41fc268b370e587df34eccd5671d0ce16",
+                    "cards": 43,
+                    "tab": "GA 067 Lecture 08b"
+                },
+                {
+                    "name": "GA 067 Lecture 09a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 09a",
+                    "version": "8a0cc6dba68bb8a834c21afd15c51e2d661f282b871b1397568de97269362b73",
+                    "cards": 38,
+                    "tab": "GA 067 Lecture 09a"
+                },
+                {
+                    "name": "GA 067 Lecture 09b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 09b",
+                    "version": "7f9fe4c3a2cf18b49ffd3ab6896f67818ea0b9e798fd1423877993ef5ca80edc",
+                    "cards": 43,
+                    "tab": "GA 067 Lecture 09b"
+                },
+                {
+                    "name": "GA 067 Lecture 10a",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 10a",
+                    "version": "4e0ae0a66a080237c62c6b7ced863f8364a3203d65d31a6b7031bc2951336b2e",
+                    "cards": 42,
+                    "tab": "GA 067 Lecture 10a"
+                },
+                {
+                    "name": "GA 067 Lecture 10b",
+                    "source": "GA 067 The Eternal in the Human Soul.xlsx#GA 067 Lecture 10b",
+                    "version": "02e07e66a0706bf01d99821e42adb3a2e13bf391aeab4da73706e7a0a07954a5",
+                    "cards": 44,
+                    "tab": "GA 067 Lecture 10b"
+                }
+            ]
+        },
+        {
             "file": "GA 073 Anthroposophy and the Sciences.xlsx",
             "bytes": 61445,
             "sha256": "56d974b6858250ddb049215471c633e80a81d87e71a533e3365e27a9ce0655dd",
