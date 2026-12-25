@@ -1,0 +1,20 @@
+{
+  "file": "GA 294 Practical Course for Teachers.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA294/English/RSPC1937/",
+  "tabs": [
+    {"id": "01", "name": "GA 294 Lecture 01", "page": "19190821n01.html"},
+    {"id": "02", "name": "GA 294 Lecture 02", "page": "19190822n01.html"},
+    {"id": "03", "name": "GA 294 Lecture 03", "page": "19190823n01.html"},
+    {"id": "04", "name": "GA 294 Lecture 04", "page": "19190825n01.html"},
+    {"id": "05", "name": "GA 294 Lecture 05", "page": "19190826n01.html"},
+    {"id": "06", "name": "GA 294 Lecture 06", "page": "19190827n01.html"},
+    {"id": "07", "name": "GA 294 Lecture 07", "page": "19190828n01.html"},
+    {"id": "08", "name": "GA 294 Lecture 08", "page": "19190829n01.html"},
+    {"id": "09", "name": "GA 294 Lecture 09", "page": "19190830n01.html"},
+    {"id": "10", "name": "GA 294 Lecture 10", "page": "19190901n01.html"},
+    {"id": "11", "name": "GA 294 Lecture 11", "page": "19190902n01.html"},
+    {"id": "12", "name": "GA 294 Lecture 12", "page": "19190903n01.html"},
+    {"id": "13", "name": "GA 294 Lecture 13", "page": "19190904n01.html"},
+    {"id": "14", "name": "GA 294 Lecture 14 and Close", "page": "19190905n01.html 19190906n01.html"}
+  ]
+}

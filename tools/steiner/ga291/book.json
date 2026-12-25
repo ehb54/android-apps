@@ -1,0 +1,9 @@
+{
+  "file": "GA 291 Colour.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA291/English/RSPC1935/",
+  "tabs": [
+    {"id": "01", "name": "GA 291 Lecture 01", "page": "19210506p01.html"},
+    {"id": "02", "name": "GA 291 Lecture 02", "page": "19210507p01.html"},
+    {"id": "03", "name": "GA 291 Lecture 03", "page": "19210508p01.html"}
+  ]
+}

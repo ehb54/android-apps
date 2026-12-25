@@ -1,0 +1,14 @@
+{
+  "file": "GA 286 Ways to a New Style in Architecture.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA286/English/APC1927/",
+  "tabs": [
+    {"id": "01", "name": "GA 286 The Acanthus Leaf", "page": "19140607p01.html"},
+    {"id": "02", "name": "GA 286 The House of Speech", "page": "19140617p01.html"},
+    {"id": "03", "name": "GA 286 The New Conception", "page": "19140628p01.html"},
+    {"id": "04", "name": "GA 286 True Laws of Form", "page": "19140705p01.html"},
+    {"id": "05", "name": "GA 286 Creative World of Colour", "page": "19140726p02.html"},
+    {"id": "06", "name": "GA 286 Origin of Architecture 1", "page": "https://rsarchive.org/Lectures/GA286/English/SOL/19111212.html"},
+    {"id": "07", "name": "GA 286 Origin of Architecture 2", "page": "https://rsarchive.org/Lectures/GA286/English/SOL/19130205.html"},
+    {"id": "08", "name": "GA 286 The Dornach Colony", "page": "https://rsarchive.org/Lectures/GA286/English/SOL/19140123.html"}
+  ]
+}
