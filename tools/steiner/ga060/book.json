@@ -1,0 +1,25 @@
+{
+  "file": "GA 060 Answers to the Great Questions.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA060/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 060 01 Spiritual Science", "page": "https://rsarchive.org/Lectures/GA060/English/Heymanns/19101020p01.html"},
+    {"id": "02", "name": "GA 060 02 Life and Death", "page": "19101027p01.html"},
+    {"id": "03", "name": "GA 060 03 Human and Animal Soul", "page": "https://rsarchive.org/Lectures/GA060/English/Osmond/19101110p01.html"},
+    {"id": "04", "name": "GA 060 04 Human, Animal Spirit", "page": "https://rsarchive.org/Lectures/GA060/English/Osmond/19101117p01.html"},
+    {"id": "05", "name": "GA 060 05 Sleep", "page": "https://rsarchive.org/Lectures/GA060/English/Heymanns/19101124p01.html"},
+    {"id": "06", "name": "GA 060 06 Spirit in the Plants", "page": "https://rsarchive.org/Lectures/GA060/English/Singles/19101208p01.html"},
+    {"id": "07a", "name": "GA 060 07a Higher Knowledge", "page": "https://rsarchive.org/Lectures/GA060/English/Heymanns/19101215p01.html", "to": 16},
+    {"id": "07b", "name": "GA 060 07b Higher Knowledge", "page": "https://rsarchive.org/Lectures/GA060/English/Heymanns/19101215p01.html", "from": 17},
+    {"id": "08", "name": "GA 060 08 Talent and Education", "page": "https://rsarchive.org/Lectures/GA060/English/Heymanns/19110112p01.html"},
+    {"id": "09", "name": "GA 060 09 Zarathustra", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19110119p02.html"},
+    {"id": "10", "name": "GA 060 10 Galileo and Bruno", "page": "19110126p01.html"},
+    {"id": "11", "name": "GA 060 11 Geology", "page": "19110209p01.html"},
+    {"id": "12a", "name": "GA 060 12a Hermes", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19110216p02.html", "to": 18},
+    {"id": "12b", "name": "GA 060 12b Hermes", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19110216p02.html", "from": 19},
+    {"id": "13a", "name": "GA 060 13a Buddha", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19110302p02.html", "to": 15},
+    {"id": "13b", "name": "GA 060 13b Buddha", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19110302p02.html", "from": 16},
+    {"id": "14a", "name": "GA 060 14a Moses", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19110309p02.html", "to": 28},
+    {"id": "14b", "name": "GA 060 14b Moses", "page": "https://rsarchive.org/Lectures/GA060/English/GC1987/19110309p02.html", "from": 29},
+    {"id": "15", "name": "GA 060 15 Astronomy", "page": "https://rsarchive.org/Lectures/GA060/English/Heymanns/19110316p01.html"}
+  ]
+}

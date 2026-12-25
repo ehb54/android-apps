@@ -1,0 +1,27 @@
+{
+  "file": "GA 062 Results of Spiritual Research.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA062/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 062 01a Refuting", "page": "19121031p01.html", "to": 28},
+    {"id": "01b", "name": "GA 062 01b Refuting", "page": "19121031p01.html", "from": 29},
+    {"id": "02a", "name": "GA 062 02a Justifying", "page": "19121107p01.html", "to": 33},
+    {"id": "02b", "name": "GA 062 02b Justifying", "page": "19121107p01.html", "from": 34},
+    {"id": "03", "name": "GA 062 03 Tasks for the Future", "page": "19121114p01.html"},
+    {"id": "04", "name": "GA 062 04 Paths of Knowledge", "page": "19121121p01.html"},
+    {"id": "05a", "name": "GA 062 05a Life and Death", "page": "19121205p01.html", "to": 28},
+    {"id": "05b", "name": "GA 062 05b Life and Death", "page": "19121205p01.html", "from": 29},
+    {"id": "06a", "name": "GA 062 06a Natural Science", "page": "19121212p01.html", "to": 21},
+    {"id": "06b", "name": "GA 062 06b Natural Science", "page": "19121212p01.html", "from": 22},
+    {"id": "07", "name": "GA 062 07 Jakob Böhme", "page": "19130109p01.html"},
+    {"id": "08a", "name": "GA 062 08a Herman Grimm", "page": "19130116p01.html", "to": 28},
+    {"id": "08b", "name": "GA 062 08b Herman Grimm", "page": "19130116p01.html", "from": 29},
+    {"id": "09a", "name": "GA 062 09a Raphael", "page": "19130130p01.html", "to": 32},
+    {"id": "09b", "name": "GA 062 09b Raphael", "page": "19130130p01.html", "from": 33},
+    {"id": "10", "name": "GA 062 10 Fairy Tales", "page": "19130206p01.html"},
+    {"id": "11", "name": "GA 062 11 Leonardo da Vinci", "page": "19130213p01.html"},
+    {"id": "12", "name": "GA 062 12 Errors", "page": "19130306p01.html"},
+    {"id": "13", "name": "GA 062 13 Morality", "page": "19130403p01.html"},
+    {"id": "14a", "name": "GA 062 14a 19th Century", "page": "19130410p01.html", "to": 24},
+    {"id": "14b", "name": "GA 062 14b 19th Century", "page": "19130410p01.html", "from": 25}
+  ]
+}
