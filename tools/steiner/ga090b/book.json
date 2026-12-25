@@ -1,0 +1,27 @@
+{
+  "file": "GA 090b Self- and God-Knowledge II.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA090b/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 090b 01 Races, gods, planets", "page": "19050101p01.html 19050102p01.html 19050318p01.html", "places": "Berlin, 1 January and 2 January 1905; Cologne, 18 March 1905"},
+    {"id": "02", "name": "GA 090b 02 The arts, Novalis", "page": "19050115p01.html 19050426p01.html", "places": "Berlin, 15 January 1905; Cologne, 26 April 1905"},
+    {"id": "03", "name": "GA 090b 03 Apocalypse of John", "page": "19050116p01.html 19050319p01.html", "places": "Cologne, 16 January and 19 March 1905"},
+    {"id": "04", "name": "GA 090b 04 Genesis, God", "page": "19050117p01.html 19050119p01.html", "places": "Cologne, 17 January 1905; Düsseldorf, 19 January 1905"},
+    {"id": "05", "name": "GA 090b 05 Cosmology I", "page": "19050130p01.html", "places": "Berlin, 30 January 1905"},
+    {"id": "06", "name": "GA 090b 06 Cosmology II", "page": "19050206p01.html", "places": "Berlin, 6 February 1905"},
+    {"id": "07", "name": "GA 090b 07 Cosmology III, IV", "page": "19050213p01.html 19050220p01.html", "places": "Berlin, 13 February and 20 February 1905"},
+    {"id": "08", "name": "GA 090b 08 Cosmology V, VI", "page": "19050227p01.html 19050306p01.html", "places": "Berlin, 27 February and 6 March 1905"},
+    {"id": "09", "name": "GA 090b 09 The Mass, Easter", "page": "19050317p01.html 19050421p01.html", "places": "Cologne, 17 March 1905; Berlin, 21 April 1905"},
+    {"id": "10", "name": "GA 090b 10 Myths, weekdays", "page": "19050322p01.html 19050409p01.html 19051210p01.html", "places": "Düsseldorf, 22 March 1905; Hamburg, 9 April and 10 December 1905"},
+    {"id": "11", "name": "GA 090b 11 Mystic union", "page": "19050427p01.html", "places": "Cologne, 27 April 1905"},
+    {"id": "12", "name": "GA 090b 12 Sermon on the Mount", "page": "19050619p01.html 19051202p01.html", "places": "Berlin, 19 June 1905; Cologne, 2 December 1905"},
+    {"id": "13", "name": "GA 090b 13 Gospel of John", "page": "19050626p01.html", "places": "Berlin, 26 June 1905"},
+    {"id": "14", "name": "GA 090b 14 Healing", "page": "19051009p01.html", "places": "Berlin, 9 October 1905"},
+    {"id": "15", "name": "GA 090b 15 Knowledge of God", "page": "19051016p01.html", "places": "Berlin, 16 October 1905"},
+    {"id": "16", "name": "GA 090b 16 Answers, freedom", "page": "19050818p01.html 19050820p01.html 19051022p01.html#38-61 19051106p01.html", "places": "Berlin, 18 August, 20 August, 22 October and 6 November 1905"},
+    {"id": "17", "name": "GA 090b 17 Everyday life", "page": "19051030p01.html", "places": "Berlin, 30 October 1905"},
+    {"id": "18", "name": "GA 090b 18 The path, yoga", "page": "19050120p01.html 19051015p01.html 19051204p01.html", "places": "Düsseldorf, 20 January 1905; Hamburg, 15 October 1905; Düsseldorf, 4 December 1905"},
+    {"id": "19", "name": "GA 090b 19 Higher worlds II", "page": "19051218p01.html", "places": "Berlin, 18 December 1905"},
+    {"id": "20", "name": "GA 090b 20 Higher worlds III", "page": "19051228p01.html", "places": "Berlin, 28 December 1905"},
+    {"id": "21", "name": "GA 090b 21 The eternal", "page": "19051211p01.html 19060110p01.html", "places": "Berlin, 11 December 1905; Lugano, 10 January 1906"}
+  ]
+}
