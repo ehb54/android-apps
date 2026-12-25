@@ -1,0 +1,23 @@
+{
+  "file": "GA 109 Spiritual Economy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA109/English/AP1986/",
+  "tabs": [
+    {"id": "01", "name": "GA 109 01 Spiritual Economy", "page": "19090121p01.html", "places": "Heidelberg, 21 January 1909"},
+    {"id": "02", "name": "GA 109 02 Reincarnation", "page": "19090307p01.html", "places": "Munich, 7 March 1909"},
+    {"id": "03", "name": "GA 109 03 Malsch", "page": "19090406p01.html", "places": "Malsch, 6 April 1909"},
+    {"id": "04", "name": "GA 109 04 Easter 1", "page": "19090410p02.html", "places": "Cologne, 10 April 1909"},
+    {"id": "05", "name": "GA 109 05 Easter 2", "page": "19090411p02.html", "places": "Cologne, 11 April 1909"},
+    {"id": "06", "name": "GA 109 06 Alpha and Omega", "page": "19090525p01.html", "places": "Berlin, 25 May 1909"},
+    {"id": "07", "name": "GA 109 07 Buddha and Christ", "page": "19090531p01.html https://rsarchive.org/Lectures/GA109/English/Singles/19090614p01.html https://rsarchive.org/Lectures/GA109/English/SOL/19090531p01.html#13", "places": "Budapest, 31 May 1909 (a paragraph the print leaves out, last, from the SOL translation), and Düsseldorf, 14 June 1909 (a translation of its own)"},
+    {"id": "08", "name": "GA 109 08 Breslau", "page": "https://rsarchive.org/Lectures/GA109/English/Singles/19090615p01.html", "places": "Wrocław, 15 June 1909 (a translation of its own)"},
+    {"id": "09", "name": "GA 109 09 Rosicrucians 1", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090603p01.html", "places": "Budapest, 3 June 1909"},
+    {"id": "10", "name": "GA 109 10 Rosicrucians 2", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090604p01.html", "places": "Budapest, 4 June 1909"},
+    {"id": "11", "name": "GA 109 11 Rosicrucians 3", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090605p01.html", "places": "Budapest, 5 June 1909"},
+    {"id": "12", "name": "GA 109 12 Rosicrucians 4", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090606p01.html", "places": "Budapest, 6 June 1909"},
+    {"id": "13", "name": "GA 109 13 Rosicrucians 5", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090607p01.html", "places": "Budapest, 7 June 1909"},
+    {"id": "14", "name": "GA 109 14 Rosicrucians 6", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090608p01.html", "places": "Budapest, 8 June 1909"},
+    {"id": "15", "name": "GA 109 15 Rosicrucians 7", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090609p01.html", "places": "Budapest, 9 June 1909"},
+    {"id": "16", "name": "GA 109 16 Rosicrucians 8", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090610p01.html", "places": "Budapest, 10 June 1909"},
+    {"id": "17", "name": "GA 109 17 Rosicrucians 9, 10", "page": "https://rsarchive.org/Lectures/GA109/English/AP1978/19090611p01.html https://rsarchive.org/Lectures/GA109/English/AP1978/19090612p01.html", "places": "Budapest, 11 and 12 June 1909"}
+  ]
+}

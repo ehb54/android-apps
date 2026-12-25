@@ -1,0 +1,16 @@
+{
+  "file": "GA 111 Basics of Theosophy.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA111/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 111 01 Nature of Man", "page": "19070921p01.html 19070922p01.html 19070923p01.html 19070924p01.html", "places": "Hanover, 21 to 24 September 1907"},
+    {"id": "02", "name": "GA 111 02 Devachan and Planets", "page": "19070925p01.html 19070926p01.html 19070927p01.html", "places": "Hanover, 25 to 27 September 1907"},
+    {"id": "03", "name": "GA 111 03 Reincarnation, Karma", "page": "19070928p01.html 19070929p01.html 19070930p01.html", "places": "Hanover, 28 to 30 September 1907"},
+    {"id": "04", "name": "GA 111 04 Training", "page": "19071001p01.html 19071002p01.html 19071003p01.html 19071004p01.html", "places": "Hanover, 1 to 4 October 1907"},
+    {"id": "05", "name": "GA 111 05 Initiation", "page": "19080304p01.html 19080305p01.html 19080307a01.html 19080309p01.html", "places": "Hilversum, 4 March, The Hague, 5 March, Amsterdam, 7 March, and Nijmegen, 9 March 1908"},
+    {"id": "06", "name": "GA 111 06 Mysticism, Occultism", "page": "19080305a01.html 19080306a01.html", "places": "The Hague, 5 and 6 March 1908"},
+    {"id": "07", "name": "GA 111 07 Astral World, Cosmos", "page": "19080307p01.html 19080308p01.html 19080310a01.html", "places": "Amsterdam, 7 March, Rotterdam, 8 March, and Nijmegen, 10 March 1908"},
+    {"id": "08", "name": "GA 111 08 Human Life", "page": "19080310p01.html", "places": "Arnhem, 10 March 1908"},
+    {"id": "09", "name": "GA 111 09 Rome 1", "page": "19090325p01.html 19090326p01.html 19090327p01.html https://rsarchive.org/Lectures/GA109/English/AP1986/19090328p01.html", "places": "Rome, 25 to 28 March 1909, the last in the printed translation (The Principle of Spiritual Economy)"},
+    {"id": "10", "name": "GA 111 10 Rome 2", "page": "19090329p01.html 19090330p01.html https://rsarchive.org/Lectures/GA109/English/AP1986/19090331p01.html", "places": "Rome, 29 to 31 March 1909, the last in the printed translation (The Principle of Spiritual Economy)"}
+  ]
+}
