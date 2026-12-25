@@ -1,0 +1,19 @@
+{
+  "file": "GA 117 Deeper Secrets of the Gospels.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA117/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 117 01 The two Jesus boys", "page": "19091011p01.html 19091018p01.html", "places": "Berlin, 11 and 18 October 1909"},
+    {"id": "02", "name": "GA 117 02 Four views of Christ", "page": "https://rsarchive.org/Lectures/GA117/English/APC1957/19091102p01.html", "places": "Berlin, 2 November 1909"},
+    {"id": "03", "name": "GA 117 03 The Hebrew people", "page": "https://rsarchive.org/Lectures/GA117/English/APC1957/19091109p01.html", "places": "Berlin, 9 November 1909"},
+    {"id": "04a", "name": "GA 117 04a Tasks and aims 1", "page": "https://rsarchive.org/Lectures/GA117/English/Singles/19091113p01.html#1-23", "places": "Stuttgart, 13 November 1909"},
+    {"id": "04b", "name": "GA 117 04b Tasks and aims 2", "page": "https://rsarchive.org/Lectures/GA117/English/Singles/19091113p01.html#24-42", "places": "Stuttgart, 13 November 1909, continued"},
+    {"id": "05a", "name": "GA 117 05a The Gospels 1", "page": "19091114p01.html#1-21", "places": "Stuttgart, 14 November 1909"},
+    {"id": "05b", "name": "GA 117 05b The Gospels 2", "page": "19091114p01.html#22-40", "places": "Stuttgart, 14 November 1909, continued"},
+    {"id": "06", "name": "GA 117 06 Matthew and Christ", "page": "19091119p01.html", "places": "Zurich, 19 November 1909"},
+    {"id": "07", "name": "GA 117 07 Preparing for Christ", "page": "https://rsarchive.org/Lectures/GA117/English/APC1957/19091123p01.html", "places": "Berlin, 23 November 1909"},
+    {"id": "08", "name": "GA 117 08 Group soul and ego", "page": "https://rsarchive.org/Lectures/The_Ego/19091204p01.html", "places": "Munich, 4 December 1909"},
+    {"id": "09", "name": "GA 117 09 The God within", "page": "https://rsarchive.org/Lectures/The_Ego/19091207p01.html", "places": "Munich, 7 December 1909"},
+    {"id": "10", "name": "GA 117 10 The Christmas tree", "page": "https://rsarchive.org/Lectures/Festivals/19091221f01.html", "places": "Berlin, 21 December 1909"},
+    {"id": "11", "name": "GA 117 11 Christmas spirit", "page": "https://rsarchive.org/Lectures/Festivals/19091226f01.html", "places": "Berlin, 26 December 1909"}
+  ]
+}

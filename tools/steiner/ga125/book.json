@@ -1,0 +1,19 @@
+{
+  "file": "GA 125 Paths and Goals of Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA125/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 125 01 Novalis", "page": "19100123p01.html", "places": "Strasbourg, 23 January 1910"},
+    {"id": "02", "name": "GA 125 02 Hegel", "page": "19100526p01.html", "places": "Hamburg, 26 May 1910"},
+    {"id": "03", "name": "GA 125 03 Paths and goals 1", "page": "19100602p01.html", "places": "Copenhagen, 2 June 1910"},
+    {"id": "04", "name": "GA 125 04 Paths and goals 2, 3", "page": "19100604p01.html 19100605p01.html", "places": "Copenhagen, 4 and 5 June 1910"},
+    {"id": "05", "name": "GA 125 05 Philosophy, science", "page": "19100826p01.html", "places": "Munich, 26 August 1910"},
+    {"id": "06", "name": "GA 125 06 Self-knowledge", "page": "https://rsarchive.org/Lectures/GA125/English/AP1983/19100917p01.html", "places": "Basel, 17 September 1910"},
+    {"id": "07", "name": "GA 125 07 Portal of Initiation", "page": "https://rsarchive.org/Lectures/GA125/English/AP1983/19101031p01.html", "places": "Berlin, 31 October 1910"},
+    {"id": "08", "name": "GA 125 08 Old texts, Gospels", "page": "19101113p01.html", "places": "Nuremberg, 13 November 1910"},
+    {"id": "09", "name": "GA 125 09 Imagination", "page": "19101121p01.html", "places": "Leipzig, 21 November 1910"},
+    {"id": "10", "name": "GA 125 10 Reincarnation, karma", "page": "https://rsarchive.org/Lectures/GA125/English/Singles/19101126p01.html", "places": "Bremen, 26 November 1910"},
+    {"id": "11", "name": "GA 125 11 Karmic effects", "page": "19101211p01.html", "places": "Munich, 11 December 1910"},
+    {"id": "12", "name": "GA 125 12 Christmas in the ages", "page": "19101222p01.html", "places": "Berlin, 22 December 1910"},
+    {"id": "13", "name": "GA 125 13 Yuletide", "page": "https://rsarchive.org/Lectures/GA125/English/Singles/19101227a01.html", "places": "Stuttgart, 27 December 1910"}
+  ]
+}

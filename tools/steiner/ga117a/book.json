@@ -1,0 +1,12 @@
+{
+  "file": "GA 117a John and the Other Gospels.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA117a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 117a 01 Lectures 1 and 2", "page": "19100103p01.html 19100104p01.html", "places": "Stockholm, 3 and 4 January 1910"},
+    {"id": "02", "name": "GA 117a 02 Lectures 3 and 4", "page": "19100105p01.html 19100107p01.html", "places": "Stockholm, 5 and 7 January 1910"},
+    {"id": "03", "name": "GA 117a 03 5, Druid Mysteries", "page": "19100108p01.html 19100109p01.html", "places": "Stockholm, 8 and 9 January 1910"},
+    {"id": "04", "name": "GA 117a 04 Lectures 6 and 7", "page": "19100110p01.html 19100111p01.html", "places": "Stockholm, 10 and 11 January 1910"},
+    {"id": "05", "name": "GA 117a 05 Lectures 8 and 9", "page": "19100112p01.html 19100112a01.html 19100113p01.html", "places": "Stockholm, 12 and 13 January 1910"},
+    {"id": "06", "name": "GA 117a 06 Lectures 10 and 11", "page": "19100114p01.html 19100115p01.html", "places": "Stockholm, 14 and 15 January 1910"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "GA 150 Spirit World and Physical World.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA150/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 150 01 Two currents", "page": "19130112p01.html 19130314p01.html", "places": "Leipzig, 12 January 1913, and Augsburg, 14 March 1913"},
+    {"id": "02", "name": "GA 150 02 World of the dead", "page": "19130413a01.html", "places": "Weimar, 13 April 1913"},
+    {"id": "03", "name": "GA 150 03 Influence of the dead", "page": "19130413p01.html", "places": "Erfurt, 13 April 1913"},
+    {"id": "04", "name": "GA 150 04 Macrocosm, microcosm", "page": "https://rsarchive.org/Lectures/19130505p01.html", "places": "Paris, 5 May 1913"},
+    {"id": "05", "name": "GA 150 05 Nature and spirit", "page": "19130608p01.html", "places": "Stockholm, 8 June 1913"},
+    {"id": "06", "name": "GA 150 06 Freedom of the soul", "page": "19130610p01.html", "places": "Stockholm, 10 June 1913"},
+    {"id": "07", "name": "GA 150 07 Earth winter, Sun", "page": "19131221p01.html", "places": "Bochum, 21 December 1913"},
+    {"id": "08", "name": "GA 150 08 Power of childhood", "page": "19131223p01.html", "places": "Berlin, 23 December 1913"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "file": "GA 127 Mission of the New Revelation.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA127/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 127 01 Ages of humanity", "page": "19110105p01.html", "places": "Mannheim, 5 January 1911"},
+    {"id": "02", "name": "GA 127 02 Morality and karma", "page": "19110107p01.html", "places": "Wiesbaden, 7 January 1911"},
+    {"id": "03", "name": "GA 127 03 The inner life", "page": "19110108p01.html", "places": "Frankfurt, 8 January 1911"},
+    {"id": "04", "name": "GA 127 04 Members of man", "page": "19110211p01.html", "places": "Munich, 11 February 1911"},
+    {"id": "05", "name": "GA 127 05 Wisdom and piety", "page": "19110223p01.html", "places": "Basel, 23 February 1911"},
+    {"id": "06", "name": "GA 127 06 The ego in childhood", "page": "https://rsarchive.org/Lectures/GA127/English/Singles/19110225p01.html", "places": "Zurich, 25 February 1911"},
+    {"id": "07", "name": "GA 127 07 Insight in daily life", "page": "19110226p01.html", "places": "St. Gallen, 26 February 1911"},
+    {"id": "08", "name": "GA 127 08 Ossian and the Call", "page": "19110303p01.html 19111130p01.html", "places": "Berlin, 3 March 1911, and Heidenheim, 30 November 1911"},
+    {"id": "09", "name": "GA 127 09 Moral action", "page": "https://rsarchive.org/Lectures/GA127/English/Singles/19110306p01.html", "places": "Bielefeld, 6 March 1911"},
+    {"id": "10", "name": "GA 127 10 Theosophy, philosophy", "page": "19110328p01.html", "places": "Prague, 28 March 1911"},
+    {"id": "11", "name": "GA 127 11 Original sin, grace", "page": "https://rsarchive.org/Lectures/GA127/English/Singles/19110503p01.html", "places": "Munich, 3 May 1911"},
+    {"id": "12", "name": "GA 127 12 Faith, love, hope", "page": "19110614p01.html", "places": "Vienna, 14 June 1911"},
+    {"id": "13", "name": "GA 127 13 The Soul's Probation", "page": "https://rsarchive.org/Lectures/GA125/English/AP1983/19111219a01.html#1-48", "places": "Berlin, 19 December 1911"},
+    {"id": "14", "name": "GA 127 14 Christmas festival", "page": "https://rsarchive.org/Lectures/Festivals/19111221f01.html", "places": "Berlin, 21 December 1911"},
+    {"id": "15", "name": "GA 127 15 The Sun Spirit", "page": "https://rsarchive.org/Lectures/Christmas/19111226p01.html", "places": "Hanover, 26 December 1911"}
+  ]
+}

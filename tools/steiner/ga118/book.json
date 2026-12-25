@@ -1,0 +1,19 @@
+{
+  "file": "GA 118 Reappearance of Christ.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA118/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 118 01 Christ in the etheric", "page": "https://rsarchive.org/Lectures/ReapChrist/19100125p01.html", "places": "Karlsruhe, 25 January 1910"},
+    {"id": "02", "name": "GA 118 02 New etheric vision", "page": "https://rsarchive.org/Lectures/ReapChrist/19100127p01.html", "places": "Heidelberg, 27 January 1910"},
+    {"id": "03", "name": "GA 118 03 Inner evolution", "page": "19100130p01.html", "places": "Pforzheim, 30 January 1910"},
+    {"id": "04", "name": "GA 118 04 New age, Buddha, Paul", "page": "https://rsarchive.org/Lectures/GA118/English/Singles/19100220p01.html https://rsarchive.org/Lectures/ReapChrist/19100227p01.html", "places": "Düsseldorf, 20 February 1910, and Cologne, 27 February 1910"},
+    {"id": "05", "name": "GA 118 05 Comets and the Moon", "page": "https://rsarchive.org/Lectures/ReapChrist/19100305p01.html", "places": "Stuttgart, 5 March 1910"},
+    {"id": "06", "name": "GA 118 06 Christ reappearing", "page": "https://rsarchive.org/Lectures/ReapChrist/19100306p01.html", "places": "Stuttgart, 6 March 1910"},
+    {"id": "07", "name": "GA 118 07 Comets and life", "page": "19100313p01.html", "places": "Munich, 13 March 1910"},
+    {"id": "08", "name": "GA 118 08 Sermon on the Mount", "page": "https://rsarchive.org/Lectures/ReapChrist/19100315p02.html", "places": "Munich, 15 March 1910"},
+    {"id": "09", "name": "GA 118 09 The return of Christ", "page": "19100206p01.html https://rsarchive.org/Lectures/ReapChrist/19100418p01.html https://rsarchive.org/Lectures/ReapChrist/19100510p01.html", "places": "Kassel, 6 February 1910, Palermo, 18 April 1910, and Hanover, 10 May 1910"},
+    {"id": "10", "name": "GA 118 10 The nature of man", "page": "19100411p01.html", "places": "Rome, 11 April 1910"},
+    {"id": "11", "name": "GA 118 11 Higher worlds", "page": "19100412p01.html", "places": "Rome, 12 April 1910"},
+    {"id": "12", "name": "GA 118 12 Heralds of Christ", "page": "19100413p01.html", "places": "Rome, 13 April 1910"},
+    {"id": "13", "name": "GA 118 13 Whitsun", "page": "19100515p01.html#1 https://rsarchive.org/Lectures/AscenPent/19100515p01.html#2-43", "places": "Hamburg, 15 May 1910"}
+  ]
+}
