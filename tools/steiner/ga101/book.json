@@ -1,0 +1,22 @@
+{
+  "file": "GA 101 Myths, Signs and Symbols.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA101/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 101 Lecture 01", "page": "https://rsarchive.org/Lectures/GA101/English/Singles/19071007p01.html", "places": "Berlin, 7 October 1907"},
+    {"id": "02", "name": "GA 101 Lecture 02", "page": "19071014p01.html", "places": "Berlin, 14 October 1907"},
+    {"id": "03", "name": "GA 101 Lecture 03", "page": "https://rsarchive.org/Lectures/GA101/English/Singles/19071021p02.html", "places": "Berlin, 21 October 1907, morning"},
+    {"id": "04", "name": "GA 101 Lecture 04", "page": "19071021p01.html", "places": "Berlin, 21 October 1907, evening"},
+    {"id": "05", "name": "GA 101 Lecture 05", "page": "19071028p01.html", "places": "Berlin, 28 October 1907"},
+    {"id": "06", "name": "GA 101 Lecture 06", "page": "19071113p01.html", "places": "Berlin, 13 November 1907"},
+    {"id": "07", "name": "GA 101 Lecture 07", "page": "19071021n01.html", "places": "Berlin, 21 October 1907, afternoon"},
+    {"id": "08", "name": "GA 101 Lecture 08", "page": "https://rsarchive.org/Lectures/GA101/English/AP1972/19070913p01.html", "places": "Stuttgart, 13 September 1907"},
+    {"id": "09", "name": "GA 101 Lecture 09", "page": "https://rsarchive.org/Lectures/GA101/English/AP1972/19070914p01.html", "places": "Stuttgart, 14 September 1907"},
+    {"id": "10", "name": "GA 101 Lecture 10", "page": "https://rsarchive.org/Lectures/GA101/English/AP1972/19070915p01.html", "places": "Stuttgart, 15 September 1907"},
+    {"id": "11", "name": "GA 101 Lecture 11", "page": "https://rsarchive.org/Lectures/GA101/English/AP1972/19070916p01.html", "places": "Stuttgart, 16 September 1907"},
+    {"id": "12", "name": "GA 101 Lecture 12", "page": "19071226p01.html", "places": "Cologne, 26 December 1907"},
+    {"id": "13", "name": "GA 101 Lecture 13", "page": "19071227p01.html", "places": "Cologne, 27 December 1907"},
+    {"id": "14", "name": "GA 101 Lecture 14", "page": "19071228p01.html", "places": "Cologne, 28 December 1907"},
+    {"id": "15", "name": "GA 101 Lecture 15", "page": "19071229p01.html", "places": "Cologne, 29 December 1907"},
+    {"id": "16", "name": "GA 101 Lecture 16", "page": "https://rsarchive.org/Lectures/GA101/English/Singles/19071213p01.html", "places": "Berlin, 13 December 1907"}
+  ]
+}
