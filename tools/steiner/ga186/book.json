@@ -1,0 +1,23 @@
+{
+  "file": "GA 186 Social Demand of Our Time.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA186/English/AP1941/",
+  "tabs": [
+    {"id": "01a", "name": "GA 186 Lecture 01a", "page": "19181129p01.html", "from": 1, "to": 20},
+    {"id": "01b", "name": "GA 186 Lecture 01b", "page": "19181129p01.html", "from": 21, "to": 47},
+    {"id": "02", "name": "GA 186 Lecture 02", "page": "19181130p01.html"},
+    {"id": "03a", "name": "GA 186 Lecture 03a", "page": "19181201p01.html", "from": 1, "to": 30},
+    {"id": "03b", "name": "GA 186 Lecture 03b", "page": "19181201p01.html", "from": 31, "to": 55},
+    {"id": "04", "name": "GA 186 Lecture 04", "page": "19181206p01.html"},
+    {"id": "05", "name": "GA 186 Lecture 05", "page": "19181207p01.html"},
+    {"id": "06a", "name": "GA 186 Lecture 06a", "page": "19181208p01.html", "from": 1, "to": 20},
+    {"id": "06b", "name": "GA 186 Lecture 06b", "page": "19181208p01.html", "from": 21, "to": 43},
+    {"id": "07a", "name": "GA 186 Lecture 07a", "page": "../Singles/19181212p01.html", "from": 1, "to": 21},
+    {"id": "07b", "name": "GA 186 Lecture 07b", "page": "../Singles/19181212p01.html", "from": 22, "to": 43},
+    {"id": "08", "name": "GA 186 Lecture 08", "page": "../C52/19181213p01.html"},
+    {"id": "09", "name": "GA 186 Lecture 09", "page": "../C52/19181214p01.html"},
+    {"id": "10a", "name": "GA 186 Lecture 10a", "page": "../C52/19181215p01.html", "from": 1, "to": 25},
+    {"id": "10b", "name": "GA 186 Lecture 10b", "page": "../C52/19181215p01.html", "from": 26, "to": 46},
+    {"id": "11", "name": "GA 186 Lecture 11", "page": "../C52/19181220p01.html"},
+    {"id": "12", "name": "GA 186 Lecture 12", "page": "../C52/19181221p01.html"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "file": "GA 197 Polarities in Evolution.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA197/English/RSP1987/",
+  "tabs": [
+    {"id": "01", "name": "GA 197 Lecture 01", "page": "19200305a01.html"},
+    {"id": "02", "name": "GA 197 Lecture 02", "page": "19200307a01.html"},
+    {"id": "03", "name": "GA 197 Lecture 03", "page": "19200309a01.html"},
+    {"id": "04", "name": "GA 197 Lecture 04", "page": "19200613p01.html"},
+    {"id": "05", "name": "GA 197 Lecture 05", "page": "19200624p01.html"},
+    {"id": "06", "name": "GA 197 Lecture 06", "page": "19200725p01.html"},
+    {"id": "07", "name": "GA 197 Lecture 07", "page": "19200730p01.html"},
+    {"id": "08", "name": "GA 197 Lecture 08", "page": "19200921p01.html"},
+    {"id": "09", "name": "GA 197 Lecture 09", "page": "19201108p01.html"},
+    {"id": "10", "name": "GA 197 Lecture 10", "page": "19201114p01.html"},
+    {"id": "11", "name": "GA 197 Lecture 11", "page": "19201122p01.html"}
+  ]
+}

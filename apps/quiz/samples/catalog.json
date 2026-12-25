@@ -6677,6 +6677,767 @@
             ]
         },
         {
+            "file": "GA 124 Background to St. Mark.xlsx",
+            "bytes": 45659,
+            "sha256": "cf478b51e9b624e20e65fcaed90e541039097733525d0fccf7f5c5a08845967a",
+            "group": [
+                "GA",
+                "GA 124 Background to St. Mark"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 124 Lecture 01",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 01",
+                    "version": "55f8717842b1d1c7618e3849d4d5a19571847a73d5038d1b3b30af607c0a2d05",
+                    "cards": 53,
+                    "tab": "GA 124 Lecture 01"
+                },
+                {
+                    "name": "GA 124 Lecture 02",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 02",
+                    "version": "c490a1eb41f1281bff6013ea59deef37a3541878ac761a215647c1e40061c568",
+                    "cards": 53,
+                    "tab": "GA 124 Lecture 02"
+                },
+                {
+                    "name": "GA 124 Lecture 03",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 03",
+                    "version": "44e7cae4d112bb7ff0d852d97f43ddfd34e676453464607f2d7833b89d739e05",
+                    "cards": 57,
+                    "tab": "GA 124 Lecture 03"
+                },
+                {
+                    "name": "GA 124 Lecture 04",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 04",
+                    "version": "66a24aefaa33a0126b5ff5973244176dc1a8254c31fa69cabe1f15a74a004f45",
+                    "cards": 54,
+                    "tab": "GA 124 Lecture 04"
+                },
+                {
+                    "name": "GA 124 Lecture 05",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 05",
+                    "version": "07e7fb6b2a2287959dd9c6bd3fdec89f174df75048903f8f4581639891f49e40",
+                    "cards": 57,
+                    "tab": "GA 124 Lecture 05"
+                },
+                {
+                    "name": "GA 124 Lecture 06",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 06",
+                    "version": "954377b0d51d0c86124941b7908fb6ddbf674a6f76584776a2d6438474dd1d05",
+                    "cards": 53,
+                    "tab": "GA 124 Lecture 06"
+                },
+                {
+                    "name": "GA 124 Lecture 07",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 07",
+                    "version": "1f77f7e4e37b2897a9aeefe3270abf46a39851d85ae576749033e3d8899835be",
+                    "cards": 49,
+                    "tab": "GA 124 Lecture 07"
+                },
+                {
+                    "name": "GA 124 Lecture 08",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 08",
+                    "version": "503073564577d5330a2998dd20c5ff4d7f51d761bc993778d60ec9faea0d8b42",
+                    "cards": 49,
+                    "tab": "GA 124 Lecture 08"
+                },
+                {
+                    "name": "GA 124 Lecture 09",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 09",
+                    "version": "953170ea77844ae7af61b666b42780d9a4cb65121008d0ed344471c04f0a48db",
+                    "cards": 57,
+                    "tab": "GA 124 Lecture 09"
+                },
+                {
+                    "name": "GA 124 Lecture 10",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 10",
+                    "version": "1fc34407f72ab206938108f24ef00e3e5e7d5782e604f67978f0aed7cbd8c4eb",
+                    "cards": 57,
+                    "tab": "GA 124 Lecture 10"
+                },
+                {
+                    "name": "GA 124 Lecture 11",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lecture 11",
+                    "version": "38f47156bbf6b51b7508f985757bc27365c5a7f2368441ad20555e0a36f5b919",
+                    "cards": 51,
+                    "tab": "GA 124 Lecture 11"
+                },
+                {
+                    "name": "GA 124 Lectures 12-13",
+                    "source": "GA 124 Background to St. Mark.xlsx#GA 124 Lectures 12-13",
+                    "version": "e1245745135808157dd6d6c0f8a2b986ea5a5abc982efe1420f6ff93e6cbbefa",
+                    "cards": 58,
+                    "tab": "GA 124 Lectures 12-13"
+                }
+            ]
+        },
+        {
+            "file": "GA 126 Occult History.xlsx",
+            "bytes": 23408,
+            "sha256": "44244dfbc4721bfa4babab89edd337b860d6f5c0b054a3bd59445ef7d273c306",
+            "group": [
+                "GA",
+                "GA 126 Occult History"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 126 Lecture 01",
+                    "source": "GA 126 Occult History.xlsx#GA 126 Lecture 01",
+                    "version": "661dd350fc62a4d142c7be0a8d0a7696344951143a3542c9ecb18f68ab1aad03",
+                    "cards": 56,
+                    "tab": "GA 126 Lecture 01"
+                },
+                {
+                    "name": "GA 126 Lecture 02",
+                    "source": "GA 126 Occult History.xlsx#GA 126 Lecture 02",
+                    "version": "43b316cc91f6303e2013a51c1a5b8b54f2d275f3a27abce7472086fc95ceea29",
+                    "cards": 58,
+                    "tab": "GA 126 Lecture 02"
+                },
+                {
+                    "name": "GA 126 Lecture 03",
+                    "source": "GA 126 Occult History.xlsx#GA 126 Lecture 03",
+                    "version": "56f4a160015f92dce5081a1f3290eb0bb6beb5b714ea33d93e7f861765628695",
+                    "cards": 57,
+                    "tab": "GA 126 Lecture 03"
+                },
+                {
+                    "name": "GA 126 Lecture 04",
+                    "source": "GA 126 Occult History.xlsx#GA 126 Lecture 04",
+                    "version": "a6e176592b6c168686ded347efa4bff44041662940f93cce3f020fb24fcdf813",
+                    "cards": 58,
+                    "tab": "GA 126 Lecture 04"
+                },
+                {
+                    "name": "GA 126 Lecture 05",
+                    "source": "GA 126 Occult History.xlsx#GA 126 Lecture 05",
+                    "version": "69e199b25329a5b4e0f694d6640e72549a4bcf1eb53c451954d28c043c559841",
+                    "cards": 56,
+                    "tab": "GA 126 Lecture 05"
+                },
+                {
+                    "name": "GA 126 Lecture 06",
+                    "source": "GA 126 Occult History.xlsx#GA 126 Lecture 06",
+                    "version": "d655d8d51d175ebd50f024b283a7696dcc940a889e166b8e1a733d619c8ad084",
+                    "cards": 45,
+                    "tab": "GA 126 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 128 Occult Physiology.xlsx",
+            "bytes": 33382,
+            "sha256": "8e4a4159972ed5bfb1c8336bc4a85ae8f100128bb77a52796e028929405924f6",
+            "group": [
+                "GA",
+                "GA 128 Occult Physiology"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 128 Lecture 01",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 01",
+                    "version": "d552cf92bdad4089b5b049126c745552ef8b67e9c42e6172cd6ec77a066308a6",
+                    "cards": 51,
+                    "tab": "GA 128 Lecture 01"
+                },
+                {
+                    "name": "GA 128 Lecture 02",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 02",
+                    "version": "8b70d3a146ce6246e1d1abd85180bd47bd2bf9fe52140cf79092210fae18aed7",
+                    "cards": 53,
+                    "tab": "GA 128 Lecture 02"
+                },
+                {
+                    "name": "GA 128 Lecture 03",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 03",
+                    "version": "222951940476980f4970d72961097d053cd2e009fd8a6035fa4502b9e7787559",
+                    "cards": 54,
+                    "tab": "GA 128 Lecture 03"
+                },
+                {
+                    "name": "GA 128 Lecture 04",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 04",
+                    "version": "ce75f66154dc82e357abb60507d167a9e5feb5ac5735e836d812d66250cb8065",
+                    "cards": 55,
+                    "tab": "GA 128 Lecture 04"
+                },
+                {
+                    "name": "GA 128 Lecture 05",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 05",
+                    "version": "8d0eb9836264393ce20920efe6541f6ac8b48f74e56efb59ab8aae689334a8be",
+                    "cards": 51,
+                    "tab": "GA 128 Lecture 05"
+                },
+                {
+                    "name": "GA 128 Lecture 06",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 06",
+                    "version": "265d2ce357d8af9e8f2ef4f952f07223e6904ad1b8d28b61e8768d40e53fd2c0",
+                    "cards": 53,
+                    "tab": "GA 128 Lecture 06"
+                },
+                {
+                    "name": "GA 128 Lecture 07",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 07",
+                    "version": "8413c2a306151da00e469c8261eb58619d5427cdfb199ba4e841bfc82c10e0c9",
+                    "cards": 57,
+                    "tab": "GA 128 Lecture 07"
+                },
+                {
+                    "name": "GA 128 Lecture 08a",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 08a",
+                    "version": "56a80b28b223dabd7848e1d58d1a3122ba33d3bc4f89fbb780dd2a3b418aa31a",
+                    "cards": 55,
+                    "tab": "GA 128 Lecture 08a"
+                },
+                {
+                    "name": "GA 128 Lecture 08b",
+                    "source": "GA 128 Occult Physiology.xlsx#GA 128 Lecture 08b",
+                    "version": "a66062e6f2de6ea1b3ac0449d05a4334dc741a16f9cf035fc8f98058740a0835",
+                    "cards": 48,
+                    "tab": "GA 128 Lecture 08b"
+                }
+            ]
+        },
+        {
+            "file": "GA 129 Wonders of the World.xlsx",
+            "bytes": 42584,
+            "sha256": "5883b89b58fae32b4629eb23b2affa44498b0e1079817d31aaf02a4bcbf09f2d",
+            "group": [
+                "GA",
+                "GA 129 Wonders of the World"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 129 Lecture 01",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 01",
+                    "version": "efc32f030a0fe1d263f99883d28597fb32f82c92d97eecca2d551377ff048ab5",
+                    "cards": 55,
+                    "tab": "GA 129 Lecture 01"
+                },
+                {
+                    "name": "GA 129 Lecture 02",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 02",
+                    "version": "e2cab2ac94c6b5db1844f8abde7549e1a8e689a3a6193a02d3441f2f30f83733",
+                    "cards": 55,
+                    "tab": "GA 129 Lecture 02"
+                },
+                {
+                    "name": "GA 129 Lecture 03",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 03",
+                    "version": "2a0e68d5eb2ff61eaf23d5e5b37897bef95b5292e384798d01d351a572908e57",
+                    "cards": 50,
+                    "tab": "GA 129 Lecture 03"
+                },
+                {
+                    "name": "GA 129 Lecture 04",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 04",
+                    "version": "3a9b4c46530ee9ac42b90317fdb6854560d9c4b92952a18f3194e2358c4c3fa1",
+                    "cards": 57,
+                    "tab": "GA 129 Lecture 04"
+                },
+                {
+                    "name": "GA 129 Lecture 05",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 05",
+                    "version": "aa6cd17c9edaea23a39ecc50f9e3495f74e0771756ffd12f11981fba169f022d",
+                    "cards": 55,
+                    "tab": "GA 129 Lecture 05"
+                },
+                {
+                    "name": "GA 129 Lecture 06",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 06",
+                    "version": "bb7409c8dbf859674a7e1bc5ca8880ba0fed9520d1ca7f3552c5b73f56cfb4a9",
+                    "cards": 41,
+                    "tab": "GA 129 Lecture 06"
+                },
+                {
+                    "name": "GA 129 Lecture 07",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 07",
+                    "version": "5db65c6e7442d4da219229685b72bdf36c70b5d68fe7e69906200acaa546542f",
+                    "cards": 56,
+                    "tab": "GA 129 Lecture 07"
+                },
+                {
+                    "name": "GA 129 Lecture 08",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 08",
+                    "version": "c044b07a3dc203ae9b7c75b33d684c991dcf026932e25cde173ef88910fa7826",
+                    "cards": 58,
+                    "tab": "GA 129 Lecture 08"
+                },
+                {
+                    "name": "GA 129 Lecture 09",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 09",
+                    "version": "d97f95e69cc04b22b5c82548e3e56f67b75ec7d460c7d87589c4c253b9082560",
+                    "cards": 57,
+                    "tab": "GA 129 Lecture 09"
+                },
+                {
+                    "name": "GA 129 Lecture 10",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 10",
+                    "version": "22c1803e3843f3420de35527dd3fb404a8ce92448145f2a9498e5b19f5d65134",
+                    "cards": 58,
+                    "tab": "GA 129 Lecture 10"
+                },
+                {
+                    "name": "GA 129 Lecture 11",
+                    "source": "GA 129 Wonders of the World.xlsx#GA 129 Lecture 11",
+                    "version": "0ef43c301233465d0ca679a828e276473ab98d2c8c6033584c3dfc9240d1e719",
+                    "cards": 60,
+                    "tab": "GA 129 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 130 Esoteric Christianity.xlsx",
+            "bytes": 66614,
+            "sha256": "f621d9d7d0db34b2ef5606a72a78556cadb686b493f7900452feacd3141c7f12",
+            "group": [
+                "GA",
+                "GA 130 Esoteric Christianity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 130 01 Christ Impulse I",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 01 Christ Impulse I",
+                    "version": "a85def3d59c0d5c8f582d6c18f8bca00ba1cc290dd45ed30771466d961d8b3f0",
+                    "cards": 53,
+                    "tab": "GA 130 01 Christ Impulse I"
+                },
+                {
+                    "name": "GA 130 02 Christ Impulse II",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 02 Christ Impulse II",
+                    "version": "45d378627cd8be3ea85cd22596165abeb875beb6240653909ab9d2e8e4ac5139",
+                    "cards": 53,
+                    "tab": "GA 130 02 Christ Impulse II"
+                },
+                {
+                    "name": "GA 130 03 Rosicrucian I",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 03 Rosicrucian I",
+                    "version": "a880696da7080a008c73f94dfc86ad1f917642adb546e02691c7020d611771fc",
+                    "cards": 45,
+                    "tab": "GA 130 03 Rosicrucian I"
+                },
+                {
+                    "name": "GA 130 04 Rosicrucian II",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 04 Rosicrucian II",
+                    "version": "0a8c9ea24d9dfb8d881de612db7ede48d9ec0bb764c07934513f04cc0a513a7c",
+                    "cards": 42,
+                    "tab": "GA 130 04 Rosicrucian II"
+                },
+                {
+                    "name": "GA 130 05 Jeshu ben Pandira I",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 05 Jeshu ben Pandira I",
+                    "version": "5784c53513e5e99728648ae930fa9026d6006509312d20e48608c419ea1ebd98",
+                    "cards": 57,
+                    "tab": "GA 130 05 Jeshu ben Pandira I"
+                },
+                {
+                    "name": "GA 130 06 Jeshu ben Pandira II",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 06 Jeshu ben Pandira II",
+                    "version": "128320aa78b02399a0ee59a81c4bc50e7795657f3ae72d0a4d421d896774048b",
+                    "cards": 57,
+                    "tab": "GA 130 06 Jeshu ben Pandira II"
+                },
+                {
+                    "name": "GA 130 07 Living Christ Impulse",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 07 Living Christ Impulse",
+                    "version": "98c35e542d1bda6eb899be079d59329eb891e1833c598ff538a23659189225e7",
+                    "cards": 58,
+                    "tab": "GA 130 07 Living Christ Impulse"
+                },
+                {
+                    "name": "GA 130 08 Dawn of occultism",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 08 Dawn of occultism",
+                    "version": "577e1abb2eedaa0e3a54abf8178a71f162b35ae0f7dc5ab609c42d10fa14aa00",
+                    "cards": 56,
+                    "tab": "GA 130 08 Dawn of occultism"
+                },
+                {
+                    "name": "GA 130 09 Attitude to karma",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 09 Attitude to karma",
+                    "version": "fab965806b7884a0d0daf196e175dca00c9c3793904a821baa60ab7446953301",
+                    "cards": 50,
+                    "tab": "GA 130 09 Attitude to karma"
+                },
+                {
+                    "name": "GA 130 10 Workings of karma",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 10 Workings of karma",
+                    "version": "aa402ac6f7d80c69001944be389cae4e70843449be103dc3f5b71781d73d277f",
+                    "cards": 48,
+                    "tab": "GA 130 10 Workings of karma"
+                },
+                {
+                    "name": "GA 130 11 Christian Rosenkreutz",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 11 Christian Rosenkreutz",
+                    "version": "e8f6de7f8325af53dbd5299ce5addc1cfed7603097aa93e66c24de4124a7fe39",
+                    "cards": 42,
+                    "tab": "GA 130 11 Christian Rosenkreutz"
+                },
+                {
+                    "name": "GA 130 12 Buddha and Christ",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 12 Buddha and Christ",
+                    "version": "c1a3485f19e2ce9064441934d4c31733bdc0165fce14a6be8b8efb0ea311069a",
+                    "cards": 51,
+                    "tab": "GA 130 12 Buddha and Christ"
+                },
+                {
+                    "name": "GA 130 13 Etherization of blood",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 13 Etherization of blood",
+                    "version": "3c88b8c3f2aeedd252d44a865f611201d80b26106b4c436dfff4f8f7eff6b5ea",
+                    "cards": 59,
+                    "tab": "GA 130 13 Etherization of blood"
+                },
+                {
+                    "name": "GA 130 14 Faith, love, hope 1",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 14 Faith, love, hope 1",
+                    "version": "e93f7944b6b07f3ca7708921c453ae9c922e1dbe1565983f1cdf56afd602de2d",
+                    "cards": 56,
+                    "tab": "GA 130 14 Faith, love, hope 1"
+                },
+                {
+                    "name": "GA 130 15 Faith, love, hope 2",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 15 Faith, love, hope 2",
+                    "version": "ffb37a636eb9dc36426d01bcae004a9bf31e1cb783e7b5b3d2c862f708768f66",
+                    "cards": 55,
+                    "tab": "GA 130 15 Faith, love, hope 2"
+                },
+                {
+                    "name": "GA 130 16 Cosmic and human ego",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 16 Cosmic and human ego",
+                    "version": "2c31d90499add455e24dfe91d9b2d619c5e2336856bd806504d55b5718f77d0b",
+                    "cards": 57,
+                    "tab": "GA 130 16 Cosmic and human ego"
+                },
+                {
+                    "name": "GA 130 17 May and June 1912",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 17 May and June 1912",
+                    "version": "38419adef88827c1943425185423079e16f7c2e0614e6d484e2c9b3833bdbcf4",
+                    "cards": 56,
+                    "tab": "GA 130 17 May and June 1912"
+                },
+                {
+                    "name": "GA 130 18 Three short lectures",
+                    "source": "GA 130 Esoteric Christianity.xlsx#GA 130 18 Three short lectures",
+                    "version": "641889b4e0ce57ee945e313387811990276e1025e9788e6a1f1f4a4217232a13",
+                    "cards": 47,
+                    "tab": "GA 130 18 Three short lectures"
+                }
+            ]
+        },
+        {
+            "file": "GA 131 From Jesus to Christ.xlsx",
+            "bytes": 44339,
+            "sha256": "fd5e0f297643b0d7be9fee7a6f5f5da241e7ce241fc61d9017279c1110bb3314",
+            "group": [
+                "GA",
+                "GA 131 From Jesus to Christ"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 131 Lecture 01",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 01",
+                    "version": "4d3330e086e1345b1877896e88048b9412407968e6637b0217a61b3de8864d0f",
+                    "cards": 53,
+                    "tab": "GA 131 Lecture 01"
+                },
+                {
+                    "name": "GA 131 Lecture 02",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 02",
+                    "version": "f00aa3da2e359b9a32fe1a513b407acfc4f8c24803fe147badf3149b52ff5026",
+                    "cards": 54,
+                    "tab": "GA 131 Lecture 02"
+                },
+                {
+                    "name": "GA 131 Lecture 03",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 03",
+                    "version": "05b3ecd53a32807cdacf4feee17dc5ca290c05603c4ce8ccae8feb173e463d9e",
+                    "cards": 57,
+                    "tab": "GA 131 Lecture 03"
+                },
+                {
+                    "name": "GA 131 Lecture 04",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 04",
+                    "version": "9ea597ac98f304ac568ce737f0af473b2d58b79009b73ab66cf6455ffda830ef",
+                    "cards": 48,
+                    "tab": "GA 131 Lecture 04"
+                },
+                {
+                    "name": "GA 131 Lecture 05",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 05",
+                    "version": "52eda973e276a9a45b5d46776f58e07fc5309881deec26bdc4cbd47fb6c01b0d",
+                    "cards": 56,
+                    "tab": "GA 131 Lecture 05"
+                },
+                {
+                    "name": "GA 131 Lecture 06",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 06",
+                    "version": "4c86020a8e78e83a2057dee85b1e8089d4a4fbab2b8cf155c8c687f321c59188",
+                    "cards": 55,
+                    "tab": "GA 131 Lecture 06"
+                },
+                {
+                    "name": "GA 131 Lecture 07",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 07",
+                    "version": "539acf781c125c125115b6ad2f089387737b521e740572dd2fcbacab9a82bcbd",
+                    "cards": 47,
+                    "tab": "GA 131 Lecture 07"
+                },
+                {
+                    "name": "GA 131 Lecture 08",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 08",
+                    "version": "601d8fa0e45ba25927e01aa8368abea5386b6fb79db68bde1a539d90da2bde43",
+                    "cards": 51,
+                    "tab": "GA 131 Lecture 08"
+                },
+                {
+                    "name": "GA 131 Lecture 09",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 09",
+                    "version": "e4c7a8b7d04c7e67d22221ea9d66cdc66de6fcf835a7dc4fd31a62fa4eb8aed8",
+                    "cards": 55,
+                    "tab": "GA 131 Lecture 09"
+                },
+                {
+                    "name": "GA 131 Lecture 10",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 Lecture 10",
+                    "version": "5354e15fcb57e78e9f2c4f5c40b35580e4d43c3b67477617e728db6ef697ec8b",
+                    "cards": 56,
+                    "tab": "GA 131 Lecture 10"
+                },
+                {
+                    "name": "GA 131 11a Public lecture 1",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 11a Public lecture 1",
+                    "version": "3c8bbceb95b985eda9fa87aefaba0911dd4dad6bfdaac8d52b2870c5cc90a8bb",
+                    "cards": 41,
+                    "tab": "GA 131 11a Public lecture 1"
+                },
+                {
+                    "name": "GA 131 11b Public lecture 2",
+                    "source": "GA 131 From Jesus to Christ.xlsx#GA 131 11b Public lecture 2",
+                    "version": "9fd35f81549d2048f59abe6753bc565d451cacbba7b832d751864d7f38aa1c81",
+                    "cards": 47,
+                    "tab": "GA 131 11b Public lecture 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 132 Inner Realities of Evolution.xlsx",
+            "bytes": 18176,
+            "sha256": "b5711856e994cea14f62dfebc356cf5e4688e80609861035b561714089d0aacd",
+            "group": [
+                "GA",
+                "GA 132 Inner Realities of Evolution"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 132 Lecture 01",
+                    "source": "GA 132 Inner Realities of Evolution.xlsx#GA 132 Lecture 01",
+                    "version": "a412f6dc507ca859d6811018277b3f9c83900aa7bea877b6d6bc6b872e6bdf30",
+                    "cards": 45,
+                    "tab": "GA 132 Lecture 01"
+                },
+                {
+                    "name": "GA 132 Lecture 02",
+                    "source": "GA 132 Inner Realities of Evolution.xlsx#GA 132 Lecture 02",
+                    "version": "a4e43433e03ed003d8c694bcefa6ce087956316d32ce2b78028a3d8fbdb3f7fb",
+                    "cards": 51,
+                    "tab": "GA 132 Lecture 02"
+                },
+                {
+                    "name": "GA 132 Lecture 03",
+                    "source": "GA 132 Inner Realities of Evolution.xlsx#GA 132 Lecture 03",
+                    "version": "f0ae56cc09a4e06731ccdaef208f26a022df477c398c3868ac45bb0a08e944f1",
+                    "cards": 53,
+                    "tab": "GA 132 Lecture 03"
+                },
+                {
+                    "name": "GA 132 Lecture 04",
+                    "source": "GA 132 Inner Realities of Evolution.xlsx#GA 132 Lecture 04",
+                    "version": "79e9f52cbcab4d33326998a8579e1f743a397a33646d542b399730f50c88581f",
+                    "cards": 53,
+                    "tab": "GA 132 Lecture 04"
+                },
+                {
+                    "name": "GA 132 Lecture 05",
+                    "source": "GA 132 Inner Realities of Evolution.xlsx#GA 132 Lecture 05",
+                    "version": "6280ee3e8bc49f2711d605b9a553ad10fea85999a23b2386162ed4e6004f576d",
+                    "cards": 56,
+                    "tab": "GA 132 Lecture 05"
+                }
+            ]
+        },
+        {
+            "file": "GA 133 Earthly and Cosmic Man.xlsx",
+            "bytes": 32593,
+            "sha256": "3011fb284d573fe56554fb12dc5ca88b3dd6aa1ba5a89e09ad2b64b4fbf82145",
+            "group": [
+                "GA",
+                "GA 133 Earthly and Cosmic Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 133 Lecture 01",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 01",
+                    "version": "ab0367e2e94559084058679888b92961545970ef9522b59c8e1df30dde743506",
+                    "cards": 52,
+                    "tab": "GA 133 Lecture 01"
+                },
+                {
+                    "name": "GA 133 Lecture 02",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 02",
+                    "version": "d9c1d99ab9b59fa899c29a309bd3253d89c395f2ea573f9518ee67f72dc92402",
+                    "cards": 55,
+                    "tab": "GA 133 Lecture 02"
+                },
+                {
+                    "name": "GA 133 Lecture 03",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 03",
+                    "version": "54501439a6a1ac788eaed04327ea44b933c293e1ec615cddf8c56cbd58c4f8cb",
+                    "cards": 57,
+                    "tab": "GA 133 Lecture 03"
+                },
+                {
+                    "name": "GA 133 Lecture 04",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 04",
+                    "version": "753d52f3a6c351539bc7cacd6a062d5dfb4382b652b5038403690d76ecd8d20d",
+                    "cards": 56,
+                    "tab": "GA 133 Lecture 04"
+                },
+                {
+                    "name": "GA 133 Lecture 05",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 05",
+                    "version": "f7fd3c19bbd846b98ed285451cfda9a95a9aea4d551f277fb33cfde7d94cb53f",
+                    "cards": 53,
+                    "tab": "GA 133 Lecture 05"
+                },
+                {
+                    "name": "GA 133 Lecture 06",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 06",
+                    "version": "32da97d158950ca02e710680ad400aaa9187b2362dba7c86c4906eb18b3db842",
+                    "cards": 53,
+                    "tab": "GA 133 Lecture 06"
+                },
+                {
+                    "name": "GA 133 Lecture 07",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 07",
+                    "version": "8704309bf504be857e76d218c9e21c4ca7299cc5f1cc6b191fa1cdbff342e263",
+                    "cards": 50,
+                    "tab": "GA 133 Lecture 07"
+                },
+                {
+                    "name": "GA 133 Lecture 08",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 08",
+                    "version": "70df2545af4a733069c7134ed69c0801d1f3f313433fd7aa2e7dd8d381e2a13e",
+                    "cards": 38,
+                    "tab": "GA 133 Lecture 08"
+                },
+                {
+                    "name": "GA 133 Lecture 09",
+                    "source": "GA 133 Earthly and Cosmic Man.xlsx#GA 133 Lecture 09",
+                    "version": "08135cdb6fecf57d16cfa592a652c7403bacc6d54084ebedf8e0a918d1e45481",
+                    "cards": 56,
+                    "tab": "GA 133 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 134 World of the Senses.xlsx",
+            "bytes": 22720,
+            "sha256": "fdf7fd89b2f1593fe5419a1761f8a7affe882bede734d03c22723e6e8d40ac1f",
+            "group": [
+                "GA",
+                "GA 134 World of the Senses"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 134 Lecture 01",
+                    "source": "GA 134 World of the Senses.xlsx#GA 134 Lecture 01",
+                    "version": "725e9b942ec8cf76f7f602259348a74adde36339b5d2ac82e1d38921eaa42490",
+                    "cards": 55,
+                    "tab": "GA 134 Lecture 01"
+                },
+                {
+                    "name": "GA 134 Lecture 02",
+                    "source": "GA 134 World of the Senses.xlsx#GA 134 Lecture 02",
+                    "version": "4f30cdea9716c8d6559647508b1a69c973ed7fbc6d532060e7ede79a24c2b1b6",
+                    "cards": 55,
+                    "tab": "GA 134 Lecture 02"
+                },
+                {
+                    "name": "GA 134 Lecture 03",
+                    "source": "GA 134 World of the Senses.xlsx#GA 134 Lecture 03",
+                    "version": "d20b7a8c0a3f82b031e58afa817738db72b50c6f42e7da3a266efa26f3346d0c",
+                    "cards": 51,
+                    "tab": "GA 134 Lecture 03"
+                },
+                {
+                    "name": "GA 134 Lecture 04",
+                    "source": "GA 134 World of the Senses.xlsx#GA 134 Lecture 04",
+                    "version": "974be18b52bd4d0e9ad82a47f802baac8b2e79fe6133b9dd9074e21a0d96eedc",
+                    "cards": 56,
+                    "tab": "GA 134 Lecture 04"
+                },
+                {
+                    "name": "GA 134 Lecture 05",
+                    "source": "GA 134 World of the Senses.xlsx#GA 134 Lecture 05",
+                    "version": "76ba6b5b01cc5fb1c41d884988a5a6009e54a669bd69c87ced11ea8f68b9313e",
+                    "cards": 55,
+                    "tab": "GA 134 Lecture 05"
+                },
+                {
+                    "name": "GA 134 Lecture 06",
+                    "source": "GA 134 World of the Senses.xlsx#GA 134 Lecture 06",
+                    "version": "6ce7dd722c8b69f3e8c31b1de6a5a87d6570088de0a2f80327b8a1adf1d9f6a4",
+                    "cards": 56,
+                    "tab": "GA 134 Lecture 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 135 Reincarnation and Karma.xlsx",
+            "bytes": 19450,
+            "sha256": "9803e120263b57cc29f9f9ab6077483c0c412a02b7de2db803b09d88f0394baf",
+            "group": [
+                "GA",
+                "GA 135 Reincarnation and Karma"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 135 Lecture 01",
+                    "source": "GA 135 Reincarnation and Karma.xlsx#GA 135 Lecture 01",
+                    "version": "70cad2b50f1884893382f2d4c9a018f8760c37ac4b73a264ba8d3ade3f197f47",
+                    "cards": 40,
+                    "tab": "GA 135 Lecture 01"
+                },
+                {
+                    "name": "GA 135 Lecture 02",
+                    "source": "GA 135 Reincarnation and Karma.xlsx#GA 135 Lecture 02",
+                    "version": "275c3dfa142ac7e20a8976f1f908fd015f11594d69c49d07e8fc648f1b2c2518",
+                    "cards": 55,
+                    "tab": "GA 135 Lecture 02"
+                },
+                {
+                    "name": "GA 135 Lecture 03",
+                    "source": "GA 135 Reincarnation and Karma.xlsx#GA 135 Lecture 03",
+                    "version": "ce46f9eddef1622f61589822a2fe80bba04bf5261a8bc776305e2e94532d3173",
+                    "cards": 52,
+                    "tab": "GA 135 Lecture 03"
+                },
+                {
+                    "name": "GA 135 Lecture 04",
+                    "source": "GA 135 Reincarnation and Karma.xlsx#GA 135 Lecture 04",
+                    "version": "891097d4183f33ea7f58c22eed779c2260d62f94cc059c3af432e95f0a817ec0",
+                    "cards": 56,
+                    "tab": "GA 135 Lecture 04"
+                },
+                {
+                    "name": "GA 135 Lecture 05",
+                    "source": "GA 135 Reincarnation and Karma.xlsx#GA 135 Lecture 05",
+                    "version": "eab9333be4e72c093f65efe01335dac57cee25351baf8a15b03faa14eed59e16",
+                    "cards": 51,
+                    "tab": "GA 135 Lecture 05"
+                }
+            ]
+        },
+        {
             "file": "GA 136 Spiritual Beings.xlsx",
             "bytes": 47094,
             "sha256": "7f68336b28041d5a162fc9b349f1d08c4451776f1d9751af2f79e96ede8ad977",
@@ -8870,6 +9631,738 @@
                     "version": "0f85ce132ef9ba6d7955c6a75d0523e887c1a3624aac3af8ce4b7f733feabe2a",
                     "cards": 60,
                     "tab": "GA 177 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 185 From Symptom to Reality.xlsx",
+            "bytes": 40383,
+            "sha256": "e2d4b1f23680c72f1a8c70874ece3ed5aa726c8e081b51e4fd86563b5c7b0231",
+            "group": [
+                "GA",
+                "GA 185 From Symptom to Reality"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 185 Lecture 01",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 01",
+                    "version": "ff4c7cfce1d0c7eecfcd94869d24499a4587d6ee9f79a2943deb34ad01dfbea6",
+                    "cards": 60,
+                    "tab": "GA 185 Lecture 01"
+                },
+                {
+                    "name": "GA 185 Lecture 02",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 02",
+                    "version": "8c0a37d9898ef1873b6dcb0fcee560a496f7420d05cf07387ba3203f31571ab5",
+                    "cards": 60,
+                    "tab": "GA 185 Lecture 02"
+                },
+                {
+                    "name": "GA 185 Lecture 03",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 03",
+                    "version": "ddffc8ac34f5fa019d12006124f5f48a8fe1b373df899d965f60e5c076457f95",
+                    "cards": 54,
+                    "tab": "GA 185 Lecture 03"
+                },
+                {
+                    "name": "GA 185 Lecture 04",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 04",
+                    "version": "1a59e1284e65d6e55c4c333ea9c5f6ab3971d5cd8fec16137c5bc7d44816962b",
+                    "cards": 58,
+                    "tab": "GA 185 Lecture 04"
+                },
+                {
+                    "name": "GA 185 Lecture 05",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 05",
+                    "version": "d6590f7f7835b076e73f1cee8dfd24cb119848911147d736baf8ca13aca1525c",
+                    "cards": 54,
+                    "tab": "GA 185 Lecture 05"
+                },
+                {
+                    "name": "GA 185 Lecture 06",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 06",
+                    "version": "4f0355d5c8254b8772b86924a83aba86f7c02b6e43c18c704bd5b16df0eea539",
+                    "cards": 59,
+                    "tab": "GA 185 Lecture 06"
+                },
+                {
+                    "name": "GA 185 Lecture 07",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 07",
+                    "version": "babd7e978c5862e777be8563fcf0980fcdbbd33ac7e960f680868bdb2e466224",
+                    "cards": 60,
+                    "tab": "GA 185 Lecture 07"
+                },
+                {
+                    "name": "GA 185 Lecture 08",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 08",
+                    "version": "bf0bdd959a98d5f9faf5667eb0cf549e8049eac861fdaa4cb54e2fe81130e5cb",
+                    "cards": 57,
+                    "tab": "GA 185 Lecture 08"
+                },
+                {
+                    "name": "GA 185 Lecture 09a",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 09a",
+                    "version": "1c72492e0d5e9b8babb9350a2c55703f007572245cd86bffc85f1758a1dad4fa",
+                    "cards": 51,
+                    "tab": "GA 185 Lecture 09a"
+                },
+                {
+                    "name": "GA 185 Lecture 09b",
+                    "source": "GA 185 From Symptom to Reality.xlsx#GA 185 Lecture 09b",
+                    "version": "ae16a67d00fe2e353df3a4f8d71f8b2803b8b913f299898ba25fc3b817c1c066",
+                    "cards": 54,
+                    "tab": "GA 185 Lecture 09b"
+                }
+            ]
+        },
+        {
+            "file": "GA 186 Social Demand of Our Time.xlsx",
+            "bytes": 64188,
+            "sha256": "76139dbf90011517d38d6d33bba0c0dd352dc197256d2c7fe247024a0c17afd1",
+            "group": [
+                "GA",
+                "GA 186 Social Demand of Our Time"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 186 Lecture 01a",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 01a",
+                    "version": "4e4b8ffb3da7e6e1b8f53ee2f4b6b091cad27a892451f19f4c4251bee87616cd",
+                    "cards": 48,
+                    "tab": "GA 186 Lecture 01a"
+                },
+                {
+                    "name": "GA 186 Lecture 01b",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 01b",
+                    "version": "411433b36570a354744442ca9515a0fe2f5f7592ec8cbc1802c7ab3bc67175e0",
+                    "cards": 48,
+                    "tab": "GA 186 Lecture 01b"
+                },
+                {
+                    "name": "GA 186 Lecture 02",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 02",
+                    "version": "887065b8f048d5ec218372c88670f3055fb7602cd9cdd19e59782f08ffc10718",
+                    "cards": 57,
+                    "tab": "GA 186 Lecture 02"
+                },
+                {
+                    "name": "GA 186 Lecture 03a",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 03a",
+                    "version": "c59e73501b6f1b84260bacf241c96c15dcf7b26dfc17e1e988c19946937bb625",
+                    "cards": 55,
+                    "tab": "GA 186 Lecture 03a"
+                },
+                {
+                    "name": "GA 186 Lecture 03b",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 03b",
+                    "version": "d074525a15c671fd6da8f110dc2bf630dec5db53deac5ae4ec7df2d2764a639e",
+                    "cards": 55,
+                    "tab": "GA 186 Lecture 03b"
+                },
+                {
+                    "name": "GA 186 Lecture 04",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 04",
+                    "version": "180639721581c6a6c17dba1a5968c6bc8a05f373d7bcbf031fe10b118c3443cb",
+                    "cards": 57,
+                    "tab": "GA 186 Lecture 04"
+                },
+                {
+                    "name": "GA 186 Lecture 05",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 05",
+                    "version": "2928cc50bc13398da06e1a19b14727e632aadd65f7c8c9ece48df3c724dba2ff",
+                    "cards": 56,
+                    "tab": "GA 186 Lecture 05"
+                },
+                {
+                    "name": "GA 186 Lecture 06a",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 06a",
+                    "version": "dafac24af5bd07196cbc92d6eac607745fd4f0c2a79f0686cd6825a0c6e8dc7a",
+                    "cards": 43,
+                    "tab": "GA 186 Lecture 06a"
+                },
+                {
+                    "name": "GA 186 Lecture 06b",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 06b",
+                    "version": "d79f70475d99ba1691822b43ec6a60081cdb76f435f01d0d3a84c31188d44bd6",
+                    "cards": 45,
+                    "tab": "GA 186 Lecture 06b"
+                },
+                {
+                    "name": "GA 186 Lecture 07a",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 07a",
+                    "version": "c088491649d1486e74b644a00662e52d885bbedaf8469e6cd9c949ce4842bc98",
+                    "cards": 41,
+                    "tab": "GA 186 Lecture 07a"
+                },
+                {
+                    "name": "GA 186 Lecture 07b",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 07b",
+                    "version": "91cc0c620e6813ae261c77b758be3cdc7fe41609886b758aa78cde985b91548a",
+                    "cards": 45,
+                    "tab": "GA 186 Lecture 07b"
+                },
+                {
+                    "name": "GA 186 Lecture 08",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 08",
+                    "version": "59a6ce408d361d97e181e495f6f918cec1d169ddcc513f9dab0da8126bd07fe2",
+                    "cards": 59,
+                    "tab": "GA 186 Lecture 08"
+                },
+                {
+                    "name": "GA 186 Lecture 09",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 09",
+                    "version": "12528a596d3355cec7abd48c7cab2825f505ba7eec21f95957caab177ce3733f",
+                    "cards": 58,
+                    "tab": "GA 186 Lecture 09"
+                },
+                {
+                    "name": "GA 186 Lecture 10a",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 10a",
+                    "version": "eb406339aa2a4fd18627c6ffcb47692abb3b93267f6f3be23020ba88db50ff53",
+                    "cards": 49,
+                    "tab": "GA 186 Lecture 10a"
+                },
+                {
+                    "name": "GA 186 Lecture 10b",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 10b",
+                    "version": "358aa4cb7508cef2a65ff21ef00560852e9052b6e9d8ebf3ea9834eef2107d04",
+                    "cards": 49,
+                    "tab": "GA 186 Lecture 10b"
+                },
+                {
+                    "name": "GA 186 Lecture 11",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 11",
+                    "version": "f49f6987bf3f28b25306fa00c97d087aa1d51674fa321d6e507738ae84191ef7",
+                    "cards": 59,
+                    "tab": "GA 186 Lecture 11"
+                },
+                {
+                    "name": "GA 186 Lecture 12",
+                    "source": "GA 186 Social Demand of Our Time.xlsx#GA 186 Lecture 12",
+                    "version": "d41e5b1ceddb70827a7fb294c654e7e1b86ecab058c09d91610fea5dbf8cd5ae",
+                    "cards": 59,
+                    "tab": "GA 186 Lecture 12"
+                }
+            ]
+        },
+        {
+            "file": "GA 187 Finding the Christ Again.xlsx",
+            "bytes": 31415,
+            "sha256": "a19db97521b5cd4bafc83710596d678be7267d3e352de080fd9ec9dfc6b7aed0",
+            "group": [
+                "GA",
+                "GA 187 Finding the Christ Again"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 187 Lecture 01",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 01",
+                    "version": "28dc9ba9d877f357ea9092f7743ca94a324e3ee268fe3fbacc5960ab96942ac2",
+                    "cards": 52,
+                    "tab": "GA 187 Lecture 01"
+                },
+                {
+                    "name": "GA 187 Lecture 02",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 02",
+                    "version": "368de9e3785c2c06f1018356eefba151525e44f9d366867318a3f725234ab223",
+                    "cards": 39,
+                    "tab": "GA 187 Lecture 02"
+                },
+                {
+                    "name": "GA 187 Lecture 03",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 03",
+                    "version": "47324d3009b5f80205493ed8bbd79a3717db4a8ad967f1317da67e121a83eba1",
+                    "cards": 56,
+                    "tab": "GA 187 Lecture 03"
+                },
+                {
+                    "name": "GA 187 Lecture 04",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 04",
+                    "version": "11b8c352ab64599f5c7a10337bdb8f9a9fb40d4b205801c8acc0d8ea5c5ee8be",
+                    "cards": 59,
+                    "tab": "GA 187 Lecture 04"
+                },
+                {
+                    "name": "GA 187 Lecture 05",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 05",
+                    "version": "7bc902acf77520e9b38d7e9c7b3d451956c56c7a4f5f1ce611e55e1714dbe80d",
+                    "cards": 53,
+                    "tab": "GA 187 Lecture 05"
+                },
+                {
+                    "name": "GA 187 Lecture 06",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 06",
+                    "version": "6bb1b64c1ce8edafa8eef9f4a0898bb3a6d0a935221976e65ed19d1ffa82f61c",
+                    "cards": 59,
+                    "tab": "GA 187 Lecture 06"
+                },
+                {
+                    "name": "GA 187 Lecture 07",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 07",
+                    "version": "fc795c7330ab991e85ba6f478ba690b8cb45e6ff32cb63e6a30edcaf472b72a7",
+                    "cards": 51,
+                    "tab": "GA 187 Lecture 07"
+                },
+                {
+                    "name": "GA 187 Lecture 08",
+                    "source": "GA 187 Finding the Christ Again.xlsx#GA 187 Lecture 08",
+                    "version": "19ee536e75f8dc162904789efa3cc8cdce8b17b693ec1b3ee219b0af16ee627c",
+                    "cards": 58,
+                    "tab": "GA 187 Lecture 08"
+                }
+            ]
+        },
+        {
+            "file": "GA 195 The Cosmic New Year.xlsx",
+            "bytes": 16803,
+            "sha256": "0bf3a7afe723ba317f3f1bc1b24fe91526a9b8327047d9846eac9d5f76ef15b9",
+            "group": [
+                "GA",
+                "GA 195 The Cosmic New Year"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 195 Lecture 01",
+                    "source": "GA 195 The Cosmic New Year.xlsx#GA 195 Lecture 01",
+                    "version": "942198fc81910a8e7aaf0e870f45784112986020d28adf1fc0bff0a0fc0d3ac4",
+                    "cards": 59,
+                    "tab": "GA 195 Lecture 01"
+                },
+                {
+                    "name": "GA 195 Lecture 02",
+                    "source": "GA 195 The Cosmic New Year.xlsx#GA 195 Lecture 02",
+                    "version": "f40f0aaaaeec5ac19fe837db9702d8dd8a1142166383830619094e08669f789c",
+                    "cards": 43,
+                    "tab": "GA 195 Lecture 02"
+                },
+                {
+                    "name": "GA 195 Lecture 03",
+                    "source": "GA 195 The Cosmic New Year.xlsx#GA 195 Lecture 03",
+                    "version": "a3aa4571e3663386fc01c718957cb169a051e8b75a0eca7822346b480827c321",
+                    "cards": 44,
+                    "tab": "GA 195 Lecture 03"
+                },
+                {
+                    "name": "GA 195 Lecture 04",
+                    "source": "GA 195 The Cosmic New Year.xlsx#GA 195 Lecture 04",
+                    "version": "120f9460428a35d2480e123e6b710865375ba7ff4157576ef2fb3668035714dd",
+                    "cards": 32,
+                    "tab": "GA 195 Lecture 04"
+                },
+                {
+                    "name": "GA 195 Lecture 05",
+                    "source": "GA 195 The Cosmic New Year.xlsx#GA 195 Lecture 05",
+                    "version": "4ee61c729eba2841c01df4ff721d710ba35ec333edb9d6a82ccb0704b3a94774",
+                    "cards": 41,
+                    "tab": "GA 195 Lecture 05"
+                }
+            ]
+        },
+        {
+            "file": "GA 197 Polarities in Evolution.xlsx",
+            "bytes": 41492,
+            "sha256": "3700c2d2b11176f00ab61771ab9ffb3c0d38ac037d996df179e9ee72772c08eb",
+            "group": [
+                "GA",
+                "GA 197 Polarities in Evolution"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 197 Lecture 01",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 01",
+                    "version": "96be7ac6bd9ceeec37a76488d775a36596b9a8a88ef490fa8aaca38c1d0d1d87",
+                    "cards": 52,
+                    "tab": "GA 197 Lecture 01"
+                },
+                {
+                    "name": "GA 197 Lecture 02",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 02",
+                    "version": "84e47e1abe7aa81114f4d5f1b3cdfa7f51464567cbfc717785e02e8ac9e78510",
+                    "cards": 44,
+                    "tab": "GA 197 Lecture 02"
+                },
+                {
+                    "name": "GA 197 Lecture 03",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 03",
+                    "version": "e66d86b66af40ee20631816624f894727e199b69afaad2efc50339ad2cbe4e03",
+                    "cards": 54,
+                    "tab": "GA 197 Lecture 03"
+                },
+                {
+                    "name": "GA 197 Lecture 04",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 04",
+                    "version": "19b44688c6a5657dfd96fb94b4b8806407c3209855385f59876174bdd88cec13",
+                    "cards": 52,
+                    "tab": "GA 197 Lecture 04"
+                },
+                {
+                    "name": "GA 197 Lecture 05",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 05",
+                    "version": "8e2cb14c01f45b3e62e34e89f449a6fad017a8c5bbc305c0cf5b46aa3db81646",
+                    "cards": 57,
+                    "tab": "GA 197 Lecture 05"
+                },
+                {
+                    "name": "GA 197 Lecture 06",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 06",
+                    "version": "3280a12892905c017837b7ef1fab6b36d53e9adff9d76061f350385327e6ddaa",
+                    "cards": 55,
+                    "tab": "GA 197 Lecture 06"
+                },
+                {
+                    "name": "GA 197 Lecture 07",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 07",
+                    "version": "06e7a4987b4775da25105ce1c9b1a50d0558cee3567cf50d9e388617373a6d59",
+                    "cards": 52,
+                    "tab": "GA 197 Lecture 07"
+                },
+                {
+                    "name": "GA 197 Lecture 08",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 08",
+                    "version": "5a5578d6fc88f942aa156389c513c3bf6322418e23218dacbfe9e5a3acabbfbd",
+                    "cards": 51,
+                    "tab": "GA 197 Lecture 08"
+                },
+                {
+                    "name": "GA 197 Lecture 09",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 09",
+                    "version": "48e312b841c997a05ab4829efcafdb5656fd4f156cc90e97fb7f93c213a92266",
+                    "cards": 57,
+                    "tab": "GA 197 Lecture 09"
+                },
+                {
+                    "name": "GA 197 Lecture 10",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 10",
+                    "version": "4db1ef427fa0fb89f28c356d4e4be01edc7a6244bb221b9647468c4f69c494b4",
+                    "cards": 57,
+                    "tab": "GA 197 Lecture 10"
+                },
+                {
+                    "name": "GA 197 Lecture 11",
+                    "source": "GA 197 Polarities in Evolution.xlsx#GA 197 Lecture 11",
+                    "version": "356e4df5000ba5bf610983f9b5637e735c2350accd615df4743f600a96e5c7f4",
+                    "cards": 56,
+                    "tab": "GA 197 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 199 Foundation for Social Forms.xlsx",
+            "bytes": 60736,
+            "sha256": "de7c3a4695eeaf3c9dd3258f59e28b62fca971759b7c210775e37f6fefa23546",
+            "group": [
+                "GA",
+                "GA 199 Foundation for Social Forms"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 199 Lecture 01",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 01",
+                    "version": "0a638d19c903bbe8efb177a3cb3c957dc589958dd10c55e5810978b74e8d3a60",
+                    "cards": 54,
+                    "tab": "GA 199 Lecture 01"
+                },
+                {
+                    "name": "GA 199 Lecture 02",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 02",
+                    "version": "c01b599cac8f38cd69fee070f292a3af566c762f0345417307e54b18872d2a06",
+                    "cards": 44,
+                    "tab": "GA 199 Lecture 02"
+                },
+                {
+                    "name": "GA 199 Lecture 03",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 03",
+                    "version": "abc646cfc02decfeb36637cc87933fa1fc4744790dcd7e092ec6bbe869c9b237",
+                    "cards": 47,
+                    "tab": "GA 199 Lecture 03"
+                },
+                {
+                    "name": "GA 199 Lecture 04",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 04",
+                    "version": "390514a562062a3a964f24de5b2adf18c717696c3afd5fd278b53755a33c4068",
+                    "cards": 55,
+                    "tab": "GA 199 Lecture 04"
+                },
+                {
+                    "name": "GA 199 Lecture 05",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 05",
+                    "version": "6064b3f78a68731697581107fc66494ebd0892927672672b58fc17e43a3074cf",
+                    "cards": 50,
+                    "tab": "GA 199 Lecture 05"
+                },
+                {
+                    "name": "GA 199 Lecture 06",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 06",
+                    "version": "b24adb3ba15ba01be7cab2c83ce40cf41a62ffb24eb25e91e65c7f2d4616371f",
+                    "cards": 44,
+                    "tab": "GA 199 Lecture 06"
+                },
+                {
+                    "name": "GA 199 Lecture 07",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 07",
+                    "version": "f7266fa071e991ad02c5c3332b8f93056f6c0184bfff42734ad38c1c5cfd496e",
+                    "cards": 52,
+                    "tab": "GA 199 Lecture 07"
+                },
+                {
+                    "name": "GA 199 Lecture 08",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 08",
+                    "version": "b70c8fd90e8173a2cd72d35761ee98d85b5728bd2b7006df2fd286870744b03f",
+                    "cards": 45,
+                    "tab": "GA 199 Lecture 08"
+                },
+                {
+                    "name": "GA 199 Lecture 09",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 09",
+                    "version": "ba7e86370b9488a059f19268f6f01fcec121311fb9f781a1daaf6a9a202840d6",
+                    "cards": 54,
+                    "tab": "GA 199 Lecture 09"
+                },
+                {
+                    "name": "GA 199 Lecture 10",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 10",
+                    "version": "40b99760c63686427fd76633dfa626d165a750d6ec2623cf776f587af3926c91",
+                    "cards": 45,
+                    "tab": "GA 199 Lecture 10"
+                },
+                {
+                    "name": "GA 199 Lecture 11",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 11",
+                    "version": "9ffa7e9f75a5b3af9e0c1efbda05bce72c6c006e4d3ef5f49b188358459d0e2c",
+                    "cards": 40,
+                    "tab": "GA 199 Lecture 11"
+                },
+                {
+                    "name": "GA 199 Lecture 12",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 12",
+                    "version": "274253b7ed278a2d18bc5022f47fe65c1e3c55c3f439d443022dd8ac432408ee",
+                    "cards": 43,
+                    "tab": "GA 199 Lecture 12"
+                },
+                {
+                    "name": "GA 199 Lecture 13",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 13",
+                    "version": "c0f214eea9113a459dcff589ffb54296ef06265afc23666278a5a01f0ad8f565",
+                    "cards": 51,
+                    "tab": "GA 199 Lecture 13"
+                },
+                {
+                    "name": "GA 199 Lecture 14",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 14",
+                    "version": "268ce65ed15580ed487380e2a8ca75cb12ff8f3ce05566f563269536eb80b184",
+                    "cards": 45,
+                    "tab": "GA 199 Lecture 14"
+                },
+                {
+                    "name": "GA 199 Lecture 15",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 15",
+                    "version": "3bfa73a104ce3cb45154de40bdc15893af90c3955f70cab8ab0126863f0d3ef9",
+                    "cards": 46,
+                    "tab": "GA 199 Lecture 15"
+                },
+                {
+                    "name": "GA 199 Lecture 16",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 16",
+                    "version": "c98b76b811b0c182d66feeff10b2bee151a91f513d1d4a6b2ba007dfb0657b5a",
+                    "cards": 54,
+                    "tab": "GA 199 Lecture 16"
+                },
+                {
+                    "name": "GA 199 Address, Berlin branch",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Address, Berlin branch",
+                    "version": "80e6fc4278a0631e213cc0ec20903efa4218b1973909b7bd3b97e18e784cc3b1",
+                    "cards": 27,
+                    "tab": "GA 199 Address, Berlin branch"
+                },
+                {
+                    "name": "GA 199 Lecture 17",
+                    "source": "GA 199 Foundation for Social Forms.xlsx#GA 199 Lecture 17",
+                    "version": "e899e20ae07be590c0aa0a9aa4c34fddb196e0e6fd39f9f8dc4d41291794268c",
+                    "cards": 54,
+                    "tab": "GA 199 Lecture 17"
+                }
+            ]
+        },
+        {
+            "file": "GA 200 The New Spirituality.xlsx",
+            "bytes": 26595,
+            "sha256": "500bed5b9d923fb2dce6fb6c036da13f509dea14ccb0f0fcb74975ae53bc47de",
+            "group": [
+                "GA",
+                "GA 200 The New Spirituality"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 200 Lecture 01",
+                    "source": "GA 200 The New Spirituality.xlsx#GA 200 Lecture 01",
+                    "version": "1e74200169ddc3ca58143c159deed1bc8f8471566cfb98ade268124b31dd26e8",
+                    "cards": 56,
+                    "tab": "GA 200 Lecture 01"
+                },
+                {
+                    "name": "GA 200 Lecture 02",
+                    "source": "GA 200 The New Spirituality.xlsx#GA 200 Lecture 02",
+                    "version": "0ed05307172f68c1626e834e10e926ae5ecf4ba9be9b2be34a38e7541991d28c",
+                    "cards": 46,
+                    "tab": "GA 200 Lecture 02"
+                },
+                {
+                    "name": "GA 200 Lecture 03",
+                    "source": "GA 200 The New Spirituality.xlsx#GA 200 Lecture 03",
+                    "version": "e8f4792b209e12494213709bb8eb40750e36b5accdb3093a3fc87b4d3202dd4f",
+                    "cards": 52,
+                    "tab": "GA 200 Lecture 03"
+                },
+                {
+                    "name": "GA 200 Lecture 04",
+                    "source": "GA 200 The New Spirituality.xlsx#GA 200 Lecture 04",
+                    "version": "d87e51effac0f6bd605bf51f4668af88fe3527b5165a0e7a51e2b248cadd9b53",
+                    "cards": 55,
+                    "tab": "GA 200 Lecture 04"
+                },
+                {
+                    "name": "GA 200 Lecture 05",
+                    "source": "GA 200 The New Spirituality.xlsx#GA 200 Lecture 05",
+                    "version": "9163f5adc693cb3f14ef7fe6d76c36be7cbb1492b5c4b3453b932e25386f94ab",
+                    "cards": 54,
+                    "tab": "GA 200 Lecture 05"
+                },
+                {
+                    "name": "GA 200 Lecture 06",
+                    "source": "GA 200 The New Spirituality.xlsx#GA 200 Lecture 06",
+                    "version": "40297e52c94e0a5d5c2115cf9288c9a1fc5a41eb7c09ff54f94a575fd7a89244",
+                    "cards": 54,
+                    "tab": "GA 200 Lecture 06"
+                },
+                {
+                    "name": "GA 200 Lecture 07",
+                    "source": "GA 200 The New Spirituality.xlsx#GA 200 Lecture 07",
+                    "version": "1f2cdf921724f464eab81d940a494dbe809a8259f2a96727634bf1c1fd69f504",
+                    "cards": 55,
+                    "tab": "GA 200 Lecture 07"
+                }
+            ]
+        },
+        {
+            "file": "GA 201 Man Hieroglyph of the Universe.xlsx",
+            "bytes": 46683,
+            "sha256": "26dd8b1bfe799c4a0ad9fc8b049da136475e95efa55d385806781932a1475b0a",
+            "group": [
+                "GA",
+                "GA 201 Man Hieroglyph of the Universe"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 201 Lecture 01",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 01",
+                    "version": "caf813e1751b823cceb993606e171c0d336cee7a792c33e5bcb2227d746d0a4f",
+                    "cards": 39,
+                    "tab": "GA 201 Lecture 01"
+                },
+                {
+                    "name": "GA 201 Lecture 02",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 02",
+                    "version": "56f5d780a34cd6c06ce92815f2b94efa82c89449a0f147fb4d8694f05111bc46",
+                    "cards": 30,
+                    "tab": "GA 201 Lecture 02"
+                },
+                {
+                    "name": "GA 201 Lecture 03",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 03",
+                    "version": "f1ba1c5b5aa6a566fde3430dbd41842eb7df2aca2742ec78ce6a984b6025d644",
+                    "cards": 41,
+                    "tab": "GA 201 Lecture 03"
+                },
+                {
+                    "name": "GA 201 Lecture 04",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 04",
+                    "version": "5fb76b2fed097b0f8ec7ebd86845ccf308390f3bcb81e31d3372a085c0aff699",
+                    "cards": 45,
+                    "tab": "GA 201 Lecture 04"
+                },
+                {
+                    "name": "GA 201 Lecture 05",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 05",
+                    "version": "1f775d9b8ceeda86cfeca4d7c9a4361e1b01ab7d4dbcf2996b2faa901bbef3ce",
+                    "cards": 47,
+                    "tab": "GA 201 Lecture 05"
+                },
+                {
+                    "name": "GA 201 Lecture 06",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 06",
+                    "version": "1767f4e07bc66d24c87131c7c72fc6423b265dc09dc66c2a7760df6dfd45c36f",
+                    "cards": 48,
+                    "tab": "GA 201 Lecture 06"
+                },
+                {
+                    "name": "GA 201 Lecture 07",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 07",
+                    "version": "0120387fcdaf22ace7b37ae2b3ccdd6d3b288fbb958e89c17a4577affb0c3be1",
+                    "cards": 45,
+                    "tab": "GA 201 Lecture 07"
+                },
+                {
+                    "name": "GA 201 Lecture 08",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 08",
+                    "version": "740b33ed5eb06374d731ecb0a398ce64707acd5be7f9f17cfdf645bc54e4e7bb",
+                    "cards": 39,
+                    "tab": "GA 201 Lecture 08"
+                },
+                {
+                    "name": "GA 201 Lecture 09",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 09",
+                    "version": "c4bbe615dfb33c1c1cef271329307591a669d9c6006e1c84890b4996beca450e",
+                    "cards": 41,
+                    "tab": "GA 201 Lecture 09"
+                },
+                {
+                    "name": "GA 201 Lecture 10",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 10",
+                    "version": "5038b8b863fedde245917895f63cfc19d36f6a90d1c9cdee16ee8b728ce3c93e",
+                    "cards": 46,
+                    "tab": "GA 201 Lecture 10"
+                },
+                {
+                    "name": "GA 201 Lecture 11",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 11",
+                    "version": "8efa78de279160f2e49f2ae3756d9132eb1635b3d21d6eae33ccae72e18fb63f",
+                    "cards": 39,
+                    "tab": "GA 201 Lecture 11"
+                },
+                {
+                    "name": "GA 201 Lecture 12",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 12",
+                    "version": "d8129e066c58ffcf943acfe025ed2926a40a3b64a6aa43d1cbcd8cbefda4fa02",
+                    "cards": 42,
+                    "tab": "GA 201 Lecture 12"
+                },
+                {
+                    "name": "GA 201 Lecture 13",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 13",
+                    "version": "9cc437db6c17ec1c97637ed8cdcc157e94f1ce00ee55617dfbb561ec746387b3",
+                    "cards": 33,
+                    "tab": "GA 201 Lecture 13"
+                },
+                {
+                    "name": "GA 201 Lecture 14",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 14",
+                    "version": "80725742df11bc7adfd382c1fd7c55223f05c2d4cc3e22eb59730a6470d9db24",
+                    "cards": 44,
+                    "tab": "GA 201 Lecture 14"
+                },
+                {
+                    "name": "GA 201 Lecture 15",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 15",
+                    "version": "ce0a7d6738b559029fc7768452347122015b0f30c96172fc6e2799207735269f",
+                    "cards": 40,
+                    "tab": "GA 201 Lecture 15"
+                },
+                {
+                    "name": "GA 201 Lecture 16",
+                    "source": "GA 201 Man Hieroglyph of the Universe.xlsx#GA 201 Lecture 16",
+                    "version": "34ce7fd74e53f45ea631e93de9b1856ce34b6a36f206b510db3f79f1744c0feb",
+                    "cards": 42,
+                    "tab": "GA 201 Lecture 16"
                 }
             ]
         },

@@ -1,0 +1,17 @@
+{
+  "file": "GA 129 Wonders of the World.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA129/English/RSP1963/",
+  "tabs": [
+    {"id": "01", "name": "GA 129 Lecture 01", "page": "19110818p02.html"},
+    {"id": "02", "name": "GA 129 Lecture 02", "page": "19110819p02.html"},
+    {"id": "03", "name": "GA 129 Lecture 03", "page": "19110820p02.html"},
+    {"id": "04", "name": "GA 129 Lecture 04", "page": "19110821p02.html"},
+    {"id": "05", "name": "GA 129 Lecture 05", "page": "19110822p02.html"},
+    {"id": "06", "name": "GA 129 Lecture 06", "page": "19110823p02.html"},
+    {"id": "07", "name": "GA 129 Lecture 07", "page": "19110824p02.html"},
+    {"id": "08", "name": "GA 129 Lecture 08", "page": "19110825p02.html"},
+    {"id": "09", "name": "GA 129 Lecture 09", "page": "19110826p02.html"},
+    {"id": "10", "name": "GA 129 Lecture 10", "page": "19110827p02.html"},
+    {"id": "11", "name": "GA 129 Lecture 11", "page": "../SOL/19110828p01.html"}
+  ]
+}

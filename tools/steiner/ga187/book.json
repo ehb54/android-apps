@@ -1,0 +1,14 @@
+{
+  "file": "GA 187 Finding the Christ Again.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA187/English/AP1984/",
+  "tabs": [
+    {"id": "01", "name": "GA 187 Lecture 01", "page": "19181222p02.html"},
+    {"id": "02", "name": "GA 187 Lecture 02", "page": "19181224p01.html"},
+    {"id": "03", "name": "GA 187 Lecture 03", "page": "19181225p01.html"},
+    {"id": "04", "name": "GA 187 Lecture 04", "page": "19181227p01.html"},
+    {"id": "05", "name": "GA 187 Lecture 05", "page": "19181228p01.html"},
+    {"id": "06", "name": "GA 187 Lecture 06", "page": "19181229p01.html"},
+    {"id": "07", "name": "GA 187 Lecture 07", "page": "19181231p01.html"},
+    {"id": "08", "name": "GA 187 Lecture 08", "page": "19190101p01.html"}
+  ]
+}

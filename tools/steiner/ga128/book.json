@@ -1,0 +1,15 @@
+{
+  "file": "GA 128 Occult Physiology.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA128/English/RSPC1951/",
+  "tabs": [
+    {"id": "01", "name": "GA 128 Lecture 01", "page": "19110320p01.html"},
+    {"id": "02", "name": "GA 128 Lecture 02", "page": "19110321p01.html"},
+    {"id": "03", "name": "GA 128 Lecture 03", "page": "19110322p01.html"},
+    {"id": "04", "name": "GA 128 Lecture 04", "page": "19110323p01.html"},
+    {"id": "05", "name": "GA 128 Lecture 05", "page": "19110324p01.html"},
+    {"id": "06", "name": "GA 128 Lecture 06", "page": "19110326p01.html"},
+    {"id": "07", "name": "GA 128 Lecture 07", "page": "19110327p01.html"},
+    {"id": "08a", "name": "GA 128 Lecture 08a", "page": "19110328p01.html", "from": 1, "to": 24},
+    {"id": "08b", "name": "GA 128 Lecture 08b", "page": "19110328p01.html", "from": 25, "to": 45}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "file": "GA 131 From Jesus to Christ.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA131/English/RSP1973/",
+  "tabs": [
+    {"id": "01", "name": "GA 131 Lecture 01", "page": "19111005p02.html"},
+    {"id": "02", "name": "GA 131 Lecture 02", "page": "19111006p01.html"},
+    {"id": "03", "name": "GA 131 Lecture 03", "page": "19111007p01.html"},
+    {"id": "04", "name": "GA 131 Lecture 04", "page": "19111008p01.html"},
+    {"id": "05", "name": "GA 131 Lecture 05", "page": "19111009p01.html"},
+    {"id": "06", "name": "GA 131 Lecture 06", "page": "19111010p01.html"},
+    {"id": "07", "name": "GA 131 Lecture 07", "page": "19111011p01.html"},
+    {"id": "08", "name": "GA 131 Lecture 08", "page": "19111012p01.html"},
+    {"id": "09", "name": "GA 131 Lecture 09", "page": "19111013p01.html"},
+    {"id": "10", "name": "GA 131 Lecture 10", "page": "19111014p01.html"},
+    {"id": "11a", "name": "GA 131 11a Public lecture 1", "page": "../SOL/19111004p01.html", "from": 1, "to": 18},
+    {"id": "11b", "name": "GA 131 11b Public lecture 2", "page": "../SOL/19111004p01.html", "from": 19, "to": 40}
+  ]
+}
