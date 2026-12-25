@@ -1,0 +1,14 @@
+{
+  "file": "GA 189 Question of Consciousness.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA189/English/UNK1970/",
+  "tabs": [
+    {"id": "01", "name": "GA 189 Lecture 01", "page": "19190215p01.html"},
+    {"id": "02", "name": "GA 189 Lecture 02", "page": "19190216p01.html#1-26 ../SOL/19190216p01.html#27 19190216p01.html#27-29"},
+    {"id": "03", "name": "GA 189 Lecture 03", "page": "19190221p01.html"},
+    {"id": "04", "name": "GA 189 Lecture 04", "page": "19190301p01.html"},
+    {"id": "05", "name": "GA 189 Lecture 05", "page": "19190302p01.html"},
+    {"id": "06", "name": "GA 189 Lecture 06", "page": "19190307p01.html"},
+    {"id": "07", "name": "GA 189 Lecture 07", "page": "19190315p01.html"},
+    {"id": "08", "name": "GA 189 Lecture 08", "page": "19190316p01.html"}
+  ]
+}

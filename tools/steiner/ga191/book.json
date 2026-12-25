@@ -1,0 +1,21 @@
+{
+  "file": "GA 191 Social Understanding.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA191/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 191 Lecture 01", "page": "19191003p01.html"},
+    {"id": "02", "name": "GA 191 Lecture 02", "page": "../../../MediMan/19191004p02.html"},
+    {"id": "03", "name": "GA 191 Lecture 03", "page": "19191005p01.html"},
+    {"id": "04", "name": "GA 191 Lecture 04", "page": "../../../19191010p01.html", "from": 2, "to": 36},
+    {"id": "05", "name": "GA 191 Lecture 05", "page": "19191011p01.html"},
+    {"id": "06", "name": "GA 191 Lecture 06", "page": "19191012p01.html"},
+    {"id": "07", "name": "GA 191 Lecture 07", "page": "19191017p01.html"},
+    {"id": "08", "name": "GA 191 Lecture 08", "page": "19191018p01.html"},
+    {"id": "09", "name": "GA 191 Lecture 09", "page": "19191019p01.html"},
+    {"id": "10", "name": "GA 191 Lecture 10", "page": "19191023p01.html"},
+    {"id": "11", "name": "GA 191 Lecture 11", "page": "../SBC1976/19191101p02.html"},
+    {"id": "12", "name": "GA 191 Lecture 12", "page": "../SBC1976/19191102p02.html"},
+    {"id": "13", "name": "GA 191 Lecture 13", "page": "../SBC1976/19191109p02.html"},
+    {"id": "14", "name": "GA 191 Lecture 14", "page": "19191114p01.html"},
+    {"id": "15", "name": "GA 191 Lecture 15", "page": "../SBC1976/19191115p02.html"}
+  ]
+}

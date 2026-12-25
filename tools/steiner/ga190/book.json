@@ -1,0 +1,19 @@
+{
+  "file": "GA 190 Past and Future Impulses.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA190/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 190 Lecture 01", "page": "19190321p01.html"},
+    {"id": "02", "name": "GA 190 Lecture 02", "page": "19190322p01.html"},
+    {"id": "03", "name": "GA 190 Lecture 03", "page": "19190323p01.html"},
+    {"id": "04", "name": "GA 190 Lecture 04", "page": "19190328p01.html"},
+    {"id": "05", "name": "GA 190 Lecture 05", "page": "19190329p01.html"},
+    {"id": "06", "name": "GA 190 Lecture 06", "page": "19190330p01.html"},
+    {"id": "07", "name": "GA 190 Lecture 07", "page": "19190405p01.html"},
+    {"id": "08", "name": "GA 190 Lecture 08", "page": "19190406p01.html"},
+    {"id": "09", "name": "GA 190 Lecture 09", "page": "19190411p01.html"},
+    {"id": "10", "name": "GA 190 Lecture 10", "page": "19190412p01.html"},
+    {"id": "11", "name": "GA 190 Lecture 11", "page": "../../../19190413p01.html"},
+    {"id": "12a", "name": "GA 190 Lecture 12a", "page": "19190414p01.html", "from": 1, "to": 16},
+    {"id": "12b", "name": "GA 190 Lecture 12b", "page": "19190414p01.html", "from": 17, "to": 33}
+  ]
+}
