@@ -1,0 +1,17 @@
+{
+  "file": "GA 183 Human Development.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA183/English/SOL/",
+  "places": "Dornach, 17 August to 2 September 1918",
+  "tabs": [
+    {"id": "01", "name": "GA 183 Lecture 01", "page": "../LRZ253/19180817p01.html"},
+    {"id": "02", "name": "GA 183 Lecture 02", "page": "../LRZ253/19180818p01.html"},
+    {"id": "03", "name": "GA 183 Lecture 03", "page": "../LRZ253/19180819p01.html"},
+    {"id": "04", "name": "GA 183 Lecture 04", "page": "../LRZ254/19180824p01.html"},
+    {"id": "05", "name": "GA 183 Lecture 05", "page": "../LRZ254/19180825p01.html"},
+    {"id": "06", "name": "GA 183 Lecture 06", "page": "../LRZ254/19180826p01.html"},
+    {"id": "07", "name": "GA 183 Lecture 07", "page": "19180831p01.html"},
+    {"id": "08", "name": "GA 183 Lecture 08", "page": "19180901p01.html"},
+    {"id": "09a", "name": "GA 183 Lecture 09, I", "page": "19180902p01.html", "from": 1, "to": 29},
+    {"id": "09b", "name": "GA 183 Lecture 09, II", "page": "19180902p01.html", "from": 30}
+  ]
+}

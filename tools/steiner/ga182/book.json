@@ -1,0 +1,16 @@
+{
+  "file": "GA 182 Death as Metamorphosis.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA182/English/SOL/",
+  "places": "Bern, 29 November 1917 (01); Nuremberg, 10 February 1918 (02); Heidenheim, 29 April (03); Ulm, 30 April (04); Hamburg, 30 June (05); Zurich, 9 and 16 October 1918 (06, 07)",
+  "tabs": [
+    {"id": "01", "name": "GA 182 Lecture 01", "page": "https://rsarchive.org/Lectures/ReapChrist/19171129p01.html"},
+    {"id": "02", "name": "GA 182 Lecture 02", "page": "../Singles/19180210p02.html"},
+    {"id": "03", "name": "GA 182 Lecture 03", "page": "19180429p01.html"},
+    {"id": "04", "name": "GA 182 Lecture 04", "page": "19180430p01.html"},
+    {"id": "05a", "name": "GA 182 Lecture 05, I", "page": "19180630p01.html", "from": 1, "to": 25},
+    {"id": "05b", "name": "GA 182 Lecture 05, II", "page": "19180630p01.html", "from": 26},
+    {"id": "06", "name": "GA 182 Lecture 06", "page": "../Singles/19181009p01.html"},
+    {"id": "07a", "name": "GA 182 Lecture 07, I", "page": "../Singles/19181016p01.html", "from": 1, "to": 26},
+    {"id": "07b", "name": "GA 182 Lecture 07, II", "page": "../Singles/19181016p01.html", "from": 27}
+  ]
+}
