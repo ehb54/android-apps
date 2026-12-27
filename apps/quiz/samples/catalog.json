@@ -31772,6 +31772,607 @@
             ]
         },
         {
+            "file": "GA 343 Sacramental Deeds.xlsx",
+            "bytes": 107386,
+            "sha256": "0a2f419e50c5b086ff678ff39ce398e37d103f1c53b153ac98c7af2ec3021032",
+            "group": [
+                "GA",
+                "GA 343 Sacramental Deeds"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 343 Lecture 01",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 01",
+                    "version": "be4ae59040428715ecbf6c65f7a00430c104041c8815ab5a76335bc779f78851",
+                    "cards": 54,
+                    "tab": "GA 343 Lecture 01"
+                },
+                {
+                    "name": "GA 343 Lecture 02",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 02",
+                    "version": "b9c4337be2c2a1b9490f6390d5e1b1f5132d57c2f8562ff6eae5a7fdeeb81fc9",
+                    "cards": 46,
+                    "tab": "GA 343 Lecture 02"
+                },
+                {
+                    "name": "GA 343 Lecture 03",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 03",
+                    "version": "60f78a499b2a29d462c84286863b09deba5533161fdb392b09172261f4c1452e",
+                    "cards": 46,
+                    "tab": "GA 343 Lecture 03"
+                },
+                {
+                    "name": "GA 343 Lecture 04",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 04",
+                    "version": "b2ddef3ba73873184b31b593db031cbf343558ff81a0bdfedf4a814e1a637386",
+                    "cards": 52,
+                    "tab": "GA 343 Lecture 04"
+                },
+                {
+                    "name": "GA 343 Lecture 05",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 05",
+                    "version": "b4a660cf35dc65cceb2f134e4602e4c5e51f99eec442cd5aea3c4360ddbacac7",
+                    "cards": 49,
+                    "tab": "GA 343 Lecture 05"
+                },
+                {
+                    "name": "GA 343 Lecture 06",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 06",
+                    "version": "abcbb0a85bf9fa163cfe11b6654099d802db7fe9f6c49fe5c21f0927c4e7c182",
+                    "cards": 55,
+                    "tab": "GA 343 Lecture 06"
+                },
+                {
+                    "name": "GA 343 Lecture 07",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 07",
+                    "version": "fd550d7aee5ee99587a350b6f84e189cb954213fca097652ead4876a293cf8c0",
+                    "cards": 52,
+                    "tab": "GA 343 Lecture 07"
+                },
+                {
+                    "name": "GA 343 Lecture 08",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 08",
+                    "version": "2e9bbae6e4cef3eebed4cc35e7e150eac62b76c5a62aa934b104b863818aaadd",
+                    "cards": 53,
+                    "tab": "GA 343 Lecture 08"
+                },
+                {
+                    "name": "GA 343 Lecture 09",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 09",
+                    "version": "b4b809a8d86f9063b794f3b64e9c825e27d172bd85b3572e0d02747c358256c7",
+                    "cards": 53,
+                    "tab": "GA 343 Lecture 09"
+                },
+                {
+                    "name": "GA 343 Lecture 10",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 10",
+                    "version": "22a222982b25eb4ece8285ce203026d5e83fc2e99ec87380792d7b1b106698dd",
+                    "cards": 54,
+                    "tab": "GA 343 Lecture 10"
+                },
+                {
+                    "name": "GA 343 Lecture 11",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 11",
+                    "version": "ee2d353fdb1e28ef31f23db6c0b72b01a171dddfa798c20333db33774099ed26",
+                    "cards": 56,
+                    "tab": "GA 343 Lecture 11"
+                },
+                {
+                    "name": "GA 343 Lecture 12",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 12",
+                    "version": "ad2b7ae8589f4774189b6e1e0d3cc3f70b3ef175fd28563ec82c9ef56f8c5d43",
+                    "cards": 47,
+                    "tab": "GA 343 Lecture 12"
+                },
+                {
+                    "name": "GA 343 Lecture 13",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 13",
+                    "version": "f9c7c6cd6521255531a8430970df2667f25d722065ef1666ac4aeecd932f30b3",
+                    "cards": 44,
+                    "tab": "GA 343 Lecture 13"
+                },
+                {
+                    "name": "GA 343 Lecture 14",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 14",
+                    "version": "9936d2b831d79e73016b04aa0436751936e3761bbc08c648c6258f3d43593d09",
+                    "cards": 57,
+                    "tab": "GA 343 Lecture 14"
+                },
+                {
+                    "name": "GA 343 Lecture 15",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 15",
+                    "version": "ec5aaf29934bf3f1bf534fbf5f3e5db3116bf0209bc8ec7b948a4d302ad5a7a4",
+                    "cards": 56,
+                    "tab": "GA 343 Lecture 15"
+                },
+                {
+                    "name": "GA 343 Lecture 16",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 16",
+                    "version": "07021b091d4773ec398716dc89e663a61ad38a3e567e5b01c72ae12a0000d834",
+                    "cards": 53,
+                    "tab": "GA 343 Lecture 16"
+                },
+                {
+                    "name": "GA 343 Lecture 17",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 17",
+                    "version": "d6b0dbfc90425a1b6df6463a12936cda726486646a899d0e400cbdc659f6b4e9",
+                    "cards": 56,
+                    "tab": "GA 343 Lecture 17"
+                },
+                {
+                    "name": "GA 343 Lecture 18",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 18",
+                    "version": "787759812810b6ad334135db3c40e5ce5552c20830dc66f2d0d498ea0b9fba61",
+                    "cards": 55,
+                    "tab": "GA 343 Lecture 18"
+                },
+                {
+                    "name": "GA 343 Lecture 19",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 19",
+                    "version": "dec62d9182e4bb6557332c175c16f4d01399130dc21a2b3c7b39b87c88200cc3",
+                    "cards": 45,
+                    "tab": "GA 343 Lecture 19"
+                },
+                {
+                    "name": "GA 343 Lecture 20",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 20",
+                    "version": "1c25c0d5f6a14cf2d8a18b7027de67082b150d12bc47d7ee1709599a2459dcc7",
+                    "cards": 44,
+                    "tab": "GA 343 Lecture 20"
+                },
+                {
+                    "name": "GA 343 Lecture 21, I",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 21, I",
+                    "version": "658d71da7549b355b5c832207419b6e367b284d28e70bda7ac5549fd758d7a82",
+                    "cards": 42,
+                    "tab": "GA 343 Lecture 21, I"
+                },
+                {
+                    "name": "GA 343 Lecture 21, II",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 21, II",
+                    "version": "109e81ca799fd5e4df44b74befb9088f4c0841133490d9a197e18bcdb08499f9",
+                    "cards": 37,
+                    "tab": "GA 343 Lecture 21, II"
+                },
+                {
+                    "name": "GA 343 Lecture 22",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 22",
+                    "version": "87b0eddc24a9994fe6ad92fc3bb5add4dc00c0022ab992da9e3e5f8f13064740",
+                    "cards": 37,
+                    "tab": "GA 343 Lecture 22"
+                },
+                {
+                    "name": "GA 343 Lecture 23",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 23",
+                    "version": "b74a316960e19a06032ff7c741c968e2677baabea40669db038b1dee2f433621",
+                    "cards": 57,
+                    "tab": "GA 343 Lecture 23"
+                },
+                {
+                    "name": "GA 343 Lecture 24",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 24",
+                    "version": "fecc0613ee373dbe207a5bf2a4539f4c6855de3962e207e0942028a21e38d839",
+                    "cards": 46,
+                    "tab": "GA 343 Lecture 24"
+                },
+                {
+                    "name": "GA 343 Lecture 25",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 25",
+                    "version": "8a297dd91cdbe0565eb947103a0f8fa3ffb906ec0087f249c89ac7e32be77bf2",
+                    "cards": 56,
+                    "tab": "GA 343 Lecture 25"
+                },
+                {
+                    "name": "GA 343 Lecture 26",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 26",
+                    "version": "bd73a670b4b9cd08a31c00f5063a4571ff961449f80cbd39649d550a975a1942",
+                    "cards": 51,
+                    "tab": "GA 343 Lecture 26"
+                },
+                {
+                    "name": "GA 343 Lecture 27",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 27",
+                    "version": "7556745d07fd192c8fe05032bcc886226d3131fcb567a11fcffd0a7a5f3c4064",
+                    "cards": 48,
+                    "tab": "GA 343 Lecture 27"
+                },
+                {
+                    "name": "GA 343 Lecture 28",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 28",
+                    "version": "275900cd919bb36ba5f421f551a1eaa8148275661378e472e24023b12e7d5e8d",
+                    "cards": 50,
+                    "tab": "GA 343 Lecture 28"
+                },
+                {
+                    "name": "GA 343 Lecture 29, I",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 29, I",
+                    "version": "239983e28dccac22e9945fb1ef30cf6d0337510adebe6cf23dc447e8ff3e1a91",
+                    "cards": 34,
+                    "tab": "GA 343 Lecture 29, I"
+                },
+                {
+                    "name": "GA 343 Lecture 29, II",
+                    "source": "GA 343 Sacramental Deeds.xlsx#GA 343 Lecture 29, II",
+                    "version": "8aa27bb65e0a503da8f2b6812c2c3ba7449d0c0a29c881b2dc4bc623f209a042",
+                    "cards": 46,
+                    "tab": "GA 343 Lecture 29, II"
+                }
+            ]
+        },
+        {
+            "file": "GA 344 Founding the Community.xlsx",
+            "bytes": 40935,
+            "sha256": "717a04ce14fba99b2183824fb13a436bccde84d10ec4668ea21007a382cc5239",
+            "group": [
+                "GA",
+                "GA 344 Founding the Community"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 344 Lecture 01",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 01",
+                    "version": "a6d03c6ae1e7430fc17fad01c4f6f070c4661827a795dfcbd159fcf1aeae770a",
+                    "cards": 30,
+                    "tab": "GA 344 Lecture 01"
+                },
+                {
+                    "name": "GA 344 Lecture 02",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 02",
+                    "version": "a5d4119f471150c34e91fdfaca12b7d4dc9ed44f2e82779fe3dca40c07daa1a3",
+                    "cards": 50,
+                    "tab": "GA 344 Lecture 02"
+                },
+                {
+                    "name": "GA 344 Lecture 03",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 03",
+                    "version": "c6fc23024cc51e51e21b101ad5274f4e3321716d03f458ef497e81b47862fff9",
+                    "cards": 24,
+                    "tab": "GA 344 Lecture 03"
+                },
+                {
+                    "name": "GA 344 Lectures 04 and 05",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lectures 04 and 05",
+                    "version": "99fa7b3bd71c2e11b6117d86a21b7134d29ef8b92abd17fb72f9d39b82624782",
+                    "cards": 28,
+                    "tab": "GA 344 Lectures 04 and 05"
+                },
+                {
+                    "name": "GA 344 Lecture 06",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 06",
+                    "version": "8d5b0c8c89f04cc655eb9b0d973530f5e90e7e544b47afe95f92f4b6e53545b5",
+                    "cards": 37,
+                    "tab": "GA 344 Lecture 06"
+                },
+                {
+                    "name": "GA 344 Lectures 07 to 10",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lectures 07 to 10",
+                    "version": "d8fa0335ae03432c777d3f9fff0b8037e3aca4e7b1195c9adc0ce254fc99da0b",
+                    "cards": 29,
+                    "tab": "GA 344 Lectures 07 to 10"
+                },
+                {
+                    "name": "GA 344 Lecture 11",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 11",
+                    "version": "baba69c519fcc86e17eccd6f09aea4e45d9ca37f67bfa5317cb7500fd71e77a4",
+                    "cards": 44,
+                    "tab": "GA 344 Lecture 11"
+                },
+                {
+                    "name": "GA 344 Lecture 12",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 12",
+                    "version": "f9a770b8ce41e4e0c7579f3fa809f6b00e66041551bc5654d7b29acea750fe18",
+                    "cards": 35,
+                    "tab": "GA 344 Lecture 12"
+                },
+                {
+                    "name": "GA 344 Lecture 13",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 13",
+                    "version": "4093fb24a8e1a2ae42c08060727a34bb9b750c63d6f4535cf990370ca9c30cf9",
+                    "cards": 57,
+                    "tab": "GA 344 Lecture 13"
+                },
+                {
+                    "name": "GA 344 Lecture 14",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 14",
+                    "version": "889f0c11aadbb08459e6785404ef36a606e719f4084d26e21d737e7dfdbd2055",
+                    "cards": 21,
+                    "tab": "GA 344 Lecture 14"
+                },
+                {
+                    "name": "GA 344 Lecture 15",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 15",
+                    "version": "ca21d11d4f1209c91c95a2368ee89944848e35c6de7426a352c6939b3d0a564f",
+                    "cards": 52,
+                    "tab": "GA 344 Lecture 15"
+                },
+                {
+                    "name": "GA 344 Lecture 16",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 16",
+                    "version": "c8f923a07521cf71753baccfa861a02c09d2e5dd714f43eff48f36facd8c70f7",
+                    "cards": 41,
+                    "tab": "GA 344 Lecture 16"
+                },
+                {
+                    "name": "GA 344 Lecture 17",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 17",
+                    "version": "51c0b9c1dd8d1f887591571f2bf06d209864e9eeaaf6d484641cc0340672aed4",
+                    "cards": 52,
+                    "tab": "GA 344 Lecture 17"
+                },
+                {
+                    "name": "GA 344 Lecture 18",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 18",
+                    "version": "38363ab25f65b56aababbfa770be77e1863bf8c57b3c3dbb565a29af68fcf750",
+                    "cards": 30,
+                    "tab": "GA 344 Lecture 18"
+                },
+                {
+                    "name": "GA 344 Lecture 19",
+                    "source": "GA 344 Founding the Community.xlsx#GA 344 Lecture 19",
+                    "version": "2279e4acc6f688d612d4f88ed963b866c61147c98368437c3aca6b8366562c37",
+                    "cards": 20,
+                    "tab": "GA 344 Lecture 19"
+                }
+            ]
+        },
+        {
+            "file": "GA 345 The Active Word.xlsx",
+            "bytes": 12927,
+            "sha256": "125418e1d7400e6cf53438fc77a8f59727c24164bb83123d71184dd4039d31ca",
+            "group": [
+                "GA",
+                "GA 345 The Active Word"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 345 Lecture 01",
+                    "source": "GA 345 The Active Word.xlsx#GA 345 Lecture 01",
+                    "version": "f92863eb520e4d4af64bba7fe83e991bd62f838f67540c399c1b2a94096ca53c",
+                    "cards": 41,
+                    "tab": "GA 345 Lecture 01"
+                },
+                {
+                    "name": "GA 345 Lecture 02",
+                    "source": "GA 345 The Active Word.xlsx#GA 345 Lecture 02",
+                    "version": "71eeb804163d9b1def44a84e0e9231d4bc7bdf830e30dbae183561264786847d",
+                    "cards": 49,
+                    "tab": "GA 345 Lecture 02"
+                },
+                {
+                    "name": "GA 345 Lecture 03",
+                    "source": "GA 345 The Active Word.xlsx#GA 345 Lecture 03",
+                    "version": "7edca7f9ac7bd0f8d0b1944f86bcb3cbae6031035ed5c1b66e425a1cceed0e93",
+                    "cards": 42,
+                    "tab": "GA 345 Lecture 03"
+                },
+                {
+                    "name": "GA 345 Lecture 04",
+                    "source": "GA 345 The Active Word.xlsx#GA 345 Lecture 04",
+                    "version": "3835ec02f6936819437925b3fec50dcfa9f4984d1953e3852ac0d22ee2f25057",
+                    "cards": 31,
+                    "tab": "GA 345 Lecture 04"
+                }
+            ]
+        },
+        {
+            "file": "GA 346 Apocalypse and the Priest.xlsx",
+            "bytes": 51434,
+            "sha256": "68c6a4a95a35dc162acc41c566457aa051a35adaca5ec7c6a2e9240b5b4161fe",
+            "group": [
+                "GA",
+                "GA 346 Apocalypse and the Priest"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 346 Lecture 01",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 01",
+                    "version": "d3116d0d90be58f2cd97510caa19af967d3e3df673e5c50e93c92f859116f396",
+                    "cards": 36,
+                    "tab": "GA 346 Lecture 01"
+                },
+                {
+                    "name": "GA 346 Lecture 02",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 02",
+                    "version": "58775aa3c507662ddca2943695867b78aaa160dbdd090a6aacebd6a3c478c901",
+                    "cards": 43,
+                    "tab": "GA 346 Lecture 02"
+                },
+                {
+                    "name": "GA 346 Lecture 03",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 03",
+                    "version": "64c23ef5f321b5844649d483ef67226fd60bc8ac4ad5e7debaeeedf3a97c2eff",
+                    "cards": 41,
+                    "tab": "GA 346 Lecture 03"
+                },
+                {
+                    "name": "GA 346 Lecture 04",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 04",
+                    "version": "8661d0fe3e902bc589285f30b87b846c4c83b5f222e260ee872c1e3053950a8d",
+                    "cards": 42,
+                    "tab": "GA 346 Lecture 04"
+                },
+                {
+                    "name": "GA 346 Lecture 05",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 05",
+                    "version": "29764878cb0005cd6ba7fa1bd4647e627e19f7a1b23986dd07efc189cc5f5858",
+                    "cards": 43,
+                    "tab": "GA 346 Lecture 05"
+                },
+                {
+                    "name": "GA 346 Lecture 06",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 06",
+                    "version": "1a88e2202ddffee0a310811473d4d180c037dc11236d74dfd9bd92a52326a4b6",
+                    "cards": 40,
+                    "tab": "GA 346 Lecture 06"
+                },
+                {
+                    "name": "GA 346 Lecture 07",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 07",
+                    "version": "e99bf167050a4a26d7061112752fdd9ec5c51b02e7e37f1229d47ba72cf539c3",
+                    "cards": 38,
+                    "tab": "GA 346 Lecture 07"
+                },
+                {
+                    "name": "GA 346 Lecture 08",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 08",
+                    "version": "6df69e727894de76ba151d9ed5429b2ce03a995890677458e9aca8f8c2e499f5",
+                    "cards": 37,
+                    "tab": "GA 346 Lecture 08"
+                },
+                {
+                    "name": "GA 346 Lecture 09",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 09",
+                    "version": "960b70d9e9d374bfc6b72527cfe24c4af3a9ebc97cb170bc67e23520043093cb",
+                    "cards": 41,
+                    "tab": "GA 346 Lecture 09"
+                },
+                {
+                    "name": "GA 346 Lecture 10",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 10",
+                    "version": "962ae11bb6369919a24cd73059d6004682ef787cf44a2d5c143fd4eb21c68706",
+                    "cards": 40,
+                    "tab": "GA 346 Lecture 10"
+                },
+                {
+                    "name": "GA 346 Lecture 11",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 11",
+                    "version": "ec8e5b72230f9598da5ea7ced27198606d5c01a3e9dfa10c3f6bde2cccb9af37",
+                    "cards": 37,
+                    "tab": "GA 346 Lecture 11"
+                },
+                {
+                    "name": "GA 346 Lecture 12",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 12",
+                    "version": "59420dba9167b4ce076f8cc49f5ffeb628d548dfe11a61aab7ea049e5766c1ab",
+                    "cards": 40,
+                    "tab": "GA 346 Lecture 12"
+                },
+                {
+                    "name": "GA 346 Lecture 13",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 13",
+                    "version": "5cc9f5cec8431e2322090cb6595715ed5879fb243afbafb75b0f6c788b731e0c",
+                    "cards": 44,
+                    "tab": "GA 346 Lecture 13"
+                },
+                {
+                    "name": "GA 346 Lecture 14",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 14",
+                    "version": "3cca445e8c12c66aaec48018e759465a0116a53d277422363aa6a7f8ec070658",
+                    "cards": 37,
+                    "tab": "GA 346 Lecture 14"
+                },
+                {
+                    "name": "GA 346 Lecture 15",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 15",
+                    "version": "f82b430fffee638f29155b76910484675509895adb63f813f474a3e6bcd2ac0e",
+                    "cards": 34,
+                    "tab": "GA 346 Lecture 15"
+                },
+                {
+                    "name": "GA 346 Lecture 16",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 16",
+                    "version": "ac2f80d25154331c17ef4b4c723a78b95f5519fedb5619628cedcc5b40a92c1e",
+                    "cards": 40,
+                    "tab": "GA 346 Lecture 16"
+                },
+                {
+                    "name": "GA 346 Lecture 17",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 17",
+                    "version": "dbee83ad67d5df67220e60b06fd8d57824ec8325d8ab8eca5d931f3367c48cf6",
+                    "cards": 42,
+                    "tab": "GA 346 Lecture 17"
+                },
+                {
+                    "name": "GA 346 Lecture 18",
+                    "source": "GA 346 Apocalypse and the Priest.xlsx#GA 346 Lecture 18",
+                    "version": "ac9ea9fba51419ec2e527e9d0422892c1a867a8840cb00f1bae5ba8d20e52f9c",
+                    "cards": 41,
+                    "tab": "GA 346 Lecture 18"
+                }
+            ]
+        },
+        {
+            "file": "GA 347 Body, Soul and Spirit.xlsx",
+            "bytes": 32345,
+            "sha256": "98822ed93c9aed68abc6a191e41d2c80eeb985c5e0ad401312b3997e04abd87b",
+            "group": [
+                "GA",
+                "GA 347 Body, Soul and Spirit"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 347 Lecture 01",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 01",
+                    "version": "58d24d0f12383b15cd658053996b54cb5a6970ddd80392e07d188c64eb937244",
+                    "cards": 42,
+                    "tab": "GA 347 Lecture 01"
+                },
+                {
+                    "name": "GA 347 Lecture 02",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 02",
+                    "version": "946aefa68a51494d7fffa7b15461a946acf5c01fb9af53343881540f1b0e325e",
+                    "cards": 48,
+                    "tab": "GA 347 Lecture 02"
+                },
+                {
+                    "name": "GA 347 Lecture 03",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 03",
+                    "version": "686d646658eee8351e4d7c3cb2c6cf731ed388b92f888eb282e476e19ff1a490",
+                    "cards": 50,
+                    "tab": "GA 347 Lecture 03"
+                },
+                {
+                    "name": "GA 347 Lecture 04",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 04",
+                    "version": "be85fa02d71184a5b182d4af83eeead72ca45c7f5a2bd82a8404e8fcd0a1d2a3",
+                    "cards": 47,
+                    "tab": "GA 347 Lecture 04"
+                },
+                {
+                    "name": "GA 347 Lecture 05",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 05",
+                    "version": "62272896efd8ba0fcea4174780fa9b077ab1d39f41569edcb6792ebae5c88d51",
+                    "cards": 43,
+                    "tab": "GA 347 Lecture 05"
+                },
+                {
+                    "name": "GA 347 Lecture 06",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 06",
+                    "version": "0685a0dfae4fe01d9e1307c0f48e5cb7651806234d9b1abecdc11046f1e5685d",
+                    "cards": 52,
+                    "tab": "GA 347 Lecture 06"
+                },
+                {
+                    "name": "GA 347 Lecture 07",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 07",
+                    "version": "dfe348d41cc98bf9d505620ab166aaadbd92ee33fb248bed18382b03b981e3b4",
+                    "cards": 50,
+                    "tab": "GA 347 Lecture 07"
+                },
+                {
+                    "name": "GA 347 Lecture 08",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 08",
+                    "version": "d7011f43100cd2b891e0817c53c740278980afe379459a2a938cbef650207fe5",
+                    "cards": 47,
+                    "tab": "GA 347 Lecture 08"
+                },
+                {
+                    "name": "GA 347 Lecture 09",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 09",
+                    "version": "dc5190fc0aa1de4a1d8a09ba00a79615845fa87c3aa81067d4127cc492850234",
+                    "cards": 54,
+                    "tab": "GA 347 Lecture 09"
+                },
+                {
+                    "name": "GA 347 Lecture 10",
+                    "source": "GA 347 Body, Soul and Spirit.xlsx#GA 347 Lecture 10",
+                    "version": "f443dbbd0be39a477203ee19dfe3b6f62fd88b31d3563a143597079eb3c6f963",
+                    "cards": 50,
+                    "tab": "GA 347 Lecture 10"
+                }
+            ]
+        },
+        {
             "file": "GA 348 Health and Illness.xlsx",
             "bytes": 62719,
             "sha256": "1e4badd2ecc29ba222eaf466d6156135c961f741ec15d385fe84e355c29afac6",
@@ -31905,6 +32506,108 @@
                     "version": "b4f04cf4aaaf3fc1afb15c114c9808c78a5cf54d3cb5b9ce928f7dfda1a99985",
                     "cards": 53,
                     "tab": "GA 348 Lecture 18"
+                }
+            ]
+        },
+        {
+            "file": "GA 349 Life on Earth, Christianity.xlsx",
+            "bytes": 43353,
+            "sha256": "fb5cb39b6d15338fa60f213332362e22951b1036db1d33a6fc1e8af7e20d9560",
+            "group": [
+                "GA",
+                "GA 349 Life on Earth, Christianity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 349 Lecture 01",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 01",
+                    "version": "14b5a75b63fe1ba7cc42f47dcc76391caba1e15e7ce8dcb1e8982dfaa8a46429",
+                    "cards": 52,
+                    "tab": "GA 349 Lecture 01"
+                },
+                {
+                    "name": "GA 349 Lecture 02",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 02",
+                    "version": "f13c0abb56cef174b568f02e034f5a0abe358383e59ff6e969b620999f0d74c7",
+                    "cards": 48,
+                    "tab": "GA 349 Lecture 02"
+                },
+                {
+                    "name": "GA 349 Lecture 03",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 03",
+                    "version": "30773c3d4bca7c1aa9e37e61a649abe93473e57cca7d40c782deca526f63b1e1",
+                    "cards": 57,
+                    "tab": "GA 349 Lecture 03"
+                },
+                {
+                    "name": "GA 349 Lecture 04",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 04",
+                    "version": "cbd57793dac89bd76e6bc0d01281e1a2c79044c867fe8d9d4285ac87bfcc03ae",
+                    "cards": 43,
+                    "tab": "GA 349 Lecture 04"
+                },
+                {
+                    "name": "GA 349 Lecture 05",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 05",
+                    "version": "ade8e891bb404d24646f3964027370d48582e5b76e0c325fa53107c7f81fb62c",
+                    "cards": 56,
+                    "tab": "GA 349 Lecture 05"
+                },
+                {
+                    "name": "GA 349 Lecture 06",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 06",
+                    "version": "846303500a1633813d7f51f2b6c4052fd06447633db103ef62c98249e8b2f464",
+                    "cards": 50,
+                    "tab": "GA 349 Lecture 06"
+                },
+                {
+                    "name": "GA 349 Lecture 07",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 07",
+                    "version": "effb242ed0c4b8ae4e4259b84083b1f330527536f45e758e90fba50a345784b0",
+                    "cards": 51,
+                    "tab": "GA 349 Lecture 07"
+                },
+                {
+                    "name": "GA 349 Lecture 08",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 08",
+                    "version": "1708504dba9d74d6b240a18bd78b001626bc204b82d52b582fe9d1b461a622dc",
+                    "cards": 56,
+                    "tab": "GA 349 Lecture 08"
+                },
+                {
+                    "name": "GA 349 Lecture 09",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 09",
+                    "version": "ac4e195abbf6ea80a8f276020eb7b3be07da594d3e94b7748db190eed294d50c",
+                    "cards": 54,
+                    "tab": "GA 349 Lecture 09"
+                },
+                {
+                    "name": "GA 349 Lecture 10",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 10",
+                    "version": "6496b620a6b052b15aa04be5a9ce55353e6a422bde59ac47877e2d9dc25cb57a",
+                    "cards": 57,
+                    "tab": "GA 349 Lecture 10"
+                },
+                {
+                    "name": "GA 349 Lecture 11",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 11",
+                    "version": "8f0a0f3b2d946c6f21d6233ede3f4a7064fd8328f8d708d34f21d7835e3987e7",
+                    "cards": 57,
+                    "tab": "GA 349 Lecture 11"
+                },
+                {
+                    "name": "GA 349 Lecture 12",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 12",
+                    "version": "f5d80e464995750565456e6de233e0e9a6c673461ab66fd81a99a0ce08d63edb",
+                    "cards": 47,
+                    "tab": "GA 349 Lecture 12"
+                },
+                {
+                    "name": "GA 349 Lecture 13",
+                    "source": "GA 349 Life on Earth, Christianity.xlsx#GA 349 Lecture 13",
+                    "version": "9a2b4e71a9fbd3ac4ce39223e1caed3b86d00a299b1907c38e8ce96829354dbd",
+                    "cards": 52,
+                    "tab": "GA 349 Lecture 13"
                 }
             ]
         },

@@ -1,0 +1,24 @@
+{
+  "file": "GA 346 Apocalypse and the Priest.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA346/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 346 Lecture 01", "page": "19240905.html"},
+    {"id": "02", "name": "GA 346 Lecture 02", "page": "19240906.html"},
+    {"id": "03", "name": "GA 346 Lecture 03", "page": "19240907.html"},
+    {"id": "04", "name": "GA 346 Lecture 04", "page": "19240908.html"},
+    {"id": "05", "name": "GA 346 Lecture 05", "page": "19240909.html"},
+    {"id": "06", "name": "GA 346 Lecture 06", "page": "19240910.html"},
+    {"id": "07", "name": "GA 346 Lecture 07", "page": "19240911.html"},
+    {"id": "08", "name": "GA 346 Lecture 08", "page": "19240912.html"},
+    {"id": "09", "name": "GA 346 Lecture 09", "page": "19240913.html"},
+    {"id": "10", "name": "GA 346 Lecture 10", "page": "19240914.html"},
+    {"id": "11", "name": "GA 346 Lecture 11", "page": "19240915.html"},
+    {"id": "12", "name": "GA 346 Lecture 12", "page": "19240916.html"},
+    {"id": "13", "name": "GA 346 Lecture 13", "page": "19240917.html"},
+    {"id": "14", "name": "GA 346 Lecture 14", "page": "19240918.html"},
+    {"id": "15", "name": "GA 346 Lecture 15", "page": "19240919.html"},
+    {"id": "16", "name": "GA 346 Lecture 16", "page": "19240920.html"},
+    {"id": "17", "name": "GA 346 Lecture 17", "page": "19240921.html"},
+    {"id": "18", "name": "GA 346 Lecture 18", "page": "19240922.html"}
+  ]
+}

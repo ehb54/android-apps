@@ -1,0 +1,19 @@
+{
+  "file": "GA 349 Life on Earth, Christianity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA349/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 349 Lecture 01", "page": "https://rsarchive.org/Lectures/CosmicWorks/19230217p01.html"},
+    {"id": "02", "name": "GA 349 Lecture 02", "page": "../UNK1969/19230221p01.html"},
+    {"id": "03", "name": "GA 349 Lecture 03", "page": "../UNK1969/19230303v01.html"},
+    {"id": "04", "name": "GA 349 Lecture 04", "page": "19230314.html"},
+    {"id": "05", "name": "GA 349 Lecture 05", "page": "19230317.html"},
+    {"id": "06", "name": "GA 349 Lecture 06", "page": "19230321.html"},
+    {"id": "07", "name": "GA 349 Lecture 07", "page": "19230404.html"},
+    {"id": "08", "name": "GA 349 Lecture 08", "page": "19230409.html"},
+    {"id": "09", "name": "GA 349 Lecture 09", "page": "19230414.html"},
+    {"id": "10", "name": "GA 349 Lecture 10", "page": "19230418.html"},
+    {"id": "11", "name": "GA 349 Lecture 11", "page": "19230421.html"},
+    {"id": "12", "name": "GA 349 Lecture 12", "page": "19230507.html"},
+    {"id": "13", "name": "GA 349 Lecture 13", "page": "19230509.html"}
+  ]
+}

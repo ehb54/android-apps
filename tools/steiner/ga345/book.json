@@ -1,0 +1,10 @@
+{
+  "file": "GA 345 The Active Word.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA345/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 345 Lecture 01", "page": "19230711p01.html"},
+    {"id": "02", "name": "GA 345 Lecture 02", "page": "19230712p01.html"},
+    {"id": "03", "name": "GA 345 Lecture 03", "page": "19230713p01.html"},
+    {"id": "04", "name": "GA 345 Lecture 04", "page": "19230714p01.html"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "file": "GA 347 Body, Soul and Spirit.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA347/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 347 Lecture 01", "page": "19220802p01.html"},
+    {"id": "02", "name": "GA 347 Lecture 02", "page": "19220805p01.html"},
+    {"id": "03", "name": "GA 347 Lecture 03", "page": "19220809p01.html"},
+    {"id": "04", "name": "GA 347 Lecture 04", "page": "19220909p01.html"},
+    {"id": "05", "name": "GA 347 Lecture 05", "page": "19220913p01.html"},
+    {"id": "06", "name": "GA 347 Lecture 06", "page": "19220916p01.html"},
+    {"id": "07", "name": "GA 347 Lecture 07", "page": "19220920p01.html"},
+    {"id": "08", "name": "GA 347 Lecture 08", "page": "19220923p01.html"},
+    {"id": "09", "name": "GA 347 Lecture 09", "page": "19220927p01.html"},
+    {"id": "10", "name": "GA 347 Lecture 10", "page": "19220930p01.html"}
+  ]
+}

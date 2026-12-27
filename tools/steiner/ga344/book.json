@@ -1,0 +1,21 @@
+{
+  "file": "GA 344 Founding the Community.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA344/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 344 Lecture 01", "page": "19220906.html"},
+    {"id": "02", "name": "GA 344 Lecture 02", "page": "19220907.html"},
+    {"id": "03", "name": "GA 344 Lecture 03", "page": "19220908.html"},
+    {"id": "04", "name": "GA 344 Lectures 04 and 05", "page": "19220909.html 19220910.html"},
+    {"id": "06", "name": "GA 344 Lecture 06", "page": "19220911.html"},
+    {"id": "07", "name": "GA 344 Lectures 07 to 10", "page": "19220912.html 19220913.html 19220916.html 19220917.html"},
+    {"id": "11", "name": "GA 344 Lecture 11", "page": "19220918a.html"},
+    {"id": "12", "name": "GA 344 Lecture 12", "page": "19220918p.html"},
+    {"id": "13", "name": "GA 344 Lecture 13", "page": "19220919a.html"},
+    {"id": "14", "name": "GA 344 Lecture 14", "page": "19220919p.html"},
+    {"id": "15", "name": "GA 344 Lecture 15", "page": "19220920a.html"},
+    {"id": "16", "name": "GA 344 Lecture 16", "page": "19220920p.html"},
+    {"id": "17", "name": "GA 344 Lecture 17", "page": "19220921a.html"},
+    {"id": "18", "name": "GA 344 Lecture 18", "page": "19220921p.html"},
+    {"id": "19", "name": "GA 344 Lecture 19", "page": "19220922.html"}
+  ]
+}
