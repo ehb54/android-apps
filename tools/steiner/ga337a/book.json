@@ -1,0 +1,19 @@
+{
+  "file": "GA 337a Social Practice I.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA337a/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 337a 01a Questions I, 1", "page": "19190525.html", "to": 32},
+    {"id": "01b", "name": "GA 337a 01b Questions I, 2", "page": "19190525.html", "from": 33, "to": 73},
+    {"id": "02a", "name": "GA 337a 02a Questions II, 1", "page": "19190530.html", "to": 34},
+    {"id": "02b", "name": "GA 337a 02b Questions II, 2", "page": "19190530.html", "from": 35, "to": 72},
+    {"id": "04a", "name": "GA 337a 04a The next work 1", "page": "19200303.html", "to": 25},
+    {"id": "04b", "name": "GA 337a 04b The next work 2", "page": "19200303.html", "from": 26},
+    {"id": "05a", "name": "GA 337a 05a Propaganda 1", "page": "https://rsarchive.org/Lectures/TOBS-II/19200609p01.html", "to": 18},
+    {"id": "05b", "name": "GA 337a 05b Propaganda 2", "page": "https://rsarchive.org/Lectures/TOBS-II/19200609p01.html", "from": 19},
+    {"id": "06a", "name": "GA 337a 06a The land question 1", "page": "19200616.html", "to": 25},
+    {"id": "06b", "name": "GA 337a 06b The land question 2", "page": "19200616.html", "from": 26},
+    {"id": "07", "name": "GA 337a 07 Foreign policy", "page": "19200623.html"},
+    {"id": "08", "name": "GA 337a 08 Foreign policy past", "page": "19200628.html"},
+    {"id": "09", "name": "GA 337a 09 Economy and will", "page": "https://rsarchive.org/Lectures/TOBS-II/19200915p01.html"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "file": "GA 337b Social Practice II.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA337b/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 337b 01 Abstract thinking", "page": "19200714.html 19200719.html"},
+    {"id": "03", "name": "GA 337b 03 Law of development", "page": "19200809.html"},
+    {"id": "04", "name": "GA 337b 04 Social judgment", "page": "19200816.html"},
+    {"id": "05", "name": "GA 337b 05 Peter's testament", "page": "19200823.html"},
+    {"id": "06", "name": "GA 337b 06 The artist", "page": "19200830.html"},
+    {"id": "07", "name": "GA 337b 07 Social illness", "page": "19200906.html"},
+    {"id": "08", "name": "GA 337b 08 Cycles and crises", "page": "19200913.html"},
+    {"id": "10", "name": "GA 337b 10 Practice I", "page": "19201005.html"},
+    {"id": "11", "name": "GA 337b 11 Practice II", "page": "19201007.html"},
+    {"id": "12", "name": "GA 337b 12 Practice III", "page": "19201011.html 19201009.html 19201010.html"},
+    {"id": "15", "name": "GA 337b 15 Economic life I", "page": "19201010a.html"},
+    {"id": "16", "name": "GA 337b 16 Economic life II", "page": "19201012.html"}
+  ]
+}

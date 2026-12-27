@@ -32388,6 +32388,702 @@
             ]
         },
         {
+            "file": "GA 334 The Threefold Organism.xlsx",
+            "bytes": 47799,
+            "sha256": "c4969ddda3f9615bddbee67f32833256e99b96a81e2785a761fe97fc94dd8e0b",
+            "group": [
+                "GA",
+                "GA 334 The Threefold Organism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 334 01 Paths and goals",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 01 Paths and goals",
+                    "version": "042cf083e65b805e3d14d9e78643fdcb905993155980828fffed3df617614cb4",
+                    "cards": 55,
+                    "tab": "GA 334 01 Paths and goals"
+                },
+                {
+                    "name": "GA 334 02 Health and spirit",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 02 Health and spirit",
+                    "version": "ba865046702fdef1bcf1eb9b1234acc7df03a544896e766336eaced23580dac0",
+                    "cards": 53,
+                    "tab": "GA 334 02 Health and spirit"
+                },
+                {
+                    "name": "GA 334 03 Moral forces",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 03 Moral forces",
+                    "version": "bd818d187803f51f8b531aefc0e3f1658e7be1053497d2a3316403cd364b8740",
+                    "cards": 55,
+                    "tab": "GA 334 03 Moral forces"
+                },
+                {
+                    "name": "GA 334 04 Anti-spirit, spirit",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 04 Anti-spirit, spirit",
+                    "version": "6ec32aa529518fec74b284ebf892862007609359b20b06a47e86d0cc12171908",
+                    "cards": 55,
+                    "tab": "GA 334 04 Anti-spirit, spirit"
+                },
+                {
+                    "name": "GA 334 05a Art of education",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 05a Art of education",
+                    "version": "340bd7bac2331825276565cc34355d7e1218beaa0d1d53e383e3af03a4845a4f",
+                    "cards": 38,
+                    "tab": "GA 334 05a Art of education"
+                },
+                {
+                    "name": "GA 334 05b Life of peoples",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 05b Life of peoples",
+                    "version": "6ffbb452acfd339259705cc9531f45b08fdd292b3af0555ab08a9eea43a04bc2",
+                    "cards": 38,
+                    "tab": "GA 334 05b Life of peoples"
+                },
+                {
+                    "name": "GA 334 06a Threefolding today",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 06a Threefolding today",
+                    "version": "413d77b0d733ae09c97c0a1b6af2d992296973bb48a60aea05408f0f6410bc70",
+                    "cards": 49,
+                    "tab": "GA 334 06a Threefolding today"
+                },
+                {
+                    "name": "GA 334 06b Threefolding, debate",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 06b Threefolding, debate",
+                    "version": "11688150be5c44417743e5b8fbcfacbcdd9f146cba2b03b4d5a47f927f49cbf8",
+                    "cards": 42,
+                    "tab": "GA 334 06b Threefolding, debate"
+                },
+                {
+                    "name": "GA 334 07 To Swiss citizens",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 07 To Swiss citizens",
+                    "version": "3810a40145db29b0892d08988eb72fcc2cf0f6930a47c747c9d2ea138ecee1a6",
+                    "cards": 51,
+                    "tab": "GA 334 07 To Swiss citizens"
+                },
+                {
+                    "name": "GA 334 08a Economic crisis 1",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 08a Economic crisis 1",
+                    "version": "998bea50b06e7e3b657ff4d6f828b699e2499cf48fc2eda4ba860635d68db267",
+                    "cards": 44,
+                    "tab": "GA 334 08a Economic crisis 1"
+                },
+                {
+                    "name": "GA 334 08b Economic crisis 2",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 08b Economic crisis 2",
+                    "version": "29c142bd63e74ab12bc041831ea5006a14a92a2e9541253a3e756e4e4f07c298",
+                    "cards": 30,
+                    "tab": "GA 334 08b Economic crisis 2"
+                },
+                {
+                    "name": "GA 334 09 Spirit and non-spirit",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 09 Spirit and non-spirit",
+                    "version": "7078133a212901a15a7dcc1f5c114552ecd29f06a5a73bdf4dac315f06389f33",
+                    "cards": 53,
+                    "tab": "GA 334 09 Spirit and non-spirit"
+                },
+                {
+                    "name": "GA 334 10 Soul, moral dignity",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 10 Soul, moral dignity",
+                    "version": "499014cc4526a1dfaa36aecf1ea247518c25793960d6bfc7e34f8bfad51f40dd",
+                    "cards": 53,
+                    "tab": "GA 334 10 Soul, moral dignity"
+                },
+                {
+                    "name": "GA 334 11 Forces of the peoples",
+                    "source": "GA 334 The Threefold Organism.xlsx#GA 334 11 Forces of the peoples",
+                    "version": "25a1f54dd46db4c07c4892b7c814124b7a4393846388009e125e586d7535fb76",
+                    "cards": 55,
+                    "tab": "GA 334 11 Forces of the peoples"
+                }
+            ]
+        },
+        {
+            "file": "GA 335 Path to Healthy Thinking.xlsx",
+            "bytes": 49530,
+            "sha256": "1368a738c92389c428498b837734f7e6b934fe91f60a8431c205a482b2324beb",
+            "group": [
+                "GA",
+                "GA 335 Path to Healthy Thinking"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 335 01a Spirit, unspirit 1",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 01a Spirit, unspirit 1",
+                    "version": "15d78d66d3f31312ba250de15770704bb57f0067710fcbfcbde79eb691247af6",
+                    "cards": 32,
+                    "tab": "GA 335 01a Spirit, unspirit 1"
+                },
+                {
+                    "name": "GA 335 01b Spirit, unspirit 2",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 01b Spirit, unspirit 2",
+                    "version": "3af8f07a320ccb32f3adc67a7e4d8ccd55f4d8e0fd24baa2e63b0eb3fac4e1f8",
+                    "cards": 42,
+                    "tab": "GA 335 01b Spirit, unspirit 2"
+                },
+                {
+                    "name": "GA 335 02 The coming day",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 02 The coming day",
+                    "version": "2e19c0129bfbcf7add1ff50c6c8e52963a0989b1d6b267c048561af34ac32603",
+                    "cards": 56,
+                    "tab": "GA 335 02 The coming day"
+                },
+                {
+                    "name": "GA 335 03 Peoples of the Earth",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 03 Peoples of the Earth",
+                    "version": "6bdcf61daf7900b6eac01839898545ebff506421a6adcd8e0cac1b67160f1e7f",
+                    "cards": 55,
+                    "tab": "GA 335 03 Peoples of the Earth"
+                },
+                {
+                    "name": "GA 335 04 History of humanity",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 04 History of humanity",
+                    "version": "0a4d1ac9ab835daea8aaf3fe9729d1076b25332e131010efde5a0d302e5dbe7f",
+                    "cards": 55,
+                    "tab": "GA 335 04 History of humanity"
+                },
+                {
+                    "name": "GA 335 05 Healthy thinking",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 05 Healthy thinking",
+                    "version": "092a74a1e7d40e32be71d8aa8f5790a2dfbead742206ba35df2cc08c0344f8a7",
+                    "cards": 55,
+                    "tab": "GA 335 05 Healthy thinking"
+                },
+                {
+                    "name": "GA 335 06a Education now 1",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 06a Education now 1",
+                    "version": "c5be4c41f9b7dd0fbf364bc9b09f1daa1dc7cdd8608e842b43a55b995f90b33c",
+                    "cards": 36,
+                    "tab": "GA 335 06a Education now 1"
+                },
+                {
+                    "name": "GA 335 06b Education now 2",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 06b Education now 2",
+                    "version": "8460960e50258cfe404874632360405f903c6aba538b3609c4966af7e31478da",
+                    "cards": 37,
+                    "tab": "GA 335 06b Education now 2"
+                },
+                {
+                    "name": "GA 335 07a Questions of soul 1",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 07a Questions of soul 1",
+                    "version": "06944085edfb8cc8672804f3543a3cb21c43bfbcfcfa697f3910022a3f8aa907",
+                    "cards": 39,
+                    "tab": "GA 335 07a Questions of soul 1"
+                },
+                {
+                    "name": "GA 335 07b Questions of soul 2",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 07b Questions of soul 2",
+                    "version": "0903e5bad7afda71f777b02591ac90c076646b79d91287376397e61299cf0034",
+                    "cards": 37,
+                    "tab": "GA 335 07b Questions of soul 2"
+                },
+                {
+                    "name": "GA 335 08a Decline of West 1",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 08a Decline of West 1",
+                    "version": "0f086e5bfe797dcf26f391fedcebc21bbfc5623ec4f13bb55f62b38ed7222fb1",
+                    "cards": 35,
+                    "tab": "GA 335 08a Decline of West 1"
+                },
+                {
+                    "name": "GA 335 08b Decline of West 2",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 08b Decline of West 2",
+                    "version": "96067d3d3bc135429756d1fd04a3b398f4dad7c509bed6ef0730ff99b796d3ab",
+                    "cards": 39,
+                    "tab": "GA 335 08b Decline of West 2"
+                },
+                {
+                    "name": "GA 335 09a Tasks of today 1",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 09a Tasks of today 1",
+                    "version": "ea41f2442ed0b60146c57725d9d3b309da672b58f3c081064028dda56f48b455",
+                    "cards": 41,
+                    "tab": "GA 335 09a Tasks of today 1"
+                },
+                {
+                    "name": "GA 335 09b Tasks of today 2",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 09b Tasks of today 2",
+                    "version": "6ee1588c414cedb7c974e8f81db53f243592c50a13e07f3f98a86b5418c6b076",
+                    "cards": 37,
+                    "tab": "GA 335 09b Tasks of today 2"
+                },
+                {
+                    "name": "GA 335 10 The spiritual crisis",
+                    "source": "GA 335 Path to Healthy Thinking.xlsx#GA 335 10 The spiritual crisis",
+                    "version": "4e2ea4b93e16c03b191a7a299d83f9725c6c439635a37c7364479aaa81498930",
+                    "cards": 55,
+                    "tab": "GA 335 10 The spiritual crisis"
+                }
+            ]
+        },
+        {
+            "file": "GA 336 Big Questions of Our Time.xlsx",
+            "bytes": 75027,
+            "sha256": "aaaadc2f35a9e3e29c7f6459d9bee2709d1196f8b427f0fb5f32586f8f19084a",
+            "group": [
+                "GA",
+                "GA 336 Big Questions of Our Time"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 336 01 Social question 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 01 Social question 1",
+                    "version": "524f6a150d2405f0f92e1a6b88eb44a0f2ee4adc81142264d57379abdc9700b8",
+                    "cards": 48,
+                    "tab": "GA 336 01 Social question 1"
+                },
+                {
+                    "name": "GA 336 02a Solutions 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 02a Solutions 1",
+                    "version": "798529273ff1e554e7a44d82815005373962c223c9d8c708bfbfb10d8d593f73",
+                    "cards": 44,
+                    "tab": "GA 336 02a Solutions 1"
+                },
+                {
+                    "name": "GA 336 02b Solutions 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 02b Solutions 2",
+                    "version": "43cc9006c973735e05dd42da9ac2448812d9f8d4e54a994025b1d16aa4956a26",
+                    "cards": 39,
+                    "tab": "GA 336 02b Solutions 2"
+                },
+                {
+                    "name": "GA 336 03 Social question 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 03 Social question 2",
+                    "version": "a72ec0a9c149d0586829076cbfcc5e6d4fd9f9ec02a2547c6e81d273df290246",
+                    "cards": 40,
+                    "tab": "GA 336 03 Social question 2"
+                },
+                {
+                    "name": "GA 336 04 Solutions, Basel",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 04 Solutions, Basel",
+                    "version": "3f087f2a32e31174122a968d0fc8b829ac788a59a4b1130a42a0829082302a13",
+                    "cards": 51,
+                    "tab": "GA 336 04 Solutions, Basel"
+                },
+                {
+                    "name": "GA 336 05 Winterthur lecture",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 05 Winterthur lecture",
+                    "version": "6ac66a71c09f1121fc52b1daa43933c750e577674a6ba13d6659ec80e7aec695",
+                    "cards": 46,
+                    "tab": "GA 336 05 Winterthur lecture"
+                },
+                {
+                    "name": "GA 336 06a Economy, law etc. 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 06a Economy, law etc. 1",
+                    "version": "f186145c2d8f2eba08b191721ae8908ec0e5cd45cd99b859ba5b86fd85707998",
+                    "cards": 38,
+                    "tab": "GA 336 06a Economy, law etc. 1"
+                },
+                {
+                    "name": "GA 336 06b Economy, law etc. 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 06b Economy, law etc. 2",
+                    "version": "26f92ed6b1adb7db1f7f23d25ba9041419ccab5f24851ae086052d39e553bc90",
+                    "cards": 39,
+                    "tab": "GA 336 06b Economy, law etc. 2"
+                },
+                {
+                    "name": "GA 336 07a Key points 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 07a Key points 1",
+                    "version": "09893acc44933e7315ab248d2df8d2848f05e7be1ffb4909ef5f7b1dec312071",
+                    "cards": 43,
+                    "tab": "GA 336 07a Key points 1"
+                },
+                {
+                    "name": "GA 336 07b Key points 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 07b Key points 2",
+                    "version": "435b993ca82df12879f49a776f1bcba7b51dfd0ca6a8335ed1b039f235aafe0f",
+                    "cards": 49,
+                    "tab": "GA 336 07b Key points 2"
+                },
+                {
+                    "name": "GA 336 09 Tübingen, Dresden",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 09 Tübingen, Dresden",
+                    "version": "59c0eb30f1ebf0aaf870316f84ec6a90bd574ffdfdcbf44b86faac137605c2f2",
+                    "cards": 46,
+                    "tab": "GA 336 09 Tübingen, Dresden"
+                },
+                {
+                    "name": "GA 336 10a Man's higher being 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 10a Man's higher being 1",
+                    "version": "1e25df7db1fd10d00c7c930bbe1d78ebfbe9ebc01150ba8490f89a074f95be3d",
+                    "cards": 38,
+                    "tab": "GA 336 10a Man's higher being 1"
+                },
+                {
+                    "name": "GA 336 10b Man's higher being 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 10b Man's higher being 2",
+                    "version": "1f218be5c0ee4aa6e050771e3258cccd5ee260cf820375924b0140af680d0362",
+                    "cards": 35,
+                    "tab": "GA 336 10b Man's higher being 2"
+                },
+                {
+                    "name": "GA 336 11a Freedom, equality 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 11a Freedom, equality 1",
+                    "version": "c93786b2582726cf75f310479cf8ce9b7b817b508c709952b53314e077874131",
+                    "cards": 53,
+                    "tab": "GA 336 11a Freedom, equality 1"
+                },
+                {
+                    "name": "GA 336 11b Freedom, equality 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 11b Freedom, equality 2",
+                    "version": "910e4c04cc624aefcbab32c1a7852048433c8cb7d08d5fca5ebf8059fdacb5b2",
+                    "cards": 56,
+                    "tab": "GA 336 11b Freedom, equality 2"
+                },
+                {
+                    "name": "GA 336 15a Goetheanum 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 15a Goetheanum 1",
+                    "version": "28ca9fa6cf255e002a1149f9945887d01f532007309b14ceb8ead690e8aca97f",
+                    "cards": 45,
+                    "tab": "GA 336 15a Goetheanum 1"
+                },
+                {
+                    "name": "GA 336 15b Goetheanum 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 15b Goetheanum 2",
+                    "version": "8dc0ba4fc2aa45a598e79f7f3f42fb737cf568d9800ebbb87007b8a451b022fa",
+                    "cards": 36,
+                    "tab": "GA 336 15b Goetheanum 2"
+                },
+                {
+                    "name": "GA 336 15c Goetheanum, debate",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 15c Goetheanum, debate",
+                    "version": "404ea8c62cee855079a1c14dddec26e990fd9fa13e122565a8039d1164ae563a",
+                    "cards": 34,
+                    "tab": "GA 336 15c Goetheanum, debate"
+                },
+                {
+                    "name": "GA 336 16a Great questions 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 16a Great questions 1",
+                    "version": "5f2b33e3a1a6365b2f2a922cf76622cb21af27ff9d8774be642eaa3089e1724c",
+                    "cards": 41,
+                    "tab": "GA 336 16a Great questions 1"
+                },
+                {
+                    "name": "GA 336 16b Great questions 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 16b Great questions 2",
+                    "version": "02e82a846cd6ca55954411f0ad5dbf942b88d2da66e18a003e96eb0aca397b44",
+                    "cards": 37,
+                    "tab": "GA 336 16b Great questions 2"
+                },
+                {
+                    "name": "GA 336 17 Economy and spirit",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 17 Economy and spirit",
+                    "version": "a6999f3b862513b4e718be97c16114ddee22917c69f9bc0487dc4fd5d6dfd7c6",
+                    "cards": 51,
+                    "tab": "GA 336 17 Economy and spirit"
+                },
+                {
+                    "name": "GA 336 18 Out of chaos",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 18 Out of chaos",
+                    "version": "4c4e0f8c19bf9bc0866e4c708ff43c99b483eadec8674c264b07876702c0283d",
+                    "cards": 32,
+                    "tab": "GA 336 18 Out of chaos"
+                },
+                {
+                    "name": "GA 336 19a Free spirit life 1",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 19a Free spirit life 1",
+                    "version": "30a304d96114dd4784a3c022c38170cb90d3af531335be63a6cf5f64ab8fa55c",
+                    "cards": 36,
+                    "tab": "GA 336 19a Free spirit life 1"
+                },
+                {
+                    "name": "GA 336 19b Free spirit life 2",
+                    "source": "GA 336 Big Questions of Our Time.xlsx#GA 336 19b Free spirit life 2",
+                    "version": "7be11ffad032bbb498057abcf2666f413657f2efe4bfe9a83735c25b4e7f0b69",
+                    "cards": 46,
+                    "tab": "GA 336 19b Free spirit life 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 337a Social Practice I.xlsx",
+            "bytes": 39117,
+            "sha256": "2307cde6030c6de105c57ced0a07028f494bf1512fd6710e8471c8c7a1cc7904",
+            "group": [
+                "GA",
+                "GA 337a Social Practice I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 337a 01a Questions I, 1",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 01a Questions I, 1",
+                    "version": "18835564a67a37cfe37a8b4d3c0808dc44ca44cc80dc753386368ecb3687c327",
+                    "cards": 37,
+                    "tab": "GA 337a 01a Questions I, 1"
+                },
+                {
+                    "name": "GA 337a 01b Questions I, 2",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 01b Questions I, 2",
+                    "version": "fe98dc1b30292cafa30bcb908ab2a516b9611cf4b16215b7b0abdf43135c7dd4",
+                    "cards": 33,
+                    "tab": "GA 337a 01b Questions I, 2"
+                },
+                {
+                    "name": "GA 337a 02a Questions II, 1",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 02a Questions II, 1",
+                    "version": "451dc3f48a5ae0619a5ba049b4ce12f985607c3f503253a2c6bdf7745fb51fd5",
+                    "cards": 41,
+                    "tab": "GA 337a 02a Questions II, 1"
+                },
+                {
+                    "name": "GA 337a 02b Questions II, 2",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 02b Questions II, 2",
+                    "version": "8d64a5c072edcdba4c7f154c39b913630e470d5bfdb2c3395caa1d738f709bba",
+                    "cards": 44,
+                    "tab": "GA 337a 02b Questions II, 2"
+                },
+                {
+                    "name": "GA 337a 04a The next work 1",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 04a The next work 1",
+                    "version": "7057e689046d1c13e65917781c64c394f2da24ac0a50e0692149e108af0e6644",
+                    "cards": 42,
+                    "tab": "GA 337a 04a The next work 1"
+                },
+                {
+                    "name": "GA 337a 04b The next work 2",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 04b The next work 2",
+                    "version": "09980546fbc785757dccf2963f2b71457a8d05670e966faa86adc2e08c466c9d",
+                    "cards": 31,
+                    "tab": "GA 337a 04b The next work 2"
+                },
+                {
+                    "name": "GA 337a 05a Propaganda 1",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 05a Propaganda 1",
+                    "version": "c60ffaee65cd6f1d87e008e5e2de4d9060e1d2f187807e305df5492565e43fef",
+                    "cards": 38,
+                    "tab": "GA 337a 05a Propaganda 1"
+                },
+                {
+                    "name": "GA 337a 05b Propaganda 2",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 05b Propaganda 2",
+                    "version": "6d8c3c6ad2d7501bc97bf5d90de8f9a39f62374b7457d9a9042484de52e27148",
+                    "cards": 34,
+                    "tab": "GA 337a 05b Propaganda 2"
+                },
+                {
+                    "name": "GA 337a 06a The land question 1",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 06a The land question 1",
+                    "version": "69a1e7ef8f6d410e7c8536936cf338e0681c7663d5e189581b0916607b3ab01e",
+                    "cards": 44,
+                    "tab": "GA 337a 06a The land question 1"
+                },
+                {
+                    "name": "GA 337a 06b The land question 2",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 06b The land question 2",
+                    "version": "6b85a38dbd28f170da0b986e4c439e0ac9e8466b2bde4ae2147a966a47e081b2",
+                    "cards": 42,
+                    "tab": "GA 337a 06b The land question 2"
+                },
+                {
+                    "name": "GA 337a 07 Foreign policy",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 07 Foreign policy",
+                    "version": "9b7649e7756e6a6660e3b96e386121334a88c0f2ee81329cb75ab80dfce07a75",
+                    "cards": 33,
+                    "tab": "GA 337a 07 Foreign policy"
+                },
+                {
+                    "name": "GA 337a 08 Foreign policy past",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 08 Foreign policy past",
+                    "version": "ff1b4e1b644a7cc65a1cd48c67342a13ce311ca95ec711b14378f729ad7497e9",
+                    "cards": 55,
+                    "tab": "GA 337a 08 Foreign policy past"
+                },
+                {
+                    "name": "GA 337a 09 Economy and will",
+                    "source": "GA 337a Social Practice I.xlsx#GA 337a 09 Economy and will",
+                    "version": "9572492bfefdabc6569e5811f6eb7f680dab69a1d3f9a78c75b0ffb8e200bc9d",
+                    "cards": 55,
+                    "tab": "GA 337a 09 Economy and will"
+                }
+            ]
+        },
+        {
+            "file": "GA 337b Social Practice II.xlsx",
+            "bytes": 36380,
+            "sha256": "97310071ecf598495cc94c9ad5b2b70c0540615e0fcdcd353140f4cd6d9cac40",
+            "group": [
+                "GA",
+                "GA 337b Social Practice II"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 337b 01 Abstract thinking",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 01 Abstract thinking",
+                    "version": "54d6eec21a7db9844bd738c0a0f32362dfd91756884fab41cb552845d73a2d20",
+                    "cards": 55,
+                    "tab": "GA 337b 01 Abstract thinking"
+                },
+                {
+                    "name": "GA 337b 03 Law of development",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 03 Law of development",
+                    "version": "166f5098e53e3612548a0d10813250a3a97ec2e0cb8409d7b0e61e0d05d84a68",
+                    "cards": 29,
+                    "tab": "GA 337b 03 Law of development"
+                },
+                {
+                    "name": "GA 337b 04 Social judgment",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 04 Social judgment",
+                    "version": "431e8a3494f80c1508b9eb00febed1e9a8c518c8bb1ff7f391a55a054ac2baeb",
+                    "cards": 56,
+                    "tab": "GA 337b 04 Social judgment"
+                },
+                {
+                    "name": "GA 337b 05 Peter's testament",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 05 Peter's testament",
+                    "version": "0c1d56e861acb3a1c204297ec84966abc894d7f78ed673abf985519aca42da21",
+                    "cards": 40,
+                    "tab": "GA 337b 05 Peter's testament"
+                },
+                {
+                    "name": "GA 337b 06 The artist",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 06 The artist",
+                    "version": "cc47713549320b230ab94fee98091b354cd6f099a77d022e56ade7f439d2a967",
+                    "cards": 35,
+                    "tab": "GA 337b 06 The artist"
+                },
+                {
+                    "name": "GA 337b 07 Social illness",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 07 Social illness",
+                    "version": "004f839c1ddae11c4c0443a386e5ff1c4d856aba203f3305e8e853840835a9f3",
+                    "cards": 35,
+                    "tab": "GA 337b 07 Social illness"
+                },
+                {
+                    "name": "GA 337b 08 Cycles and crises",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 08 Cycles and crises",
+                    "version": "e4957dc42114633d291171f3ea84682e9536c89076f49cf32de6795fc4c35def",
+                    "cards": 31,
+                    "tab": "GA 337b 08 Cycles and crises"
+                },
+                {
+                    "name": "GA 337b 10 Practice I",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 10 Practice I",
+                    "version": "68769ee6dae0e2c64d9fc1716526213e722d365d1afbaea2135dfed8fec7a862",
+                    "cards": 26,
+                    "tab": "GA 337b 10 Practice I"
+                },
+                {
+                    "name": "GA 337b 11 Practice II",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 11 Practice II",
+                    "version": "c78c46169129d4e5e2a723dd5443abfb0accfbb5279024b17e0939112e9bc187",
+                    "cards": 37,
+                    "tab": "GA 337b 11 Practice II"
+                },
+                {
+                    "name": "GA 337b 12 Practice III",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 12 Practice III",
+                    "version": "ee718b86be5ea6639e620661a6594f9f70dda794cef50af904a1801ce0d73b3f",
+                    "cards": 25,
+                    "tab": "GA 337b 12 Practice III"
+                },
+                {
+                    "name": "GA 337b 15 Economic life I",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 15 Economic life I",
+                    "version": "b30b42e3ef69ed9636724f2912d6f44c1cb826926d7ed1ab5e1210168a877df8",
+                    "cards": 53,
+                    "tab": "GA 337b 15 Economic life I"
+                },
+                {
+                    "name": "GA 337b 16 Economic life II",
+                    "source": "GA 337b Social Practice II.xlsx#GA 337b 16 Economic life II",
+                    "version": "b6d436ff22d491d32715f67b46ef87a90ded2d7ba576a2eda98dc74603ebc010",
+                    "cards": 53,
+                    "tab": "GA 337b 16 Economic life II"
+                }
+            ]
+        },
+        {
+            "file": "GA 338 Work for Threefolding.xlsx",
+            "bytes": 43037,
+            "sha256": "251bd39df976d3bf439390bf9fe5f0707363586f645ff97f6915157c36364a22",
+            "group": [
+                "GA",
+                "GA 338 Work for Threefolding"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 338 Lecture 01",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 01",
+                    "version": "6b018b6a78b682dc8ed0fb0b815e5bdb1015b7b8806d0d7e539386bd32ac1fbc",
+                    "cards": 50,
+                    "tab": "GA 338 Lecture 01"
+                },
+                {
+                    "name": "GA 338 Lecture 02",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 02",
+                    "version": "f04398276d3c7133af2c5d00b542755078ec86fcb929b94b08dac464af31266d",
+                    "cards": 47,
+                    "tab": "GA 338 Lecture 02"
+                },
+                {
+                    "name": "GA 338 Lecture 03",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 03",
+                    "version": "44d27e562bcc970941b75dfbea39e3383c7b36e2f7ad69ee9c67b27d29c80c7d",
+                    "cards": 53,
+                    "tab": "GA 338 Lecture 03"
+                },
+                {
+                    "name": "GA 338 Lecture 04",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 04",
+                    "version": "ac9f737652e5071a85dcee5f49c98f6fcb5bd0160c2700bb5efd03599135934f",
+                    "cards": 50,
+                    "tab": "GA 338 Lecture 04"
+                },
+                {
+                    "name": "GA 338 Lecture 05",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 05",
+                    "version": "bb05e1de845e145b0144c927376bf078cac9297fdf6d16e72c81aaf802cab05a",
+                    "cards": 45,
+                    "tab": "GA 338 Lecture 05"
+                },
+                {
+                    "name": "GA 338 Lecture 06",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 06",
+                    "version": "a0e2dc23260827eaa6645d69e6cd071a317b562fe835ad1e2a0981540ab9d19b",
+                    "cards": 50,
+                    "tab": "GA 338 Lecture 06"
+                },
+                {
+                    "name": "GA 338 Lecture 07",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 07",
+                    "version": "4d852f79a62fc000aeb30fa0270f8001f64e11d11eccf2997c282ef1a66591c6",
+                    "cards": 44,
+                    "tab": "GA 338 Lecture 07"
+                },
+                {
+                    "name": "GA 338 Lecture 08",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 08",
+                    "version": "1f28ba87d7611fda70e761977d4d62e779d5458e9f0ccbb0e0f6ee7bd0deec10",
+                    "cards": 39,
+                    "tab": "GA 338 Lecture 08"
+                },
+                {
+                    "name": "GA 338 Lecture 09",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 09",
+                    "version": "520b9eb390f35d9ff6d18f94834792ad98df64ed4388443a2c73b997450b6436",
+                    "cards": 40,
+                    "tab": "GA 338 Lecture 09"
+                },
+                {
+                    "name": "GA 338 Lecture 10",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 Lecture 10",
+                    "version": "7f4258a735ef05611f40a29ce369dba077353fa02d424773e4159d9ab8069e5e",
+                    "cards": 41,
+                    "tab": "GA 338 Lecture 10"
+                },
+                {
+                    "name": "GA 338 11 Upper Silesians I",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 11 Upper Silesians I",
+                    "version": "669f21c54afc8207a877f16370e475a4ef8b13175ad5108409c2facdaf6fbf3e",
+                    "cards": 49,
+                    "tab": "GA 338 11 Upper Silesians I"
+                },
+                {
+                    "name": "GA 338 12 Upper Silesians II",
+                    "source": "GA 338 Work for Threefolding.xlsx#GA 338 12 Upper Silesians II",
+                    "version": "db226be8ccc7759fa74e647faa2d77d627f00fa7fd09f851ae1f81ffddce4030",
+                    "cards": 54,
+                    "tab": "GA 338 12 Upper Silesians II"
+                }
+            ]
+        },
+        {
             "file": "GA 339 Art of Lecturing.xlsx",
             "bytes": 23504,
             "sha256": "0ba07a6cd8f565790273c9db4aa91a2268550c5d6215259d2c1d5d19303e9ba0",
@@ -32546,6 +33242,140 @@
                     "version": "d5747541a3917f885c6db35cae093cdf73669707cfc5e66e0013e0f694f79742",
                     "cards": 49,
                     "tab": "GA 340 Lecture 14"
+                }
+            ]
+        },
+        {
+            "file": "GA 341 Political Economy Seminar.xlsx",
+            "bytes": 17175,
+            "sha256": "42ebd72544818fb459e80d636b5c20cf68b116f56634ed174fd3d46437b016dd",
+            "group": [
+                "GA",
+                "GA 341 Political Economy Seminar"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 341 Seminar 01",
+                    "source": "GA 341 Political Economy Seminar.xlsx#GA 341 Seminar 01",
+                    "version": "55bbf6b9adf944428d280136359fb8646cebf07631952e31f3341fc236c26183",
+                    "cards": 47,
+                    "tab": "GA 341 Seminar 01"
+                },
+                {
+                    "name": "GA 341 Seminar 02",
+                    "source": "GA 341 Political Economy Seminar.xlsx#GA 341 Seminar 02",
+                    "version": "509efb5044b765ff8dbccaa800af486a99798be5ae28ff851426346630c93409",
+                    "cards": 33,
+                    "tab": "GA 341 Seminar 02"
+                },
+                {
+                    "name": "GA 341 Seminar 03",
+                    "source": "GA 341 Political Economy Seminar.xlsx#GA 341 Seminar 03",
+                    "version": "f5ddccf8f16dba8ad9ca5dc5ec7b108bf853baeff68298d07b872de31432a327",
+                    "cards": 31,
+                    "tab": "GA 341 Seminar 03"
+                },
+                {
+                    "name": "GA 341 Seminar 04",
+                    "source": "GA 341 Political Economy Seminar.xlsx#GA 341 Seminar 04",
+                    "version": "bdcb2b4ba0919bf98799c223c04ea9aeab324121c57431ecf63fbd90a99ecc2f",
+                    "cards": 33,
+                    "tab": "GA 341 Seminar 04"
+                },
+                {
+                    "name": "GA 341 Seminar 05",
+                    "source": "GA 341 Political Economy Seminar.xlsx#GA 341 Seminar 05",
+                    "version": "3c997a1dacb002281917ce14117e3c3a0ee7de732c0abcb0ef39ca25787e6fcc",
+                    "cards": 35,
+                    "tab": "GA 341 Seminar 05"
+                },
+                {
+                    "name": "GA 341 Seminar 06",
+                    "source": "GA 341 Political Economy Seminar.xlsx#GA 341 Seminar 06",
+                    "version": "b27d0dad9281b00a0f9e0bc2a3ef6c04c94d474817aa772bd114934eafe35588",
+                    "cards": 33,
+                    "tab": "GA 341 Seminar 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 342 Christian Religious Work I.xlsx",
+            "bytes": 34627,
+            "sha256": "b48c76b710d6605e133213c670f0c568624ca1d9d8ff37bdacc871bcefa8cb22",
+            "group": [
+                "GA",
+                "GA 342 Christian Religious Work I"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 342 Lecture 1a",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 1a",
+                    "version": "d23b4c27365e0becf95d821eff6bafb555197987077bacf1d69696f532c4f85a",
+                    "cards": 49,
+                    "tab": "GA 342 Lecture 1a"
+                },
+                {
+                    "name": "GA 342 Lecture 1b",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 1b",
+                    "version": "9030c2888924c201ee3d37709fdfa46d37659bc5f1e413cb5007b875d2ccc4c9",
+                    "cards": 46,
+                    "tab": "GA 342 Lecture 1b"
+                },
+                {
+                    "name": "GA 342 Lecture 2",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 2",
+                    "version": "7523e536573f87363fb5455d6efc65e09d3fd0de173231c2e1aa68c28fc06a15",
+                    "cards": 55,
+                    "tab": "GA 342 Lecture 2"
+                },
+                {
+                    "name": "GA 342 Discussion 13 June",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Discussion 13 June",
+                    "version": "9c554644801388274fb96b996b66acadc2e656d0b56ab9f4eb15af8889dca5ad",
+                    "cards": 37,
+                    "tab": "GA 342 Discussion 13 June"
+                },
+                {
+                    "name": "GA 342 Lecture 3a",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 3a",
+                    "version": "927bd08cfddddd1c4ce6ce15fefc31639e7a3989dd6acaf0a92a78be9bb5ebbf",
+                    "cards": 39,
+                    "tab": "GA 342 Lecture 3a"
+                },
+                {
+                    "name": "GA 342 Lecture 3b",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 3b",
+                    "version": "2ccd80c4a3cc82a7af2dbc9a5ab8d538a62a0140efb1f097ea4efc99e6120aa9",
+                    "cards": 38,
+                    "tab": "GA 342 Lecture 3b"
+                },
+                {
+                    "name": "GA 342 Lecture 4",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 4",
+                    "version": "bcae9596a3a072171bb92567b323f6bedc69e5fd03b43217483777302268e5ae",
+                    "cards": 55,
+                    "tab": "GA 342 Lecture 4"
+                },
+                {
+                    "name": "GA 342 Lecture 5",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 5",
+                    "version": "561935d7b8076810201c1b8119878150d3b697885aaea3e58b0ef89b27cad62b",
+                    "cards": 55,
+                    "tab": "GA 342 Lecture 5"
+                },
+                {
+                    "name": "GA 342 Discussion 15 June",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Discussion 15 June",
+                    "version": "2c326d809bc353d4e692f3fa2ab259522fc657b27fdeadaf19743a97c29c24fb",
+                    "cards": 52,
+                    "tab": "GA 342 Discussion 15 June"
+                },
+                {
+                    "name": "GA 342 Lecture 6",
+                    "source": "GA 342 Christian Religious Work I.xlsx#GA 342 Lecture 6",
+                    "version": "2781c6678bcdc08e3282a04ba6f226a10411d2f0300812bae79d18c2380c3581",
+                    "cards": 53,
+                    "tab": "GA 342 Lecture 6"
                 }
             ]
         },
