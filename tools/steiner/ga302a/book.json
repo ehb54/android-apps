@@ -1,0 +1,15 @@
+{
+  "file": "GA 302a Education and Instruction.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA302a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 302a 01 The teacher's stance", "page": "../../../MediMan/19200915a02.html", "places": "Stuttgart, 15 September 1920, from Meditatively Acquired Knowledge of Man"},
+    {"id": "02", "name": "GA 302a 02 Three basic forces", "page": "../../../MediMan/19200916p02.html", "places": "Stuttgart, 16 September 1920"},
+    {"id": "03", "name": "GA 302a 03 Seeing and hearing", "page": "../../../MediMan/19200921p01.html", "places": "Stuttgart, 21 September 1920"},
+    {"id": "04", "name": "GA 302a 04 Balancing the ego", "page": "../../../MediMan/19200922p01.html", "places": "Stuttgart, 22 September 1920"},
+    {"id": "05", "name": "GA 302a 05 Adolescence", "page": "19220621p01.html", "places": "Stuttgart, 21 June 1922"},
+    {"id": "06", "name": "GA 302a 06 Teaching in images", "page": "19220622p01.html", "places": "Stuttgart, 22 June 1922"},
+    {"id": "07", "name": "GA 302a 07 Gymnast to professor", "page": "../AP1983/19231015v01.html", "places": "Stuttgart, 15 October 1923, from Deeper Insights into Education, 1983"},
+    {"id": "08", "name": "GA 302a 08 Teaching as healing", "page": "../AP1983/19231016a01.html", "places": "Stuttgart, 16 October 1923"},
+    {"id": "09", "name": "GA 302a 09 Will and Michael", "page": "../AP1983/19231016p01.html", "places": "Stuttgart, 16 October 1923"}
+  ]
+}

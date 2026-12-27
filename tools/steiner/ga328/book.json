@@ -1,0 +1,16 @@
+{
+  "file": "GA 328 The Social Question.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA328/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 328 01 Class consciousness", "page": "19190203p01.html", "places": "Zurich, 3 February 1919"},
+    {"id": "02", "name": "GA 328 02 The three members", "page": "19190205p01.html", "places": "Zurich, 5 February 1919"},
+    {"id": "03a", "name": "GA 328 03a Fanaticism", "page": "19190210p01.html", "from": 1, "to": 21, "places": "Zurich, 10 February 1919"},
+    {"id": "03b", "name": "GA 328 03b Labor and rights", "page": "19190210p01.html", "from": 22, "places": "Zurich, 10 February 1919"},
+    {"id": "04a", "name": "GA 328 04a Law and economy", "page": "19190212p01.html", "from": 1, "to": 21, "places": "Zurich, 12 February 1919"},
+    {"id": "04b", "name": "GA 328 04b Work and justice", "page": "19190212p01.html", "from": 22, "places": "Zurich, 12 February 1919"},
+    {"id": "05a", "name": "GA 328 05a Spirit and the state", "page": "19190225p01.html", "from": 1, "to": 43, "places": "Zurich, 25 February 1919, to students"},
+    {"id": "05b", "name": "GA 328 05b Rights and judges", "page": "19190225p01.html", "from": 44, "places": "Zurich, 25 February 1919, to students, with the discussion"},
+    {"id": "06a", "name": "GA 328 06a Labor's worth", "page": "19190308p01.html", "from": 1, "to": 54, "places": "Zurich, 8 March 1919, to workers"},
+    {"id": "06b", "name": "GA 328 06b Capital and money", "page": "19190308p01.html", "from": 55, "places": "Zurich, 8 March 1919, to workers, with the discussion"}
+  ]
+}

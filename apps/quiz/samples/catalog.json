@@ -29171,6 +29171,224 @@
             ]
         },
         {
+            "file": "GA 302a Education and Instruction.xlsx",
+            "bytes": 30523,
+            "sha256": "8f8c3d4421ad39a05c3e089af8ad868dd6574210061e4cde73defa6c6ff58803",
+            "group": [
+                "GA",
+                "GA 302a Education and Instruction"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 302a 01 The teacher's stance",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 01 The teacher's stance",
+                    "version": "0aa9f3e178f4c03d5f2ae960ec633e0cc3cc8a17e641880bafbdb6ee604cf0d3",
+                    "cards": 42,
+                    "tab": "GA 302a 01 The teacher's stance"
+                },
+                {
+                    "name": "GA 302a 02 Three basic forces",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 02 Three basic forces",
+                    "version": "fb86cec4fa975d0bfafac3b6c18cba833ad5ce87ba17eae6e367c944c5ebed4e",
+                    "cards": 53,
+                    "tab": "GA 302a 02 Three basic forces"
+                },
+                {
+                    "name": "GA 302a 03 Seeing and hearing",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 03 Seeing and hearing",
+                    "version": "06d536f7ca77e3dfcae5ee9a7b80959c29e2b12c9e976d5e8b91a6cffc4d254c",
+                    "cards": 42,
+                    "tab": "GA 302a 03 Seeing and hearing"
+                },
+                {
+                    "name": "GA 302a 04 Balancing the ego",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 04 Balancing the ego",
+                    "version": "4a2d030757e6c3530543449b75e81a9677d259c54899209d37a98696bed1187d",
+                    "cards": 53,
+                    "tab": "GA 302a 04 Balancing the ego"
+                },
+                {
+                    "name": "GA 302a 05 Adolescence",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 05 Adolescence",
+                    "version": "7c88d01ad1b6d367e0b53765fb3cdf4493f1c09a4ac336f385f6c51c0fb68dbf",
+                    "cards": 46,
+                    "tab": "GA 302a 05 Adolescence"
+                },
+                {
+                    "name": "GA 302a 06 Teaching in images",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 06 Teaching in images",
+                    "version": "951baf5d505a3ddbe9ee02c5d56fbf30affa5458b64d5374ddac31d204c13b23",
+                    "cards": 54,
+                    "tab": "GA 302a 06 Teaching in images"
+                },
+                {
+                    "name": "GA 302a 07 Gymnast to professor",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 07 Gymnast to professor",
+                    "version": "d69102d1a520c83c41bc35a88a0d2cc208f6925c59759bc588dad0a82abf42aa",
+                    "cards": 49,
+                    "tab": "GA 302a 07 Gymnast to professor"
+                },
+                {
+                    "name": "GA 302a 08 Teaching as healing",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 08 Teaching as healing",
+                    "version": "240194b58886f7db8b9d6f9addb2822dee8811c6ca9fc8e7031c4a6e9e09441b",
+                    "cards": 41,
+                    "tab": "GA 302a 08 Teaching as healing"
+                },
+                {
+                    "name": "GA 302a 09 Will and Michael",
+                    "source": "GA 302a Education and Instruction.xlsx#GA 302a 09 Will and Michael",
+                    "version": "247a3b93ae49ece0b762cb55434a0c04088779c4b80a00db2ba001d2a463291a",
+                    "cards": 41,
+                    "tab": "GA 302a 09 Will and Michael"
+                }
+            ]
+        },
+        {
+            "file": "GA 303 Healthy Development.xlsx",
+            "bytes": 69332,
+            "sha256": "edff5f5e3f27b3c1a2966d9ec2bb25f8986d932ea9ec835213268b94059e6cd8",
+            "group": [
+                "GA",
+                "GA 303 Healthy Development"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 303 01 Three phases",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 01 Three phases",
+                    "version": "627d5358e37734fefef0436c6f515137ee0b3529505a04840bb6688a4e431516",
+                    "cards": 48,
+                    "tab": "GA 303 01 Three phases"
+                },
+                {
+                    "name": "GA 303 02 Intellectualism",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 02 Intellectualism",
+                    "version": "a8779f8392f6e67348b18e16133db8f6cc8367d3cd64cd1efaf21bc4b5589b25",
+                    "cards": 55,
+                    "tab": "GA 303 02 Intellectualism"
+                },
+                {
+                    "name": "GA 303 03 Limits, sleep, dreams",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 03 Limits, sleep, dreams",
+                    "version": "f8fcd71f585175315baccd9fa4e5097756b639b35e757ff95b953b108bcfa621",
+                    "cards": 55,
+                    "tab": "GA 303 03 Limits, sleep, dreams"
+                },
+                {
+                    "name": "GA 303 04 Life's course in time",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 04 Life's course in time",
+                    "version": "652791df317da6bae71889e64bb7ff72b6c5b46a68bbb3017e469dedacad4415",
+                    "cards": 55,
+                    "tab": "GA 303 04 Life's course in time"
+                },
+                {
+                    "name": "GA 303 05 Memory and health",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 05 Memory and health",
+                    "version": "0bd08b796b21c1ad390748a50d0a789f05ee7f126d3dad27d73e6c0160818dc1",
+                    "cards": 56,
+                    "tab": "GA 303 05 Memory and health"
+                },
+                {
+                    "name": "GA 303 06 Head, chest, limbs",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 06 Head, chest, limbs",
+                    "version": "f587e0243ca680d98805464d4079eb772a85d4a6e63c4e95b01cc5e429c65762",
+                    "cards": 56,
+                    "tab": "GA 303 06 Head, chest, limbs"
+                },
+                {
+                    "name": "GA 303 07 The first seven years",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 07 The first seven years",
+                    "version": "fcd7f0b74e1795c142cf75b94125f309cb677697372f126201916c988b9afd98",
+                    "cards": 54,
+                    "tab": "GA 303 07 The first seven years"
+                },
+                {
+                    "name": "GA 303 08 The school's day",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 08 The school's day",
+                    "version": "dda5bfba6e7f2282cb397dfd8bfc976a236c04a3d8283cb9b00996851291f6da",
+                    "cards": 55,
+                    "tab": "GA 303 08 The school's day"
+                },
+                {
+                    "name": "GA 303 09 The inner musician",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 09 The inner musician",
+                    "version": "401de8b9e5592d683b3a69f9dd2bcde8fb8222f640c55986b0ea6753981d5801",
+                    "cards": 57,
+                    "tab": "GA 303 09 The inner musician"
+                },
+                {
+                    "name": "GA 303 10a Plants and animals",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 10a Plants and animals",
+                    "version": "b39f40586049652ba32c068ebf6410a76b66d8be3325ebef37d4958d36e3c9eb",
+                    "cards": 56,
+                    "tab": "GA 303 10a Plants and animals"
+                },
+                {
+                    "name": "GA 303 10b Questions",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 10b Questions",
+                    "version": "7ee93aede25d39cbe4fe8a748f99a5ef013cd7e6e6464d65375322b6654244b7",
+                    "cards": 27,
+                    "tab": "GA 303 10b Questions"
+                },
+                {
+                    "name": "GA 303 11 Fatigue and nerves",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 11 Fatigue and nerves",
+                    "version": "d85c34d6e1fb673eb6ea4357a959418a5c7ee8907b08f12cfc3be9d2963195ed",
+                    "cards": 55,
+                    "tab": "GA 303 11 Fatigue and nerves"
+                },
+                {
+                    "name": "GA 303 12a The temperaments",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 12a The temperaments",
+                    "version": "64b2b864442c5c1d7ea1eed01491fb6ed187bf0bbac7fbd97dbf3a3a06291758",
+                    "cards": 56,
+                    "tab": "GA 303 12a The temperaments"
+                },
+                {
+                    "name": "GA 303 12b Free schools",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 12b Free schools",
+                    "version": "9232be716e239bbbcd2fd0890c4e0ee907b87f64c7eedcb8ef9d1fac283329f3",
+                    "cards": 55,
+                    "tab": "GA 303 12b Free schools"
+                },
+                {
+                    "name": "GA 303 13 Puberty, the sexes",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 13 Puberty, the sexes",
+                    "version": "ce572a3bec951905ff03318f242e4064694390b826762acc9c8f9580b4909b70",
+                    "cards": 55,
+                    "tab": "GA 303 13 Puberty, the sexes"
+                },
+                {
+                    "name": "GA 303 14a Beauty and practice",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 14a Beauty and practice",
+                    "version": "ee9c0f9f4876d818b6932d6ef005fbbbb25cdcdfd429637aff2d752030abaab3",
+                    "cards": 55,
+                    "tab": "GA 303 14a Beauty and practice"
+                },
+                {
+                    "name": "GA 303 14b Nerves, film, music",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 14b Nerves, film, music",
+                    "version": "b222be8b26c5d64df4f14d8f32f6e074ebb9e4eeb3badc0f91b564e639b2153c",
+                    "cards": 54,
+                    "tab": "GA 303 14b Nerves, film, music"
+                },
+                {
+                    "name": "GA 303 15 Physical education",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 15 Physical education",
+                    "version": "49f4b0f485d826c05ca518977a9d279dfb66d33f8f41027d51684e158a5b6b50",
+                    "cards": 58,
+                    "tab": "GA 303 15 Physical education"
+                },
+                {
+                    "name": "GA 303 16 Moral education",
+                    "source": "GA 303 Healthy Development.xlsx#GA 303 16 Moral education",
+                    "version": "76a8bec9436bee68a1c5f711d8e89ab7013e5edc4cc6b97edd24c12a185ebd15",
+                    "cards": 57,
+                    "tab": "GA 303 16 Moral education"
+                }
+            ]
+        },
+        {
             "file": "GA 304 Waldorf Education, Anthroposophy.xlsx",
             "bytes": 49999,
             "sha256": "ab41b1fd35804cdc3dd518b687352ec0ea13743ba191eb2f6ef5aeb8450b7e4d",
@@ -29290,6 +29508,80 @@
                     "version": "789eae503f9979ccbe20129fce9a20e1bfe9b4e20b567f74a19a98e6b981a394",
                     "cards": 28,
                     "tab": "GA 304 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 304a Anthroposophical Education.xlsx",
+            "bytes": 32555,
+            "sha256": "5b9b1f56bb726496af1d11d116860a3c7553a25026606a97ac46ae0d688b3c4e",
+            "group": [
+                "GA",
+                "GA 304a Anthroposophical Education"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 304a 01 Education and art",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 01 Education and art",
+                    "version": "139255cef59136509a12c0c9a0757e363d54b45114cdead01bf58bf4d32d5395",
+                    "cards": 57,
+                    "tab": "GA 304a 01 Education and art"
+                },
+                {
+                    "name": "GA 304a 02 Moral education",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 02 Moral education",
+                    "version": "27e973210a66ffdae9e594c30f7090fc9a4ddd85b22f1601b5b645a4e6ffc7ed",
+                    "cards": 58,
+                    "tab": "GA 304a 02 Moral education"
+                },
+                {
+                    "name": "GA 304a 03 Eurythmy, Waldorf",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 03 Eurythmy, Waldorf",
+                    "version": "db16bf4432075d93d017e03d4aa3569ec1ed7daff3880a6bd99f47e0753957c1",
+                    "cards": 46,
+                    "tab": "GA 304a 03 Eurythmy, Waldorf"
+                },
+                {
+                    "name": "GA 304a 04 Theory and practice",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 04 Theory and practice",
+                    "version": "7f5d7cbb619b4ce4c6b0dcc404bcf9df3286a97434217590c01c543acfaaa801",
+                    "cards": 53,
+                    "tab": "GA 304a 04 Theory and practice"
+                },
+                {
+                    "name": "GA 304a 05 Soul and ethics",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 05 Soul and ethics",
+                    "version": "7a8ec7bb3d1e3005ef6b51a83f18e852e90186520cb885f3ea737b5e5e741645",
+                    "cards": 56,
+                    "tab": "GA 304a 05 Soul and ethics"
+                },
+                {
+                    "name": "GA 304a 06 Teacher and child",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 06 Teacher and child",
+                    "version": "4fef734497ebb2f608715dfb5f29d9335b4fc58738f20b46db981acea351e52d",
+                    "cards": 48,
+                    "tab": "GA 304a 06 Teacher and child"
+                },
+                {
+                    "name": "GA 304a 07 Moral and physical",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 07 Moral and physical",
+                    "version": "8f3774f12b62d46d04a58d27c6d120e73df946c5ae6011ad599296cc9f4df5f7",
+                    "cards": 56,
+                    "tab": "GA 304a 07 Moral and physical"
+                },
+                {
+                    "name": "GA 304a 08 Knowing the child",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 08 Knowing the child",
+                    "version": "abb93e82570719d8bf0224daf9ce218366cc437ce5c9e17f252813995c0abdfa",
+                    "cards": 50,
+                    "tab": "GA 304a 08 Knowing the child"
+                },
+                {
+                    "name": "GA 304a 09 Three stages",
+                    "source": "GA 304a Anthroposophical Education.xlsx#GA 304a 09 Three stages",
+                    "version": "38841ccf1a738e907941431ffc63de8c2c2c96ccb30df8359342285edd35fbd4",
+                    "cards": 53,
+                    "tab": "GA 304a 09 Three stages"
                 }
             ]
         },
@@ -30065,6 +30357,115 @@
             ]
         },
         {
+            "file": "GA 314 Physiology, Therapeutics.xlsx",
+            "bytes": 46068,
+            "sha256": "772554d53a2a7e4f47e601a6844e0a159975402c14c56366e7e83ab2751d8ff9",
+            "group": [
+                "GA",
+                "GA 314 Physiology, Therapeutics"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 314 01 Cancer and mania",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 01 Cancer and mania",
+                    "version": "f8aafea270428af75a33af1915f577ed939eb21f200c2db18af7add877afc3c5",
+                    "cards": 33,
+                    "tab": "GA 314 01 Cancer and mania"
+                },
+                {
+                    "name": "GA 314 02 Creating, destroying",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 02 Creating, destroying",
+                    "version": "830449669b7fa81be60246935a9bf422d56db06b5486fb9b9c3439f2b9eaf948",
+                    "cards": 42,
+                    "tab": "GA 314 02 Creating, destroying"
+                },
+                {
+                    "name": "GA 314 03 Birch and balance",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 03 Birch and balance",
+                    "version": "d0ac3e3f3b276bfc1322ed742dc5385f8e6d9e69ba9e5a43bb7e5be5bf12e128",
+                    "cards": 40,
+                    "tab": "GA 314 03 Birch and balance"
+                },
+                {
+                    "name": "GA 314 04 Phosphorus, salts",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 04 Phosphorus, salts",
+                    "version": "90b92abf8668ce261afbb680ab2151d2a8c96c387020ff64bf954c8e6a851c1b",
+                    "cards": 52,
+                    "tab": "GA 314 04 Phosphorus, salts"
+                },
+                {
+                    "name": "GA 314 05 Ways of knowing man",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 05 Ways of knowing man",
+                    "version": "1e8ae6d1b74fb73b82e371e4a336cee513307a79f4a41ec1385d94570a60f7a3",
+                    "cards": 56,
+                    "tab": "GA 314 05 Ways of knowing man"
+                },
+                {
+                    "name": "GA 314 06 Organs and elements",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 06 Organs and elements",
+                    "version": "4a2bf3d8405ee43238ee2b1dc4861778eccdd8f24d271b2515d73d78f83d2560",
+                    "cards": 54,
+                    "tab": "GA 314 06 Organs and elements"
+                },
+                {
+                    "name": "GA 314 07 Threefold man, tumors",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 07 Threefold man, tumors",
+                    "version": "8adccf567bec9f030503a53ae0db9ee92c4075a600b9977bf3b19ff220eb6bb7",
+                    "cards": 56,
+                    "tab": "GA 314 07 Threefold man, tumors"
+                },
+                {
+                    "name": "GA 314 08 Remedies and balance",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 08 Remedies and balance",
+                    "version": "9d5d4cb0d2b0fd9dc8df9826688ad69365e58bf684813215eaa375783343bead",
+                    "cards": 56,
+                    "tab": "GA 314 08 Remedies and balance"
+                },
+                {
+                    "name": "GA 314 09 Syphilis, glaucoma",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 09 Syphilis, glaucoma",
+                    "version": "923c044fb0f81129cbb8bdb6613397113398b76167026f96b88e9efca6b9763b",
+                    "cards": 54,
+                    "tab": "GA 314 09 Syphilis, glaucoma"
+                },
+                {
+                    "name": "GA 314 10 Arthritis, shock",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 10 Arthritis, shock",
+                    "version": "6b7719dcae655182a6cb933b1d69501fcaea980781ee0911d7847dfc02c26671",
+                    "cards": 46,
+                    "tab": "GA 314 10 Arthritis, shock"
+                },
+                {
+                    "name": "GA 314 11 Asthma and nerves",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 11 Asthma and nerves",
+                    "version": "71fb250e3bac7d4243f294b9383383c690378f054d2c1661b2cd08844e98a07f",
+                    "cards": 50,
+                    "tab": "GA 314 11 Asthma and nerves"
+                },
+                {
+                    "name": "GA 314 12 Understanding illness",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 12 Understanding illness",
+                    "version": "49e5df4eb6a293dd6eb6c2939b3b7bd9372e6a5583eceaafa32fb7579285f0c3",
+                    "cards": 45,
+                    "tab": "GA 314 12 Understanding illness"
+                },
+                {
+                    "name": "GA 314 13 Smallpox, mistletoe",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 13 Smallpox, mistletoe",
+                    "version": "18665b0c352ca813387ddbe3db96641105a04db99038bd0f92c37f56326fad26",
+                    "cards": 54,
+                    "tab": "GA 314 13 Smallpox, mistletoe"
+                },
+                {
+                    "name": "GA 314 14 Diagnosis to therapy",
+                    "source": "GA 314 Physiology, Therapeutics.xlsx#GA 314 14 Diagnosis to therapy",
+                    "version": "0e566df7ab110614780202ea13331fcce15daf0ea7c94fe9d15a457179aced1b",
+                    "cards": 55,
+                    "tab": "GA 314 14 Diagnosis to therapy"
+                }
+            ]
+        },
+        {
             "file": "GA 315 Curative Eurythmy.xlsx",
             "bytes": 22943,
             "sha256": "b3cc50d99077b38a2d0412f94fb47ad63edcb6abe5ef6b845f383166fd21ff28",
@@ -30427,6 +30828,94 @@
                     "version": "b803565bbe9faef2e7d45a610a31232f686328bee370cb40948e1daebe850bfa",
                     "cards": 41,
                     "tab": "GA 318 Lecture 11"
+                }
+            ]
+        },
+        {
+            "file": "GA 319 Anthroposophical Medicine.xlsx",
+            "bytes": 37917,
+            "sha256": "df25cf53412f18888820c0de7635f3f0c5258b5fce568233b65bb0c2f1ff80cf",
+            "group": [
+                "GA",
+                "GA 319 Anthroposophical Medicine"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 319 01 Polarities",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 01 Polarities",
+                    "version": "fa1ffaa6da2fb7581e78b8c9689ee444259f8423c812c83b23dd9be0423706e0",
+                    "cards": 56,
+                    "tab": "GA 319 01 Polarities"
+                },
+                {
+                    "name": "GA 319 02 Substance, process",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 02 Substance, process",
+                    "version": "03204a6534316709d8e328d5bff8189c4ea5aa54647af240363d010bb22a33c7",
+                    "cards": 55,
+                    "tab": "GA 319 02 Substance, process"
+                },
+                {
+                    "name": "GA 319 03 Nerves, heart, cancer",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 03 Nerves, heart, cancer",
+                    "version": "10b9cdf1bfbd4cc2c3f39dd5d362efecbd0228c92559a7937ef785211ca23e47",
+                    "cards": 56,
+                    "tab": "GA 319 03 Nerves, heart, cancer"
+                },
+                {
+                    "name": "GA 319 04 Kidney and hay fever",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 04 Kidney and hay fever",
+                    "version": "4065cc1c978a0d385b35ec461fa51af0ba038eb1f765893fee9d4d38787af968",
+                    "cards": 54,
+                    "tab": "GA 319 04 Kidney and hay fever"
+                },
+                {
+                    "name": "GA 319 05a Lead, silver, lime",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 05a Lead, silver, lime",
+                    "version": "f73e21e2f40bc428c642773990f51b8b0bf65c6c594996304978fb917bf09b10",
+                    "cards": 41,
+                    "tab": "GA 319 05a Lead, silver, lime"
+                },
+                {
+                    "name": "GA 319 05b Migraine to cancer",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 05b Migraine to cancer",
+                    "version": "f64213f1c0b1d55c62e6f6823636f26403fed2ab26c4d9ef712e39e2f336674b",
+                    "cards": 51,
+                    "tab": "GA 319 05b Migraine to cancer"
+                },
+                {
+                    "name": "GA 319 06 Knowing the spirit",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 06 Knowing the spirit",
+                    "version": "c1637ea4fdcd1ceac6415838c14b615f5de101c21b9e0d6bad501010065fac2b",
+                    "cards": 54,
+                    "tab": "GA 319 06 Knowing the spirit"
+                },
+                {
+                    "name": "GA 319 07 Threefold man",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 07 Threefold man",
+                    "version": "9be789439f116bf82d81fc1df39b7f9fa53a9c3bfd4b23e387f53dc87c1eec3f",
+                    "cards": 48,
+                    "tab": "GA 319 07 Threefold man"
+                },
+                {
+                    "name": "GA 319 08 Remedies, illness",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 08 Remedies, illness",
+                    "version": "c6bcc2e55677559842f63f25d117496c6e00db414b84c768b606ec696ea3b662",
+                    "cards": 52,
+                    "tab": "GA 319 08 Remedies, illness"
+                },
+                {
+                    "name": "GA 319 09 Pathology, members",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 09 Pathology, members",
+                    "version": "b6553b7df04c90f9bc5ef908ea151d56fbc2a2659b0a4bb549ab0a21dfa74909",
+                    "cards": 54,
+                    "tab": "GA 319 09 Pathology, members"
+                },
+                {
+                    "name": "GA 319 10 Remedies, mysteries",
+                    "source": "GA 319 Anthroposophical Medicine.xlsx#GA 319 10 Remedies, mysteries",
+                    "version": "75b126901949ff9c1f8556268ecaabaf010d49f450d386ef48b4e3d116b82100",
+                    "cards": 56,
+                    "tab": "GA 319 10 Remedies, mysteries"
                 }
             ]
         },
@@ -30906,6 +31395,112 @@
             ]
         },
         {
+            "file": "GA 324a The Fourth Dimension.xlsx",
+            "bytes": 14258,
+            "sha256": "a6cb982e91741805359c2f6a171f072ca726a7bb2ecfee29e15b660326c9417c",
+            "group": [
+                "GA",
+                "GA 324a The Fourth Dimension"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 324a 01 Mirror images, space",
+                    "source": "GA 324a The Fourth Dimension.xlsx#GA 324a 01 Mirror images, space",
+                    "version": "dc835f6f0c8e5a094f62d558a6b3ef85b2f967525bb94a7fe98c27b4510bb30e",
+                    "cards": 42,
+                    "tab": "GA 324a 01 Mirror images, space"
+                },
+                {
+                    "name": "GA 324a 02 The astral mirror",
+                    "source": "GA 324a The Fourth Dimension.xlsx#GA 324a 02 The astral mirror",
+                    "version": "e81e2318e271bd216ffd46901541d0894ba4d508e22c92cf397e880d5693b5f2",
+                    "cards": 37,
+                    "tab": "GA 324a 02 The astral mirror"
+                },
+                {
+                    "name": "GA 324a 03 Tessaract, alchemy",
+                    "source": "GA 324a The Fourth Dimension.xlsx#GA 324a 03 Tessaract, alchemy",
+                    "version": "f5b4535dc346862e048bdf3c3c80cb980120c464385e98e9af720524ec21433e",
+                    "cards": 43,
+                    "tab": "GA 324a 03 Tessaract, alchemy"
+                },
+                {
+                    "name": "GA 324a 04 Plato's cave, time",
+                    "source": "GA 324a The Fourth Dimension.xlsx#GA 324a 04 Plato's cave, time",
+                    "version": "f845fafc23a07a506d73af2ffccde09829b92e7f125514e5d2ceff4be3dd1e70",
+                    "cards": 36,
+                    "tab": "GA 324a 04 Plato's cave, time"
+                },
+                {
+                    "name": "GA 324a 05 Time and shadows",
+                    "source": "GA 324a The Fourth Dimension.xlsx#GA 324a 05 Time and shadows",
+                    "version": "3b879a53450654b997a0bad817bd1a95ede67d5239e39c03053b8e4c252ed47f",
+                    "cards": 41,
+                    "tab": "GA 324a 05 Time and shadows"
+                }
+            ]
+        },
+        {
+            "file": "GA 325 Science and History.xlsx",
+            "bytes": 27215,
+            "sha256": "3d23bfb29f27896620f445a4f2e3a8ed95401c15060a6cd384d303fd1177b36c",
+            "group": [
+                "GA",
+                "GA 325 Science and History"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 325 01a Saint-Simon, Marx",
+                    "source": "GA 325 Science and History.xlsx#GA 325 01a Saint-Simon, Marx",
+                    "version": "06dc8b7c16cd5e480f6c11d4e478028605e3bb22ab02f1b1bb20dcc2b4db0e70",
+                    "cards": 49,
+                    "tab": "GA 325 01a Saint-Simon, Marx"
+                },
+                {
+                    "name": "GA 325 01b Augustine, Wulfila",
+                    "source": "GA 325 Science and History.xlsx#GA 325 01b Augustine, Wulfila",
+                    "version": "43d48cbdc27c5ce4a419d2c0fddc51885b57a13801a748a12fb9bade599d253e",
+                    "cards": 40,
+                    "tab": "GA 325 01b Augustine, Wulfila"
+                },
+                {
+                    "name": "GA 325 02 The birth of thought",
+                    "source": "GA 325 Science and History.xlsx#GA 325 02 The birth of thought",
+                    "version": "c0c59c6d71e5b9f9a63958aa131b8fb2c0fdcbdef25964d0a7f8c1012351c0e6",
+                    "cards": 60,
+                    "tab": "GA 325 02 The birth of thought"
+                },
+                {
+                    "name": "GA 325 03 Goethe and Spinoza",
+                    "source": "GA 325 Science and History.xlsx#GA 325 03 Goethe and Spinoza",
+                    "version": "af0b3431b124a4f43ccf3780e3e67581c9b2c81f27289475e7bb04d7198ef223",
+                    "cards": 60,
+                    "tab": "GA 325 03 Goethe and Spinoza"
+                },
+                {
+                    "name": "GA 325 04 India to Greece",
+                    "source": "GA 325 Science and History.xlsx#GA 325 04 India to Greece",
+                    "version": "85719d7bdc092d815f5cdf19dabc42eff06afdbdcf7167e37a2a0fd774d61505",
+                    "cards": 60,
+                    "tab": "GA 325 04 India to Greece"
+                },
+                {
+                    "name": "GA 325 05 Greeks and Hebrews",
+                    "source": "GA 325 Science and History.xlsx#GA 325 05 Greeks and Hebrews",
+                    "version": "9bfc3290f44d4ef7ef30a678e8faae33a3d88ece128eb9bbfed250a347ee1d00",
+                    "cards": 58,
+                    "tab": "GA 325 05 Greeks and Hebrews"
+                },
+                {
+                    "name": "GA 325 06 Intellect and nature",
+                    "source": "GA 325 Science and History.xlsx#GA 325 06 Intellect and nature",
+                    "version": "f4a44c67e2fe6bd5ee845f6e80ed1b18646ca1116f701d4430a67117dc6d761c",
+                    "cards": 58,
+                    "tab": "GA 325 06 Intellect and nature"
+                }
+            ]
+        },
+        {
             "file": "GA 326 Origins of Natural Science.xlsx",
             "bytes": 29626,
             "sha256": "0e0831f092af9ae5e652fbc905775ea5d5fc5794ff531e82ab57513161f1045c",
@@ -30976,6 +31571,189 @@
                     "version": "df773b11b16953f3aff438bda1d140443d7b12dca0fd62481f6d4d2181bb86ec",
                     "cards": 55,
                     "tab": "GA 326 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 327 Agriculture Course.xlsx",
+            "bytes": 43422,
+            "sha256": "db801e37171a5e962541484036ea5ccbfa2c3b6c2a6e208b3f71e858d5d34551",
+            "group": [
+                "GA",
+                "GA 327 Agriculture Course"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 327 01 Silica and limestone",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 01 Silica and limestone",
+                    "version": "9a88f93d95d27a81e576437f7595015c9c4b6c04276331df635dc15e3de5bcd9",
+                    "cards": 51,
+                    "tab": "GA 327 01 Silica and limestone"
+                },
+                {
+                    "name": "GA 327 02 The farm organism",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 02 The farm organism",
+                    "version": "0e800148c68c09cec63a7f786488d6a79be980e4ae3200ca02edf411e55a36e8",
+                    "cards": 58,
+                    "tab": "GA 327 02 The farm organism"
+                },
+                {
+                    "name": "GA 327 03 Nitrogen's sisters",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 03 Nitrogen's sisters",
+                    "version": "43aad55c145284c2db01541148abea51b95b9bb5ba6b8bdc915fea86f22f3d6c",
+                    "cards": 58,
+                    "tab": "GA 327 03 Nitrogen's sisters"
+                },
+                {
+                    "name": "GA 327 04a Manure, cow horns",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 04a Manure, cow horns",
+                    "version": "82f27fd94210cbecd39539d8456d08ea0d9b6acf067bc6611cf98b612f837e07",
+                    "cards": 55,
+                    "tab": "GA 327 04a Manure, cow horns"
+                },
+                {
+                    "name": "GA 327 04b Using horn manure",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 04b Using horn manure",
+                    "version": "17ed0a2be168578259775b271d5ea16a710af7b3d8a9310b6467642724b39990",
+                    "cards": 44,
+                    "tab": "GA 327 04b Using horn manure"
+                },
+                {
+                    "name": "GA 327 05 Six plant additives",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 05 Six plant additives",
+                    "version": "92b44532e7ccc732c3a989e8cd197c790648db528496243d0b529b06301bbc6c",
+                    "cards": 57,
+                    "tab": "GA 327 05 Six plant additives"
+                },
+                {
+                    "name": "GA 327 06a Weeds and pests",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 06a Weeds and pests",
+                    "version": "740bc8abeff5027f9517ef75b8dfbbfcb0c1f51d8b80e1a28cc305c03b762203",
+                    "cards": 55,
+                    "tab": "GA 327 06a Weeds and pests"
+                },
+                {
+                    "name": "GA 327 06b Manure and pests",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 06b Manure and pests",
+                    "version": "54a427eb0b6e72bb8a44edc2120e436eff4a8517e17f537149b8dc102e17408e",
+                    "cards": 47,
+                    "tab": "GA 327 06b Manure and pests"
+                },
+                {
+                    "name": "GA 327 07 Trees and insects",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 07 Trees and insects",
+                    "version": "4670a3b61ee9b6526e12d4bcb0933e8fe2d3e061fff638839b3e8a454bd22034",
+                    "cards": 46,
+                    "tab": "GA 327 07 Trees and insects"
+                },
+                {
+                    "name": "GA 327 08a Feeding animals",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 08a Feeding animals",
+                    "version": "1a94cf54f638fdd0ba7c7e8ff03ead0034a5e709a516d93812f0a8a721c5d229",
+                    "cards": 55,
+                    "tab": "GA 327 08a Feeding animals"
+                },
+                {
+                    "name": "GA 327 08b Electricity, manure",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 08b Electricity, manure",
+                    "version": "d5c272a5c6d476b9d4dd5d9419c4ecfcc342a99bed983a1801824815974aacb6",
+                    "cards": 35,
+                    "tab": "GA 327 08b Electricity, manure"
+                },
+                {
+                    "name": "GA 327 09 The farmers' circle",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 09 The farmers' circle",
+                    "version": "2a6758b22755f85537a20299eef7008f297c7799357f4b73d523c5abbeac0df0",
+                    "cards": 55,
+                    "tab": "GA 327 09 The farmers' circle"
+                },
+                {
+                    "name": "GA 327 10 Report on the course",
+                    "source": "GA 327 Agriculture Course.xlsx#GA 327 10 Report on the course",
+                    "version": "e155d332b88dc439e691f23c8524812bad3e36e0b56727f02a3ed6e0eb0ac195",
+                    "cards": 39,
+                    "tab": "GA 327 10 Report on the course"
+                }
+            ]
+        },
+        {
+            "file": "GA 328 The Social Question.xlsx",
+            "bytes": 32427,
+            "sha256": "9e1c6156e95463a377e7c48f6d2e9a943a7158e80db83dcd3f7bc76f2b4e69fc",
+            "group": [
+                "GA",
+                "GA 328 The Social Question"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 328 01 Class consciousness",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 01 Class consciousness",
+                    "version": "21408ed6361ece5a7673595133a55e183aacbf8c36b257832532fee1d8937e2d",
+                    "cards": 48,
+                    "tab": "GA 328 01 Class consciousness"
+                },
+                {
+                    "name": "GA 328 02 The three members",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 02 The three members",
+                    "version": "7e0679a3ed60e7141d4b537dee5a46ad5a281573c8da39f5374f6c1fa0da64d3",
+                    "cards": 52,
+                    "tab": "GA 328 02 The three members"
+                },
+                {
+                    "name": "GA 328 03a Fanaticism",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 03a Fanaticism",
+                    "version": "028ce3a7e4b5f691692c22893077fb2c944a1474d1c150a97328834a2112bb7b",
+                    "cards": 40,
+                    "tab": "GA 328 03a Fanaticism"
+                },
+                {
+                    "name": "GA 328 03b Labor and rights",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 03b Labor and rights",
+                    "version": "bc9c32ca91442ff93f1335c040fc7a0e5b1332ad6891bc7cb121a213cd5e4288",
+                    "cards": 42,
+                    "tab": "GA 328 03b Labor and rights"
+                },
+                {
+                    "name": "GA 328 04a Law and economy",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 04a Law and economy",
+                    "version": "7154796c02f8203bd5c9cede815959d079fe1d104920a5574f1d822dcb0bba5d",
+                    "cards": 37,
+                    "tab": "GA 328 04a Law and economy"
+                },
+                {
+                    "name": "GA 328 04b Work and justice",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 04b Work and justice",
+                    "version": "a3fd349d0a56a2bcb60ac28bc03043b2c31e7aa25ef594b22bbfa57e94362c5f",
+                    "cards": 43,
+                    "tab": "GA 328 04b Work and justice"
+                },
+                {
+                    "name": "GA 328 05a Spirit and the state",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 05a Spirit and the state",
+                    "version": "7152fb101261b5cda1ecbc26867d5797750c137dd731291528844d3186c848d8",
+                    "cards": 42,
+                    "tab": "GA 328 05a Spirit and the state"
+                },
+                {
+                    "name": "GA 328 05b Rights and judges",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 05b Rights and judges",
+                    "version": "877bedbd74790defe41c34785a409f7db8fa85aad0f6087278a13014f1458364",
+                    "cards": 36,
+                    "tab": "GA 328 05b Rights and judges"
+                },
+                {
+                    "name": "GA 328 06a Labor's worth",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 06a Labor's worth",
+                    "version": "24e230ca820af7837d5425be2f08adbe64ca78bb1d422eb6752fb286b79456a1",
+                    "cards": 47,
+                    "tab": "GA 328 06a Labor's worth"
+                },
+                {
+                    "name": "GA 328 06b Capital and money",
+                    "source": "GA 328 The Social Question.xlsx#GA 328 06b Capital and money",
+                    "version": "a20ed0abb388c6f83b3905e11252f51784c10ad38585bc86355db047228dd85b",
+                    "cards": 51,
+                    "tab": "GA 328 06b Capital and money"
                 }
             ]
         },

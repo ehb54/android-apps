@@ -1,0 +1,19 @@
+{
+  "file": "GA 327 Agriculture Course.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA327/English/BDA1958/",
+  "tabs": [
+    {"id": "01", "name": "GA 327 01 Silica and limestone", "page": "19240607p01.html", "places": "Koberwitz, 7 June 1924"},
+    {"id": "02", "name": "GA 327 02 The farm organism", "page": "19240610p01.html", "places": "Koberwitz, 10 June 1924"},
+    {"id": "03", "name": "GA 327 03 Nitrogen's sisters", "page": "19240611p01.html#1-61", "places": "Koberwitz, 11 June 1924"},
+    {"id": "04a", "name": "GA 327 04a Manure, cow horns", "page": "19240612p01.html#1-132", "from": 1, "to": 55, "places": "Koberwitz, 12 June 1924"},
+    {"id": "04b", "name": "GA 327 04b Using horn manure", "page": "19240612p01.html#1-132", "from": 56, "places": "Koberwitz, 12 June 1924: discussion"},
+    {"id": "05", "name": "GA 327 05 Six plant additives", "page": "19240613p01.html#1-69", "places": "Koberwitz, 13 June 1924"},
+    {"id": "06a", "name": "GA 327 06a Weeds and pests", "page": "19240614p01.html#1-65", "places": "Koberwitz, 14 June 1924"},
+    {"id": "06b", "name": "GA 327 06b Manure and pests", "page": "19240613p01.html#70-125 19240614p01.html#66-109", "places": "Koberwitz, 13 and 14 June 1924: discussions"},
+    {"id": "07", "name": "GA 327 07 Trees and insects", "page": "19240615p01.html#1-50", "places": "Koberwitz, 15 June 1924"},
+    {"id": "08a", "name": "GA 327 08a Feeding animals", "page": "19240616p01.html#1-127", "from": 1, "to": 73, "places": "Koberwitz, 16 June 1924"},
+    {"id": "08b", "name": "GA 327 08b Electricity, manure", "page": "19240616p01.html#1-127", "from": 74, "places": "Koberwitz, 16 June 1924: discussion"},
+    {"id": "09", "name": "GA 327 09 The farmers' circle", "page": "Ag1958_address.html#1-32 Ag1958_supplement.html", "places": "Koberwitz, 11 June 1924, to the agricultural circle; the supplement: Steiner's remarks to individuals, as remembered"},
+    {"id": "10", "name": "GA 327 10 Report on the course", "page": "../SOL/19240620.html", "places": "Dornach, 20 June 1924, a report on the course"}
+  ]
+}

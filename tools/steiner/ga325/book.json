@@ -1,0 +1,13 @@
+{
+  "file": "GA 325 Science and History.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA325/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 325 01a Saint-Simon, Marx", "page": "../PAV1933/19210515p01.html", "from": 1, "to": 24, "places": "Dornach, 15 May 1921, from European Spiritual Life in the 19th Century, 1933"},
+    {"id": "01b", "name": "GA 325 01b Augustine, Wulfila", "page": "../PAV1933/19210515p01.html", "from": 25, "places": "Dornach, 15 May 1921"},
+    {"id": "02", "name": "GA 325 02 The birth of thought", "page": "../PAV1933/19210516p01.html", "places": "Dornach, 16 May 1921"},
+    {"id": "03", "name": "GA 325 03 Goethe and Spinoza", "page": "19210521p01.html", "places": "Stuttgart, 21 May 1921"},
+    {"id": "04", "name": "GA 325 04 India to Greece", "page": "19210522p01.html", "places": "Stuttgart, 22 May 1921"},
+    {"id": "05", "name": "GA 325 05 Greeks and Hebrews", "page": "19210523p01.html", "places": "Stuttgart, 23 May 1921"},
+    {"id": "06", "name": "GA 325 06 Intellect and nature", "page": "19210524p01.html", "places": "Stuttgart, 24 May 1921"}
+  ]
+}
