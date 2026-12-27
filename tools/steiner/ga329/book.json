@@ -1,0 +1,20 @@
+{
+  "file": "GA 329 Liberation of Humanity.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA329/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 329 Lecture 01a", "page": "19190311.html", "from": 1, "to": 44},
+    {"id": "01b", "name": "GA 329 Lecture 01b", "page": "19190311.html", "from": 45, "to": 83},
+    {"id": "02", "name": "GA 329 Lecture 02", "page": "19190317.html"},
+    {"id": "03a", "name": "GA 329 Lecture 03a", "page": "19190319.html", "from": 1, "to": 20},
+    {"id": "03b", "name": "GA 329 Lecture 03b", "page": "19190319.html", "from": 21, "to": 55},
+    {"id": "04", "name": "GA 329 Lecture 04", "page": "19190402.html"},
+    {"id": "05a", "name": "GA 329 Lecture 05a", "page": "19190409.html", "from": 1, "to": 44},
+    {"id": "05b", "name": "GA 329 Lecture 05b", "page": "19190409.html", "from": 45, "to": 95},
+    {"id": "06a", "name": "GA 329 Lecture 06a", "page": "19191014.html", "from": 1, "to": 49},
+    {"id": "06b", "name": "GA 329 Lecture 06b", "page": "19191014.html", "from": 50, "to": 90},
+    {"id": "07a", "name": "GA 329 Lecture 07a", "page": "19191020.html", "from": 1, "to": 15},
+    {"id": "07b", "name": "GA 329 Lecture 07b", "page": "19191020.html", "from": 16, "to": 32},
+    {"id": "08", "name": "GA 329 Lecture 08", "page": "19191106.html"},
+    {"id": "09", "name": "GA 329 Lecture 09", "page": "19191110.html"}
+  ]
+}

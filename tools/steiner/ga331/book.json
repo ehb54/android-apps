@@ -1,0 +1,16 @@
+{
+  "file": "GA 331 Works Councils.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA331/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 331 Workers' committees", "page": "19190508.html"},
+    {"id": "02a", "name": "GA 331 Discussion evening 1a", "page": "19190522.html", "from": 1, "to": 31},
+    {"id": "02b", "name": "GA 331 Discussion evening 1b", "page": "19190522.html", "from": 32, "to": 64},
+    {"id": "03", "name": "GA 331 Discussion evening 2", "page": "19190528.html"},
+    {"id": "04", "name": "GA 331 Discussion evening 3", "page": "19190605.html"},
+    {"id": "05", "name": "GA 331 Discussion evening 4", "page": "19190614.html"},
+    {"id": "06", "name": "GA 331 Discussion evening 5", "page": "19190624.html"},
+    {"id": "07", "name": "GA 331 Discussion evening 6", "page": "19190702.html"},
+    {"id": "08", "name": "GA 331 Discussion evening 7", "page": "19190717.html"},
+    {"id": "09", "name": "GA 331 Works council meeting", "page": "19190723.html"}
+  ]
+}

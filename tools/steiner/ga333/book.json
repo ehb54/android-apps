@@ -1,0 +1,13 @@
+{
+  "file": "GA 333 Freedom of Thought.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA333/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 333 Lecture 01a", "page": "19190526.html", "from": 1, "to": 22},
+    {"id": "01b", "name": "GA 333 Lecture 01b", "page": "19190526.html", "from": 23, "to": 68},
+    {"id": "02", "name": "GA 333 Lecture 02", "page": "19190722.html"},
+    {"id": "03", "name": "GA 333 Lecture 03", "page": "../../../ProbTime/19190915d01.html#1-41"},
+    {"id": "04", "name": "GA 333 Lecture 04", "page": "19191219.html"},
+    {"id": "05", "name": "GA 333 Lecture 05", "page": "19191227.html"},
+    {"id": "06", "name": "GA 333 Lecture 06", "page": "19191230.html"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "file": "GA 332b Social and Economic Issues.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA332b/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 332b 01 Talks, January 1919", "page": "19190125.html 19190127.html"},
+    {"id": "02", "name": "GA 332b 02 Appeal, April 1919", "page": "19190419.html 19190422.html 19190424.html"},
+    {"id": "03", "name": "GA 332b 03 Cultural council 1", "page": "19190607.html Brochure_01.html Brochure_02.html 19190621.html"},
+    {"id": "04", "name": "GA 332b 04 The social question", "page": "19190627.html"},
+    {"id": "05", "name": "GA 332b 05 Cultural council 2", "page": "19190710.html 19190725.html 19190925.html Brochure_03.html"},
+    {"id": "06", "name": "GA 332b 06 The Coming Day", "page": "Memorandum.html Fragment.html 19200311.html 19200313.html 19200506.html 1920_05.html"},
+    {"id": "07", "name": "GA 332b 07 Factory, Federation", "page": "19200726.html 19200801.html"},
+    {"id": "08", "name": "GA 332b 08 Futurum", "page": "19201013.html 19201031.html#1-23 19201227.html 19201228.html 19201228a.html"},
+    {"id": "09", "name": "GA 332b 09 November 1920", "page": "19201117.html 19201117a.html"},
+    {"id": "10", "name": "GA 332b 10 Christmas address", "page": "19210105.html"},
+    {"id": "11", "name": "GA 332b 11 To industrialists", "page": "19210108.html"},
+    {"id": "12", "name": "GA 332b 12 Staff meetings 1921", "page": "19210803.html 19210906.html 19210910.html 19210922.html"},
+    {"id": "13", "name": "GA 332b 13 Works councils 1922", "page": "19211101.html 19220113.html 19220310.html 19220323.html"},
+    {"id": "14", "name": "GA 332b 14 Crisis and end 1", "page": "19220323a.html 19220402.html 1923_05.html 19230622.html 19231231.html 19240324.html 19240325.html"},
+    {"id": "15", "name": "GA 332b 15 Crisis and end 2", "page": "19240715.html"}
+  ]
+}
