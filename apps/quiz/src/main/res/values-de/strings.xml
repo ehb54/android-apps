@@ -7,6 +7,7 @@
     <string name="back">Zurück</string>
     <string name="about">Über die App</string>
     <string name="ok">OK</string>
+    <string name="full_title">Ganzen Titel anzeigen</string>
     <string name="cancel">Abbrechen</string>
     <string name="save">Speichern</string>
     <string name="delete">Löschen</string>
@@ -229,6 +230,10 @@
     <string name="report_send">Senden</string>
     <string name="report_sent">Meldung gesendet. Danke!</string>
     <string name="report_saved">Meldung gespeichert. Sie geht hinaus, sobald die App das Internet erreicht.</string>
+    <plurals name="reports_sent_late">
+        <item quantity="one">%d gespeicherte Meldung gesendet. Danke!</item>
+        <item quantity="other">%d gespeicherte Meldungen gesendet. Danke!</item>
+    </plurals>
     <string name="look_back">Zurückblättern</string>
     <plurals name="look_back_position">
         <item quantity="one">%d Karte zurück</item>

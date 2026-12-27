@@ -7,6 +7,7 @@
     <string name="back">Atrás</string>
     <string name="about">Acerca de</string>
     <string name="ok">Aceptar</string>
+    <string name="full_title">Mostrar el título completo</string>
     <string name="cancel">Cancelar</string>
     <string name="save">Guardar</string>
     <string name="delete">Eliminar</string>
@@ -244,6 +245,11 @@
     <string name="report_send">Enviar</string>
     <string name="report_sent">Informe enviado. Gracias.</string>
     <string name="report_saved">Informe guardado. Se enviará cuando la app tenga acceso a internet.</string>
+    <plurals name="reports_sent_late">
+        <item quantity="one">%d informe pendiente enviado. Gracias.</item>
+        <item quantity="many">%d informes pendientes enviados. Gracias.</item>
+        <item quantity="other">%d informes pendientes enviados. Gracias.</item>
+    </plurals>
     <string name="look_back">Mirar atrás</string>
     <plurals name="look_back_position">
         <item quantity="one">%d tarjeta atrás</item>

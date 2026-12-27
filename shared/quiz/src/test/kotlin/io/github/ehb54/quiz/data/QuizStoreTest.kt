@@ -36,6 +36,17 @@ class QuizStoreTest {
     }
 
     @Test
+    fun heartedGroupsSurviveARestart() {
+        val root = folder.newFolder()
+        assertEquals(emptySet<List<String>>(), QuizStore(root).loadFavoriteGroups())
+        val groups = setOf(listOf("GA", "GA 147"), listOf("German"))
+        QuizStore(root).saveFavoriteGroups(groups)
+        assertEquals(groups, QuizStore(root).loadFavoriteGroups())
+        QuizStore(root).saveFavoriteGroups(emptySet())
+        assertEquals(emptySet<List<String>>(), QuizStore(root).loadFavoriteGroups())
+    }
+
+    @Test
     fun unreadableQuizIsReportedAndLeftAlone() {
         val root = folder.newFolder()
         val broken = File(root, "quizzes/bad.json").apply {

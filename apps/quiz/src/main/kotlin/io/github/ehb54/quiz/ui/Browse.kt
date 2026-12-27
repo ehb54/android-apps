@@ -45,22 +45,6 @@ import io.github.ehb54.core.ui.R as CoreR
 
 /** The groups and the flat view, as the quiz list and the sample library share them (engine/Groups.kt). */
 
-/** A top bar's title: the group open, with the groups around it, or [top] outside any group. */
-@Composable
-fun GroupTitle(path: List<String>, top: String) {
-    Column {
-        Text(path.lastOrNull() ?: top, maxLines = 1, overflow = TextOverflow.Ellipsis)
-        if (path.size > 1) {
-            Text(
-                pathText(path.dropLast(1)),
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-                style = MaterialTheme.typography.labelMedium,
-            )
-        }
-    }
-}
-
 /** "German › History". */
 @Composable
 fun pathText(path: List<String>): String = path.reduce { outer, inner -> stringResource(R.string.group_in, outer, inner) }
@@ -139,15 +123,53 @@ private fun filterLabel(filter: Filter) = when (filter) {
     Filter.Update -> R.string.filter_update
 }
 
-/** A group in a list; a tap opens it. [trailing] takes the place of the arrow. */
+/**
+ * A group in a list; a tap opens it. In the flat view [where] says which group it is
+ * in. A [favorite] has its heart; [trailing] takes the place of the heart and the arrow.
+ */
 @Composable
-fun FolderRow(name: String, summary: String, onOpen: () -> Unit, trailing: (@Composable () -> Unit)? = null) {
+fun FolderRow(
+    name: String,
+    summary: String,
+    onOpen: () -> Unit,
+    where: List<String> = emptyList(),
+    favorite: Boolean = false,
+    trailing: (@Composable () -> Unit)? = null,
+) {
     ListItem(
+        overlineContent = if (where.isEmpty()) null else ({ Text(pathText(where)) }),
         headlineContent = { Text(name) },
         supportingContent = { Text(summary) },
-        trailingContent = trailing ?: { Text(stringResource(R.string.group_arrow), style = MaterialTheme.typography.titleLarge) },
+        trailingContent = trailing ?: {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                if (favorite) FavoriteIcon()
+                Text(stringResource(R.string.group_arrow), style = MaterialTheme.typography.titleLarge)
+            }
+        },
         modifier = Modifier.clickable(onClick = onOpen),
     )
+}
+
+/** Beside a favorite in a list, a quiz or a group. */
+@Composable
+fun FavoriteIcon() {
+    Icon(painterResource(R.drawable.ic_heart), stringResource(R.string.favorite), tint = MaterialTheme.colorScheme.primary)
+}
+
+/** The heart in the top bar of a quiz's page and of a group: hearts it, or takes its heart away. */
+@Composable
+fun FavoriteButton(favorite: Boolean, onToggle: () -> Unit) {
+    IconButton(onClick = onToggle) {
+        if (favorite) {
+            Icon(
+                painterResource(R.drawable.ic_heart),
+                stringResource(R.string.favorite_remove),
+                tint = MaterialTheme.colorScheme.primary,
+            )
+        } else {
+            Icon(painterResource(R.drawable.ic_heart_outline), stringResource(R.string.favorite_add))
+        }
+    }
 }
 
 /** "6 groups · 38 quizzes", or just "38 quizzes" for a group without groups in it. */
@@ -157,11 +179,15 @@ fun folderSummary(groups: Int, quizzes: Int): String {
     return if (groups == 0) count else stringResource(R.string.two_parts, pluralStringResource(R.plurals.group_count, groups, groups), count)
 }
 
-/** Above the flat view: how many it found. */
+/** Above the flat view: how many it found, "1 group · 3 quizzes" with favorite groups among them. */
 @Composable
-fun FoundLine(count: Int) {
+fun FoundLine(quizzes: Int, groups: Int = 0) {
     Text(
-        if (count == 0) stringResource(R.string.nothing_found) else pluralStringResource(R.plurals.quiz_count, count, count),
+        when {
+            quizzes > 0 -> folderSummary(groups, quizzes)
+            groups > 0 -> pluralStringResource(R.plurals.group_count, groups, groups)
+            else -> stringResource(R.string.nothing_found)
+        },
         Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
         style = MaterialTheme.typography.bodyMedium,
     )

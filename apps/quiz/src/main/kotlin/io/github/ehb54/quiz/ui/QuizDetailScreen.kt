@@ -103,24 +103,14 @@ fun QuizDetailScreen(quiz: Quiz, groups: () -> List<List<String>>, vm: QuizViewM
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                title = { QuizTitle(quiz) },
                 navigationIcon = {
                     IconButton(onClick = vm::showList) {
                         Icon(painterResource(CoreR.drawable.core_ui_ic_back), stringResource(R.string.back))
                     }
                 },
                 actions = {
-                    IconButton(onClick = { vm.toggleFavorite(quiz.id) }) {
-                        if (quiz.favorite) {
-                            Icon(
-                                painterResource(R.drawable.ic_heart),
-                                stringResource(R.string.favorite_remove),
-                                tint = MaterialTheme.colorScheme.primary,
-                            )
-                        } else {
-                            Icon(painterResource(R.drawable.ic_heart_outline), stringResource(R.string.favorite_add))
-                        }
-                    }
+                    FavoriteButton(quiz.favorite) { vm.toggleFavorite(quiz.id) }
                     ScreenReportButton { problem, note -> vm.reportScreen(ReportScreen.QuizPage, quiz.id, problem, note) }
                     OverflowMenu(
                         listOf(

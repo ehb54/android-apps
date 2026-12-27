@@ -179,8 +179,9 @@ when the samples had grown to some 250 quizzes. Decisions made with eb:
   and the title shows where one is. Quizzes in no group are at the top. A quiz
   opened from a group comes back to it.
 - **A group is a path** on the quiz (`Quiz.group`, `["German", "History"]`), with
-  no list of groups anywhere: one exists as long as something is in it, and when
-  the open one empties, the list shows the nearest one that is left.
+  no list of groups anywhere (but for the hearted ones, below): one exists as long
+  as something is in it, and when the open one empties, the list shows the nearest
+  one that is left.
 - **Samples bring their group.** The catalog names each file's
   (`SampleFile.group`), from `sampleGroup` in `engine/Groups.kt`: German and the
   word list (or Reading and the level, for the German reading quizzes and the
@@ -213,6 +214,23 @@ when the samples had grown to some 250 quizzes. Decisions made with eb:
   they add up with them and with a search; *Recently played* lists the last played
   first, each with when ("Played today", "Played 3 days ago", by calendar day). A
   sample's update keeps both.
+- **Favorite groups.** Added 2026-12-27 (eb's report: "important to also like quiz
+  collections e.g. ga147"). A group open in the quiz list, at any depth, has the same
+  heart in its top bar, and its row a heart beside the arrow. *Favorites* lists the
+  hearted groups first, each with the group around it, then the hearted quizzes; the
+  quizzes in a hearted group are not listed one by one. A group is listed when the
+  search finds its name or the groups around it, and one of its quizzes passes the
+  other filters. Opened from there, Back comes back to the favorites
+  (`Browse.from`). The paths are kept beside the quizzes (`favorite-groups.json`,
+  `QuizStore.loadFavoriteGroups`); a group's heart goes when its last quiz is
+  moved or deleted. The sample library has no hearts, for quizzes or groups.
+- **The whole title.** Added 2026-12-27 (eb's report: "Should be able to read the full
+  title somehow, e.g. touching it"). A top bar has one line for the title, which the
+  buttons and the round counter leave short, so a long name ends in "…". A tap on
+  the title, on every screen that names a quiz or a group (`ui/Titles.kt`), shows it
+  whole, with the group it is in. In a session the clock stops while it is open, and
+  *Show the full title* in the ⋮ menu does the same: Speed's buttons leave the title
+  no room at all on eb's phone.
 - **Deleting a group.** Added 2026-12-06 (eb's report: "Should be able to delete a
   quiz tree node from every level somehow"). A group open in the quiz list, at
   any depth, has *Delete group* in its menu. It asks first, naming the group and
@@ -604,7 +622,10 @@ sees the form (`data/Reports.kt`).
   callback, `QuizViewModel.online`), every minute while the app runs (a Wi-Fi
   with no way out, or a form that can't be reached), and when the app starts.
   Nothing tries while the app is closed (eb, 2026-11-15, after a report made
-  offline stayed put when the Wi-Fi came on).
+  offline stayed put when the Wi-Fi came on). When reports that had to wait have
+  gone, a message says so ("2 saved reports sent. Thank you."), also after the app
+  was closed in between (eb's report, 2026-12-26). On a screen without messages (a
+  summary, a text to read) it waits for the next one that has them.
 - **Play:** reports are data the app sends, so Data safety lists them as
   user-initiated (app activity: other user-generated content; app info and
   performance: other), sent only when the user taps Send, and the privacy
@@ -753,6 +774,7 @@ them unchanged (see CLAUDE.md, Desktop apps).
 | `apps/quiz`: `ui/QuizViewModel.kt` | Screen state; every change is saved on one disk thread, in order |
 | `apps/quiz`: `ui/Language.kt`, `ui/LanguageDialog.kt` | The language chosen in the app, and its dialog (`desktop/quiz` has its own `ui/Language.kt`); the choice is saved by `shared/quiz`'s `data/Language.kt` |
 | `apps/quiz`: `ui/Browse.kt` | Groups on screen: search and filters, group rows, the Move to group dialog |
+| `apps/quiz`: `ui/Titles.kt` | The titles in the top bars, a quiz's or a group's; a tap shows them whole |
 | `apps/quiz`: `ui/SessionProgress.kt` | A session's progress bar and percentage, under its top bar |
 | `apps/quiz`: `ui/FitTiles.kt` | The text size and row heights that show Match tiles and Pick choices whole |
 | `apps/quiz`: `ui/*Screen.kt`, `ui/CardEditor.kt` | Compose screens (`ui/SpeedScreen.kt`: Speed mode's results between levels; `ui/ReadingScreen.kt`: a quiz's text) |

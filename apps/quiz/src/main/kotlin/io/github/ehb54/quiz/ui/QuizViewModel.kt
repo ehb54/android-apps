@@ -41,6 +41,7 @@ import io.github.ehb54.quiz.engine.Step
 import io.github.ehb54.quiz.engine.buildCatalog
 import io.github.ehb54.quiz.engine.cardsFromSheet
 import io.github.ehb54.quiz.engine.existing
+import io.github.ehb54.quiz.engine.existingFavorites
 import io.github.ehb54.quiz.engine.exportsAsZip
 import io.github.ehb54.quiz.engine.formatGroup
 import io.github.ehb54.quiz.engine.formatQzx
@@ -150,17 +151,25 @@ data class Browse(
     val query: String = "",
     val filters: Set<Filter> = emptySet(),
     val cleared: Int = 0,
+    /** What Back goes to, when the group (or the one around it) was opened from a flat view: a favorite. */
+    val from: Browse? = null,
 ) {
     val flat get() = query.isNotBlank() || filters.isNotEmpty()
 
-    fun open(path: List<String>) = Browse(path, cleared = cleared + 1)
+    fun open(path: List<String>) = Browse(path, cleared = cleared + 1, from = takeIf { flat || from != null })
 
-    fun clear() = open(path)
+    fun clear() = copy(query = "", filters = emptySet(), cleared = cleared + 1)
 
     fun toggle(filter: Filter) = copy(filters = if (filter in filters) filters - filter else filters + filter)
 
-    /** One step back: out of the flat view, else to the group around this one. */
-    fun back() = if (flat) clear() else open(path.dropLast(1))
+    /** One step back: out of the flat view, else to where a favorite was opened, else to the group around this one. */
+    fun back(): Browse = when {
+        flat -> clear()
+        from == null -> open(path.dropLast(1))
+        // The group it was opened from is on show already: this one emptied meanwhile.
+        !from.flat && from.path == path -> from.copy(cleared = cleared).back()
+        else -> from.copy(cleared = cleared + 1)
+    }
 }
 
 /** What the Done screen shows after a session. */
@@ -176,6 +185,8 @@ data class Summary(
 
 data class UiState(
     val quizzes: Quizzes = Quizzes(),
+    /** The groups with a heart. */
+    val favoriteGroups: Set<List<String>> = emptySet(),
     val screen: Screen = Screen.Loading,
     val session: Session? = null,
     val feedback: Feedback? = null,
@@ -242,14 +253,17 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
             }
             Triple(loaded, store.loadSession(), store.loadMatch())
         }
+        val favoriteGroups = withContext(diskDispatcher) { store.loadFavoriteGroups() }
         // Reports that could not be sent before wait in the store.
         val waiting = withContext(diskDispatcher) { store.loadReports() }
         outbox = waiting + outbox
+        late = waiting.size
         sendReports()
         val active = session?.takeIf { s -> !s.finished && loaded.quizzes.quiz(s.quizId) != null }
         val activeMatch = match?.takeIf { m -> !m.finished && loaded.quizzes.quiz(m.quizId) != null }
         _state.value = UiState(
             quizzes = loaded.quizzes,
+            favoriteGroups = favoriteGroups,
             session = active,
             // A timed session waits for Resume when the app comes back to it.
             paused = active?.timed == true,
@@ -299,6 +313,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     /** Puts a quiz in the group [path]; empty for the top. */
     fun moveQuiz(id: String, path: List<String>) {
         changeQuiz(id) { it.copy(group = path) }
+        dropLostFavorites()
         message(if (path.isEmpty()) text(R.string.moved_to_top) else text(R.string.moved_to, formatGroup(path)))
     }
 
@@ -316,6 +331,25 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     /** Hearts the quiz, or takes its heart away. */
     fun toggleFavorite(id: String) = changeQuiz(id) { it.copy(favorite = !it.favorite) }
 
+    /** Hearts the group [path], or takes its heart away. */
+    fun toggleFavoriteGroup(path: List<String>) {
+        if (path.isEmpty()) return
+        val old = _state.value.favoriteGroups
+        setFavoriteGroups(if (path in old) old.minusElement(path) else old.plusElement(path))
+    }
+
+    /** After quizzes were moved or deleted: a group that is gone loses its heart, as a deleted quiz does. */
+    private fun dropLostFavorites() {
+        val old = _state.value.favoriteGroups
+        val left = existingFavorites(_state.value.quizzes, old)
+        if (left != old) setFavoriteGroups(left)
+    }
+
+    private fun setFavoriteGroups(groups: Set<List<String>>) {
+        _state.update { it.copy(favoriteGroups = groups) }
+        persist { store.saveFavoriteGroups(groups) }
+    }
+
     /** Notes that a session of the quiz starts now, for the Recently played filter. */
     private fun markPlayed(id: String) = changeQuiz(id) { it.copy(lastPlayed = System.currentTimeMillis()) }
 
@@ -324,6 +358,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         _state.update { s ->
             s.copy(quizzes = s.quizzes.without(setOf(id)), screen = if (showList) Screen.QuizList else s.screen)
         }
+        dropLostFavorites()
         persist {
             store.deleteQuiz(id)
             store.deleteMedia(quiz.mediaFiles())
@@ -340,6 +375,7 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
         if (gone.isEmpty()) return
         val ids = gone.map { it.id }.toSet()
         _state.update { s -> s.copy(quizzes = s.quizzes.without(ids)) }
+        dropLostFavorites()
         val unused = gone.flatMap { it.mediaFiles() }.toSet() - kept.flatMap { it.mediaFiles() }.toSet()
         persist {
             ids.forEach { store.deleteQuiz(it) }
@@ -954,6 +990,8 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
 
     /** Reports not sent yet, oldest first; also on disk until sent. Only touched on the main thread. */
     private var outbox: List<Report> = emptyList()
+    /** How many of them, the first ones, had to wait: when those go, a message says so. */
+    private var late = 0
     private var sending = false
     /** Say how the report just made went, once its sending is over. */
     private var announce = false
@@ -1037,7 +1075,9 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
     /**
      * Sends the outbox, oldest first, stopping at the first that fails; what is
      * left goes with the next report, when the network is back ([online]), when
-     * the app starts, or in [REPORT_RETRY_MILLIS], whichever comes first.
+     * the app starts, or in [REPORT_RETRY_MILLIS], whichever comes first. Reports
+     * that had to wait are told of when they go, on whichever screen that is (eb's
+     * report of 2026-12-26).
      */
     private fun sendReports() {
         if (sending || outbox.isEmpty()) return
@@ -1055,6 +1095,9 @@ class QuizViewModel(application: Application) : AndroidViewModel(application) {
             outbox = outbox.drop(sent)
             val waiting = outbox
             persist { store.saveReports(waiting) }
+            val sentLate = minOf(sent, late)
+            if (sentLate > 0) message(plural(R.plurals.reports_sent_late, sentLate))
+            late = if (sent == batch.size) 0 else waiting.size
             if (sent == batch.size && waiting.isNotEmpty()) {
                 sendReports()
                 return@launch

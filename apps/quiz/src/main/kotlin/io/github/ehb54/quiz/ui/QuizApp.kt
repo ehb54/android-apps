@@ -37,12 +37,10 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
     val afterCard = after?.let { afterQuiz?.card(it.cardId) }
     if (after != null && afterQuiz != null && afterCard != null) {
         AfterAnswerScreen(
-            afterQuiz.name,
+            afterQuiz,
             afterCard,
             after.direction,
-            afterQuiz.settings.soundAfter,
             vm.mediaDir,
-            hints = afterQuiz.cards.any { it.hint.isNotBlank() },
             onReport = { problem, note -> vm.report(problem, note) },
             onNext = vm::next,
         )
@@ -52,6 +50,7 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
         Screen.Loading -> Unit
         Screen.QuizList -> QuizListScreen(
             quizzes = state.quizzes,
+            favoriteGroups = state.favoriteGroups,
             browse = state.browse,
             snackbar = snackbar,
             onOpen = vm::openQuiz,
@@ -60,6 +59,7 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
             onSamples = vm::openSamples,
             onBrowse = vm::browse,
             onReport = { problem, note -> vm.reportScreen(ReportScreen.QuizList, null, problem, note) },
+            onFavoriteGroup = vm::toggleFavoriteGroup,
             onDeleteGroup = vm::deleteGroup,
         )
         is Screen.QuizDetail -> {
@@ -102,7 +102,7 @@ private fun CurrentScreen(state: UiState, vm: QuizViewModel, snackbar: SnackbarH
         }
         Screen.Samples -> SamplesScreen(state, vm, snackbar)
         Screen.Done -> state.summary?.let { summary ->
-            DoneScreen(summary, state.quiz(summary.quizId)?.name.orEmpty(), vm::closeSummary) { problem, note ->
+            DoneScreen(summary, state.quiz(summary.quizId), vm::closeSummary) { problem, note ->
                 vm.reportScreen(ReportScreen.Summary, summary.quizId, problem, note)
             }
         }

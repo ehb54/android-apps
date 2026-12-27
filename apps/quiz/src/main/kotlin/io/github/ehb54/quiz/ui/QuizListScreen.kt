@@ -39,6 +39,7 @@ import io.github.ehb54.quiz.engine.Filter
 import io.github.ehb54.quiz.engine.NameSearch
 import io.github.ehb54.quiz.engine.SearchTexts
 import io.github.ehb54.quiz.engine.existing
+import io.github.ehb54.quiz.engine.favoriteFolders
 import io.github.ehb54.quiz.engine.inListOrder
 import io.github.ehb54.quiz.engine.isIn
 import io.github.ehb54.quiz.engine.level
@@ -57,12 +58,14 @@ private val quizFilters = listOf(Filter.Favorites, Filter.Recent, Filter.Picture
 
 /**
  * The quizzes, in their groups; searching or filtering lists them flat instead.
- * An open group's menu can delete it with all it holds ([onDeleteGroup]), after asking.
+ * An open group has a heart ([onFavoriteGroup]; the [favoriteGroups] come first among
+ * the favorites), and its menu can delete it with all it holds ([onDeleteGroup]), after asking.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun QuizListScreen(
     quizzes: List<Quiz>,
+    favoriteGroups: Set<List<String>>,
     browse: Browse,
     snackbar: SnackbarHostState,
     onOpen: (String) -> Unit,
@@ -71,6 +74,7 @@ fun QuizListScreen(
     onSamples: () -> Unit,
     onBrowse: ((Browse) -> Browse) -> Unit,
     onReport: (ReportProblem, String) -> Unit,
+    onFavoriteGroup: (List<String>) -> Unit,
     onDeleteGroup: (List<String>) -> Unit,
 ) {
     val path = remember(quizzes, browse.path) { existing(quizzes, browse.path) { it.path } }
@@ -90,6 +94,7 @@ fun QuizListScreen(
                 title = { GroupTitle(path, stringResource(R.string.app_name)) },
                 navigationIcon = { if (browse.flat || path.isNotEmpty()) BackIcon(::back) },
                 actions = {
+                    if (path.isNotEmpty()) FavoriteButton(path in favoriteGroups) { onFavoriteGroup(path) }
                     ScreenReportButton(onReport)
                     OverflowMenu(
                         listOfNotNull(
@@ -124,6 +129,9 @@ fun QuizListScreen(
                 // The group's groups and quizzes; or, flat, every quiz below it that matches.
                 val here = remember(quizzes, path) { level(quizzes, path) { it.path } }
                 val texts = remember(quizzes) { SearchTexts() }
+                val liked = remember(quizzes, favoriteGroups, path, browse) {
+                    favoriteFolders(quizzes, favoriteGroups, path, NameSearch(browse.query, texts), browse.filters)
+                }
                 val found = remember(quizzes, path, browse) {
                     if (browse.flat) {
                         val search = NameSearch(browse.query, texts)
@@ -138,12 +146,17 @@ fun QuizListScreen(
                 val recent = Filter.Recent in browse.filters
                 LazyColumn {
                     if (browse.flat) {
-                        item { FoundLine(found.size) }
-                    } else {
-                        items(here.folders, key = { "group:${it.path}" }) { folder ->
-                            FolderRow(folder.name, folderSummary(folder.groups, folder.items.size), { onBrowse { it.open(folder.path) } })
-                            HorizontalDivider()
-                        }
+                        item { FoundLine(found.size, liked.size) }
+                    }
+                    items(if (browse.flat) liked else here.folders, key = { "group:${it.path}" }) { folder ->
+                        FolderRow(
+                            folder.name,
+                            folderSummary(folder.groups, folder.items.size),
+                            onOpen = { onBrowse { it.open(folder.path) } },
+                            where = if (browse.flat) folder.path.dropLast(1) else emptyList(),
+                            favorite = folder.path in favoriteGroups,
+                        )
+                        HorizontalDivider()
                     }
                     items(if (browse.flat) found else here.items, key = { it.id }) { quiz ->
                         // Flat, where the quiz is; with Recently played, also when it was played.
@@ -159,17 +172,7 @@ fun QuizListScreen(
                             },
                             headlineContent = { Text(quiz.name) },
                             supportingContent = { Text(cardsAndDue(quiz)) },
-                            trailingContent = if (quiz.favorite) {
-                                {
-                                    Icon(
-                                        painterResource(R.drawable.ic_heart),
-                                        stringResource(R.string.favorite),
-                                        tint = MaterialTheme.colorScheme.primary,
-                                    )
-                                }
-                            } else {
-                                null
-                            },
+                            trailingContent = if (quiz.favorite) ({ FavoriteIcon() }) else null,
                             modifier = Modifier.clickable { onOpen(quiz.id) },
                         )
                         HorizontalDivider()

@@ -29,55 +29,53 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportProblem
 import io.github.ehb54.quiz.model.Card
 import io.github.ehb54.quiz.model.Direction
+import io.github.ehb54.quiz.model.Quiz
 import io.github.ehb54.quiz.model.isSound
 import java.io.File
 
 /**
  * After a card is answered right in Type or Pick: the whole card, prompt side
  * first, with what its sides carry for after the answer, a file's text (the word
- * a sound says) and the word spoken. With [playSound] (the quiz's "Play the
- * sound after the answer"), its sound plays once by itself, not again when the
+ * a sound says) and the word spoken. With the quiz's "Play the sound after
+ * the answer", its sound plays once by itself, not again when the
  * phone is turned; its buttons play it either way. Next (or Back, or Enter on a
  * keyboard) goes on to the next card, whose clock starts then. A card with a
  * hint has Peek, which shows it here at no cost: the card is answered already.
- * The flag in the top bar reports an issue with the card ([onReport]);
- * [hints]: the quiz has some.
+ * The flag in the top bar reports an issue with the card ([onReport]).
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AfterAnswerScreen(
-    quizName: String,
+    quiz: Quiz,
     card: Card,
     direction: Direction,
-    playSound: Boolean,
     mediaDir: File,
-    hints: Boolean,
     onReport: (ReportProblem, String) -> Unit,
     onNext: () -> Unit,
 ) {
     BackHandler(onBack = onNext)
     var reporting by rememberSaveable { mutableStateOf(false) }
     if (reporting) {
-        ReportDialog(R.string.report_about_card, hints, { reporting = false }) { problem, note ->
+        ReportDialog(R.string.report_about_card, quiz.cards.any { it.hint.isNotBlank() }, { reporting = false }) { problem, note ->
             reporting = false
             onReport(problem, note)
         }
     }
-    if (playSound) card.afterSound(direction)?.let { PlayOnce("${card.id}:$direction", File(mediaDir, it)) }
+    if (quiz.settings.soundAfter) card.afterSound(direction)?.let { PlayOnce("${card.id}:$direction", File(mediaDir, it)) }
     val focus = remember { FocusRequester() }
     var peeked by rememberSaveable(card.id, direction) { mutableStateOf(false) }
     var about by rememberSaveable { mutableStateOf(false) }
-    LaunchedEffect(reporting, peeked, about) { if (!reporting && !about) focus.requestFocus() }
+    var titled by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(reporting, peeked, about, titled) { if (!reporting && !about && !titled) focus.requestFocus() }
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(quizName, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                title = { QuizTitle(quiz, titled) { titled = it } },
                 actions = {
                     ReportButton { reporting = true }
                     OverflowMenu(onAbout = { about = it })

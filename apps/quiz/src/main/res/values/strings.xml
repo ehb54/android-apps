@@ -7,6 +7,8 @@
     <string name="back">Back</string>
     <string name="about">About</string>
     <string name="ok">OK</string>
+    <!-- In a session's ⋮ menu, and spoken for a tap on a title in a top bar, which may be cut off there. -->
+    <string name="full_title">Show the full title</string>
     <string name="cancel">Cancel</string>
     <string name="save">Save</string>
     <string name="delete">Delete</string>
@@ -268,6 +270,11 @@
     <string name="report_send">Send</string>
     <string name="report_sent">Report sent. Thank you.</string>
     <string name="report_saved">Report saved. It goes out once the app can reach the internet.</string>
+    <!-- Reports that had to wait, once they have gone. -->
+    <plurals name="reports_sent_late">
+        <item quantity="one">%d saved report sent. Thank you.</item>
+        <item quantity="other">%d saved reports sent. Thank you.</item>
+    </plurals>
     <!-- Looking back at cards already passed in a session: look only, nothing counts. -->
     <string name="look_back">Look back</string>
     <plurals name="look_back_position">

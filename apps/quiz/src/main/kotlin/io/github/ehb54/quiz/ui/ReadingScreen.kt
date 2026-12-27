@@ -17,7 +17,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportProblem
@@ -41,7 +40,7 @@ fun ReadingScreen(quiz: Quiz, onClose: (Int) -> Unit, onReport: (ReportProblem, 
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                title = { QuizTitle(quiz) },
                 navigationIcon = {
                     IconButton(onClick = close) {
                         Icon(painterResource(CoreR.drawable.core_ui_ic_back), stringResource(R.string.back))

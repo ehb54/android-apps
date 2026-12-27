@@ -126,6 +126,38 @@ class GroupsTest {
     }
 
     @Test
+    fun heartedGroupsAreListedAmongTheFavorites() {
+        val quizzes = listOf(
+            quiz("one", "GA", "GA 147").copy(lastPlayed = 1_000),
+            quiz("two", "GA", "GA 147"),
+            quiz("three", "GA", "GA 013"),
+            quiz("four", "German", "History").copy(favorite = true),
+        )
+        val hearts = setOf(listOf("GA", "GA 147"), listOf("GA", "GA 013"), listOf("GA"), listOf("German", "Core"))
+        fun names(path: List<String>, query: String, vararg filters: Filter) =
+            favoriteFolders(quizzes, hearts, path, NameSearch(query), filters.toSet()).map { it.name }
+
+        val all = favoriteFolders(quizzes, hearts, emptyList(), NameSearch(""), setOf(Filter.Favorites))
+        assertEquals("by name, but not one with nothing in it", listOf("GA", "GA 013", "GA 147"), all.map { it.name })
+        assertEquals("all it holds, hearted or not", listOf(3, 1, 2), all.map { it.items.size })
+        assertEquals(listOf(2, 0, 0), all.map { it.groups })
+        assertEquals("inside the open group only", listOf("GA 013", "GA 147"), names(listOf("GA"), "", Filter.Favorites))
+        assertEquals("by name or the groups around it", listOf("GA 147"), names(emptyList(), "147 ga", Filter.Favorites))
+        assertEquals("the filters add up", listOf("GA", "GA 147"), names(emptyList(), "", Filter.Favorites, Filter.Recent))
+        assertEquals(emptyList<String>(), names(emptyList(), "", Filter.Favorites, Filter.Pictures))
+        assertEquals("with the Favorites filter only", emptyList<String>(), names(emptyList(), "ga", Filter.Recent))
+    }
+
+    @Test
+    fun aGroupThatIsGoneLosesItsHeart() {
+        val hearts = setOf(listOf("GA"), listOf("GA", "GA 147"))
+        val quizzes = listOf(quiz("one", "GA", "GA 147"), quiz("three", "GA", "GA 013"))
+        assertEquals(hearts, existingFavorites(quizzes, hearts))
+        assertEquals(setOf(listOf("GA")), existingFavorites(quizzes.drop(1), hearts))
+        assertEquals(emptySet<List<String>>(), existingFavorites(emptyList(), hearts))
+    }
+
+    @Test
     fun filtersLookAtTheCards() {
         val text = quiz("text").addCard("a", "b")
         val picture = quiz("picture").addCard("", "b", mediaA = "a.webp")

@@ -95,11 +95,12 @@ class Level<T>(val folders: List<Folder<T>>, val items: List<T>)
 
 fun <T> level(all: List<T>, path: List<String>, groupOf: (T) -> List<String>): Level<T> {
     val (own, deeper) = all.filter { groupOf(it).isIn(path) }.partition { groupOf(it).size == path.size }
-    val folders = deeper.groupBy { groupOf(it).take(path.size + 1) }.map { (folder, items) ->
-        Folder(folder, items, items.mapNotNull { groupOf(it).getOrNull(folder.size) }.distinct().size)
-    }
+    val folders = deeper.groupBy { groupOf(it).take(path.size + 1) }.map { (folder, items) -> folderOf(folder, items, groupOf) }
     return Level(folders.sortedBy { it.name.lowercase() }, own)
 }
+
+private fun <T> folderOf(path: List<String>, items: List<T>, groupOf: (T) -> List<String>) =
+    Folder(path, items, items.mapNotNull { groupOf(it).getOrNull(path.size) }.distinct().size)
 
 /** [path], or the nearest group around it that still has something in it. */
 fun <T> existing(all: List<T>, path: List<String>, groupOf: (T) -> List<String>): List<String> =
@@ -141,6 +142,30 @@ class NameSearch(query: String, private val texts: SearchTexts = SearchTexts()) 
         return words.all { it in inName || it in inPath }
     }
 }
+
+/**
+ * The hearted groups ([favorites]) that the flat view of the group [path] lists above
+ * the quizzes with [Filter.Favorites], by name: those inside it that [search] finds,
+ * each with a quiz that passes the other [filters].
+ */
+fun favoriteFolders(
+    quizzes: List<Quiz>,
+    favorites: Set<List<String>>,
+    path: List<String>,
+    search: NameSearch,
+    filters: Set<Filter>,
+): List<Folder<Quiz>> {
+    if (Filter.Favorites !in filters) return emptyList()
+    val others = filters - Filter.Favorites
+    return favorites.filter { it.size > path.size && it.isIn(path) && search.finds(it.last(), it.dropLast(1)) }
+        .map { group -> folderOf(group, quizzes.filter { it.path.isIn(group) }) { it.path } }
+        .filter { folder -> folder.items.any { quiz -> others.all(quiz::passes) } }
+        .sortedBy { it.name.lowercase() }
+}
+
+/** Those of the [favorites] that still have a quiz in them: a group's heart goes when the group does. */
+fun existingFavorites(quizzes: List<Quiz>, favorites: Set<List<String>>): Set<List<String>> =
+    favorites.filterTo(LinkedHashSet()) { group -> quizzes.any { it.path.isIn(group) } }
 
 /**
  * Whether every word of [query] is in this card's text, either side or its hint
