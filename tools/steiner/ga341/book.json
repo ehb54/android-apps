@@ -1,0 +1,12 @@
+{
+  "file": "GA 341 Political Economy Seminar.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA341/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 341 Seminar 01", "page": "19220731.html"},
+    {"id": "02", "name": "GA 341 Seminar 02", "page": "19220801.html"},
+    {"id": "03", "name": "GA 341 Seminar 03", "page": "19220802.html"},
+    {"id": "04", "name": "GA 341 Seminar 04", "page": "19220803.html"},
+    {"id": "05", "name": "GA 341 Seminar 05", "page": "19220804.html"},
+    {"id": "06", "name": "GA 341 Seminar 06", "page": "19220805.html"}
+  ]
+}

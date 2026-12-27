@@ -1,0 +1,30 @@
+{
+  "file": "GA 336 Big Questions of Our Time.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA336/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 336 01 Social question 1", "page": "19190206.html"},
+    {"id": "02a", "name": "GA 336 02a Solutions 1", "page": "19190207.html", "to": 51},
+    {"id": "02b", "name": "GA 336 02b Solutions 2", "page": "19190207.html", "from": 52},
+    {"id": "03", "name": "GA 336 03 Social question 2", "page": "19190213.html"},
+    {"id": "04", "name": "GA 336 04 Solutions, Basel", "page": "19190214.html"},
+    {"id": "05", "name": "GA 336 05 Winterthur lecture", "page": "19190226.html"},
+    {"id": "06a", "name": "GA 336 06a Economy, law etc. 1", "page": "19190228.html", "to": 28},
+    {"id": "06b", "name": "GA 336 06b Economy, law etc. 2", "page": "19190228.html", "from": 29},
+    {"id": "07a", "name": "GA 336 07a Key points 1", "page": "19190404.html", "to": 41},
+    {"id": "07b", "name": "GA 336 07b Key points 2", "page": "19190404.html", "from": 42},
+    {"id": "09", "name": "GA 336 09 Tübingen, Dresden", "page": "19190602.html 19190918.html 19190919.html 19190920.html"},
+    {"id": "10a", "name": "GA 336 10a Man's higher being 1", "page": "19190726.html", "to": 29},
+    {"id": "10b", "name": "GA 336 10b Man's higher being 2", "page": "19190726.html", "from": 30},
+    {"id": "11a", "name": "GA 336 11a Freedom, equality 1", "page": "19190728.html", "to": 26},
+    {"id": "11b", "name": "GA 336 11b Freedom, equality 2", "page": "19190728.html", "from": 27},
+    {"id": "15a", "name": "GA 336 15a Goetheanum 1", "page": "19200525.html", "to": 29},
+    {"id": "15b", "name": "GA 336 15b Goetheanum 2", "page": "19200525.html", "from": 30, "to": 45},
+    {"id": "15c", "name": "GA 336 15c Goetheanum, debate", "page": "19200525.html", "from": 46},
+    {"id": "16a", "name": "GA 336 16a Great questions 1", "page": "19201118.html", "to": 36},
+    {"id": "16b", "name": "GA 336 16b Great questions 2", "page": "19201118.html", "from": 37},
+    {"id": "17", "name": "GA 336 17 Economy and spirit", "page": "19210107.html"},
+    {"id": "18", "name": "GA 336 18 Out of chaos", "page": "19210125.html"},
+    {"id": "19a", "name": "GA 336 19a Free spirit life 1", "page": "19210627.html", "to": 35},
+    {"id": "19b", "name": "GA 336 19b Free spirit life 2", "page": "19210627.html", "from": 36}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "file": "GA 334 The Threefold Organism.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA334/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 334 01 Paths and goals", "page": "19200105.html"},
+    {"id": "02", "name": "GA 334 02 Health and spirit", "page": "19200106.html"},
+    {"id": "03", "name": "GA 334 03 Moral forces", "page": "19200107.html"},
+    {"id": "04", "name": "GA 334 04 Anti-spirit, spirit", "page": "19200317.html"},
+    {"id": "05a", "name": "GA 334 05a Art of education", "page": "19200318.html", "to": 21},
+    {"id": "05b", "name": "GA 334 05b Life of peoples", "page": "19200318.html", "from": 22},
+    {"id": "06a", "name": "GA 334 06a Threefolding today", "page": "19200319.html", "to": 41},
+    {"id": "06b", "name": "GA 334 06b Threefolding, debate", "page": "19200319.html", "from": 42},
+    {"id": "07", "name": "GA 334 07 To Swiss citizens", "page": "19200418.html"},
+    {"id": "08a", "name": "GA 334 08a Economic crisis 1", "page": "19200426.html", "to": 44},
+    {"id": "08b", "name": "GA 334 08b Economic crisis 2", "page": "19200426.html", "from": 45},
+    {"id": "09", "name": "GA 334 09 Spirit and non-spirit", "page": "19200504.html"},
+    {"id": "10", "name": "GA 334 10 Soul, moral dignity", "page": "19200505.html"},
+    {"id": "11", "name": "GA 334 11 Forces of the peoples", "page": "19200506.html"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "file": "GA 342 Christian Religious Work I.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA342/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 342 Lecture 1a", "page": "19210612p01.html", "to": 37},
+    {"id": "01b", "name": "GA 342 Lecture 1b", "page": "19210612p01.html", "from": 38},
+    {"id": "02", "name": "GA 342 Lecture 2", "page": "19210613a01.html"},
+    {"id": "03", "name": "GA 342 Discussion 13 June", "page": "19210613p01.html"},
+    {"id": "04a", "name": "GA 342 Lecture 3a", "page": "19210614a01.html", "to": 35},
+    {"id": "04b", "name": "GA 342 Lecture 3b", "page": "19210614a01.html", "from": 36},
+    {"id": "05", "name": "GA 342 Lecture 4", "page": "19210614p01.html"},
+    {"id": "06", "name": "GA 342 Lecture 5", "page": "19210615a01.html"},
+    {"id": "07", "name": "GA 342 Discussion 15 June", "page": "19210615p01.html"},
+    {"id": "08", "name": "GA 342 Lecture 6", "page": "19210616p01.html"}
+  ]
+}

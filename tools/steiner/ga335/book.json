@@ -1,0 +1,21 @@
+{
+  "file": "GA 335 Path to Healthy Thinking.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA335/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 335 01a Spirit, unspirit 1", "page": "19200302.html", "to": 21},
+    {"id": "01b", "name": "GA 335 01b Spirit, unspirit 2", "page": "19200302.html", "from": 22},
+    {"id": "02", "name": "GA 335 02 The coming day", "page": "19200304.html"},
+    {"id": "03", "name": "GA 335 03 Peoples of the Earth", "page": "19200310.html"},
+    {"id": "04", "name": "GA 335 04 History of humanity", "page": "19200312.html"},
+    {"id": "05", "name": "GA 335 05 Healthy thinking", "page": "19200608.html"},
+    {"id": "06a", "name": "GA 335 06a Education now 1", "page": "19200610.html", "to": 19},
+    {"id": "06b", "name": "GA 335 06b Education now 2", "page": "19200610.html", "from": 20},
+    {"id": "07a", "name": "GA 335 07a Questions of soul 1", "page": "19200615.html", "to": 25},
+    {"id": "07b", "name": "GA 335 07b Questions of soul 2", "page": "19200615.html", "from": 26},
+    {"id": "08a", "name": "GA 335 08a Decline of West 1", "page": "19200729.html", "to": 11},
+    {"id": "08b", "name": "GA 335 08b Decline of West 2", "page": "19200729.html", "from": 12},
+    {"id": "09a", "name": "GA 335 09a Tasks of today 1", "page": "19200920.html", "to": 22},
+    {"id": "09b", "name": "GA 335 09b Tasks of today 2", "page": "19200920.html", "from": 23},
+    {"id": "10", "name": "GA 335 10 The spiritual crisis", "page": "19201110.html"}
+  ]
+}
