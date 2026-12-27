@@ -1,0 +1,16 @@
+{
+  "file": "GA 352 Nature and Man.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA352/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 352 Lecture 01", "page": "19240107.html", "places": "Dornach, 7 January 1924"},
+    {"id": "02", "name": "GA 352 Lecture 02", "page": "https://rsarchive.org/Lectures/CosmicWorks/19240119v01.html 19240119.html#35-37", "places": "Dornach, 19 January 1924"},
+    {"id": "03", "name": "GA 352 Lecture 03", "page": "19240123.html", "places": "Dornach, 23 January 1924"},
+    {"id": "04", "name": "GA 352 Lecture 04", "page": "19240202.html", "places": "Dornach, 2 February 1924"},
+    {"id": "05", "name": "GA 352 Lecture 05", "page": "https://rsarchive.org/Lectures/CosmicWorks/19240209v01.html", "places": "Dornach, 9 February 1924"},
+    {"id": "06", "name": "GA 352 Lecture 06", "page": "19240213.html", "places": "Dornach, 13 February 1924"},
+    {"id": "07", "name": "GA 352 Lecture 07", "page": "19240216.html", "places": "Dornach, 16 February 1924"},
+    {"id": "08", "name": "GA 352 Lecture 08", "page": "19240220.html", "places": "Dornach, 20 February 1924"},
+    {"id": "09", "name": "GA 352 Lecture 09", "page": "19240223.html", "places": "Dornach, 23 February 1924"},
+    {"id": "10", "name": "GA 352 Lecture 10", "page": "19240227.html", "places": "Dornach, 27 February 1924"}
+  ]
+}

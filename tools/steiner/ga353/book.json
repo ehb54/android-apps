@@ -1,0 +1,23 @@
+{
+  "file": "GA 353 History and World Views.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA353/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 353 Lecture 01", "page": "19240301.html", "places": "Dornach, 1 March 1924"},
+    {"id": "02", "name": "GA 353 Lecture 02", "page": "19240305.html", "places": "Dornach, 5 March 1924"},
+    {"id": "03", "name": "GA 353 Lecture 03", "page": "19240308.html", "places": "Dornach, 8 March 1924"},
+    {"id": "04", "name": "GA 353 Lecture 04", "page": "../RSPC1950/19240312p01.html", "places": "Dornach, 12 March 1924"},
+    {"id": "05", "name": "GA 353 Lecture 05", "page": "19240315.html", "places": "Dornach, 15 March 1924"},
+    {"id": "06", "name": "GA 353 Lecture 06", "page": "19240319.html", "places": "Dornach, 19 March 1924"},
+    {"id": "07", "name": "GA 353 Lecture 07", "page": "19240326.html", "places": "Dornach, 26 March 1924"},
+    {"id": "08", "name": "GA 353 Lecture 08", "page": "../RSPC1950/19240412p02.html", "places": "Dornach, 12 April 1924"},
+    {"id": "09", "name": "GA 353 Lecture 09", "page": "19240426.html", "places": "Dornach, 26 April 1924"},
+    {"id": "10", "name": "GA 353 Lecture 10", "page": "19240505.html", "places": "Dornach, 5 May 1924"},
+    {"id": "11", "name": "GA 353 Lecture 11", "page": "../RSPC1950/19240508p01.html", "places": "Dornach, 8 May 1924"},
+    {"id": "12", "name": "GA 353 Lecture 12", "page": "19240510.html", "places": "Dornach, 10 May 1924"},
+    {"id": "13", "name": "GA 353 Lecture 13", "page": "19240514.html", "places": "Dornach, 14 May 1924"},
+    {"id": "14", "name": "GA 353 Lecture 14", "page": "19240517.html", "places": "Dornach, 17 May 1924"},
+    {"id": "15", "name": "GA 353 Lecture 15", "page": "19240520.html", "places": "Dornach, 20 May 1924"},
+    {"id": "16", "name": "GA 353 Lecture 16", "page": "19240604.html", "places": "Dornach, 4 June 1924"},
+    {"id": "17", "name": "GA 353 Lecture 17", "page": "19240625.html", "places": "Dornach, 25 June 1924"}
+  ]
+}

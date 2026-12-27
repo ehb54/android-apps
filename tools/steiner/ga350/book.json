@@ -1,0 +1,22 @@
+{
+  "file": "GA 350 Rhythms in the Cosmos.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA350/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 350 Lecture 01", "page": "19230530p02.html", "places": "Dornach, 30 May 1923"},
+    {"id": "02", "name": "GA 350 Lecture 02", "page": "19230602p02.html", "places": "Dornach, 2 June 1923"},
+    {"id": "03", "name": "GA 350 Lecture 03", "page": "19230606p02.html", "places": "Dornach, 6 June 1923"},
+    {"id": "04", "name": "GA 350 Lecture 04", "page": "19230609p02.html", "places": "Dornach, 9 June 1923"},
+    {"id": "05", "name": "GA 350 Lecture 05", "page": "19230613p02.html", "places": "Dornach, 13 June 1923"},
+    {"id": "06", "name": "GA 350 Lecture 06", "page": "19230616p02.html", "places": "Dornach, 16 June 1923"},
+    {"id": "07", "name": "GA 350 Lecture 07", "page": "19230625p02.html", "places": "Dornach, 25 June 1923"},
+    {"id": "08", "name": "GA 350 Lecture 08", "page": "../AP1990/19230628p01.html", "places": "Dornach, 28 June 1923"},
+    {"id": "09", "name": "GA 350 Lecture 09", "page": "../AP1990/19230630p01.html", "places": "Dornach, 30 June 1923"},
+    {"id": "10", "name": "GA 350 Lecture 10", "page": "../AP1990/19230707p01.html", "places": "Dornach, 7 July 1923"},
+    {"id": "11", "name": "GA 350 Lecture 11", "page": "../AP1990/19230718p01.html", "places": "Dornach, 18 July 1923"},
+    {"id": "12", "name": "GA 350 Lecture 12", "page": "19230720p02.html", "places": "Dornach, 20 July 1923"},
+    {"id": "13", "name": "GA 350 Lecture 13", "page": "19230725p02.html", "places": "Dornach, 25 July 1923"},
+    {"id": "14", "name": "GA 350 Lecture 14", "page": "19230728p02.html", "places": "Dornach, 28 July 1923"},
+    {"id": "15", "name": "GA 350 Lecture 15", "page": "19230910p02.html", "places": "Dornach, 10 September 1923"},
+    {"id": "16", "name": "GA 350 Lecture 16", "page": "https://rsarchive.org/Lectures/CosmicWorks/19230922p01.html", "places": "Dornach, 22 September 1923"}
+  ]
+}

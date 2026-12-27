@@ -31388,6 +31388,129 @@
             ]
         },
         {
+            "file": "GA 350 Rhythms in the Cosmos.xlsx",
+            "bytes": 51680,
+            "sha256": "d98dfb30ea86cdb8bf11da32c417e9634dce51f06b68f3476a8f422fafad5330",
+            "group": [
+                "GA",
+                "GA 350 Rhythms in the Cosmos"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 350 Lecture 01",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 01",
+                    "version": "24e1850ec362cdb42c5d6dc0e9e89dff4c32d73e6d0823424fd53b3462c8ee80",
+                    "cards": 55,
+                    "tab": "GA 350 Lecture 01"
+                },
+                {
+                    "name": "GA 350 Lecture 02",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 02",
+                    "version": "63d42ef628e06c5b3918af67b6a6361172ff598bade6fbb1e5c1fd24f759efc2",
+                    "cards": 49,
+                    "tab": "GA 350 Lecture 02"
+                },
+                {
+                    "name": "GA 350 Lecture 03",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 03",
+                    "version": "c29140fd3881396c949137c02edd9390f63e499dff2bf5ab606e2d61263dea9b",
+                    "cards": 54,
+                    "tab": "GA 350 Lecture 03"
+                },
+                {
+                    "name": "GA 350 Lecture 04",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 04",
+                    "version": "6cfcd9f3bbbd6f754187182a340ab43577fd572f292303cd97c08178ef7f7991",
+                    "cards": 46,
+                    "tab": "GA 350 Lecture 04"
+                },
+                {
+                    "name": "GA 350 Lecture 05",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 05",
+                    "version": "42905a86f669014d425504415f81e37a965223b45668337c0d2e6eadcf6d285c",
+                    "cards": 55,
+                    "tab": "GA 350 Lecture 05"
+                },
+                {
+                    "name": "GA 350 Lecture 06",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 06",
+                    "version": "9b7dc7cbc4d60836a2500eef2a2041e64d0f93c21373e799c51e40e70c2d308e",
+                    "cards": 52,
+                    "tab": "GA 350 Lecture 06"
+                },
+                {
+                    "name": "GA 350 Lecture 07",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 07",
+                    "version": "c220c4a0e1e8016e161d204dde12af218c904d92ad6307f20edd98dae26f8202",
+                    "cards": 54,
+                    "tab": "GA 350 Lecture 07"
+                },
+                {
+                    "name": "GA 350 Lecture 08",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 08",
+                    "version": "f8f1d6df68fa65f8aa4f7ba7a95d765b1ff4242356be7130dad93c1612269db0",
+                    "cards": 56,
+                    "tab": "GA 350 Lecture 08"
+                },
+                {
+                    "name": "GA 350 Lecture 09",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 09",
+                    "version": "3c5a260c0ee7ffdea73ac3a531a2a94baacb51e50a45868fa2a13a22e441b716",
+                    "cards": 54,
+                    "tab": "GA 350 Lecture 09"
+                },
+                {
+                    "name": "GA 350 Lecture 10",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 10",
+                    "version": "bedccf3e42bc16d9d7171a484689af5f18d572e30bb388eaaf6099bd629ba20c",
+                    "cards": 53,
+                    "tab": "GA 350 Lecture 10"
+                },
+                {
+                    "name": "GA 350 Lecture 11",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 11",
+                    "version": "0a2a6ba03b05bf677d3ab507c0413252ea171a412331e0f8984f9e30a1eb4ada",
+                    "cards": 55,
+                    "tab": "GA 350 Lecture 11"
+                },
+                {
+                    "name": "GA 350 Lecture 12",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 12",
+                    "version": "747dcc403bfe3115e88e8cf2892f721fe1c62c943e1b05a9cbc0869086ba4242",
+                    "cards": 54,
+                    "tab": "GA 350 Lecture 12"
+                },
+                {
+                    "name": "GA 350 Lecture 13",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 13",
+                    "version": "9dbe0df25de5ee250afa9cd635075720e8907983b3d6876fe21ba7aea40c3b1e",
+                    "cards": 55,
+                    "tab": "GA 350 Lecture 13"
+                },
+                {
+                    "name": "GA 350 Lecture 14",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 14",
+                    "version": "517fecfea2776321f9d9d6f6126c1b4de502a7156fe938ad24554bad5787df81",
+                    "cards": 53,
+                    "tab": "GA 350 Lecture 14"
+                },
+                {
+                    "name": "GA 350 Lecture 15",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 15",
+                    "version": "8452e566aa6da8a32c0a9775a455473ba94b4b2cc3f3ba965b2e7967cca856fc",
+                    "cards": 55,
+                    "tab": "GA 350 Lecture 15"
+                },
+                {
+                    "name": "GA 350 Lecture 16",
+                    "source": "GA 350 Rhythms in the Cosmos.xlsx#GA 350 Lecture 16",
+                    "version": "2617b1db2e6ca7b3672bf9eb87dff8bae0dd684967078c7e46ed64340148739c",
+                    "cards": 54,
+                    "tab": "GA 350 Lecture 16"
+                }
+            ]
+        },
+        {
             "file": "GA 351 Man and World, Bees.xlsx",
             "bytes": 49528,
             "sha256": "5cfcea8b1dee40c0a3fe61b1a4483e10318196a7809a48dfb546542ca7c4f88a",
@@ -31500,6 +31623,217 @@
                     "version": "f72117933ffa52438e8bfc7dc7fbc1b3efbfd5b17cd3398aecba9a20e87484bd",
                     "cards": 55,
                     "tab": "GA 351 Lecture 16"
+                }
+            ]
+        },
+        {
+            "file": "GA 352 Nature and Man.xlsx",
+            "bytes": 32177,
+            "sha256": "44cd4dae0f3bf16227629f3a59010e01b30c3fb5c02402430d75e8a802108cf2",
+            "group": [
+                "GA",
+                "GA 352 Nature and Man"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 352 Lecture 01",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 01",
+                    "version": "fdb2984067d628810d55c1d91d09243413ce2b2b1ad2006328bef059f50d3789",
+                    "cards": 43,
+                    "tab": "GA 352 Lecture 01"
+                },
+                {
+                    "name": "GA 352 Lecture 02",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 02",
+                    "version": "7f15a10ea949c7b5f5977290f70a9a2d6785480743f67e10254ed655041bb234",
+                    "cards": 55,
+                    "tab": "GA 352 Lecture 02"
+                },
+                {
+                    "name": "GA 352 Lecture 03",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 03",
+                    "version": "0b8b404e5c4d6e9f35caf6079850563249db959239ab4977429d3b41e84ff657",
+                    "cards": 53,
+                    "tab": "GA 352 Lecture 03"
+                },
+                {
+                    "name": "GA 352 Lecture 04",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 04",
+                    "version": "1a8d6e4b536f0ab14a4ff8641ba046af54e4899d1e0a3dd7c6549b8cd9c32315",
+                    "cards": 51,
+                    "tab": "GA 352 Lecture 04"
+                },
+                {
+                    "name": "GA 352 Lecture 05",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 05",
+                    "version": "554c7e5c3aecae6c7b71c9baa028272c6ee258d25afeab99ff4c6fde7a7912f8",
+                    "cards": 55,
+                    "tab": "GA 352 Lecture 05"
+                },
+                {
+                    "name": "GA 352 Lecture 06",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 06",
+                    "version": "8f533ebf74e794e9775ae684e7252f3df718d0742ce7e149d019e9d45689fe5c",
+                    "cards": 55,
+                    "tab": "GA 352 Lecture 06"
+                },
+                {
+                    "name": "GA 352 Lecture 07",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 07",
+                    "version": "56b3d8462b823a10118d494a8dc4cbf50306377426899e4578f119cef0119812",
+                    "cards": 55,
+                    "tab": "GA 352 Lecture 07"
+                },
+                {
+                    "name": "GA 352 Lecture 08",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 08",
+                    "version": "21d6e1eab43ad33817b374ce53bfdc41a689f18fa96d7bd961e60564d1a025bf",
+                    "cards": 47,
+                    "tab": "GA 352 Lecture 08"
+                },
+                {
+                    "name": "GA 352 Lecture 09",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 09",
+                    "version": "e04b83eabd2950cd3e825e3cc28092495206dcd27fab5c64f01b5f269fa61eaf",
+                    "cards": 55,
+                    "tab": "GA 352 Lecture 09"
+                },
+                {
+                    "name": "GA 352 Lecture 10",
+                    "source": "GA 352 Nature and Man.xlsx#GA 352 Lecture 10",
+                    "version": "10caa72b3d39a5c19443372d8e23a03c6ca29ac4d970b5470eb372fb92034c26",
+                    "cards": 52,
+                    "tab": "GA 352 Lecture 10"
+                }
+            ]
+        },
+        {
+            "file": "GA 353 History and World Views.xlsx",
+            "bytes": 53983,
+            "sha256": "a9e6d9561fcd1766fc91ea8c289d4006514325946bfbf5f04fa43ee5f96af79e",
+            "group": [
+                "GA",
+                "GA 353 History and World Views"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 353 Lecture 01",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 01",
+                    "version": "e455ffb63eab2692abcf1676c932cef94ad869b0fb0a111242e96d3272e99cf3",
+                    "cards": 54,
+                    "tab": "GA 353 Lecture 01"
+                },
+                {
+                    "name": "GA 353 Lecture 02",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 02",
+                    "version": "4a343b5a75f29fa6b8a715cc3a087b662683412a1573669522b56fb45dc2f6e6",
+                    "cards": 55,
+                    "tab": "GA 353 Lecture 02"
+                },
+                {
+                    "name": "GA 353 Lecture 03",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 03",
+                    "version": "6373973bdad9f0f7bccb4f94a810de8996e595614e4c88479ec7aa3f04986879",
+                    "cards": 56,
+                    "tab": "GA 353 Lecture 03"
+                },
+                {
+                    "name": "GA 353 Lecture 04",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 04",
+                    "version": "32d96c85b120b45055d0026667a9132b6b56ecc27990c81e943b797c6baafef2",
+                    "cards": 49,
+                    "tab": "GA 353 Lecture 04"
+                },
+                {
+                    "name": "GA 353 Lecture 05",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 05",
+                    "version": "c0f77118b598a39c5d476821322c7021a79ba9fb975abf4ed349d5e83da878de",
+                    "cards": 51,
+                    "tab": "GA 353 Lecture 05"
+                },
+                {
+                    "name": "GA 353 Lecture 06",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 06",
+                    "version": "44d5fee78b23a6b23c18de66bbf0fd1ae397a99a52c51afe3c048511db6881a8",
+                    "cards": 50,
+                    "tab": "GA 353 Lecture 06"
+                },
+                {
+                    "name": "GA 353 Lecture 07",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 07",
+                    "version": "b4c41b357564af32811a5581bc816d2e915940534c36ee2483a7e82a53b19434",
+                    "cards": 42,
+                    "tab": "GA 353 Lecture 07"
+                },
+                {
+                    "name": "GA 353 Lecture 08",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 08",
+                    "version": "042bede73cbc4755fbc83077fa45b3d1b958073f149f2cd6196ae07ad1db597c",
+                    "cards": 53,
+                    "tab": "GA 353 Lecture 08"
+                },
+                {
+                    "name": "GA 353 Lecture 09",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 09",
+                    "version": "d24b70dd9cc9dd79b98bb2dade9f158fd37bd29114cf22b60e7c01216ac76e30",
+                    "cards": 51,
+                    "tab": "GA 353 Lecture 09"
+                },
+                {
+                    "name": "GA 353 Lecture 10",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 10",
+                    "version": "f59ca03d8d880a011f47e2109f0c756bc187ea5a91a0c1255cc64a0fe76eff7c",
+                    "cards": 56,
+                    "tab": "GA 353 Lecture 10"
+                },
+                {
+                    "name": "GA 353 Lecture 11",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 11",
+                    "version": "538fe36cba9c1a9bd85dcaced18cd385ed87a9862fa30870b8d1cac700217379",
+                    "cards": 55,
+                    "tab": "GA 353 Lecture 11"
+                },
+                {
+                    "name": "GA 353 Lecture 12",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 12",
+                    "version": "a0f0fd28eac98b3cf95b32e8914a77e8e20ec93a81d1643e0c8e1be23b3a3884",
+                    "cards": 54,
+                    "tab": "GA 353 Lecture 12"
+                },
+                {
+                    "name": "GA 353 Lecture 13",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 13",
+                    "version": "23c5386240d96b06eca5fce05f11cff4089efddc1937b9c4baa7363842855b23",
+                    "cards": 54,
+                    "tab": "GA 353 Lecture 13"
+                },
+                {
+                    "name": "GA 353 Lecture 14",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 14",
+                    "version": "b3d29fe9e38a6cb0f58841ae600e7846a575c3fa714dda09b661e1a1c4f5e518",
+                    "cards": 55,
+                    "tab": "GA 353 Lecture 14"
+                },
+                {
+                    "name": "GA 353 Lecture 15",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 15",
+                    "version": "31f11c5e0a70710164856ee9711f4a307fd2df389a2f4629926041a8d41be40c",
+                    "cards": 55,
+                    "tab": "GA 353 Lecture 15"
+                },
+                {
+                    "name": "GA 353 Lecture 16",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 16",
+                    "version": "ba6741a69dac7f3661cc7a5e3768443e924fc6e4591ba3687918197d1f5d1942",
+                    "cards": 55,
+                    "tab": "GA 353 Lecture 16"
+                },
+                {
+                    "name": "GA 353 Lecture 17",
+                    "source": "GA 353 History and World Views.xlsx#GA 353 Lecture 17",
+                    "version": "9951ec02c8a0a0f1441b098b08819fdf8fc28e167cd4f5aeff73d8f574016784",
+                    "cards": 55,
+                    "tab": "GA 353 Lecture 17"
                 }
             ]
         },
