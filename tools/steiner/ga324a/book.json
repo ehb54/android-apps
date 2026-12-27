@@ -1,0 +1,11 @@
+{
+  "file": "GA 324a The Fourth Dimension.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA324a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 324a 01 Mirror images, space", "page": "19050324.html 19050331.html", "places": "Berlin, 24 and 31 March 1905"},
+    {"id": "02", "name": "GA 324a 02 The astral mirror", "page": "19050517.html", "places": "Berlin, 17 May 1905"},
+    {"id": "03", "name": "GA 324a 03 Tessaract, alchemy", "page": "19050524.html 19050531.html", "places": "Berlin, 24 and 31 May 1905"},
+    {"id": "04", "name": "GA 324a 04 Plato's cave, time", "page": "19050607.html", "places": "Berlin, 7 June 1905"},
+    {"id": "05", "name": "GA 324a 05 Time and shadows", "page": "19051107.html 19081022.html", "places": "Berlin, 7 November 1905 and 22 October 1908"}
+  ]
+}

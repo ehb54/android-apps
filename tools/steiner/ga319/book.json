@@ -1,0 +1,17 @@
+{
+  "file": "GA 319 Anthroposophical Medicine.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA319/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 319 01 Polarities", "page": "../Singles/19230828p01.html", "places": "Penmaenmawr, 28 August 1923, in the printed translation Polarities in Health, Illness and Therapy"},
+    {"id": "02", "name": "GA 319 02 Substance, process", "page": "19230902.html 19231002.html", "places": "London, 2 September 1923, and Vienna, 2 October 1923"},
+    {"id": "03", "name": "GA 319 03 Nerves, heart, cancer", "page": "19230903.html", "places": "London, 3 September 1923"},
+    {"id": "04", "name": "GA 319 04 Kidney and hay fever", "page": "19231115.html", "places": "The Hague, 15 November 1923"},
+    {"id": "05a", "name": "GA 319 05a Lead, silver, lime", "page": "19231116.html", "from": 1, "to": 25, "places": "The Hague, 16 November 1923"},
+    {"id": "05b", "name": "GA 319 05b Migraine to cancer", "page": "19231116.html", "from": 26, "places": "The Hague, 16 November 1923, with answers to questions"},
+    {"id": "06", "name": "GA 319 06 Knowing the spirit", "page": "19240717.html", "places": "Arnhem, 17 July 1924"},
+    {"id": "07", "name": "GA 319 07 Threefold man", "page": "19240721.html", "places": "Arnhem, 21 July 1924"},
+    {"id": "08", "name": "GA 319 08 Remedies, illness", "page": "19240724.html", "places": "Arnhem, 24 July 1924"},
+    {"id": "09", "name": "GA 319 09 Pathology, members", "page": "19240828.html", "places": "London, 28 August 1924"},
+    {"id": "10", "name": "GA 319 10 Remedies, mysteries", "page": "19240829.html", "places": "London, 29 August 1924"}
+  ]
+}

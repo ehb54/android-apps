@@ -1,0 +1,25 @@
+{
+  "file": "GA 303 Healthy Development.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA303/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 303 01 Three phases", "page": "19211223.html", "places": "Dornach, 23 December 1921"},
+    {"id": "02", "name": "GA 303 02 Intellectualism", "page": "19211224.html", "places": "Dornach, 24 December 1921"},
+    {"id": "03", "name": "GA 303 03 Limits, sleep, dreams", "page": "19211225.html", "places": "Dornach, 25 December 1921"},
+    {"id": "04", "name": "GA 303 04 Life's course in time", "page": "19211226.html", "places": "Dornach, 26 December 1921"},
+    {"id": "05", "name": "GA 303 05 Memory and health", "page": "19211227.html", "places": "Dornach, 27 December 1921"},
+    {"id": "06", "name": "GA 303 06 Head, chest, limbs", "page": "19211228.html", "places": "Dornach, 28 December 1921"},
+    {"id": "07", "name": "GA 303 07 The first seven years", "page": "19211229.html", "places": "Dornach, 29 December 1921"},
+    {"id": "08", "name": "GA 303 08 The school's day", "page": "19211230.html", "places": "Dornach, 30 December 1921"},
+    {"id": "09", "name": "GA 303 09 The inner musician", "page": "19211231.html", "places": "Dornach, 31 December 1921"},
+    {"id": "10a", "name": "GA 303 10a Plants and animals", "page": "19220101.html", "from": 1, "to": 46, "places": "Dornach, 1 January 1922"},
+    {"id": "10b", "name": "GA 303 10b Questions", "page": "19220101.html", "from": 47, "places": "Dornach, 1 January 1922: answers to questions"},
+    {"id": "11", "name": "GA 303 11 Fatigue and nerves", "page": "19220102.html", "places": "Dornach, 2 January 1922"},
+    {"id": "12a", "name": "GA 303 12a The temperaments", "page": "19220103.html", "from": 1, "to": 56, "places": "Dornach, 3 January 1922"},
+    {"id": "12b", "name": "GA 303 12b Free schools", "page": "19220103.html", "from": 57, "places": "Dornach, 3 January 1922: answers to questions"},
+    {"id": "13", "name": "GA 303 13 Puberty, the sexes", "page": "19220104.html", "places": "Dornach, 4 January 1922"},
+    {"id": "14a", "name": "GA 303 14a Beauty and practice", "page": "19220105.html", "from": 1, "to": 43, "places": "Dornach, 5 January 1922"},
+    {"id": "14b", "name": "GA 303 14b Nerves, film, music", "page": "19220105.html", "from": 44, "places": "Dornach, 5 January 1922: answers to questions"},
+    {"id": "15", "name": "GA 303 15 Physical education", "page": "19220106.html", "places": "Dornach, 6 January 1922"},
+    {"id": "16", "name": "GA 303 16 Moral education", "page": "19220107.html", "places": "Dornach, 7 January 1922"}
+  ]
+}

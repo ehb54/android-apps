@@ -1,0 +1,20 @@
+{
+  "file": "GA 314 Physiology, Therapeutics.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA314/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 314 01 Cancer and mania", "page": "../MP1986a/19201007p01.html", "places": "Dornach, 7 October 1920, from Physiology and Therapeutics, 1986"},
+    {"id": "02", "name": "GA 314 02 Creating, destroying", "page": "../MP1986a/19201008p01.html", "places": "Dornach, 8 October 1920"},
+    {"id": "03", "name": "GA 314 03 Birch and balance", "page": "../MP1986a/19201009a01.html", "places": "Dornach, 9 October 1920"},
+    {"id": "04", "name": "GA 314 04 Phosphorus, salts", "page": "../MP1986a/19201009p01.html", "places": "Dornach, 9 October 1920"},
+    {"id": "05", "name": "GA 314 05 Ways of knowing man", "page": "../MP1986/19221026p01.html", "places": "Stuttgart, 26 October 1922, from Fundamentals of Anthroposophical Medicine, 1986"},
+    {"id": "06", "name": "GA 314 06 Organs and elements", "page": "../MP1986/19221027a01.html", "places": "Stuttgart, 27 October 1922"},
+    {"id": "07", "name": "GA 314 07 Threefold man, tumors", "page": "../MP1986/19221027p01.html", "places": "Stuttgart, 27 October 1922"},
+    {"id": "08", "name": "GA 314 08 Remedies and balance", "page": "../MP1986/19221028p01.html", "places": "Stuttgart, 28 October 1922"},
+    {"id": "09", "name": "GA 314 09 Syphilis, glaucoma", "page": "19231231.html", "places": "Dornach, 31 December 1923"},
+    {"id": "10", "name": "GA 314 10 Arthritis, shock", "page": "19240101.html", "places": "Dornach, 1 January 1924"},
+    {"id": "11", "name": "GA 314 11 Asthma and nerves", "page": "19240102.html", "places": "Dornach, 2 January 1924"},
+    {"id": "12", "name": "GA 314 12 Understanding illness", "page": "19240421.html", "places": "Dornach, 21 April 1924: address and answers to doctors"},
+    {"id": "13", "name": "GA 314 13 Smallpox, mistletoe", "page": "19240422.html", "places": "Dornach, 22 April 1924: answers to doctors"},
+    {"id": "14", "name": "GA 314 14 Diagnosis to therapy", "page": "19240423.html", "places": "Dornach, 23 April 1924: answers to doctors"}
+  ]
+}

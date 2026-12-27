@@ -1,0 +1,15 @@
+{
+  "file": "GA 304a Anthroposophical Education.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA304a/English/SOL/",
+  "tabs": [
+    {"id": "01", "name": "GA 304a 01 Education and art", "page": "19230325.html", "places": "Stuttgart, 25 March 1923"},
+    {"id": "02", "name": "GA 304a 02 Moral education", "page": "19230326.html", "places": "Stuttgart, 26 March 1923"},
+    {"id": "03", "name": "GA 304a 03 Eurythmy, Waldorf", "page": "19230328.html 19230810.html", "places": "Stuttgart, 28 March 1923, before a eurythmy performance by pupils, and Ilkley, 10 August 1923"},
+    {"id": "04", "name": "GA 304a 04 Theory and practice", "page": "19230630.html", "places": "Dornach, 30 June 1923"},
+    {"id": "05", "name": "GA 304a 05 Soul and ethics", "page": "19230701.html", "places": "Dornach, 1 July 1923"},
+    {"id": "06", "name": "GA 304a 06 Teacher and child", "page": "19231114.html", "places": "The Hague, 14 November 1923"},
+    {"id": "07", "name": "GA 304a 07 Moral and physical", "page": "19231119.html", "places": "The Hague, 19 November 1923"},
+    {"id": "08", "name": "GA 304a 08 Knowing the child", "page": "19240829.html", "places": "London, 29 August 1924"},
+    {"id": "09", "name": "GA 304a 09 Three stages", "page": "19240830.html", "places": "London, 30 August 1924"}
+  ]
+}
