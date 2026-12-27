@@ -39,7 +39,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
@@ -137,6 +136,7 @@ fun MatchScreen(
             lookingBack = false
         }
     }
+    var titled by rememberSaveable { mutableStateOf(false) }
     // The picked sound tile has been played again, so the next tap lets it go.
     var replayed by rememberSaveable(session.round, session.left) { mutableStateOf(false) }
     fun tap(id: Long, sideA: Boolean) {
@@ -166,12 +166,12 @@ fun MatchScreen(
         topBar = {
             Column {
                 TopAppBar(
-                    title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    title = { QuizTitle(quiz, titled) { titled = it } },
                     actions = {
                         LookBackButton(seen) { lookingBack = true }
                         ReportButton { reporting = true }
                         RoundCounter(session.round, session.remaining, vm::abandonSession)
-                        OverflowMenu()
+                        OverflowMenu(fullTitleEntry { titled = it })
                     },
                 )
                 SessionProgress(session.cleared, session.total)

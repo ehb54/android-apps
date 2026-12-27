@@ -5,6 +5,8 @@ import io.github.ehb54.quiz.engine.Quizzes
 import io.github.ehb54.quiz.engine.Session
 import io.github.ehb54.quiz.model.Quiz
 import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.builtins.SetSerializer
+import kotlinx.serialization.builtins.serializer
 import kotlinx.serialization.json.Json
 import java.io.File
 import java.nio.file.Files
@@ -23,10 +25,13 @@ class QuizStore(root: File) {
     private val matchFile = File(root, "match.json")
     /** Issue reports not sent yet (see Reports.kt). */
     private val reportsFile = File(root, "reports.json")
+    /** The hearted groups; a quiz's heart is in the quiz. */
+    private val favoriteGroupsFile = File(root, "favorite-groups.json")
     /** Card pictures and sounds. The folder is named for pictures, which came first. */
     val mediaDir = File(root, "images")
 
     private val json = Json { ignoreUnknownKeys = true }
+    private val groupPaths = SetSerializer(ListSerializer(String.serializer()))
 
     class Loaded(val quizzes: Quizzes, val unreadable: List<File>)
 
@@ -88,6 +93,20 @@ class QuizStore(root: File) {
             reportsFile.delete()
         } else {
             writeAtomically(reportsFile, json.encodeToString(ListSerializer(Report.serializer()), reports))
+        }
+    }
+
+    /** The groups with a heart, each a path (see engine/Groups.kt). */
+    fun loadFavoriteGroups(): Set<List<String>> {
+        if (!favoriteGroupsFile.exists()) return emptySet()
+        return runCatching { json.decodeFromString(groupPaths, favoriteGroupsFile.readText()) }.getOrDefault(emptySet())
+    }
+
+    fun saveFavoriteGroups(groups: Set<List<String>>) {
+        if (groups.isEmpty()) {
+            favoriteGroupsFile.delete()
+        } else {
+            writeAtomically(favoriteGroupsFile, json.encodeToString(groupPaths, groups))
         }
     }
 

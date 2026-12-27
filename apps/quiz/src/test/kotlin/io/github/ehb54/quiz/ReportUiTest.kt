@@ -74,6 +74,8 @@ class ReportUiTest : QuizUiTest() {
                 assertTrue(waited["Cards"]!!, waited["Cards"]!!.startsWith("asked: #1 [sound] | die Hand · hint: hand\nchoice 1"))
                 assertTrue(waited["App"]!!, waited["App"]!!.startsWith("Quiz "))
                 assertTrue(waited["Device"]!!, waited["Device"]!!.startsWith("Android "))
+                // The app was closed in between, and still says that it went.
+                waitForMessage("1 saved report sent. Thank you.")
 
                 // A new one goes at once.
                 compose.waitForText("Round 1 · 2 left")

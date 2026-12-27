@@ -42,7 +42,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -111,11 +110,12 @@ fun PickScreen(
     var reporting by rememberSaveable { mutableStateOf(false) }
     var lookingBack by rememberSaveable { mutableStateOf(false) }
     var about by rememberSaveable { mutableStateOf(false) }
+    var titled by rememberSaveable { mutableStateOf(false) }
     val card = session.current?.let(quiz::card) ?: return
     val direction = session.direction
     // The clock starts when the card shows, or when its sound has played, and stops
-    // while paused (or while asked whether to stop, reporting, looking back or showing About).
-    val clockStopped = paused || confirmStop || reporting || lookingBack || about
+    // while paused (or while asked whether to stop, reporting, looking back, or showing About or the full title).
+    val clockStopped = paused || confirmStop || reporting || lookingBack || about || titled
     val clock = remember(session.round, card.id, session.missesOnCurrent) {
         Stopwatch(SystemClock::elapsedRealtime, running = !clockStopped)
     }
@@ -142,7 +142,7 @@ fun PickScreen(
         topBar = {
             Column {
                 TopAppBar(
-                    title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    title = { QuizTitle(quiz, titled) { titled = it } },
                     actions = {
                         if (!paused) {
                             LookBackButton(seen) { lookingBack = true }
@@ -151,7 +151,7 @@ fun PickScreen(
                         RoundCounter(session.round, session.remaining, vm::abandonSession, level = speed?.level)
                         if (session.timed && !paused) PauseButton(vm::pause)
                         if (speed != null) TextButton(onClick = vm::stopSpeed) { Text(stringResource(R.string.stop)) }
-                        OverflowMenu(onAbout = { about = it })
+                        OverflowMenu(fullTitleEntry { titled = it }, onAbout = { about = it })
                     },
                 )
                 SessionProgress(session.cleared, session.total)

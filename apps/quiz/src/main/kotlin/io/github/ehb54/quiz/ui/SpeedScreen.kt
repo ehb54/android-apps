@@ -20,7 +20,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportScreen
@@ -43,7 +42,7 @@ fun SpeedLevelScreen(quiz: Quiz, session: Session, result: LevelResult, vm: Quiz
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                title = { QuizTitle(quiz) },
                 actions = {
                     ScreenReportButton { problem, note -> vm.reportScreen(ReportScreen.SpeedLevel, quiz.id, problem, note) }
                     OverflowMenu()

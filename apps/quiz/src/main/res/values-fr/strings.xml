@@ -8,6 +8,7 @@
     <string name="back">Retour</string>
     <string name="about">À propos</string>
     <string name="ok">OK</string>
+    <string name="full_title">Afficher le titre complet</string>
     <string name="cancel">Annuler</string>
     <string name="save">Enregistrer</string>
     <string name="delete">Supprimer</string>
@@ -245,6 +246,11 @@
     <string name="report_send">Envoyer</string>
     <string name="report_sent">Signalement envoyé. Merci.</string>
     <string name="report_saved">Signalement enregistré. Il partira dès que l’application aura accès à Internet.</string>
+    <plurals name="reports_sent_late">
+        <item quantity="one">%d signalement en attente envoyé. Merci.</item>
+        <item quantity="many">%d signalements en attente envoyés. Merci.</item>
+        <item quantity="other">%d signalements en attente envoyés. Merci.</item>
+    </plurals>
     <string name="look_back">Revenir en arrière</string>
     <plurals name="look_back_position">
         <item quantity="one">%d carte en arrière</item>

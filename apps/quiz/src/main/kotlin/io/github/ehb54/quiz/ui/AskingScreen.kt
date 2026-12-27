@@ -37,7 +37,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import io.github.ehb54.quiz.R
 import io.github.ehb54.quiz.data.ReportProblem
@@ -76,9 +75,10 @@ fun AskingScreen(
     var reporting by rememberSaveable { mutableStateOf(false) }
     var lookingBack by rememberSaveable { mutableStateOf(false) }
     var about by rememberSaveable { mutableStateOf(false) }
+    var titled by rememberSaveable { mutableStateOf(false) }
     // The clock starts when the card shows, or when its sound has played, and
-    // stops while paused, reporting, looking back or showing About.
-    val clockStopped = paused || reporting || lookingBack || about
+    // stops while paused, reporting, looking back, or showing About or the full title.
+    val clockStopped = paused || reporting || lookingBack || about || titled
     val clock = remember(attempt, revealed) { Stopwatch(SystemClock::elapsedRealtime, running = !clockStopped) }
     LaunchedEffect(clock, clockStopped) { clock.running = !clockStopped }
     if (session.timed) WhenAway(vm::pause)
@@ -107,7 +107,7 @@ fun AskingScreen(
         topBar = {
             Column {
                 TopAppBar(
-                    title = { Text(quiz.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    title = { QuizTitle(quiz, titled) { titled = it } },
                     actions = {
                         if (!paused) {
                             LookBackButton(seen) { lookingBack = true }
@@ -115,7 +115,7 @@ fun AskingScreen(
                         }
                         RoundCounter(session.round, session.remaining, vm::abandonSession)
                         if (session.timed && !paused) PauseButton(vm::pause)
-                        OverflowMenu(onAbout = { about = it })
+                        OverflowMenu(fullTitleEntry { titled = it }, onAbout = { about = it })
                     },
                 )
                 SessionProgress(session.cleared, session.total)
@@ -179,12 +179,12 @@ fun AskingScreen(
 /** A session's summary. OK, the back arrow and Back all go back to the quiz; the flag reports the screen. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun DoneScreen(summary: Summary, quizName: String, onClose: () -> Unit, onReport: (ReportProblem, String) -> Unit) {
+fun DoneScreen(summary: Summary, quiz: Quiz?, onClose: () -> Unit, onReport: (ReportProblem, String) -> Unit) {
     BackHandler(onBack = onClose)
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(quizName, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                title = { if (quiz != null) QuizTitle(quiz) },
                 navigationIcon = { BackIcon(onClose) },
                 actions = {
                     ScreenReportButton(onReport)

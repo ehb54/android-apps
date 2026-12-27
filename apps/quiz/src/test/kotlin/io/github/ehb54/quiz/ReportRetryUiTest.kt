@@ -27,7 +27,7 @@ import java.util.concurrent.LinkedBlockingQueue
 /**
  * A report that waits on the phone goes by itself while the app runs: as soon
  * as the network reaches the internet, or a minute later (a network that is
- * up, but can't reach the form).
+ * up, but can't reach the form). A message then says how many went.
  */
 class ReportRetryUiTest : QuizUiTest() {
     init {
@@ -82,6 +82,7 @@ class ReportRetryUiTest : QuizUiTest() {
                 up = true
                 networkIsBack()
                 assertEquals("Sound or voice wrong", compose.nextReport(received, "the report, when the network was back")["Problem"])
+                waitForMessage("1 saved report sent. Thank you.")
 
                 up = false
                 reportIssue("Picture wrong")
@@ -89,6 +90,20 @@ class ReportRetryUiTest : QuizUiTest() {
                 up = true
                 shadowOf(Looper.getMainLooper()).idleFor(Duration.ofSeconds(61))
                 assertEquals("Picture wrong", compose.nextReport(received, "the report, a minute later")["Problem"])
+                waitForMessage("1 saved report sent. Thank you.")
+
+                // Two that waited, sent along with a new one: each is told of once.
+                up = false
+                reportIssue("Picture wrong")
+                waitForMessage("Report saved. It goes out once the app can reach the internet.")
+                reportIssue("Picture wrong")
+                waitForMessage("Report saved. It goes out once the app can reach the internet.")
+                up = true
+                reportIssue("Something else")
+                waitForMessage("2 saved reports sent. Thank you.")
+                waitForMessage("Report sent. Thank you.")
+                val problems = List(3) { compose.nextReport(received, "report ${it + 1} of 3")["Problem"] }
+                assertEquals(listOf("Picture wrong", "Picture wrong", "Something else"), problems)
             }
         } finally {
             server.stop(0)
