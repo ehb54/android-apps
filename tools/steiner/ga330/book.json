@@ -1,0 +1,24 @@
+{
+  "file": "GA 330 Social Organism.xlsx",
+  "base": "https://rsarchive.org/Lectures/GA330/English/SOL/",
+  "tabs": [
+    {"id": "01a", "name": "GA 330 Lecture 01a", "page": "19190422.html", "from": 1, "to": 19},
+    {"id": "01b", "name": "GA 330 Lecture 01b", "page": "19190422.html", "from": 20, "to": 47},
+    {"id": "02", "name": "GA 330 Lecture 02", "page": "19190423.html"},
+    {"id": "03a", "name": "GA 330 Lecture 03a", "page": "19190425.html", "from": 1, "to": 19},
+    {"id": "03b", "name": "GA 330 Lecture 03b", "page": "19190425.html", "from": 20, "to": 39},
+    {"id": "04", "name": "GA 330 Lecture 04", "page": "19190428.html"},
+    {"id": "05", "name": "GA 330 Lecture 05", "page": "19190503.html"},
+    {"id": "06", "name": "GA 330 Lecture 06", "page": "19190513.html"},
+    {"id": "07", "name": "GA 330 Lecture 07", "page": "19190516.html"},
+    {"id": "08", "name": "GA 330 Lecture 08", "page": "../ASGB1950/19190531p01.html"},
+    {"id": "09", "name": "GA 330 Lecture 09", "page": "19190616.html"},
+    {"id": "10", "name": "GA 330 Lecture 10", "page": "19190618.html"},
+    {"id": "11a", "name": "GA 330 Lecture 11a", "page": "19190619.html", "from": 1, "to": 24},
+    {"id": "11b", "name": "GA 330 Lecture 11b", "page": "19190619.html", "from": 25, "to": 51},
+    {"id": "12", "name": "GA 330 Lecture 12", "page": "19190709.html"},
+    {"id": "13", "name": "GA 330 Lecture 13", "page": "../Singles/19190711p01.html"},
+    {"id": "14a", "name": "GA 330 Lecture 14a", "page": "19190730.html", "from": 1, "to": 18},
+    {"id": "14b", "name": "GA 330 Lecture 14b", "page": "19190730.html", "from": 19, "to": 44}
+  ]
+}

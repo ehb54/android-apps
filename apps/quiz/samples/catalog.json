@@ -30980,6 +30980,351 @@
             ]
         },
         {
+            "file": "GA 329 Liberation of Humanity.xlsx",
+            "bytes": 48592,
+            "sha256": "887a90e89e0d24f5ab1a72e97e68982a48695b0b534890522fe78b2dab72b71f",
+            "group": [
+                "GA",
+                "GA 329 Liberation of Humanity"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 329 Lecture 01a",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 01a",
+                    "version": "c593f95612382013dd53371d2d6ae14106c34cf7daf7b8e0c3196d388fed40f8",
+                    "cards": 54,
+                    "tab": "GA 329 Lecture 01a"
+                },
+                {
+                    "name": "GA 329 Lecture 01b",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 01b",
+                    "version": "8e737585f4f9dc7b6affc9c7fe4e45e87960fa7e5db428207d015af6894520ef",
+                    "cards": 46,
+                    "tab": "GA 329 Lecture 01b"
+                },
+                {
+                    "name": "GA 329 Lecture 02",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 02",
+                    "version": "854599ac40ede7fd8747f056cc7797b04e10950fbc92b5865d5203fcc37757fd",
+                    "cards": 55,
+                    "tab": "GA 329 Lecture 02"
+                },
+                {
+                    "name": "GA 329 Lecture 03a",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 03a",
+                    "version": "421dd0e96a2a113a8dd8057516f5423ee902b796f8a488af1e0fa0983bf6ce5c",
+                    "cards": 33,
+                    "tab": "GA 329 Lecture 03a"
+                },
+                {
+                    "name": "GA 329 Lecture 03b",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 03b",
+                    "version": "d05efb4a30aa065ee72f8c6b6fd4217b64e99bc8d4630e0cea1d8ea4c17fc019",
+                    "cards": 50,
+                    "tab": "GA 329 Lecture 03b"
+                },
+                {
+                    "name": "GA 329 Lecture 04",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 04",
+                    "version": "16bb82a06aba3fc79d501949dd2e5021ff6ff1bb2f99a8210585ba979139ea20",
+                    "cards": 47,
+                    "tab": "GA 329 Lecture 04"
+                },
+                {
+                    "name": "GA 329 Lecture 05a",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 05a",
+                    "version": "f91707e4d336b327a2deacbce534f7bc45c8c25d58c7b7d98cda15dc9817458f",
+                    "cards": 34,
+                    "tab": "GA 329 Lecture 05a"
+                },
+                {
+                    "name": "GA 329 Lecture 05b",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 05b",
+                    "version": "492488a85533d182338cc3e0bdd03ecdb7af926b7413700a1162baecd1b97136",
+                    "cards": 52,
+                    "tab": "GA 329 Lecture 05b"
+                },
+                {
+                    "name": "GA 329 Lecture 06a",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 06a",
+                    "version": "e420f9d9ed8e8388eebed130993a1cb53f7008bbdbcb6d7db17af3570d48a098",
+                    "cards": 46,
+                    "tab": "GA 329 Lecture 06a"
+                },
+                {
+                    "name": "GA 329 Lecture 06b",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 06b",
+                    "version": "ed3a8f89434b8b7f12636df47e69c821ccf1e8b50c295a84040a813a400cdcb2",
+                    "cards": 45,
+                    "tab": "GA 329 Lecture 06b"
+                },
+                {
+                    "name": "GA 329 Lecture 07a",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 07a",
+                    "version": "7539fc14edc5a0d33e997f79ef0f2f0b9e7a10108c280379b92cccaf83b2886b",
+                    "cards": 34,
+                    "tab": "GA 329 Lecture 07a"
+                },
+                {
+                    "name": "GA 329 Lecture 07b",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 07b",
+                    "version": "d2327578bb43f97c645c3cd8c827f6558c29ef0194606a822bf9d761e3fba7de",
+                    "cards": 45,
+                    "tab": "GA 329 Lecture 07b"
+                },
+                {
+                    "name": "GA 329 Lecture 08",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 08",
+                    "version": "0d43fdba5aad357dc44a455c003701eb8ee03cf4ebdf8bed29e5a222fe8ff939",
+                    "cards": 52,
+                    "tab": "GA 329 Lecture 08"
+                },
+                {
+                    "name": "GA 329 Lecture 09",
+                    "source": "GA 329 Liberation of Humanity.xlsx#GA 329 Lecture 09",
+                    "version": "32bce972b05e07972c2da4f6802cbd7900603bdbdb89c94e301bba818b6d7d4d",
+                    "cards": 54,
+                    "tab": "GA 329 Lecture 09"
+                }
+            ]
+        },
+        {
+            "file": "GA 330 Social Organism.xlsx",
+            "bytes": 63714,
+            "sha256": "68265ffc6cdd70033f114b2ad4c7bb9ef657bcbbcc0a2d5a8e0b40c83e9ccc5d",
+            "group": [
+                "GA",
+                "GA 330 Social Organism"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 330 Lecture 01a",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 01a",
+                    "version": "9a32fda62a0bfc445387307a8065985dc9166a72f605f57f936f676793655460",
+                    "cards": 49,
+                    "tab": "GA 330 Lecture 01a"
+                },
+                {
+                    "name": "GA 330 Lecture 01b",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 01b",
+                    "version": "4814036ea8c2f6387a48d7cd3f6570d10b41081d280151704e85306da8d12e57",
+                    "cards": 57,
+                    "tab": "GA 330 Lecture 01b"
+                },
+                {
+                    "name": "GA 330 Lecture 02",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 02",
+                    "version": "8239efccf4acaee1d967d1719715748ace267960df3112a32f2d407bc21f5f74",
+                    "cards": 46,
+                    "tab": "GA 330 Lecture 02"
+                },
+                {
+                    "name": "GA 330 Lecture 03a",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 03a",
+                    "version": "5ecd67d5841abbf36b9b3fc7f2e1b4728703c342c9184a2c63dbbedb3c86361c",
+                    "cards": 37,
+                    "tab": "GA 330 Lecture 03a"
+                },
+                {
+                    "name": "GA 330 Lecture 03b",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 03b",
+                    "version": "97e0781c9b8b77f2bf34eea05272fd6b99065d380fb2aca12dd193a9c0457420",
+                    "cards": 39,
+                    "tab": "GA 330 Lecture 03b"
+                },
+                {
+                    "name": "GA 330 Lecture 04",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 04",
+                    "version": "bb29c35f7cb570646d2d46019bbd19e59a2be5aad0ad9721c39e27c5dd1e7916",
+                    "cards": 52,
+                    "tab": "GA 330 Lecture 04"
+                },
+                {
+                    "name": "GA 330 Lecture 05",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 05",
+                    "version": "46f773ca4f9fdeb4fcd8324a072b97f6713358a4ee36b28f2abb8a210a8efd5f",
+                    "cards": 53,
+                    "tab": "GA 330 Lecture 05"
+                },
+                {
+                    "name": "GA 330 Lecture 06",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 06",
+                    "version": "a5700f4500d80a7da818c748ff0c85805710290ae2427e59c8751c558519d6ed",
+                    "cards": 54,
+                    "tab": "GA 330 Lecture 06"
+                },
+                {
+                    "name": "GA 330 Lecture 07",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 07",
+                    "version": "5d94f5681cfc834bbd9e1b9431d6aead53bd13665037dfaa8833b4369586226a",
+                    "cards": 54,
+                    "tab": "GA 330 Lecture 07"
+                },
+                {
+                    "name": "GA 330 Lecture 08",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 08",
+                    "version": "f1db1106ee0a412aef8fc17748ce39c67621e28c49d2a9e40a1a8d20a7895fb8",
+                    "cards": 51,
+                    "tab": "GA 330 Lecture 08"
+                },
+                {
+                    "name": "GA 330 Lecture 09",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 09",
+                    "version": "3b27549cd7a0384c850656359a42f29065426d3e0df76dabc2ee336c3514319b",
+                    "cards": 52,
+                    "tab": "GA 330 Lecture 09"
+                },
+                {
+                    "name": "GA 330 Lecture 10",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 10",
+                    "version": "a188fe09980ba4d9549a70294f9cf77227dc4966f7786a1461e5118925658fcc",
+                    "cards": 47,
+                    "tab": "GA 330 Lecture 10"
+                },
+                {
+                    "name": "GA 330 Lecture 11a",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 11a",
+                    "version": "24b211e99e82f95c6be615a357c6a3a2f2759c279b7b812264fd095d82baf028",
+                    "cards": 50,
+                    "tab": "GA 330 Lecture 11a"
+                },
+                {
+                    "name": "GA 330 Lecture 11b",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 11b",
+                    "version": "6f941f7e9883a00f16b247bd756e1f0c865491245a85982886a2272519379c7d",
+                    "cards": 44,
+                    "tab": "GA 330 Lecture 11b"
+                },
+                {
+                    "name": "GA 330 Lecture 12",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 12",
+                    "version": "225de33ce5bb643db23e11ff9126267e144070cadb9064132a9b16d4db3ebed3",
+                    "cards": 55,
+                    "tab": "GA 330 Lecture 12"
+                },
+                {
+                    "name": "GA 330 Lecture 13",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 13",
+                    "version": "782eca4b9d35a1a46ecdff3a2e05f56e77bb9f516f0b018a0c531d079089aa70",
+                    "cards": 55,
+                    "tab": "GA 330 Lecture 13"
+                },
+                {
+                    "name": "GA 330 Lecture 14a",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 14a",
+                    "version": "14b471de270ded0c7fa78a660bff55d06db8174b26498a137c8f4b0d3b517b8b",
+                    "cards": 47,
+                    "tab": "GA 330 Lecture 14a"
+                },
+                {
+                    "name": "GA 330 Lecture 14b",
+                    "source": "GA 330 Social Organism.xlsx#GA 330 Lecture 14b",
+                    "version": "3d00697ab74864dd94cf45c7d697f6f041f506ac218512e9500f5e9b58a1b605",
+                    "cards": 47,
+                    "tab": "GA 330 Lecture 14b"
+                }
+            ]
+        },
+        {
+            "file": "GA 331 Works Councils.xlsx",
+            "bytes": 37517,
+            "sha256": "cda29544b410771b7e7ea6e9aeb6439bbfb157e9be756aee5b66c870b45bd290",
+            "group": [
+                "GA",
+                "GA 331 Works Councils"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 331 Workers' committees",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Workers' committees",
+                    "version": "01eac84d472f673401e55f9255502ca4256a37d8c8d6c5999bfeb2f75cf9d3af",
+                    "cards": 55,
+                    "tab": "GA 331 Workers' committees"
+                },
+                {
+                    "name": "GA 331 Discussion evening 1a",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 1a",
+                    "version": "4bc269f6cfd8fc1bcb041bcb6a131e2c82d66ea4dcd23dea32535499ac1f7020",
+                    "cards": 37,
+                    "tab": "GA 331 Discussion evening 1a"
+                },
+                {
+                    "name": "GA 331 Discussion evening 1b",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 1b",
+                    "version": "2b8755c740426a1178955b9d299ff67975db1a3a808a915ca26c0c5f034cbaa5",
+                    "cards": 48,
+                    "tab": "GA 331 Discussion evening 1b"
+                },
+                {
+                    "name": "GA 331 Discussion evening 2",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 2",
+                    "version": "85d8ce954346155687bd6a0fa9ccd6403d9b98767e16c11670a0f54ecd1454a5",
+                    "cards": 47,
+                    "tab": "GA 331 Discussion evening 2"
+                },
+                {
+                    "name": "GA 331 Discussion evening 3",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 3",
+                    "version": "88fc6dc9d5bc7ea33a1f4982d4e8c3712f9c6862ab460cbd63b05806cbeb7f16",
+                    "cards": 55,
+                    "tab": "GA 331 Discussion evening 3"
+                },
+                {
+                    "name": "GA 331 Discussion evening 4",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 4",
+                    "version": "db2f73a21b144c508f91105fb6e04db0ba008673b160e5db7474d7c4961e536c",
+                    "cards": 51,
+                    "tab": "GA 331 Discussion evening 4"
+                },
+                {
+                    "name": "GA 331 Discussion evening 5",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 5",
+                    "version": "6e3bfa0118fd86cdd36ffc4c9d4a37955e472ed9b0e289c860d8824c8b656a66",
+                    "cards": 55,
+                    "tab": "GA 331 Discussion evening 5"
+                },
+                {
+                    "name": "GA 331 Discussion evening 6",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 6",
+                    "version": "48f7887c0bbb560679fae7ad3f9fa74bb2714383cb61b9dcf46772919e2466d6",
+                    "cards": 55,
+                    "tab": "GA 331 Discussion evening 6"
+                },
+                {
+                    "name": "GA 331 Discussion evening 7",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Discussion evening 7",
+                    "version": "70cd3c161f0eae97537f0051e14bdf566491ec1147c3816eb16be70243f7a8da",
+                    "cards": 60,
+                    "tab": "GA 331 Discussion evening 7"
+                },
+                {
+                    "name": "GA 331 Works council meeting",
+                    "source": "GA 331 Works Councils.xlsx#GA 331 Works council meeting",
+                    "version": "ec0d3efb80db73e97caccda24857052c401c5b8f261d6443eb0490ea1a7b2f8f",
+                    "cards": 36,
+                    "tab": "GA 331 Works council meeting"
+                }
+            ]
+        },
+        {
+            "file": "GA 331a Workers Councils.xlsx",
+            "bytes": 4430,
+            "sha256": "af95cbfcbd53c32ef39bc56c51e8c3c94f6886205f33efe9a6a90fcc549f9e40",
+            "group": [
+                "GA",
+                "GA 331a Workers Councils"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 331a Lectures, May 1919",
+                    "source": "GA 331a Workers Councils.xlsx#GA 331a Lectures, May 1919",
+                    "version": "ab377840024a15414d7568e7e3068942bb66204f7555953e7f7023f4aad99406",
+                    "cards": 47,
+                    "tab": "GA 331a Lectures, May 1919"
+                }
+            ]
+        },
+        {
             "file": "GA 332a Social Future.xlsx",
             "bytes": 47785,
             "sha256": "c2e1cc2702464504630386ebfd5d6d914213839018a34426d3fa74ae41fe0027",
@@ -31085,6 +31430,182 @@
                     "version": "1abb2b2fbfcd60d577bcb4cb55e9fb01d67fb59741aaf99afb8c3d4822dfd62b",
                     "cards": 41,
                     "tab": "GA 332a Questions 06"
+                }
+            ]
+        },
+        {
+            "file": "GA 332b Social and Economic Issues.xlsx",
+            "bytes": 55381,
+            "sha256": "aa50746e7cb1ea4f21cbfd69f95a828342429042ee80d41bb5b1ae810c70a4c8",
+            "group": [
+                "GA",
+                "GA 332b Social and Economic Issues"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 332b 01 Talks, January 1919",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 01 Talks, January 1919",
+                    "version": "cd8d8ca95c86985999b158022cf39984502fbc6c7f502c9737ebcec1938373f1",
+                    "cards": 58,
+                    "tab": "GA 332b 01 Talks, January 1919"
+                },
+                {
+                    "name": "GA 332b 02 Appeal, April 1919",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 02 Appeal, April 1919",
+                    "version": "c359861dacac820f943a9488d1273d356511dd8a5546460448aa0a504a974c43",
+                    "cards": 54,
+                    "tab": "GA 332b 02 Appeal, April 1919"
+                },
+                {
+                    "name": "GA 332b 03 Cultural council 1",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 03 Cultural council 1",
+                    "version": "0f59eeb99e15c784f359e55a8e25e1a59c4a102e8ea63ba986ffb8e616686f1d",
+                    "cards": 56,
+                    "tab": "GA 332b 03 Cultural council 1"
+                },
+                {
+                    "name": "GA 332b 04 The social question",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 04 The social question",
+                    "version": "8e4b71af60c8318a10769314989312a29278632855065b38e343a38233a6499a",
+                    "cards": 45,
+                    "tab": "GA 332b 04 The social question"
+                },
+                {
+                    "name": "GA 332b 05 Cultural council 2",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 05 Cultural council 2",
+                    "version": "203ed9c2cf37d07c905cb8935164738093a0559b2dafaa0252f08a48ef1612d6",
+                    "cards": 55,
+                    "tab": "GA 332b 05 Cultural council 2"
+                },
+                {
+                    "name": "GA 332b 06 The Coming Day",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 06 The Coming Day",
+                    "version": "f4c9931715418be7a22acbb1b6bf89b40d3b790a7820461874eb6aceb9242913",
+                    "cards": 52,
+                    "tab": "GA 332b 06 The Coming Day"
+                },
+                {
+                    "name": "GA 332b 07 Factory, Federation",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 07 Factory, Federation",
+                    "version": "f33fc30c63632cef9c341628435b08a4ddfc99379ef6cd42244cc6488dd1a0c3",
+                    "cards": 54,
+                    "tab": "GA 332b 07 Factory, Federation"
+                },
+                {
+                    "name": "GA 332b 08 Futurum",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 08 Futurum",
+                    "version": "e715718106948f03aeac2ae5b2cd1465dcb6537915d69a6df7bfb758f2651ea9",
+                    "cards": 47,
+                    "tab": "GA 332b 08 Futurum"
+                },
+                {
+                    "name": "GA 332b 09 November 1920",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 09 November 1920",
+                    "version": "289aeef0159c789998085c43af212f0deba0ae81e6bf0c4db514e8f5451bc9f5",
+                    "cards": 52,
+                    "tab": "GA 332b 09 November 1920"
+                },
+                {
+                    "name": "GA 332b 10 Christmas address",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 10 Christmas address",
+                    "version": "a1d352de60a0058708a9614266ab75e20012fbeb5bd022def270ff3d08616e07",
+                    "cards": 39,
+                    "tab": "GA 332b 10 Christmas address"
+                },
+                {
+                    "name": "GA 332b 11 To industrialists",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 11 To industrialists",
+                    "version": "5e97efe15958d7b9cc432aee818e07e32971b3e6ab4d7f0d1c20cc98b947767f",
+                    "cards": 55,
+                    "tab": "GA 332b 11 To industrialists"
+                },
+                {
+                    "name": "GA 332b 12 Staff meetings 1921",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 12 Staff meetings 1921",
+                    "version": "039abc902738ac1d40a1b042d61f58b116d2f3830193c243d5bdddd33df000ae",
+                    "cards": 55,
+                    "tab": "GA 332b 12 Staff meetings 1921"
+                },
+                {
+                    "name": "GA 332b 13 Works councils 1922",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 13 Works councils 1922",
+                    "version": "c174d0581e48d519d0205a82b306b3ed6f9facd79451e2622682da9f87547958",
+                    "cards": 53,
+                    "tab": "GA 332b 13 Works councils 1922"
+                },
+                {
+                    "name": "GA 332b 14 Crisis and end 1",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 14 Crisis and end 1",
+                    "version": "af78c47e74fad1ac49633dd7570d08550a23abd1c21219c636bfbf95be7e80e6",
+                    "cards": 47,
+                    "tab": "GA 332b 14 Crisis and end 1"
+                },
+                {
+                    "name": "GA 332b 15 Crisis and end 2",
+                    "source": "GA 332b Social and Economic Issues.xlsx#GA 332b 15 Crisis and end 2",
+                    "version": "0f3fbbfe720e411e0792150c772ec796d961d6c4581ef716f3346bce914890b1",
+                    "cards": 40,
+                    "tab": "GA 332b 15 Crisis and end 2"
+                }
+            ]
+        },
+        {
+            "file": "GA 333 Freedom of Thought.xlsx",
+            "bytes": 26177,
+            "sha256": "e61c508cf10ad19a435f5a2a0627aa24b0ad2f66d2e1a1e529f1398dc714a694",
+            "group": [
+                "GA",
+                "GA 333 Freedom of Thought"
+            ],
+            "quizzes": [
+                {
+                    "name": "GA 333 Lecture 01a",
+                    "source": "GA 333 Freedom of Thought.xlsx#GA 333 Lecture 01a",
+                    "version": "dc8059ab6349678b5f1dd4dddf8e3ddaddff05777dc16341cb8c87d90c18430e",
+                    "cards": 31,
+                    "tab": "GA 333 Lecture 01a"
+                },
+                {
+                    "name": "GA 333 Lecture 01b",
+                    "source": "GA 333 Freedom of Thought.xlsx#GA 333 Lecture 01b",
+                    "version": "1dc9a64a91325e3e8ad1352d69e98afdc4e486f2107d1feecf030134a834802c",
+                    "cards": 55,
+                    "tab": "GA 333 Lecture 01b"
+                },
+                {
+                    "name": "GA 333 Lecture 02",
+                    "source": "GA 333 Freedom of Thought.xlsx#GA 333 Lecture 02",
+                    "version": "65d20f9d3a7815c64a6c159ddca5a91e322594ed44c70c803b2e0405fadb34d6",
+                    "cards": 56,
+                    "tab": "GA 333 Lecture 02"
+                },
+                {
+                    "name": "GA 333 Lecture 03",
+                    "source": "GA 333 Freedom of Thought.xlsx#GA 333 Lecture 03",
+                    "version": "e9deeb93fd6726953d60c0e53083a2bcd49ad0a4df3eeb34468b24c4014db10e",
+                    "cards": 55,
+                    "tab": "GA 333 Lecture 03"
+                },
+                {
+                    "name": "GA 333 Lecture 04",
+                    "source": "GA 333 Freedom of Thought.xlsx#GA 333 Lecture 04",
+                    "version": "e3bd33758830cbcacdfb0e800fb1d6a2df02c7a55a00b9620996bef5ee05140f",
+                    "cards": 56,
+                    "tab": "GA 333 Lecture 04"
+                },
+                {
+                    "name": "GA 333 Lecture 05",
+                    "source": "GA 333 Freedom of Thought.xlsx#GA 333 Lecture 05",
+                    "version": "573c7602599d98fb2e7634f203c9b6a23342484b0ae20ec8fbe1ad2adf308d1a",
+                    "cards": 53,
+                    "tab": "GA 333 Lecture 05"
+                },
+                {
+                    "name": "GA 333 Lecture 06",
+                    "source": "GA 333 Freedom of Thought.xlsx#GA 333 Lecture 06",
+                    "version": "8e835343eb1aad224cb8c94b56dec060c79386d232c7309d9e82f1fd84f637fe",
+                    "cards": 54,
+                    "tab": "GA 333 Lecture 06"
                 }
             ]
         },
