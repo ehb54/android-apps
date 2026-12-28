@@ -18,7 +18,7 @@ Organisation	keep	die	Organisationen	organization
 Gegner	keep	der	Gegner	opponent		
 Verhältnis	keep	das	Verhältnisse	relationship		
 Engländer	keep	der	Engländer	Englishman		
-Gefecht	keep	das	Gefechte	engagement		
+Gefecht	keep	das	Gefechte	combat		
 Handel	keep	der		trade		
 Form	keep	die	Formen	form		
 Lage	keep	die	Lagen	situation		
@@ -64,7 +64,7 @@ Kongress	keep	der	Kongresse	congress
 Franzose	keep	der	Franzosen	Frenchman		
 Abbildung	keep	die	Abbildungen	illustration		
 Jahrh	drop					abbreviation
-Kriegsschiff	keep	das	Kriegsschiffe	warship	🚢	
+Kriegsschiff	keep	das	Kriegsschiffe	warship		
 Insel	keep	die	Inseln	island	🏝️	
 Unternehmung	keep	die	Unternehmungen	undertaking		
 Aufgabe	keep	die	Aufgaben	task		
@@ -78,7 +78,7 @@ Beschluss	keep	der	Beschlüsse	resolution
 Ausgabe	keep	die	Ausgaben	edition		
 Literatur	keep	die		literature		
 Geschütz	keep	das	Geschütze	cannon		
-Anzahl	keep	die		quantity		
+Anzahl	keep	die		number		
 General	keep	der	Generale	general		
 Reichstag	keep	der	Reichstage	imperial diet		
 Ausführung	keep	die	Ausführungen	implementation		
@@ -94,7 +94,7 @@ Vertreter	keep	der	Vertreter	representative
 Antrag	keep	der	Anträge	motion		
 Abschnitt	keep	der	Abschnitte	section		
 Mittel	keep	das	Mittel	means		
-Reichskanzler	keep	der	Reichskanzler	chancellor		
+Reichskanzler	keep	der	Reichskanzler	Reich chancellor		
 Verfassung	keep	die	Verfassungen	constitution		
 Gründung	keep	die	Gründungen	founding		
 Material	keep	das	Materialien	material		
@@ -150,7 +150,7 @@ Notwendigkeit	keep	die	Notwendigkeiten	necessity
 Wissenschaft	keep	die	Wissenschaften	science	🔬	
 Westen	keep	der		west		
 Gouverneur	keep	der	Gouverneure	governor		
-Durchführung	keep	die		execution		
+Durchführung	keep	die		implementation		
 Parlament	keep	das	Parlamente	parliament		
 Richtung	keep	die	Richtungen	direction	🧭	
 Verstärkung	keep	die	Verstärkungen	reinforcement		
@@ -189,7 +189,7 @@ Bataillon	keep	das	Bataillone	battalion
 Quelle	keep	die	Quellen	source		
 Festung	keep	die	Festungen	fortress	🏰	
 Grundsatz	keep	der	Grundsätze	principle		
-Archiv	keep	das	Archive	archive	🗄️	
+Archiv	keep	das	Archive	archive		
 Ergebnis	keep	das	Ergebnisse	result		
 Vorteil	keep	der	Vorteile	advantage		
 Fortschritt	keep	der	Fortschritte	progress		
@@ -291,7 +291,7 @@ Abgang	keep	der	Abgänge	departure
 Intervention	keep	die	Interventionen	intervention		
 Ausschreitung	keep	die	Ausschreitungen	excess		
 Berufe	drop					wrong lemma (Beruf)
-Abfall	keep	der	Abfälle	defection		revolt sense, not waste
+Abfall	keep	der		defection		revolt sense, not waste
 Übergewicht	keep	das		preponderance		
 Bedrohung	keep	die	Bedrohungen	threat		
 Attentat	keep	das	Attentate	assassination attempt		
@@ -310,7 +310,7 @@ Korporation	keep	die	Korporationen	corporation
 Streitmacht	drop					duplicates Streitkraft
 Betreff	drop					only in 'in Betreff'
 Uebertragung	drop					wrong lemma (Übertragung)
-Ausleger	keep	der	Ausleger	interpreter		of texts
+Ausleger	drop					for interpreter a German speaker says Dolmetscher (goethe list)
 Eigenthümlichkeit	drop					wrong lemma (Eigentümlichkeit)
 Kriegszustand	keep	der		state of war		
 Reaktion	keep	die	Reaktionen	reaction		
@@ -368,7 +368,7 @@ Kreuzer	keep	der	Kreuzer	cruiser		warship sense; the coin is obsolete
 Gattung	keep	die	Gattungen	kind		
 Plane	drop					wrong lemma (Plan)
 Vorgeschichte	keep	die		prehistory		
-Verletzung	keep	die	Verletzungen	violation		of rights or treaties
+Verletzung	keep	die	Verletzungen	injury		of rights or treaties
 Volksstamm	keep	der	Volksstämme	tribe		
 Reichstage	drop					wrong lemma (Reichstag)
 Handhabung	keep	die		handling		
@@ -390,7 +390,7 @@ Proletariat	keep	das		proletariat
 Bergbau	keep	der		mining		
 Meerbuse	drop					wrong lemma (Meerbusen)
 Kaisertum	keep	das	Kaisertümer	emperorship		
-Konzeption	keep	die	Konzeptionen	concept		
+Konzeption	keep	die	Konzeptionen	conception		
 Belagert	drop					tagger artifact (participle, die Belagerten)
 Verschwörung	keep	die	Verschwörungen	conspiracy		
 Zugeständnis	keep	das	Zugeständnisse	concession		
@@ -452,7 +452,7 @@ Mechanik	keep	die		mechanics
 Beschädigung	keep	die	Beschädigungen	damage		
 Dividende	keep	die	Dividenden	dividend		
 Kaiserreich	drop					duplicates Reich
-Fußvolk	keep	das		infantry		
+Fußvolk	keep	das		foot soldiers		
 Grosse	drop					tagger artifact (adjective, der Große)
 Wittwe	drop					wrong lemma (Witwe)
 Vertrieb	keep	der		sales		
@@ -597,7 +597,7 @@ Stadie	drop					wrong lemma (Stadium)
 Ablösung	keep	die	Ablösungen	replacement		relief of a post
 Sprengel	keep	der	Sprengel	ecclesiastical district		
 Kupfer	keep	das		copper		
-Absetzung	keep	die	Absetzungen	deposition		removal from office
+Absetzung	keep	die	Absetzungen	removal from office		removal from office
 Abstellung	keep	die	Abstellungen	redress		of grievances or abuses
 Grundgedanken	drop					wrong lemma (Grundgedanke)
 Notstand	keep	der	Notstände	state of emergency		
@@ -698,7 +698,7 @@ Hellenen	drop					wrong lemma (Hellene)
 Abhandlung	keep	die	Abhandlungen	treatise		
 Agitation	keep	die		agitation		
 Oberbefehl	keep	der		supreme command		
-Förderung	keep	die		promotion		
+Förderung	keep	die		advancement		
 Generalversammlung	keep	die	Generalversammlungen	general assembly		
 Mongole	keep	der	Mongolen	Mongol		
 Mehrheit	keep	die	Mehrheiten	majority		
@@ -778,7 +778,7 @@ Zollverein	keep	der	Zollvereine	customs union
 Zunahme	keep	die	Zunahmen	increase		
 Beteiligung	keep	die	Beteiligungen	participation		
 Seeherrschaft	keep	die		naval supremacy		
-Komitee	keep	das	Komitees	committee		
+Komitee	drop					duplicates Ausschuss, the usual German word, found in more of the books (39 to 27)
 Dampfmaschine	keep	die	Dampfmaschinen	steam engine		
 Verständigung	keep	die	Verständigungen	understanding		
 Entwurf	keep	der	Entwürfe	draft		
@@ -791,7 +791,7 @@ Denkschrift	keep	die	Denkschriften	memorandum
 Vertheidigung	drop					wrong lemma (Verteidigung)
 Seemeile	keep	die	Seemeilen	nautical mile		
 Kaiserzeit	keep	die		imperial era		
-Befehlshaber	keep	der	Befehlshaber	commanding officer		
+Befehlshaber	keep	der	Befehlshaber	commander		
 Zentrum	keep	das	Zentren	center		
 Mitwirkung	keep	die		involvement		
 Bundestag	keep	der	Bundestage	federal diet		
@@ -851,7 +851,7 @@ Friedensverhandlung	keep	die	Friedensverhandlungen	peace negotiation
 Beurteilung	keep	die	Beurteilungen	assessment		
 Codex	drop					wrong lemma (Kodex); mostly Latin manuscript names
 Überlieferung	keep	die	Überlieferungen	tradition		
-Befugnis	keep	die	Befugnisse	authorization		
+Befugnis	keep	die	Befugnisse	authority		
 Historiker	keep	der	Historiker	historian		
 Produkt	drop					duplicates Erzeugnis
 Handbuch	keep	das	Handbücher	handbook		
@@ -923,11 +923,11 @@ Auslande	drop					wrong lemma (Ausland)
 Seehandel	keep	der		maritime trade		
 Zeitschr	drop					abbreviation (Zeitschrift)
 Einteilung	keep	die	Einteilungen	subdivision		
-Anschluss	keep	der	Anschlüsse	annexation		history sense; also connection
+Anschluss	keep	der	Anschlüsse	connection		history sense; also connection
 Anzeiger	drop					mostly in newspaper names (Dresdener Anzeiger)
 Hist	drop					abbreviation (Historie)
 Reliquie	keep	die	Reliquien	relic		
-Hinrichtung	keep	die	Hinrichtungen	judicial execution		execution is taken by Durchführung
+Hinrichtung	keep	die	Hinrichtungen	execution		execution is taken by Durchführung
 Derselbe	drop					tagger artifact (pronoun derselbe)
 Blockade	keep	die	Blockaden	blockade		
 Synode	keep	die	Synoden	synod		
@@ -973,7 +973,7 @@ Augenzeuge	keep	der	Augenzeugen	eyewitness
 Heimath	drop					wrong lemma (Heimat)
 Urheber	keep	der	Urheber	originator		
 Durchmesser	keep	der	Durchmesser	diameter		
-Beförderung	keep	die	Beförderungen	advancement		
+Beförderung	keep	die	Beförderungen	promotion		
 Reibung	keep	die	Reibungen	friction		
 Vermittelung	drop					wrong lemma (Vermittlung)
 Entschädigung	keep	die	Entschädigungen	compensation		
@@ -1089,7 +1089,7 @@ Urkunden	drop					wrong lemma (Urkunde)
 Patrizier	keep	der	Patrizier	patrician		
 Kommunismus	keep	der		communism		
 Südosten	keep	der		southeast		
-Abdruck	keep	der	Abdrucke	reprint		
+Abdruck	keep	der	Abdrucke	printing		
 Dominikaner	keep	der	Dominikaner	Dominican		
 Herabsetzung	keep	die	Herabsetzungen	lowering		
 Gelehrt	drop					wrong lemma (Gelehrte)
@@ -1154,7 +1154,7 @@ Marsche	drop					wrong lemma (Marsch)
 Farm	keep	die	Farmen	farm		
 Ausgangspunkt	keep	der	Ausgangspunkte	starting point		
 Band	keep	der	Bände	volume		das Band (bond) also occurs
-Erzeugung	keep	die		generation		
+Erzeugung	drop					generation is plainly Generation (core list)
 Illustration	drop					duplicates Abbildung
 Act	drop					abbreviation (Act.); otherwise old spelling of Akt
 Anarchie	keep	die		anarchy		
@@ -1226,10 +1226,10 @@ Wegfall	keep	der		discontinuation
 Rundschreiben	keep	das	Rundschreiben	circular		
 Astrologie	keep	die		astrology		
 Dardanelle	drop					name
-Tiefgang	keep	der		draught		of a ship
+Tiefgang	keep	der		ship's draft		of a ship
 Neuerung	keep	die	Neuerungen	innovation		
 Publikation	drop					duplicates Veröffentlichung
-Demonstration	keep	die	Demonstrationen	demonstration	🪧	
+Demonstration	keep	die	Demonstrationen	demonstration		
 Bekanntmachung	keep	die	Bekanntmachungen	announcement		
 Gegenstoß	keep	der	Gegenstöße	counterattack		
 Biograph	keep	der	Biographen	biographer		
@@ -1251,7 +1251,7 @@ Dogmatik	keep	die		dogmatics
 Aemter	drop					wrong lemma (Amt)
 Sittenlosigkeit	keep	die		immorality		
 Verkehrsweg	keep	der	Verkehrswege	transport route		
-Quantität	keep	die	Quantitäten	amount		quantity is Anzahl
+Quantität	keep	die	Quantitäten	quantity		quantity is Anzahl
 Schaar	drop					wrong lemma (Schar)
 Besteuerung	keep	die		taxation		
 Zeitrechnung	keep	die	Zeitrechnungen	chronology		
@@ -1278,14 +1278,14 @@ Gesetzgeber	keep	der	Gesetzgeber	legislator
 Friedenszeit	keep	die	Friedenszeiten	peacetime		
 Kapitulation	keep	die	Kapitulationen	capitulation		
 Würdigung	keep	die	Würdigungen	appreciation		
-Heranziehung	keep	die		enlistment		calling upon (for service, taxes)
+Heranziehung	drop					not enlistment, which is Anwerbung
 Seeschiff	keep	das	Seeschiffe	seagoing ship		
-Departement	keep	das	Departements	département		French district; also an old ministry
+Departement	keep	das	Departements	French department		French district; also an old ministry
 Einigkeit	keep	die		unity		
 Germanen	drop					wrong lemma (Germane)
 Vorlage	keep	die	Vorlagen	bill		parliamentary
 Wörterbuch	keep	das	Wörterbücher	dictionary		
-Machthaber	keep	der	Machthaber	potentate		
+Machthaber	keep	der	Machthaber	person in power		
 Vermeidung	keep	die		avoidance		
 Demokrat	keep	der	Demokraten	democrat		
 Erneuerung	keep	die	Erneuerungen	renewal		
@@ -1307,7 +1307,7 @@ Regentschaft	keep	die	Regentschaften	regency
 Mitarbeit	keep	die		collaboration		
 Teilnehmer	keep	der	Teilnehmer	participant		
 Grundstück	keep	das	Grundstücke	plot of land		
-Denkweise	keep	die	Denkweisen	mentality		
+Denkweise	keep	die	Denkweisen	way of thinking		
 Dieselbe	drop					tagger artifact (pronoun)
 Atheismus	keep	der		atheism		
 Durchbildung	keep	die		full development		
@@ -1386,14 +1386,14 @@ Hilfstruppe	keep	die	Hilfstruppen	auxiliary troop
 Okkupation	drop					duplicates Besetzung
 Billigkeit	keep	die		fairness		
 Uneinigkeit	keep	die	Uneinigkeiten	disunity		
-Ausschuss	keep	der	Ausschüsse	panel		committee is already Komitee
+Ausschuss	keep	der	Ausschüsse	committee		committee is already Komitee
 Objekt	keep	das	Objekte	object		
 Gleichstellung	keep	die		equal status		
-Endpunkt	keep	der	Endpunkte	terminus		
+Endpunkt	keep	der	Endpunkte	end point		
 Definition	keep	die	Definitionen	definition		
 Ausrottung	keep	die		extermination		
 Aufrichtung	drop					duplicates Errichtung
-Verurteilung	keep	die	Verurteilungen	conviction		
+Verurteilung	keep	die	Verurteilungen	condemnation		
 Spielraum	keep	der	Spielräume	leeway		
 Verbannung	keep	die	Verbannungen	banishment		
 Gegengewicht	keep	das	Gegengewichte	counterweight		
@@ -1477,7 +1477,7 @@ Rechtspflege	keep	die		administration of justice
 Meerbusen	drop					duplicates Golf
 Gelehrte	keep	der	Gelehrten	scholar		adjectival noun (ein Gelehrter)
 Maßstab	keep	der	Maßstäbe	yardstick		also standard, scale
-Pressefreiheit	keep	die		press freedom		
+Pressefreiheit	keep	die		freedom of the press		
 Beiname	keep	der	Beinamen	epithet		as in Karl der Große
 Eigentümlichkeit	keep	die	Eigentümlichkeiten	peculiarity		
 Telegraf	keep	der	Telegrafen	telegraph		
@@ -1502,7 +1502,7 @@ Verwundete	keep	der	Verwundeten	wounded man		adjectival noun (ein Verwundeter)
 Kirchenvater	keep	der	Kirchenväter	Church Father		
 Freigelassene	keep	der	Freigelassenen	freedman		adjectival noun (ein Freigelassener)
 Gote	keep	der	Goten	Goth		
-Vorstand	keep	der	Vorstände	chairman		
+Vorstand	keep	der	Vorstände	executive board		
 Gesichtspunkt	keep	der	Gesichtspunkte	point of view		
 Waffenstillstand	keep	der	Waffenstillstände	armistice		
 Deckung	keep	die		cover		as in 'in Deckung'; also covering of costs
@@ -1513,7 +1513,7 @@ Erwähnung	keep	die	Erwähnungen	mention
 Personal	keep	das		personnel		staff taken by Stab
 Zahlung	keep	die	Zahlungen	payment		
 Ausfall	keep	der	Ausfälle	sortie		
-Inhaber	keep	der	Inhaber	proprietor		
+Inhaber	keep	der	Inhaber	holder		
 Gleichheit	keep	die		equality		
 Beihilfe	keep	die	Beihilfen	assistance		also aiding and abetting (law), allowance
 Hypothese	keep	die	Hypothesen	hypothesis		

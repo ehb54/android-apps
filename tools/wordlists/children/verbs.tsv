@@ -6,7 +6,7 @@ hinaufklettern	hinaufklettern	climb up	klettert hinauf, kletterte hinauf, ist hi
 daherkommen	daherkommen	come along	kommt daher, kam daher, ist dahergekommen
 probieren	probieren	try out	probiert, probierte, hat probiert
 melken	melken	milk	melkt, melkte, hat gemolken
-niedersetzen	sich niedersetzen	seat oneself	setzt sich nieder, setzte sich nieder, hat sich niedergesetzt
+niedersetzen	sich niedersetzen	take a seat	setzt sich nieder, setzte sich nieder, hat sich niedergesetzt
 umschauen	sich umschauen	look around	schaut sich um, schaute sich um, hat sich umgeschaut
 niesen	niesen	sneeze	niest, nieste, hat geniest
 stricken	stricken	knit	strickt, strickte, hat gestrickt
@@ -47,7 +47,6 @@ krabbeln	krabbeln	crawl	krabbelt, krabbelte, ist gekrabbelt
 zusammenfahren	zusammenfahren	give a start	fährt zusammen, fuhr zusammen, ist zusammengefahren
 herumspringen	herumspringen	jump around	springt herum, sprang herum, ist herumgesprungen
 zutragen	sich zutragen	take place	trägt sich zu, trug sich zu, hat sich zugetragen
-zuwandern	zuwandern	wander toward	wandert zu, wanderte zu, ist zugewandert
 anmachen	anmachen	light	macht an, machte an, hat angemacht
 hinaufkommen	hinaufkommen	come up	kommt hinauf, kam hinauf, ist hinaufgekommen
 nachfolgen	nachfolgen	follow after	folgt nach, folgte nach, ist nachgefolgt
@@ -61,7 +60,7 @@ anschauen	anschauen	look at	schaut an, schaute an, hat angeschaut
 hinausschauen	hinausschauen	look out	schaut hinaus, schaute hinaus, hat hinausgeschaut
 hinkommen	hinkommen	get there	kommt hin, kam hin, ist hingekommen
 zuschauen	zuschauen	watch	schaut zu, schaute zu, hat zugeschaut
-herausdringen	herausdringen	issue forth	dringt heraus, drang heraus, ist herausgedrungen
+herausdringen	herausdringen	emerge	dringt heraus, drang heraus, ist herausgedrungen
 hineinfliegen	hineinfliegen	fly in	fliegt hinein, flog hinein, ist hineingeflogen
 heimtragen	heimtragen	carry home	trägt heim, trug heim, hat heimgetragen
 beistehen	beistehen	stand by	steht bei, stand bei, hat beigestanden
@@ -150,7 +149,7 @@ herumtreiben	sich herumtreiben	hang around	treibt sich herum, trieb sich herum, 
 anstreichen	anstreichen	paint	streicht an, strich an, hat angestrichen
 herumhüpfen	herumhüpfen	hop around	hüpft herum, hüpfte herum, ist herumgehüpft
 hinauskönnen	hinauskönnen	can go out	kann hinaus, konnte hinaus, hat hinausgekonnt
-nachsetzen	nachsetzen	give chase	setzt nach, setzte nach, ist nachgesetzt
+nachsetzen	nachsetzen	give chase	setzt nach, setzte nach, hat nachgesetzt
 herunterholen	herunterholen	fetch down	holt herunter, holte herunter, hat heruntergeholt
 verpflegen	verpflegen	feed	verpflegt, verpflegte, hat verpflegt
 zurückbringen	zurückbringen	bring back	bringt zurück, brachte zurück, hat zurückgebracht
@@ -162,7 +161,7 @@ zueilen	zueilen	hurry toward	eilt zu, eilte zu, ist zugeeilt
 umkommen	umkommen	perish	kommt um, kam um, ist umgekommen
 hinunterschauen	hinunterschauen	look down	schaut hinunter, schaute hinunter, hat hinuntergeschaut
 necken	necken	tease	neckt, neckte, hat geneckt
-zusammentreffen	zusammentreffen	encounter	trifft zusammen, traf zusammen, ist zusammengetroffen
+zusammentreffen	zusammentreffen	coincide	trifft zusammen, traf zusammen, ist zusammengetroffen
 zustürzen	zustürzen	rush toward	stürzt zu, stürzte zu, ist zugestürzt
 hineinrufen	hineinrufen	call in	ruft hinein, rief hinein, hat hineingerufen
 fertigen	fertigen	manufacture	fertigt, fertigte, hat gefertigt
@@ -230,7 +229,6 @@ fehltreten	fehltreten	miss one's footing	tritt fehl, trat fehl, ist fehlgetreten
 mitessen	mitessen	share a meal	isst mit, aß mit, hat mitgegessen
 kauen	kauen	chew	kaut, kaute, hat gekaut
 aufladen	aufladen	load up	lädt auf, lud auf, hat aufgeladen
-herauftönen	herauftönen	sound from below	tönt herauf, tönte herauf, hat heraufgetönt
 anschicken	sich anschicken	get ready	schickt sich an, schickte sich an, hat sich angeschickt
 geigen	geigen	fiddle	geigt, geigte, hat gegeigt
 hineinkriechen	hineinkriechen	crawl in	kriecht hinein, kroch hinein, ist hineingekrochen
@@ -240,7 +238,7 @@ herausstecken	herausstecken	stick out	steckt heraus, steckte heraus, hat herausg
 spitzen	spitzen	prick up	spitzt, spitzte, hat gespitzt
 mahlen	mahlen	grind	mahlt, mahlte, hat gemahlen
 hineinmüssen	hineinmüssen	must go in	muss hinein, musste hinein, hat hineingemusst
-anstaunen	anstaunen	gape at	staunt an, staunte an, hat angestaunt
+anstaunen	anstaunen	marvel at	staunt an, staunte an, hat angestaunt
 mitspielen	mitspielen	play along	spielt mit, spielte mit, hat mitgespielt
 einwickeln	einwickeln	wrap up	wickelt ein, wickelte ein, hat eingewickelt
 abmühen	sich abmühen	toil	müht sich ab, mühte sich ab, hat sich abgemüht
@@ -286,7 +284,6 @@ hineintun	hineintun	put in	tut hinein, tat hinein, hat hineingetan
 pflügen	pflügen	plow	pflügt, pflügte, hat gepflügt
 heraufdringen	heraufdringen	rise up	dringt herauf, drang herauf, ist heraufgedrungen
 herausdrücken	herausdrücken	squeeze out	drückt heraus, drückte heraus, hat herausgedrückt
-hereinlachen	hereinlachen	beam in	lacht herein, lachte herein, hat hereingelacht
 mitlachen	mitlachen	laugh along	lacht mit, lachte mit, hat mitgelacht
 aufschließen	aufschließen	unlock	schließt auf, schloss auf, hat aufgeschlossen
 nacheilen	nacheilen	hurry after	eilt nach, eilte nach, ist nachgeeilt
@@ -299,3 +296,6 @@ abhelfen	abhelfen	remedy	hilft ab, half ab, hat abgeholfen
 bewillkommnen	bewillkommnen	welcome	bewillkommnet, bewillkommnete, hat bewillkommnet
 bequemen	sich bequemen	deign	bequemt sich, bequemte sich, hat sich bequemt
 schlachten	schlachten	slaughter	schlachtet, schlachtete, hat geschlachtet
+herschicken	herschicken	send here	schickt her, schickte her, hat hergeschickt
+begaffen	begaffen	gawk at	begafft, begaffte, hat begafft
+heruntersinken	heruntersinken	sink down	sinkt herunter, sank herunter, ist heruntergesunken

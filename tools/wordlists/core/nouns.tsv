@@ -5,11 +5,11 @@ Frau	die	Frauen	woman	👩
 Auge	das	Augen	eye	👁️
 Mann	der	Männer	man	👨
 Tag	der	Tage	day	
-Kind	das	Kinder	child	🧒
-Mensch	der	Menschen	human	🧑
+Kind	das	Kinder	child	
+Mensch	der	Menschen	human	
 Haus	das	Häuser	house	🏠
 Wort	das	Wörter	word	
-Zeit	die	Zeiten	time	⌛
+Zeit	die	Zeiten	time	
 Leben	das		life	
 Gesicht	das	Gesichter	face	
 Mutter	die	Mütter	mother	
@@ -53,7 +53,7 @@ Bild	das	Bilder	picture	🖼️
 Geld	das		money	💰
 Sohn	der	Söhne	son	
 Name	der	Namen	name	
-Glück	das		happiness	🍀
+Glück	das		happiness	
 Arbeit	die	Arbeiten	work	
 Junge	der	Jungen	boy	👦
 Brief	der	Briefe	letter	✉️
@@ -63,7 +63,7 @@ Wasser	das		water	💧
 Straße	die	Straßen	street	
 Mund	der	Münder	mouth	👄
 Art	die	Arten	kind	
-Freude	die		joy	
+Freude	die	Freuden	joy	
 Luft	die		air	
 Erde	die		earth	🌍
 Bruder	der	Brüder	brother	
@@ -76,7 +76,7 @@ Gefühl	das	Gefühle	feeling
 Wald	der	Wälder	forest	
 Doktor	der	Doktoren	doctor	
 Sonne	die		sun	☀️
-Tod	der		death	💀
+Tod	der		death	
 Frage	die	Fragen	question	❓
 Zug	der	Züge	train	🚂
 Morgen	der	Morgen	morning	
@@ -100,7 +100,7 @@ Wagen	der	Wagen	carriage
 Antwort	die	Antworten	answer	
 Geschichte	die	Geschichten	story	
 Wesen	das	Wesen	being	
-Geist	der	Geister	spirit	👻
+Geist	der	Geister	spirit	
 Garten	der	Gärten	garden	
 Stelle	die	Stellen	spot	
 Gestalt	die	Gestalten	figure	
@@ -155,23 +155,23 @@ Schatten	der	Schatten	shadow
 Treppe	die	Treppen	stairs	
 Gespräch	das	Gespräche	conversation	💬
 Bein	das	Beine	leg	🦵
-Hut	der	Hüte	hat	🎩
+Hut	der	Hüte	hat	
 Erinnerung	die	Erinnerungen	memory	
 Meer	das	Meere	sea	
 Feld	das	Felder	field	
-Sehnsucht	die		longing	
+Sehnsucht	die	Sehnsüchte	longing	
 Kampf	der	Kämpfe	fight	
 Schicksal	das	Schicksale	fate	
 Wange	die	Wangen	cheek	
 Rücken	der	Rücken	back	
 Werk	das	Werke	creation	
 Ausdruck	der	Ausdrücke	expression	
-Blatt	das	Blätter	sheet	
+Blatt	das	Blätter	leaf	
 Stuhl	der	Stühle	chair	🪑
 Jugend	die		youth	
-Krieg	der	Kriege	war	⚔️
-Kunst	die	Künste	art	🎨
-Gang	der	Gänge	corridor	
+Krieg	der	Kriege	war	
+Kunst	die	Künste	art	
+Gang	der	Gänge	passageway	
 Tat	die	Taten	deed	
 Kreis	der	Kreise	circle	⭕
 Roman	der	Romane	novel	
@@ -180,7 +180,7 @@ Ecke	die	Ecken	corner
 Spiel	das	Spiele	game	
 Arzt	der	Ärzte	physician	🧑‍⚕️
 Mark	die		mark	
-Pfarrer	der	Pfarrer	priest	
+Pfarrer	der	Pfarrer	parson	
 Macht	die	Mächte	power	
 Professor	der	Professoren	professor	
 Hoffnung	die	Hoffnungen	hope	
@@ -203,7 +203,7 @@ Rat	der		advice
 Feind	der	Feinde	enemy	
 Wahrheit	die	Wahrheiten	truth	
 Kaiser	der	Kaiser	emperor	
-Lied	das	Lieder	song	🎵
+Lied	das	Lieder	song	
 Wein	der	Weine	wine	🍷
 Reihe	die	Reihen	row	
 Kerl	der	Kerle	fellow	
@@ -228,7 +228,7 @@ Tal	das	Täler	valley
 Geschäft	das	Geschäfte	business	
 Dienst	der	Dienste	service	
 Mauer	die	Mauern	stone wall	
-Stille	die		stillness	
+Stille	die		silence	
 Not	die	Nöte	distress	
 Offizier	der	Offiziere	officer	
 Winter	der	Winter	winter	
@@ -277,7 +277,7 @@ Kamerad	der	Kameraden	comrade
 Zeichen	das	Zeichen	sign	
 Form	die	Formen	form	
 Herzog	der	Herzöge	duke	
-Gewalt	die	Gewalten	force	
+Gewalt	die	Gewalten	violence	
 Ferne	die		far distance	
 Fremde	der	Fremden	stranger	
 Dichter	der	Dichter	poet	
@@ -313,9 +313,9 @@ Spitze	die	Spitzen	tip
 Bewusstsein	das		consciousness	
 Absicht	die	Absichten	intention	
 Befehl	der	Befehle	command	
-Nebel	der	Nebel	fog	🌫️
+Nebel	der	Nebel	fog	
 Mitte	die		middle	
-Prinz	der	Prinzen	prince	🤴
+Prinz	der	Prinzen	prince	
 Rock	der	Röcke	skirt	
 Nachricht	die	Nachrichten	news	
 Ufer	das	Ufer	shore	
@@ -356,7 +356,7 @@ Paar	das	Paare	pair
 Lage	die	Lagen	situation	
 Direktor	der	Direktoren	director	
 Satz	der	Sätze	sentence	
-Priester	der	Priester	cleric	
+Priester	der	Priester	priest	
 Wut	die		rage	
 Preis	der	Preise	price	
 Waffe	die	Waffen	weapon	
@@ -450,9 +450,9 @@ Sieg	der	Siege	victory
 Möglichkeit	die	Möglichkeiten	possibility	
 Vorwurf	der	Vorwürfe	reproach	
 Hügel	der	Hügel	hill	
-Stand	der	Stände	standing	
+Stand	der	Stände	social standing	
 Wirt	der	Wirte	innkeeper	
-Lauf	der	Läufe	course	
+Lauf	der	Läufe	run	
 Mittag	der	Mittage	noon	
 Güte	die		kindness	
 Tuch	das	Tücher	cloth	
@@ -468,7 +468,7 @@ Zweig	der	Zweige	twig
 Stall	der	Ställe	stable	
 Bahn	die	Bahnen	railway	
 Unterhaltung	die	Unterhaltungen	entertainment	
-Bube	der	Buben	knave	
+Bube	der	Buben	young boy	
 Holz	das	Hölzer	wood	🪵
 Inhalt	der	Inhalte	content	
 Staub	der		dust	
@@ -562,7 +562,7 @@ Glut	die		glow
 Märchen	das	Märchen	fairy tale	
 Eifer	der		zeal	
 Erlebnis	das	Erlebnisse	lived experience	
-Bahnhof	der	Bahnhöfe	railway station	🚉
+Bahnhof	der	Bahnhöfe	railway station	
 Unrecht	das		wrong	
 Summe	die	Summen	sum	
 Lüge	die	Lügen	lie	
@@ -585,7 +585,7 @@ Gruppe	die	Gruppen	group
 Regiment	das	Regimenter	regiment	
 Kerze	die	Kerzen	candle	🕯️
 Frucht	die	Früchte	fruit	
-Scherz	der	Scherze	joke	
+Scherz	der	Scherze	jest	
 Bier	das	Biere	beer	🍺
 Schlüssel	der	Schlüssel	key	🔑
 Laden	der	Läden	shop	
@@ -601,7 +601,7 @@ Tafel	die	Tafeln	board
 Gräfin	die	Gräfinnen	countess	
 Sprung	der	Sprünge	jump	
 Nerv	der	Nerven	nerve	
-Amt	das	Ämter	office	
+Amt	das	Ämter	public office	
 Zahl	die	Zahlen	number	
 Charakter	der	Charaktere	character	
 Zärtlichkeit	die	Zärtlichkeiten	tenderness	
@@ -703,7 +703,7 @@ Tätigkeit	die	Tätigkeiten	activity
 Text	der	Texte	text	
 Teppich	der	Teppiche	carpet	
 Maschine	die	Maschinen	machine	
-Hauch	der		waft	
+Hauch	der		breath of air	
 Liebling	der	Lieblinge	darling	
 Geschwister	die		siblings	
 Aufenthalt	der	Aufenthalte	stay	
@@ -734,7 +734,7 @@ Schlacht	die	Schlachten	battle
 Schwert	das	Schwerter	sword	
 Ewigkeit	die	Ewigkeiten	eternity	
 Mönch	der	Mönche	monk	
-Witz	der	Witze	wit	
+Witz	der	Witze	joke	
 Landstraße	die	Landstraßen	country road	
 Kavalier	der	Kavaliere	cavalier	
 Braue	die	Brauen	brow	
@@ -743,8 +743,7 @@ Geselle	der	Gesellen	journeyman
 Mitternacht	die		midnight	
 Ball	der	Bälle	ball	
 Zigarette	die	Zigaretten	cigarette	🚬
-Kenntnis	die	Kenntnisse	knowledge	
-Maul	das	Mäuler	maw	
+Maul	das	Mäuler	muzzle	
 Schande	die		disgrace	
 Stoff	der	Stoffe	fabric	
 Bedürfnis	das	Bedürfnisse	need	
@@ -763,7 +762,7 @@ Abgrund	der	Abgründe	abyss
 Mitteilung	die	Mitteilungen	notification	
 Narr	der	Narren	fool	
 Fleck	der	Flecke	stain	
-Geheimrat	der	Geheimräte	privy councillor	
+Geheimrat	der	Geheimräte	privy councilor	
 Zeug	das		stuff	
 Geruch	der	Gerüche	smell	
 Verlag	der	Verlage	publishing house	
@@ -791,7 +790,7 @@ Jubel	der		jubilation
 Tasse	die	Tassen	cup	
 Heirat	die	Heiraten	getting married	
 Anstrengung	die	Anstrengungen	exertion	
-Scheu	die		shyness	
+Scheu	die		timidity	
 Unterschied	der	Unterschiede	difference	
 Lid	das	Lider	eyelid	
 Weihnachten	das		Christmas	
@@ -883,7 +882,7 @@ Angesicht	das	Angesichter	visage
 Hausfrau	die	Hausfrauen	housewife	
 Ast	der	Äste	branch	
 Ungeduld	die		impatience	
-Vormittag	der	Vormittage	forenoon	
+Vormittag	der	Vormittage	late morning	
 Begegnung	die	Begegnungen	encounter	
 Fischer	der	Fischer	fisherman	
 Westen	der		west	
@@ -899,7 +898,7 @@ Mai	der		May
 Hahn	der	Hähne	rooster	🐓
 Geschrei	das		shouting	
 Gewehr	das	Gewehre	rifle	
-Schluchzen	das		sobbing	😭
+Schluchzen	das		sobbing	
 Heiterkeit	die		cheerfulness	
 Rauschen	das		rustling	
 Schrank	der	Schränke	cupboard	
@@ -952,7 +951,7 @@ Ankunft	die		arrival
 Huhn	das	Hühner	chicken	🐔
 Empfang	der	Empfänge	reception	
 Bekanntschaft	die	Bekanntschaften	acquaintance	
-Herd	der	Herde	hearth	
+Herd	der	Herde	kitchen stove	
 Gespenst	das	Gespenster	ghost	
 Knochen	der	Knochen	bone	🦴
 Dunst	der	Dünste	haze	
@@ -998,7 +997,7 @@ Ideal	das	Ideale	ideal
 Mühle	die	Mühlen	mill	
 Bedenken	das	Bedenken	misgiving	
 Schauer	der	Schauer	shiver	
-Sage	die	Sagen	saga	
+Sage	die	Sagen	folk legend	
 Kleinigkeit	die	Kleinigkeiten	trifle	
 Müdigkeit	die		tiredness	
 Kleidung	die		clothing	
@@ -1086,8 +1085,8 @@ Zuschauer	der	Zuschauer	spectator
 Wüste	die	Wüsten	desert	🏜️
 Eiche	die	Eichen	oak	
 Brille	die	Brillen	eyeglasses	👓
-Geliebte	die	Geliebten	lady love	
-Scheitel	der	Scheitel	hair parting	
+Geliebte	die	Geliebten	beloved	
+Scheitel	der	Scheitel	hair part	
 Trennung	die	Trennungen	separation	
 Titel	der	Titel	title	
 Bündel	das	Bündel	bundle	
@@ -1156,19 +1155,19 @@ Kahn	der	Kähne	rowboat
 Notwendigkeit	die	Notwendigkeiten	necessity	
 Krieger	der	Krieger	warrior	
 Hausherr	der	Hausherren	householder	
-Büro	das	Büros	bureau	
+Büro	das	Büros	office	
 Befriedigung	die		satisfaction	
 Handel	der		trade	
 Begleitung	die	Begleitungen	accompaniment	
 Lump	der	Lumpen	lowlife	
-Korridor	der	Korridore	passageway	
+Korridor	der	Korridore	corridor	
 Strich	der	Striche	stroke	
 Mundwinkel	der	Mundwinkel	corner of mouth	
 Urlaub	der	Urlaube	vacation	
 Wanderung	die	Wanderungen	hike	
 Ehrfurcht	die		reverence	
 Schluss	der	Schlüsse	conclusion	
-Ferien	die		school holidays	
+Ferien	die		school vacation	
 Toilette	die	Toiletten	toilet	
 Rührung	die		emotion	
 Fassung	die		composure	
@@ -1271,7 +1270,7 @@ Prüfung	die	Prüfungen	examination
 Ausbruch	der	Ausbrüche	outburst	
 Fußboden	der	Fußböden	floor	
 Köchin	die	Köchinnen	cook	👩‍🍳
-Becher	der	Becher	beaker	
+Becher	der	Becher	drinking cup	
 Weh	das		woe	
 Hang	der		penchant	
 Sänger	der	Sänger	singer	👨‍🎤
@@ -1282,7 +1281,7 @@ Rasen	der	Rasen	lawn
 Rot	das		red	🟥
 Einzelheit	die	Einzelheiten	detail	
 Ähnlichkeit	die	Ähnlichkeiten	resemblance	
-Mannschaft	die	Mannschaften	crew	
+Mannschaft	die	Mannschaften	team	
 Drohung	die	Drohungen	threat	
 Lösung	die	Lösungen	solution	
 Dämon	der	Dämonen	demon	
@@ -1294,12 +1293,12 @@ Steuer	die	Steuern	tax
 Krug	der	Krüge	jug	
 Knopf	der	Knöpfe	button	
 Studie	die	Studien	research study	
-Helle	die		brightness	
+Helle	die		bright light	
 Untersuchung	die	Untersuchungen	investigation	
 Gefährt	das	Gefährte	conveyance	
 Nation	die	Nationen	nation	
 Durst	der		thirst	
-Hexe	die	Hexen	witch	🧙‍♀
+Hexe	die	Hexen	witch	
 Leistung	die	Leistungen	achievement	
 Feldwebel	der	Feldwebel	sergeant	
 Jacke	die	Jacken	jacket	
@@ -1335,7 +1334,7 @@ Schriftsteller	der	Schriftsteller	writer
 Stätte	die	Stätten	site	
 Chinese	der	Chinesen	Chinese man	
 Fetzen	der	Fetzen	shred	
-Saite	die	Saiten	string	
+Saite	die	Saiten	instrument string	
 Zeigefinger	der	Zeigefinger	index finger	👉
 Firma	die	Firmen	firm	
 Wanderer	der	Wanderer	wanderer	
@@ -1346,7 +1345,7 @@ Geständnis	das	Geständnisse	confession
 Amerikaner	der	Amerikaner	American	
 Mondlicht	das		moonlight	
 Fahrzeug	das	Fahrzeuge	vehicle	
-Tracht	die	Trachten	garb	
+Tracht	die	Trachten	traditional costume	
 Aufruhr	der		uproar	
 Misstrauen	das		mistrust	
 Temperament	das	Temperamente	temperament	
@@ -1364,7 +1363,7 @@ Galerie	die	Galerien	gallery
 Gewicht	das	Gewichte	weight	
 Vorzug	der	Vorzüge	merit	
 Eisenbahn	die	Eisenbahnen	railroad	🛤
-Testament	das	Testamente	testament	
+Testament	das	Testamente	last will	
 Oktober	der		October	
 Revolution	die	Revolutionen	revolution	
 Veranda	die	Veranden	veranda	
@@ -1445,7 +1444,7 @@ Begräbnis	das	Begräbnisse	funeral
 Sekt	der		sparkling wine	
 Friedhof	der	Friedhöfe	cemetery	
 Atmosphäre	die	Atmosphären	atmosphere	
-Pistole	die	Pistolen	pistol	🔫
+Pistole	die	Pistolen	pistol	
 Abneigung	die	Abneigungen	dislike	
 Apparat	der	Apparate	apparatus	
 Landsmann	der	Landsleute	compatriot	
@@ -1530,8 +1529,8 @@ Gasthaus	das	Gasthäuser	guesthouse
 Bach	der	Bäche	brook	
 Beobachtung	die	Beobachtungen	observation	
 Hülle	die	Hüllen	covering	
-Gefährte	der	Gefährten	fellow traveler	
-Aufforderung	die	Aufforderungen	summons	
+Gefährte	der	Gefährten	close companion	
+Aufforderung	die	Aufforderungen	prompting	
 Prinzip	das	Prinzipien	principle	
 Behandlung	die	Behandlungen	treatment	
 Fingerspitze	die	Fingerspitzen	fingertip	
@@ -1558,14 +1557,13 @@ Schwanz	der	Schwänze	tail
 Fensterscheibe	die	Fensterscheiben	windowpane	
 Deutsch	das		German	
 Harmonie	die	Harmonien	harmony	
-Antrag	der	Anträge	motion	
-Wissen	das		learning	
-Mondschein	der		moonshine	
+Antrag	der	Anträge	formal request	
+Wissen	das		knowledge	
 Resultat	das	Resultate	outcome	
 Tänzerin	die	Tänzerinnen	female dancer	
 Hausflur	der	Hausflure	entrance hall	
 Schild	der	Schilde	shield	🛡️
-Andeutung	die	Andeutungen	intimation	
+Andeutung	die	Andeutungen	veiled hint	
 Aussprache	die	Aussprachen	pronunciation	
 Lunge	die	Lungen	lung	🫁
 Kostüm	das	Kostüme	costume	
@@ -1624,7 +1622,7 @@ Erleichterung	die	Erleichterungen	relief
 Fuchs	der	Füchse	fox	🦊
 Abscheu	der		loathing	
 Ausstellung	die	Ausstellungen	exhibition	
-Zögling	der	Zöglinge	ward	
+Zögling	der	Zöglinge	boarding student	
 Befreiung	die		liberation	
 Hauptstadt	die	Hauptstädte	capital city	
 Bude	die	Buden	shack	
@@ -1662,7 +1660,7 @@ Langeweile	die		boredom
 Liebhaber	der	Liebhaber	lover	
 Heiland	der		Savior	
 Bruch	der	Brüche	break	
-Öl	das	Öle	oil	🛢️
+Öl	das	Öle	oil	
 Ochse	der	Ochsen	ox	🐂
 Betrieb	der		bustle	
 Pein	die		anguish	
@@ -1688,7 +1686,7 @@ Scherbe	die	Scherben	shard
 Überlegenheit	die		superiority	
 Weste	die	Westen	vest	
 Geschütz	das	Geschütze	cannon	
-Gymnasium	das	Gymnasien	grammar school	
+Gymnasium	das	Gymnasien	high school	
 Liebkosung	die	Liebkosungen	caress	
 Laster	das	Laster	vice	
 Strauch	der	Sträucher	shrub	
@@ -1700,7 +1698,7 @@ Frosch	der	Frösche	frog	🐸
 Korps	das	Korps	corps	
 Untergang	der	Untergänge	downfall	
 Gasthof	der	Gasthöfe	inn	
-Zins	der	Zinsen	interest rate	
+Zins	der	Zinsen	bank interest	
 Kühle	die		coolness	
 Gefolge	das		retinue	
 Kellnerin	die	Kellnerinnen	waitress	
@@ -1768,7 +1766,7 @@ Inschrift	die	Inschriften	inscription
 Aufnahme	die	Aufnahmen	admission	
 Sumpf	der	Sümpfe	swamp	
 Feier	die	Feiern	celebration	
-Krähe	die	Krähen	crow	🐦‍⬛
+Krähe	die	Krähen	crow	
 Restaurant	das	Restaurants	restaurant	
 Muster	das	Muster	pattern	
 Edelmann	der	Edelleute	nobleman	
@@ -1782,9 +1780,9 @@ Einzug	der	Einzüge	moving in
 Pulver	das	Pulver	powder	
 Telefon	das	Telefone	telephone	☎️
 Wild	das		wild game	
-Großstadt	die	Großstädte	city	
+Großstadt	die	Großstädte	big city	
 Stütze	die	Stützen	prop	
-Rast	die		rest stop	
+Rast	die		rest break	
 Material	das	Materialien	material	
 Lektüre	die		reading matter	
 Laufbahn	die	Laufbahnen	career path	
@@ -1799,13 +1797,13 @@ Vorschrift	die	Vorschriften	regulation
 Streben	das		striving	
 Motiv	das	Motive	motive	
 Verwalter	der	Verwalter	administrator	
-Zylinder	der	Zylinder	top hat	
+Zylinder	der	Zylinder	top hat	🎩
 Beruhigung	die		reassurance	
 Störung	die	Störungen	disturbance	
 Anstand	der		decency	
 Umschlag	der	Umschläge	envelope	
 Exemplar	das	Exemplare	specimen	
-Riss	der	Risse	rift	
+Riss	der	Risse	crack	
 Bezug	der	Bezüge	reference	
 Musikant	der	Musikanten	folk musician	
 Passagier	der	Passagiere	passenger	
@@ -1855,7 +1853,7 @@ Vorrat	der	Vorräte	supply
 Taille	die	Taillen	waist	
 Wohlwollen	das		goodwill	
 Händedruck	der	Händedrücke	handshake	🤝
-Residenz	die	Residenzen	residence	
+Residenz	die	Residenzen	royal residence	
 Araber	der	Araber	Arab	
 Gerede	das		idle talk	
 Versteck	das	Verstecke	hiding place	
@@ -1893,7 +1891,7 @@ Spatz	der	Spatzen	sparrow
 Hochachtung	die		high esteem	
 Aufsehen	das		stir	
 Pfahl	der	Pfähle	stake	
-Gerät	das	Geräte	implement	
+Gerät	das	Geräte	device	
 Entschlossenheit	die		determination	
 Tänzer	der	Tänzer	dancer	🕺
 Vorhaben	das	Vorhaben	undertaking	
@@ -1927,12 +1925,12 @@ Gabel	die	Gabeln	fork
 Geschwätz	das		prattle	
 Manuskript	das	Manuskripte	manuscript	
 Gewühl	das		throng	
-Flagge	die	Flaggen	ensign	
+Flagge	die	Flaggen	national flag	
 Wall	der	Wälle	rampart	
 Warnung	die	Warnungen	warning	⚠️
 Kluft	die	Klüfte	chasm	
 Leder	das		leather	
-Einbildung	die	Einbildungen	figment	
+Einbildung	die	Einbildungen	mere imagination	
 Abwechslung	die	Abwechslungen	variety	
 Öffnung	die	Öffnungen	opening	
 Kalb	das	Kälber	calf	
@@ -2062,7 +2060,7 @@ Chauffeur	der	Chauffeure	chauffeur
 Raub	der		robbery	
 Walzer	der	Walzer	waltz	
 Erbschaft	die	Erbschaften	legacy	
-Durcheinander	das		muddle	
+Durcheinander	das		mess	
 Erholung	die		relaxation	
 Börse	die	Börsen	purse	
 Trauung	die	Trauungen	wedding ceremony	
@@ -2112,11 +2110,11 @@ Einheit	die	Einheiten	unity
 Wohlgefallen	das		approbation	
 Gans	die	Gänse	goose	🪿
 Unternehmung	die	Unternehmungen	venture	
-Genick	das		scruff	
+Genick	das		back of neck	
 Nische	die	Nischen	niche	
 Samstag	der	Samstage	Saturday	
 Horde	die	Horden	horde	
-Kurs	der	Kurse	heading	
+Kurs	der	Kurse	course	
 Stachel	der	Stacheln	prickle	
 Anregung	die	Anregungen	stimulation	
 Schublade	die	Schubladen	drawer	
@@ -2140,7 +2138,7 @@ Holländer	der	Holländer	Dutchman
 Süßigkeit	die	Süßigkeiten	candy	🍬
 Traube	die	Trauben	grape	🍇
 Frist	die	Fristen	time limit	
-Schachtel	die	Schachteln	carton	
+Schachtel	die	Schachteln	small box	
 Absatz	der	Absätze	shoe heel	
 Spalt	der	Spalte	slit	
 Aberglaube	der		superstition	
@@ -2176,7 +2174,7 @@ Nelke	die	Nelken	carnation
 Feigheit	die		cowardice	
 Pfeiler	der	Pfeiler	pillar	
 Befürchtung	die	Befürchtungen	apprehension	
-Getöse	das		tumult	
+Getöse	das		roar	
 Speisezimmer	das	Speisezimmer	dining room	
 Speisesaal	der	Speisesäle	dining hall	
 Gestein	das	Gesteine	rocks	
@@ -2263,7 +2261,7 @@ Schacht	der	Schächte	shaft
 Oberin	die	Oberinnen	mother superior	
 Bildnis	das	Bildnisse	likeness	
 Taste	die	Tasten	piano key	
-Kur	die	Kuren	cure	
+Kur	die	Kuren	course of treatment	
 Aufsicht	die		supervision	
 Rückzug	der	Rückzüge	retreat	
 Akademie	die	Akademien	academy	
@@ -2297,7 +2295,7 @@ Schärfe	die		sharpness
 Technik	die	Techniken	technique	
 Sphäre	die	Sphären	realm	
 Tapete	die	Tapeten	wallpaper	
-Beschluss	der	Beschlüsse	decree	
+Beschluss	der	Beschlüsse	formal decision	
 Pächter	der	Pächter	tenant farmer	
 Vertrauen	das		trust	
 Verdruss	der		chagrin	
@@ -2337,7 +2335,7 @@ Gläubiger	der	Gläubiger	creditor
 Siegel	das	Siegel	seal	
 Aufzeichnung	die	Aufzeichnungen	record	
 Kränkung	die	Kränkungen	slight	
-Beistand	der	Beistände	assistance	
+Beistand	der		assistance	
 Salz	das		salt	🧂
 Anführer	der	Anführer	leader	
 Steg	der	Stege	footbridge	
@@ -2345,14 +2343,14 @@ Kost	die		fare
 Reigen	der	Reigen	round dance	
 Geheul	das		howling	
 Kerker	der	Kerker	dungeon	
-Eid	der	Eide	sworn oath	
+Eid	der	Eide	oath	
 Auswahl	die		selection	
 Zauberer	der	Zauberer	wizard	🧙
 Binde	die	Binden	bandage	
 Muschel	die	Muscheln	seashell	🐚
 Streichholz	das	Streichhölzer	matchstick	
 Podium	das	Podien	podium	
-Schwur	der	Schwüre	oath	
+Schwur	der	Schwüre	solemn oath	
 Pathos	das		pathos	
 Pinsel	der	Pinsel	paintbrush	🖌️
 Innerste	das		innermost being	
@@ -2376,19 +2374,19 @@ Affäre	die	Affären	love affair
 Intelligenz	die		intelligence	
 Unterlippe	die	Unterlippen	lower lip	
 Knöchel	der	Knöchel	ankle	
-Briefträger	der	Briefträger	postman	
+Briefträger	der	Briefträger	mail carrier	
 Gewimmel	das		swarming	
 Kenner	der	Kenner	connoisseur	
 Voraussetzung	die	Voraussetzungen	presupposition	
 Ungerechtigkeit	die	Ungerechtigkeiten	injustice	
 Wandel	der		shift	
-Auszeichnung	die	Auszeichnungen	distinction	
+Auszeichnung	die	Auszeichnungen	award	
 Leinen	das		linen	
 Schaufel	die	Schaufeln	shovel	🪏
 Sinnlichkeit	die		sensuality	
 Sommernacht	die	Sommernächte	summer night	
-Gesinde	das		menials	
-Plakat	das	Plakate	poster	🪧
+Gesinde	das		farm servants	
+Plakat	das	Plakate	poster	
 Leuchter	der	Leuchter	candlestick	
 Tonfall	der	Tonfälle	intonation	
 Lesen	das		reading	
@@ -2410,7 +2408,7 @@ Katholik	der	Katholiken	Catholic
 Stier	der	Stiere	bull	
 Gebrüll	das		bellowing	
 Zeitalter	das	Zeitalter	era	
-Erörterung	die	Erörterungen	debate	
+Erörterung	die	Erörterungen	detailed discussion	
 Kompliment	das	Komplimente	compliment	
 Feldherr	der	Feldherren	military commander	
 Reichstag	der	Reichstage	imperial parliament	
@@ -2420,11 +2418,11 @@ Fensterbrett	das	Fensterbretter	windowsill
 Ausstattung	die	Ausstattungen	equipment	
 Kanne	die	Kannen	pitcher	
 Rabe	der	Raben	raven	
-Erbitterung	die		embitterment	
+Erbitterung	die		bitter anger	
 Nuss	die	Nüsse	nut	
 Anforderung	die	Anforderungen	requirement	
 Behaglichkeit	die		coziness	
-Innigkeit	die		intimacy	
+Innigkeit	die		depth of feeling	
 Einwohner	der	Einwohner	resident	
 Einsatz	der	Einsätze	stakes	
 Konflikt	der	Konflikte	conflict	
@@ -2433,13 +2431,13 @@ Erschöpfung	die		exhaustion
 Feigling	der	Feiglinge	coward	
 Vornehmheit	die		gentility	
 Krach	der	Kräche	crash	
-Anliegen	das	Anliegen	petition	
+Anliegen	das	Anliegen	personal request	
 Küster	der	Küster	sexton	
-Genesung	die		convalescence	
+Genesung	die		recovery	
 Chaos	das		chaos	
 Gottheit	die	Gottheiten	deity	
 Barbier	der	Barbiere	barber	
-Ansprache	die	Ansprachen	oration	
+Ansprache	die	Ansprachen	short speech	
 Dorn	der	Dornen	thorn	
 Japaner	der	Japaner	Japanese	
 Nasenflügel	der	Nasenflügel	nostril	
@@ -2453,7 +2451,7 @@ Pole	der	Polen	Polish man
 Apotheke	die	Apotheken	pharmacy	
 Tyrann	der	Tyrannen	tyrant	
 Redaktion	die	Redaktionen	editorial office	
-Spieß	der	Spieße	spear	
+Spieß	der	Spieße	pike	
 Wende	die	Wenden	turning point	
 Rüstung	die	Rüstungen	armor	
 Kulisse	die	Kulissen	backdrop	
@@ -2470,7 +2468,7 @@ Lokomotive	die	Lokomotiven	locomotive
 Bergwald	der	Bergwälder	mountain forest	
 Felswand	die	Felswände	rock face	
 Lerche	die	Lerchen	lark	
-Landwirt	der	Landwirte	agriculturist	
+Landwirt	der	Landwirte	professional farmer	
 Senator	der	Senatoren	senator	
 Insekt	das	Insekten	insect	
 Kröte	die	Kröten	toad	
@@ -2484,7 +2482,7 @@ Ratschlag	der	Ratschläge	piece of advice
 Flanke	die	Flanken	flank	
 Ferse	die	Fersen	heel	
 Oberstleutnant	der	Oberstleutnants	lieutenant colonel	
-Verband	der	Verbände	dressing	
+Verband	der	Verbände	wound dressing	
 Büste	die	Büsten	bust	
 Schleppe	die	Schleppen	dress train	
 Heilige	der	Heiligen	saint	
@@ -2504,8 +2502,8 @@ Speck	der		bacon	🥓
 Sensation	die	Sensationen	sensational event	
 Individuum	das	Individuen	individual	
 Ehrlichkeit	die		honesty	
-Mitgefühl	das		fellow feeling	
-Verderben	das		perdition	
+Mitgefühl	das		sympathy	
+Verderben	das		utter ruin	
 Obstbaum	der	Obstbäume	fruit tree	
 Aufstand	der	Aufstände	uprising	
 Ringen	das		struggle	
@@ -2560,7 +2558,7 @@ Missverständnis	das	Missverständnisse	misunderstanding
 Brocken	der	Brocken	chunk	
 Portemonnaie	das	Portemonnaies	coin purse	👛
 Muse	die	Musen	muse	
-Sonnenaufgang	der	Sonnenaufgänge	sunrise	🌅
+Sonnenaufgang	der	Sonnenaufgänge	sunrise	
 Biegung	die	Biegungen	bend	
 Zoll	der	Zoll	inch	
 Spuk	der		haunting	
@@ -2570,9 +2568,9 @@ Kolonie	die	Kolonien	colony
 Geschicklichkeit	die		dexterity	
 Anwandlung	die	Anwandlungen	impulse	
 Eigenart	die	Eigenarten	distinctiveness	
-Brillant	der	Brillanten	brilliant	
+Brillant	der	Brillanten	cut diamond	
 Zeugin	die	Zeuginnen	female witness	
-Granate	die	Granaten	grenade	
+Granate	die	Granaten	artillery shell	
 Spital	das	Spitäler	infirmary	
 Handlungsweise	die	Handlungsweisen	way of acting	
 Apfelbaum	der	Apfelbäume	apple tree	
@@ -2583,14 +2581,14 @@ Präsidentin	die	Präsidentinnen	female president
 Taufe	die	Taufen	baptism	
 Stabsarzt	der	Stabsärzte	staff surgeon	
 Tischtuch	das	Tischtücher	tablecloth	
-Maßnahme	die	Maßnahmen	measures	
+Maßnahme	die	Maßnahmen	measure taken	
 Krampf	der	Krämpfe	cramp	
 Vorstadt	die	Vorstädte	suburb	
 Gemüse	das		vegetables	
 Krankenhaus	das	Krankenhäuser	hospital	🏥
 Aristokrat	der	Aristokraten	aristocrat	
 Geschäftsmann	der	Geschäftsleute	businessman	
-Zusammensein	das		togetherness	
+Zusammensein	das		being together	
 Sendung	die	Sendungen	calling	
 Verwaltung	die	Verwaltungen	administration	
 Marschall	der	Marschälle	marshal	
@@ -2666,7 +2664,7 @@ Philister	der	Philister	philistine
 Selbständigkeit	die		independence	
 Mehl	das		flour	
 Logik	die		logic	
-Phrase	die	Phrasen	phrase	
+Phrase	die	Phrasen	empty phrase	
 Spielmann	der	Spielleute	minstrel	
 Spion	der	Spione	spy	
 Zofe	die	Zofen	lady's maid	
@@ -2679,14 +2677,14 @@ Schimpf	der		affront
 Krankenzimmer	das	Krankenzimmer	sickroom	
 Pöbel	der		mob	
 Annäherung	die	Annäherungen	approach	
-Schonung	die		preservation	
+Schonung	die		gentle treatment	
 Widerhall	der		reverberation	
 Brausen	das		roaring	
 Vollmond	der	Vollmonde	full moon	🌕
 Tau	der		dew	
 Gletscher	der	Gletscher	glacier	
 Zwerg	der	Zwerge	dwarf	
-Rosenkranz	der	Rosenkränze	rosary	📿
+Rosenkranz	der	Rosenkränze	rosary	
 Parkett	das	Parkette	parquet	
 Butterbrot	das	Butterbrote	bread and butter	
 Halbdunkel	das		semi-darkness	
@@ -2705,7 +2703,7 @@ Sozialdemokrat	der	Sozialdemokraten	Social Democrat
 Schwimmer	der	Schwimmer	swimmer	🏊
 Speicher	der	Speicher	granary	
 Kundschaft	die		clientele	
-Gelassenheit	die		equanimity	
+Gelassenheit	die		serenity	
 Baby	das	Babys	baby	👶
 Bedrängnis	die	Bedrängnisse	predicament	
 Schwadron	die	Schwadronen	squadron	
@@ -2718,7 +2716,7 @@ Päckchen	das	Päckchen	packet
 Rückseite	die	Rückseiten	rear	
 Vorsehung	die		providence	
 Bankdirektor	der	Bankdirektoren	bank director	
-Lebensmittel	das	Lebensmittel	foodstuffs	
+Lebensmittel	das	Lebensmittel	groceries	
 Vorgänger	der	Vorgänger	predecessor	
 Bildhauer	der	Bildhauer	sculptor	
 Schütze	der	Schützen	marksman	
@@ -2729,7 +2727,7 @@ Diamant	der	Diamanten	diamond	💎
 Erbteil	das	Erbteile	share of inheritance	
 Muße	die		leisure	
 Qualität	die	Qualitäten	quality	
-Tumult	der	Tumulte	commotion	
+Tumult	der	Tumulte	tumult	
 Kanapee	das	Kanapees	settee	
 Gemisch	das	Gemische	mix	
 Straßenecke	die	Straßenecken	street corner	
@@ -2784,7 +2782,7 @@ Bettdecke	die	Bettdecken	duvet
 Feuerschein	der		firelight	
 Gleichnis	das	Gleichnisse	parable	
 Gurgel	die	Gurgeln	gullet	
-Aufwand	der		outlay	
+Aufwand	der		effort and expense	
 Dialekt	der	Dialekte	dialect	
 Flieder	der	Flieder	lilac	
 Besitzung	die	Besitzungen	landed property	
@@ -2798,28 +2796,28 @@ Organisation	die	Organisationen	organization
 Spanier	der	Spanier	Spaniard	
 Aufgebot	das	Aufgebote	contingent	
 Bass	der	Bässe	bass	
-Speer	der	Speere	javelin	
+Speer	der	Speere	spear	
 Entlassung	die	Entlassungen	dismissal	
 Zeitpunkt	der	Zeitpunkte	point in time	
 Stöhnen	das		groaning	
 Prozession	die	Prozessionen	procession	
 Aufschrift	die	Aufschriften	label	
 Beachtung	die		heed	
-Schüchternheit	die		bashfulness	
+Schüchternheit	die		shyness	
 Steuermann	der	Steuermänner	helmsman	
 Episode	die	Episoden	episode	
 Ortschaft	die	Ortschaften	locality	
 Überwindung	die		overcoming	
 Eingebung	die	Eingebungen	inspiration	
-Geschirr	das		crockery	
+Geschirr	das		dishes	
 Westentasche	die	Westentaschen	vest pocket	
 Besorgung	die	Besorgungen	errand	
 Anflug	der	Anflüge	tinge	
 Hoch	das	Hochs	cheer	
 Insasse	der	Insassen	occupant	
-Kutte	die	Kutten	cowl	
+Kutte	die	Kutten	monk's habit	
 Schutt	der		debris	
-Kostbarkeit	die	Kostbarkeiten	valuable	
+Kostbarkeit	die	Kostbarkeiten	precious object	
 Schulkind	das	Schulkinder	schoolchild	
 Harfe	die	Harfen	harp	🪉
 Erzähler	der	Erzähler	narrator	
@@ -2844,14 +2842,14 @@ Ausgleich	der		compensation
 Lotse	der	Lotsen	ship's pilot	
 Besen	der	Besen	broom	🧹
 Armband	das	Armbänder	bracelet	
-Equipage	die	Equipagen	equipage	
+Equipage	die	Equipagen	elegant carriage	
 Tagewerk	das		day's work	
 Enkelin	die	Enkelinnen	granddaughter	
 Umwelt	die		environment	
 Torf	der		peat	
 Birne	die	Birnen	pear	🍐
-Gleichmut	der		imperturbability	
-Anstoß	der	Anstöße	stimulus	
+Gleichmut	der		equanimity	
+Anstoß	der	Anstöße	nudge	
 Bucht	die	Buchten	bay	
 Ausdauer	die		endurance	
 Ergebenheit	die		devotedness	
@@ -2864,7 +2862,7 @@ Ansturm	der	Anstürme	onslaught
 Herzogtum	das	Herzogtümer	duchy	
 Eule	die	Eulen	owl	🦉
 Regierungsrat	der	Regierungsräte	government councilor	
-Gewebe	das	Gewebe	tissue	
+Gewebe	das	Gewebe	woven fabric	
 Geleit	das		escort	
 Nässe	die		wetness	
 Umkreis	der	Umkreise	radius	
@@ -2882,7 +2880,7 @@ Sanitätsrat	der	Sanitätsräte	medical councilor
 Eigensinn	der		stubbornness	
 Äther	der		ether	
 Veranstaltung	die	Veranstaltungen	organized event	
-Helligkeit	die		luminosity	
+Helligkeit	die		brightness	
 Maßstab	der	Maßstäbe	yardstick	
 Einbruch	der	Einbrüche	burglary	
 Pritsche	die	Pritschen	plank bed	
@@ -2999,3 +2997,5 @@ Baumeister	der	Baumeister	master builder
 Millionär	der	Millionäre	millionaire	
 Gewölk	das		mass of clouds	
 Koketterie	die		coquetry	
+Anekdote	die	Anekdoten	anecdote	
+Ausschnitt	der	Ausschnitte	neckline	

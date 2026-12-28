@@ -13,7 +13,7 @@ Urgroßmutter	noun	no		relational
 Knirps	noun	no		a character word (a small boy shows no more than Junge)
 Cent	noun	no		abstract (a unit of money; a coin shows no value without numbers, Geldstück)
 Kaninchen	noun	yes	a small brown rabbit with long upright ears and a white fluffy tail, sitting in short grass	
-Purzelbaum	noun	yes	a boy of about eight with short red hair rolling head over heels in a forward somersault on the grass, upside down mid-roll	near: Luftsprung
+Purzelbaum	noun	yes	a child in the middle of a somersault on the grass, rolling on the rounded back, bent legs and feet up in the air, chin on the chest, a curved arrow showing the roll	near: Luftsprung
 Kuhstall	noun	scene	the inside of a wooden cowshed: brown-and-white cows standing in a row of stalls on straw, a hay rack above them	near: Pferdestall, Schweinestall, Hühnerstall
 Wespe	noun	yes	a wasp with a slim yellow-and-black striped body, a narrow waist and clear wings, seen from above	near: Hummel
 Schulhaus	noun	no		duplicates Schulgebäude
@@ -101,7 +101,7 @@ Schafherde	noun	scene	a large flock of woolly cream-coloured sheep grazing close
 Bodenkammer	noun	scene	a small attic room under a steep sloping wooden roof with a little window, a narrow bed and an old wooden chest	near: Verschlag, Heuboden
 Küchlein	noun	yes	a fluffy yellow baby chick with a small orange beak, standing	near: Henne
 Tannenwipfel	noun	no		a part; the top of a fir is drawn as a whole fir (Tannenbaum)
-Holzhauer	noun	yes	a strong man of about forty with a red beard and a checked shirt, a woodcutter swinging an axe into a tree trunk	near: Zimmermann, Tischler
+Holzhauer	noun	yes	a bearded woodcutter in a checked shirt standing beside a stack of logs, one axe resting on his shoulder	near: Zimmermann, Tischler
 Pappschachtel	noun	yes	an open brown cardboard box with its four flaps folded up	
 Füllen	noun	yes	a young brown foal with long thin wobbly legs, a short fuzzy mane and a brush-like tail	near: Braune
 Pflegekind	noun	no		relational
@@ -319,7 +319,7 @@ Pferdestall	noun	scene	the inside of a horse stable: two brown horses in wooden 
 Hintertreppe	noun	no		relational (back stairs look like any stairs)
 Wandersmann	noun	yes	a middle-aged man with a brown beard, a wayfarer in a felt hat and sturdy boots with a walking stick and a knapsack, walking along a country path	near: Landstreicher, Reisende, Fußgänger
 Schneider	noun	yes	an older man with grey hair and round spectacles, a tailor with a tape measure around his neck, sewing a jacket by hand	near: Näharbeit
-Spinnrad	noun	yes	an old wooden spinning wheel with a large spoked wheel, a foot treadle and a spindle	
+Spinnrad	noun	yes	an old wooden spinning wheel on three legs with a large spoked wheel, a treadle and a bundle of wool on its distaff	
 Regenschauer	noun	no		duplicates Regenwetter
 Pflaume	noun	yes	a dark purple oval plum with a dusty bloom and a short stem	near: Pfirsich, Pflaumenbaum
 Freudenträne	noun	no		abstract (a face shows a feeling, not which)
@@ -386,7 +386,7 @@ Anemone	noun	yes	a single deep violet anemone flower with broad rounded petals a
 Närrin	noun	no		a trait, not a look
 Wohlbehagen	noun	no		abstract (state)
 Rasenplatz	noun	scene	a neatly mowed flat green lawn with light and dark mowing stripes, edged by a gravel path	near: Wiesengrund, Waldwiese, Weideplatz
-Gewächs	noun	no		any plant; reads as Blumentopf or Schößling
+Gewächs	noun	no		any plant; reads as Blumentopf or Schössling
 Pate	noun	no		relational
 Geck	noun	yes	a young man with slicked black hair and a waxed curled moustache, a dandy in a tight striped tailcoat, top hat, monocle and cane, nose in the air	near: Prahlhans
 Umstehende	noun	no		people in general (a role by position only)
@@ -437,7 +437,7 @@ Pflegebefohlene	noun	no		relational
 Hundegebell	noun	no		a sound (a barking dog reads as Hofhund)
 Zuckerdose	noun	yes	a round porcelain sugar bowl with a lid and two handles, painted with blue flowers, two sugar cubes beside it	near: Sparbüchse, Milchtopf
 Rosenknospe	noun	yes	a single closed red rosebud on a short thorny green stem with two leaves	near: Rosenstrauch
-Pille	noun	yes	three small round pink pills lying together, close up	near: Arznei
+Pille	noun	yes	a few small round white tablets with a score line beside an open brown pill bottle	near: Arznei
 Redlichkeit	noun	no		abstract
 Flurtür	noun	no		duplicates Zimmertür
 Rosenstrauch	noun	yes	a rosebush covered with open pink roses, many thorny branches growing straight from the ground	near: Rosenknospe, Gesträuch
@@ -451,7 +451,7 @@ Postbote	noun	yes	a middle-aged red-haired man with a moustache, a postman in a 
 Dreistigkeit	noun	no		abstract
 Ballspiel	noun	scene	a boy of about eight with a brown fringe and a girl of about seven with blond pigtails throwing a big red ball to each other on a lawn	near: Wettlauf, Kartenspiel
 Verkäufer	noun	scene	a middle-aged man with sandy hair and a broad moustache, a market seller in a green apron behind a wooden stall of apples and cabbages, handing over a paper bag	near: Metzger
-Schößling	noun	yes	a young green shoot with a few tender leaves sprouting from a patch of brown soil	near: Gewächs, Ranke, Grashalm
+Schössling	noun	yes	a young green shoot with a few tender leaves sprouting from a patch of brown soil	near: Gewächs, Ranke, Grashalm
 Kupfermünze	noun	no		duplicates Geldstück
 Windsbraut	noun	no		duplicates Orkan
 Zubereitung	noun	no		abstract
@@ -472,7 +472,7 @@ Fürsprache	noun	no		abstract
 Schuljugend	noun	scene	a group of schoolchildren of about nine, blond, red-haired and dark-haired boys and girls with satchels on their backs, walking together along a village road	near: Kinderschar, Mitschüler
 Blätterdach	noun	scene	looking straight up from the forest floor at a dense green canopy of leaves overhead, sunlight glinting through, tree trunks rising at the edges	near: Laubwerk, Baumwipfel
 Schatzkammer	noun	scene	a stone vault filled with open treasure chests overflowing with gold coins, a jewelled crown and golden goblets	near: Besitztum
-Zahnweh	noun	scene	a young man with tousled brown hair holding his swollen cheek, a cloth tied around his jaw with a knot on top of his head, looking miserable	near: Unwohlsein, Kränklichkeit
+Zahnweh	noun	scene	a sad child with one swollen cheek, a white cloth tied under the chin and knotted on top of the head, hand on the cheek	near: Unwohlsein, Kränklichkeit
 Lehrmeisterin	noun	no		a role with no plain dress or tool
 Küchenjunge	noun	scene	a boy of about thirteen with short black hair in a blue apron and cap, peeling potatoes over a pot in a kitchen	near: Hirtenbube, Zimmermädchen
 Schultheiß	noun	no		a role with no plain dress or tool
@@ -502,7 +502,7 @@ Reisig	noun	yes	a bundle of thin dry brown twigs tied together with a cord	near:
 Rosine	noun	yes	a few dark-brown wrinkled raisins, close up	near: Feige, Pflaume
 Erlöser	noun	no		sensitive (religious)
 Abendschein	noun	no		abstract (light at a time of day)
-Nebelschleier	noun	scene	thin bands of pale grey mist drifting low across a green valley in front of distant blue hills	near: Staubwolke, Rauchsäule
+Nebelschleier	noun	scene	thin half-transparent veils of white mist drifting low over a green meadow, dark trees showing faintly through them	near: Staubwolke, Rauchsäule
 Morgenrock	noun	yes	a long dark-red quilted dressing gown with a shawl collar and a tied belt, hanging on a hook	near: Nachtgewand
 Kinnbacke	noun	no		body part not shown on its own (a jaw reads as a face; near: Rachen)
 Spatenstich	noun	no		an action; a spade in the soil reads as Spaten
@@ -557,7 +557,7 @@ Geläute	noun	no		a sound (bells read as Kirchenglocke)
 Abkunft	noun	no		abstract
 Gekicher	noun	no		a sound
 Lockenkopf	noun	no		a person's look; every figure has some hair style
-Glasscherbe	noun	yes	a single jagged shard of broken green bottle glass with sharp edges	
+Glasscherbe	noun	yes	a broken window with a big jagged hole in its pane, and one large pointed shard of glass lying in front of it	
 Residenzstadt	noun	no		a kind of town not shown plainly (near: Handelsstadt, Weiler)
 Ansteckung	noun	no		abstract
 Zielscheibe	noun	yes	a round archery target with red, blue and yellow rings and an arrow stuck in its centre	near: Geschoss
@@ -575,7 +575,7 @@ Tollkühnheit	noun	no		abstract
 Angelrute	noun	yes	a long bamboo fishing rod with a reel and a thin line ending in a hook	near: Angelhaken, Köder
 Oberhand	noun	no		abstract
 Unterkommen	noun	no		abstract (near: Unterkunft, Obdach)
-Krume	noun	yes	a small scatter of golden bread crumbs on a dark wooden table, close up, no bread	near: Speiserest
+Krume	noun	yes	a slice of brown bread on a table with a few small bread crumbs scattered beside it	near: Speiserest
 Gittertor	noun	yes	a tall ornate black wrought-iron gate with curling scrollwork, closed between two stone pillars	near: Eisengitter, Hoftor, Gartentür
 Arbeitstag	noun	no		abstract (time word)
 Gruft	noun	no		sensitive (burial)
@@ -596,7 +596,7 @@ Esser	noun	no		a trait (a good eater)
 Waldbaum	noun	yes	a single tall leafy tree with a straight brown trunk and a round green crown	near: Eichbaum, Baumgruppe, Ulme, Esche, Erle
 Lobpreisung	noun	no		abstract
 Hochgenuss	noun	no		abstract
-Wintersaat	noun	scene	a brown field in winter with straight rows of short green grain shoots poking up through patches of snow	near: Getreide, Schneefeld, Schößling
+Wintersaat	noun	scene	a brown field in winter with straight rows of short green grain shoots poking up through patches of snow	near: Getreide, Schneefeld, Schössling
 Gewandtheit	noun	no		abstract
 Garn	noun	yes	a ball of thick red wool yarn with a loose end trailing away	near: Bindfaden, Strickzeug, Strang
 Orkan	noun	scene	a hurricane: tall trees bent far over, branches and roof tiles flying through the air under black swirling clouds, no rain	near: Windsbraut, Nordwind, Westwind
@@ -621,7 +621,7 @@ Nachbarhaus	noun	no		relational (a house; the neighbour relation is not visible)
 Eisengitter	noun	yes	a square grating of thick crossed black iron bars set into a grey stone wall	near: Gittertor, Kammerfenster
 Lieblingsplatz	noun	no		abstract
 Einmaleins	noun	no		abstract (would need numbers)
-Wettlauf	noun	scene	a boy of about ten with black hair and a girl of about ten with red braids running side by side in a race across a meadow	near: Gelaufe, Ballspiel
+Wettlauf	noun	scene	three children running side by side in the same direction towards a red finishing ribbon	near: Gelaufe, Ballspiel
 Brandgeruch	noun	no		a smell
 Platzregen	noun	no		duplicates Regenwetter
 Auflauf	noun	no		abstract (a crowd gathering)
@@ -654,7 +654,7 @@ Nachtzeit	noun	no		abstract (time word)
 Aal	noun	yes	a long slippery olive-green eel swimming through blue water among green water plants, a thin fin along its back, two tiny fish nearby	near: Barsch, Regenwurm
 Hinrichtung	noun	no		sensitive (execution)
 Hohngelächter	noun	no		a sound
-Truthahn	noun	yes	a turkey cock with a fanned tail of bronze feathers, a bare red head and a dangling red wattle	near: Pfau
+Truthahn	noun	yes	one single turkey seen from the side, fanned brown tail, bare head and long red wattle, two legs	near: Pfau
 Abgabe	noun	no		abstract
 Dienstpersonal	noun	no		a collective (near: Bediente, Zimmermädchen)
 Vorleser	noun	scene	an older man with grey hair and a beard reading aloud from an open book to a blond boy and a dark-haired girl of about six sitting at his feet	near: Leserin, Zuhörerin
@@ -747,12 +747,12 @@ Herzensfreude	noun	no		emotion
 Seiltänzer	noun	yes	a young man with a black moustache in a striped circus costume balancing on a high tightrope, holding a long balancing pole	
 Fingerzeig	noun	no		abstract: a hint
 Bearbeitung	noun	no		abstract
-Kellertreppe	noun	scene	steep narrow stone steps leading down through an open wooden hatch into a dark cellar, a lantern on the top step	near: Hintertreppe, Freitreppe, Treppenstufe
+Kellertreppe	noun	scene	an open wooden hatch in a floor, stone steps leading down through the opening into a dark cellar, seen from above	near: Hintertreppe, Freitreppe, Treppenstufe
 Verschluss	noun	no		generic fastening (lid, clasp or buckle)
 Urwald	noun	scene	a dense, dark primeval forest with huge moss-covered trunks, fallen logs, ferns and hanging vines	near: Wildnis, Tannenwald, Waldung
 Gestell	noun	no		a generic frame or rack; reads as a shelf
 Erhöhung	noun	no		abstract: any raised spot; near Erdhaufen
-Keule	noun	yes	a big wooden club on its own, a thin handle widening into a thick, knobbly round head, like a giant's club	near: Knüppel, Stecken
+Keule	noun	yes	a caveman's club shaped like a bowling pin, dark brown rough wood, thin grip at the bottom wrapped in leather, thick rounded top	near: Knüppel, Stecken
 Unglücksfall	noun	no		abstract
 Verheiratung	noun	no		an event; reads as a wedding
 Reisende	noun	no		a person by situation; near Wandersmann, Mitreisende
@@ -796,7 +796,7 @@ Einquartierung	noun	no		abstract
 Esche	noun	no		duplicates Waldbaum
 Hofhund	noun	scene	a big shaggy brown farm dog on a chain, sitting in front of its wooden kennel in a farmyard	near: Spitz, Dogge, Pudel
 Köder	noun	no		bait on a hook reads as Angelhaken or Regenwurm
-Luchs	noun	yes	a lynx with black tufted ear tips, spotted tawny fur, side whiskers and a short stubby tail	
+Luchs	noun	yes	the head and chest of a lynx, orange-grey spotted fur, pointed ears with a small black tuft of hair on each tip, long white fur on its cheeks	
 Blitzstrahl	noun	yes	a single jagged yellow lightning bolt striking down from a dark grey storm cloud	near: Donnerschlag
 Räuberhauptmann	noun	scene	a robber chief, a burly man with a bushy black beard and wide black feathered hat, pointing ahead, two young robbers behind him, one red-haired, one bald	near: Seeräuber, Einbrecher
 Hautfarbe	noun	no		sensitive
@@ -818,7 +818,7 @@ Märchenbuch	noun	no		duplicates Bilderbuch
 Kaffeekanne	noun	yes	a tall blue enamel coffeepot with a long curved spout, a handle and a lid	near: Wasserkrug, Milchtopf
 Brandstätte	noun	scene	the blackened, burnt-out ruins of a small house, charred beams and a fallen roof, thin smoke still rising	near: Feuersbrunst, Rauchsäule
 Erkenntlichkeit	noun	no		abstract
-Balgerei	noun	scene	two boys of about eight, one red-haired and one black-haired, wrestling and tumbling playfully on the grass	near: Zank, Gefecht
+Balgerei	noun	scene	two boys wrestling on the ground and rolling over each other, clothes rumpled, dust flying	near: Zank, Gefecht
 Mondscheibe	noun	yes	a big round full moon, pale yellow with soft grey craters, on a small patch of dark blue night sky	near: Mondenschein, Himmelszelt
 Säge	noun	yes	a handsaw with a wooden handle and a long toothed steel blade	
 Schaukel	noun	yes	an empty wooden swing seat hanging on two ropes from a thick tree branch	near: Spielplatz
@@ -833,7 +833,7 @@ Schneemasse	noun	no		a heap of snow reads as Schneefeld
 Talglicht	noun	yes	a short, thick, yellowish candle burning in a simple tin candleholder with a finger loop	near: Lichtschimmer
 Rüge	noun	no		abstract: speech
 Lichtstrahl	noun	scene	a single bright beam of sunlight falling through a small high window into a dark stone room	near: Lichtschimmer
-Staubwolke	noun	scene	a low wide cloud of grey-brown dust billowing up behind a horse-drawn cart driving along a dry dirt road	near: Rauchsäule
+Staubwolke	noun	scene	a horse and cart galloping along a dry dirt road, a large light-brown cloud of dust swirling up behind the wheels	near: Rauchsäule
 Hochzeitstag	noun	no		a date; time
 Zank	noun	no		a quarrel; speech, reads as Balgerei
 Würdenträger	noun	no		rank not visible
@@ -955,7 +955,7 @@ Verzögerung	noun	no		abstract
 Mädchenkopf	noun	no		reads as a girl; near Lockenkopf, Mädchengestalt
 Unterlage	noun	no		abstract
 Rockärmel	noun	no		a part; a sleeve is drawn as the whole garment
-Wachtposten	noun	yes	a young man with short dark hair, a sentry in a blue coat and helmet, standing guard with a rifle beside a red-and-white striped sentry box	near: Schildwache, Polizeidiener
+Wachtposten	noun	yes	a sentry in a blue uniform standing at attention beside a red and white striped sentry box, rifle on his shoulder	near: Schildwache, Polizeidiener
 Förmlichkeit	noun	no		abstract
 Nähzeug	noun	yes	an open sewing box with spools of coloured thread, needles in a pincushion, small scissors and a thimble	near: Nähtisch, Strickzeug, Fingerhut
 Einklang	noun	no		abstract
@@ -1005,7 +1005,7 @@ aufmachen	verb	scene	a young woman with a long brown braid pulling a heavy woode
 hinaufklettern	verb	scene	a little girl with dark brown pigtails climbing up a wooden ladder toward an open hayloft, one hand reaching for the next rung	near: erklettern, ersteigen, hinaufschwingen
 daherkommen	verb	no		direction toward the speaker cannot be shown; a walking figure reads as heimgehen
 probieren	verb	no		abstract (try out)
-melken	verb	scene	an old man with grey hair and a grey beard on a three-legged stool, milking a brown goat into a wooden pail	
+melken	verb	scene	a milkmaid in a headscarf sitting on a low stool at the back half of a cow, milking the udder with both hands into a wooden bucket below it	
 niedersetzen	verb	no		duplicates hinsetzen
 umschauen	verb	yes	a middle-aged woman with short grey hair standing in an open meadow, turning her head to look around, one hand shading her eyes	near: umherspähen, ausschauen, anschauen
 niesen	verb	yes	a young man with ginger hair and a ginger beard sneezing hard into a blue handkerchief, eyes squeezed shut, head jerked forward	
@@ -1077,7 +1077,7 @@ anstimmen	verb	no		starting a song shows only singing
 aufessen	verb	no		duplicates schmausen; finishing shows only as an empty plate
 fortdauern	verb	no		abstract
 verleben	verb	no		abstract (time)
-stibitzen	verb	scene	a small brown monkey sneaking a banana out of the basket of an old man with grey hair who is looking the other way	near: naschen
+stibitzen	verb	scene	a boy sneaking a cookie out of a jar on the table behind the back of a woman at the stove	near: naschen
 dableiben	verb	no		abstract
 hüpfen	verb	yes	a little girl with ginger pigtails hopping on one leg, the other foot tucked up behind her	near: herumhüpfen, herumspringen
 hinsetzen	verb	yes	an elderly woman with silver hair in a bun lowering herself onto a wooden bench, knees half bent, one hand reaching back to the seat	near: niedersetzen, beisammensitzen, niederkauern
@@ -1085,7 +1085,7 @@ lecken	verb	scene	a small ginger kitten lapping milk from a blue saucer with its
 schnarchen	verb	yes	a heavy middle-aged man with black hair and a bushy black moustache asleep on his back in bed, mouth wide open, snoring	near: verschlafen
 hinunterspringen	verb	yes	a teenage girl with a short black bob jumping down from a high stone wall, mid-air, knees bent, arms out	near: hineinspringen, hüpfen, hinunterlaufen
 losstürzen	verb	no		direction not shown
-nachlaufen	verb	scene	a young woman with curly red hair running after her straw hat as the wind blows it away ahead of her	near: nachsetzen, nacheilen, nachfolgen
+nachlaufen	verb	scene	a child running with outstretched arms after a hat that the wind blows along in front of it	near: nachsetzen, nacheilen, nachfolgen
 hinausschlüpfen	verb	no		direction not shown
 zappeln	verb	scene	a small silver fish wriggling on the end of a fishing line, body curved, water drops flying	
 herumfliegen	verb	no		direction not shown
@@ -1096,11 +1096,11 @@ grämen	verb	no		emotion
 meckern	verb	yes	a brown goat with its head raised and mouth wide open, bleating	near: miauen, bellen
 fortmachen	verb	no		duplicates davonlaufen
 entschlüpfen	verb	no		duplicates davonlaufen
-fortziehen	verb	scene	a little girl with brown braids tugging an elderly woman with white hair along by the hand, leaning forward as she pulls	near: herbeiziehen, hinaufziehen
+fortziehen	verb	scene	a mother walking to the left, pulling her reluctant child away by the hand from a toy shop window, the child leaning back and looking back at the toys	near: herbeiziehen, hinaufziehen
 eingewöhnen	verb	no		abstract
 kreischen	verb	no		sound; an open mouth or beak reads as hinunterrufen
 backen	verb	scene	a middle-aged man with short blond hair and a moustache sliding loaves of bread into a hot brick oven on a long wooden peel	near: verzieren
-hinaufziehen	verb	scene	a young boy with brown hair under a red woolly hat pulling a wooden sled up a snowy hill by its rope, leaning forward	near: fortziehen, herbeiziehen
+hinaufziehen	verb	scene	a boy sitting on a thick tree branch and holding a rope with both hands, a basket of apples hanging at the lower end of the rope above the ground, a big arrow beside the basket pointing up	near: fortziehen, herbeiziehen
 hinunterrufen	verb	scene	a little girl with black braids leaning out of a hayloft opening, hands cupped around her mouth, calling down to a grey-haired old man below	near: nachrufen, entgegenrufen, hineinrufen, herbeirufen, kreischen
 herumsuchen	verb	scene	a middle-aged man with short grey hair rummaging through a big cloth bag, one arm deep inside, searching	near: durchsuchen, herumwühlen
 herauslassen	verb	no		letting out reads as aufmachen; the animal leaving reads as a fly or run verb
@@ -1155,7 +1155,7 @@ herunterholen	verb	no		taking down looks like putting up in a still picture
 verpflegen	verb	no		abstract (providing food)
 zurückbringen	verb	no		duplicates herbeiholen
 hineinfahren	verb	no		direction not shown
-anzischen	verb	scene	a grey goose stretching its neck forward and hissing at a little boy with black hair, beak wide open	near: miauen, meckern
+anzischen	verb	scene	an angry goose with its neck stretched low and beak wide open hissing at a frightened child who steps back	near: miauen, meckern
 hinzeigen	verb	yes	a young woman with shoulder-length chestnut hair pointing with her outstretched arm and index finger at something far away	near: ermahnen
 hineinsehen	verb	scene	a girl of about eight with a brown ponytail peering into a hole in a hollow tree trunk, face close to the opening	near: hineingucken, hineinstarren, hervorgucken
 zueilen	verb	no		direction not shown
@@ -1170,7 +1170,7 @@ baumeln	verb	no		only a pose (hanging loosely)
 herbeiziehen	verb	no		duplicates fortziehen
 herumschwingen	verb	no		circling cannot be shown in a still picture; reads as umhertanzen
 zusammendrehen	verb	no		shows only a twisted cloth; a pose
-kratzen	verb	yes	a scruffy brown dog sitting and scratching behind its ear with a hind paw	near: scharren
+kratzen	verb	yes	a cat standing on its hind legs, scratching the side of a red armchair with its front claws, long torn scratch marks in the cloth	near: scharren
 ausschicken	verb	no		abstract (sending)
 aufheitern	verb	no		emotion
 schallen	verb	no		sound; abstract
@@ -1229,12 +1229,12 @@ auflauern	verb	no		only a pose (waiting in hiding)
 fehltreten	verb	no		duplicates hinfallen
 mitessen	verb	no		duplicates schmausen
 kauen	verb	scene	a young boy with spiky dark hair chewing with both cheeks bulging, a half-eaten pear in his hand	near: beißen, schmausen
-aufladen	verb	scene	a strong young man with a brown crew cut heaving a heavy grain sack up onto a horse cart	near: heimtragen
+aufladen	verb	scene	a man standing on the ground and heaving a sack onto an open wooden cart that already holds a few sacks	near: heimtragen
 herauftönen	verb	no		sound
 anschicken	verb	no		abstract
 geigen	verb	scene	an elderly man with wild grey hair playing the violin, bow drawn across the strings, eyes closed	
-hineinkriechen	verb	scene	a little girl with a short brown bob crawling on hands and knees into a small orange tent	near: krabbeln, hineinschlüpfen
-herumwühlen	verb	yes	a pink pig rooting around in brown mud with its snout, mud splashing	near: herumsuchen, scharren
+hineinkriechen	verb	scene	a child seen from behind crawling on hands and knees into a small tent, head and shoulders already inside	near: krabbeln, hineinschlüpfen
+herumwühlen	verb	yes	a pig with its snout pushed deep into the soil, digging up earth, clods flying	near: herumsuchen, scharren
 beißen	verb	scene	a young woman with dark curly hair biting into a big red apple, her teeth sunk into it	near: kauen, schnappen
 herausstecken	verb	yes	a cheeky little girl with red pigtails sticking her tongue far out	near: schielen, hervorgucken
 spitzen	verb	no		only a pose (ears raised)
@@ -1290,7 +1290,7 @@ hereinlachen	verb	no		the sun shining in; no figure acting
 mitlachen	verb	no		relational (laughing along); a laughing face does not show it
 aufschließen	verb	scene	an elderly woman with curly grey hair turning a large iron key in the keyhole of a wooden front door	near: aufmachen, einsperren
 nacheilen	verb	no		duplicates nachlaufen
-flechten	verb	scene	a young woman with dark hair braiding the long blond hair of a little girl into a thick plait	near: kämmen
+flechten	verb	scene	close-up from behind of two hands braiding a girl's long brown hair into a plait, three strands held between the fingers	near: kämmen
 bestürmen	verb	no		speech (pressing with questions)
 entgegenspringen	verb	no		direction not shown
 einjagen	verb	no		abstract (striking fear)

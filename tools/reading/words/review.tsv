@@ -50,7 +50,7 @@ alsobald	adv	keep	adv	alsbald	forthwith	lemma: alsobald is the old form of alsba
 alspassen	verb	keep	verb	passen	fit	lemma
 alt	adj	keep	adj	alt	old	
 Alter	noun	keep	noun	das Alter	old age	
-anbieten	verb	keep	verb	anbieten	proffer	
+anbieten	verb	keep	verb	anbieten	offer	
 Anblick	noun	keep	noun	der Anblick	sight	
 anbrechen	verb	keep	verb	anbrechen	dawn	
 anderer	adj	keep	adj	andere	other	
@@ -64,14 +64,16 @@ angehen	verb	keep	verb	angehen	commence
 angehören	verb	keep	verb	anhören	listen to	lemma
 Angel	noun	keep	noun	die Angel	fishing rod	
 Angesicht	noun	keep	noun	das Angesicht	visage	
-angießen	verb	keep	verb	angießen	cast on	
+angießen	verb	keep	adv	wie angegossen	like a glove	
 angreifen	verb	keep	verb	angreifen	attack	
 angst	adv	keep	adj	angst	afraid	
 Angst	noun	keep	noun	die Angst	fear	
+Angstschweiß	noun	keep	noun	der Angstschweiß	cold sweat	
 anhaben	verb	keep	verb	anhaben	have on	
 anhalten	verb	keep	verb	anhalten	halt	
 anklopfen	verb	keep	verb	anklopfen	knock at the door	
 ankommen	verb	keep	verb	ankommen	arrive	
+Anlass	noun	drop				no natural gloss but occasion, which das Mal has
 anlegen	verb	keep	verb	anlegen	don	
 anlügen	verb	keep	verb	anlügen	lie to	
 anmachen	verb	keep	verb	anmachen	kindle	
@@ -83,7 +85,7 @@ anreden	verb	keep	verb	anreden	address
 anrufen	verb	keep	verb	anrufen	invoke	
 anschauen	verb	keep	verb	anschauen	gaze at	
 Anschlag	noun	keep	noun	der Anschlag	plot	
-ansehen	verb	keep	verb	ansehen	look upon	
+ansehen	verb	keep	verb	ansehen	look at	
 anstellen	verb	keep	verb	sich anstellen	behave	
 anstelln	verb	keep	verb	sich anstellen	behave	lemma
 Anstellung	noun	keep	noun	die Anstellung	employment	
@@ -116,7 +118,7 @@ atmen	verb	keep	verb	atmen	breathe
 auch	adv	keep	adv	auch	also	
 auferstehen	verb	keep	verb	auferstehen	rise from the dead	
 Auferstehung	noun	keep	noun	die Auferstehung	resurrection	
-aufessen	verb	keep	verb	aufessen	finish eating	
+aufessen	verb	keep	verb	aufessen	eat up	
 auffangen	verb	keep	verb	auffangen	catch in midair	
 auffliegen	verb	keep	verb	auffliegen	fly up	
 aufflogen	verb	keep	verb	auffliegen	fly up	lemma
@@ -125,6 +127,7 @@ aufgehen	verb	keep	verb	aufgehen	come open
 aufhalten	verb	keep	verb	aufhalten	hold up	
 aufheben	verb	keep	verb	aufheben	pick up	
 aufhelfen	verb	keep	verb	aufhelfen	help up	
+aufhören	verb	keep	verb	aufhören	stop	
 auflesen	verb	keep	verb	auflesen	gather up	
 aufmachen	verb	keep	verb	aufmachen	open up	
 Aufmerksamkeit	noun	keep	noun	die Aufmerksamkeit	attention	
@@ -135,6 +138,7 @@ aufrichten	verb	keep	verb	sich aufrichten	straighten up
 aufrufen	verb	drop				tagger artifact
 aufschlagen	verb	keep	verb	aufschlagen	open one's eyes	
 aufschneiden	verb	keep	verb	aufschneiden	cut open	
+aufschreiben	verb	keep	verb	aufschreiben	write down	
 Aufschrift	noun	keep	noun	die Aufschrift	label	
 aufsetzen	verb	keep	verb	aufsetzen	put on one's head	
 aufspringen	verb	keep	verb	aufspringen	jump up	
@@ -149,6 +153,7 @@ aufwachen	verb	keep	verb	aufwachen	wake up
 aufwecken	verb	keep	verb	aufwecken	rouse	
 aufzehren	verb	keep	verb	aufzehren	use up	
 aufziehen	verb	keep	verb	aufziehen	wind up	
+aufzählen	verb	keep	verb	aufzählen	list	
 Auge	noun	keep	noun	das Auge	eye	
 Augenblick	noun	keep	noun	der Augenblick	moment	
 Augenhöhle	noun	keep	noun	die Augenhöhle	eye socket	
@@ -176,7 +181,7 @@ aussein	verb	drop				tagger artifact
 ausstoßen	verb	keep	verb	ausstoßen	let out	
 ausstrecken	verb	keep	verb	ausstrecken	stretch out	
 aussuchen	verb	keep	verb	aussuchen	pick out	
-Austausch	noun	keep	noun	der Austausch	interchange	exchange is der Tausch's
+Austausch	noun	keep	noun	der Austausch	exchange	exchange is der Tausch's
 auswendig	adj	keep	adv	auswendig	by heart	
 Auszeichnung	noun	keep	noun	die Auszeichnung	distinction	
 ausziehen	verb	keep	verb	ausziehen	set out	
@@ -228,7 +233,7 @@ behalten	verb	keep	verb	behalten	keep
 behend	adj	keep	adj	behände	agile	lemma
 Beherrscher	noun	keep	noun	der Beherrscher	sovereign	
 behändiglich	adj	keep	adj	behände	agile	lemma
-Beichte	noun	keep	noun	die Beichte	religious confession	
+Beichte	noun	keep	noun	die Beichte	confession	
 beichten	verb	keep	verb	beichten	confess	
 Beilzeit	noun	keep	noun	die Beilzeit	axe age	
 Bein	noun	keep	noun	das Bein	leg	
@@ -243,6 +248,7 @@ bekennen	verb	keep	verb	bekennen	admit
 bekommen	verb	keep	verb	bekommen	get	
 bekämpfen	verb	keep	verb	bekämpfen	combat	
 belegen	verb	keep	verb	belegen	overlay	
+beleidigen	verb	keep	verb	beleidigen	insult	
 Belie	noun	drop				tagger artifact
 bellen	verb	keep	verb	bellen	bark	
 Belohnung	noun	keep	noun	die Belohnung	reward	
@@ -251,7 +257,7 @@ beobachten	verb	keep	verb	beobachten	observe
 bereit	adj	keep	adj	bereit	ready	
 bereitstehen	verb	keep	verb	bereitstehen	stand ready	
 Berg	noun	keep	noun	der Berg	mountain	
-bergen	verb	keep	verb	bergen	shelter	
+bergen	verb	drop				only for keeping secret in the tales; verbergen has it
 bersten	verb	keep	verb	bersten	burst	
 Beruf	noun	keep	noun	der Beruf	profession	
 berühren	verb	keep	verb	berühren	touch	
@@ -276,7 +282,7 @@ Betrübnis	noun	keep	noun	die Betrübnis	sadness
 betrübt	adj	keep	adj	betrübt	sorrowful	
 betrügen	verb	keep	verb	betrügen	cheat	
 Bett	noun	keep	noun	das Bett	bed	
-Bettchen	noun	keep	noun	das Bettchen	small bed	little bed left to Bettlein (01)
+Bettchen	noun	drop				same as Bettlein
 betten	verb	keep	verb	betten	bed down	
 Bettlein	noun	keep	noun	das Bettlein	little bed	
 bewahren	verb	keep	verb	bewahren	preserve	
@@ -289,7 +295,7 @@ bezahlen	verb	keep	verb	bezahlen	pay
 beängstigend	adj	keep	adj	beängstigend	alarming	
 Bier	noun	keep	noun	das Bier	beer	
 Bierkanne	noun	keep	noun	die Bierkanne	beer jug	
-bieten	verb	keep	verb	bieten	offer	
+bieten	verb	keep	verb	bieten	provide	
 Bild	noun	keep	noun	das Bild	picture	
 Bilfrost	noun	drop				name
 billig	adj	keep	adj	billig	cheap	
@@ -399,14 +405,14 @@ bücken	verb	keep	verb	sich bücken	stoop
 Bürger	noun	keep	noun	der Bürger	citizen	
 Bürgermeister	noun	keep	noun	der Bürgermeister	mayor	
 chinesisch	adj	keep	adj	chinesisch	Chinese	
-da	adv	keep	adv	da	then	narrative da; also there
+da	adv	keep	adv	da	just then	narrative da; also there
 Dach	noun	keep	noun	das Dach	roof	
 daheim	adv	keep	adv	daheim	at home	
 damals	adv	keep	adv	damals	back then	
 Dame	noun	keep	noun	die Dame	lady	
 Dank	noun	keep	noun	der Dank	thanks	
 danken	verb	keep	verb	danken	thank	
-dann	adv	keep	adv	dann	after that	then is da
+dann	adv	keep	adv	dann	then	then is da
 dasein	verb	drop				tagger artifact
 dastehen	verb	keep	verb	dastehen	stand there	
 dauern	verb	keep	verb	dauern	last	
@@ -423,7 +429,7 @@ dicht	adj	keep	adj	dicht	dense
 Dichtergott	noun	keep	noun	der Dichtergott	god of poetry	
 dick	adj	keep	adj	dick	thick	
 dickst	adj	keep	adj	dick	thick	lemma
-Dickwänst	noun	keep	noun	der Dickwanst	potbelly	lemma
+Dickwänst	noun	keep	noun	der Dickwanst	fatso	lemma
 diekommen	verb	keep	verb	kommen	come	lemma
 dienen	verb	keep	verb	dienen	serve	
 Diener	noun	keep	noun	der Diener	servant	
@@ -445,7 +451,7 @@ Dornrösch	noun	drop				name
 Dornröschen	noun	drop				name
 dort	adv	keep	adv	dort	there	
 dorthin	adv	keep	adv	dorthin	to that place	
-Dose	noun	keep	noun	die Dose	tin	
+Dose	noun	keep	noun	die Dose	can	
 draußen	adv	keep	adv	draußen	outside	
 drehen	verb	keep	verb	drehen	rotate	
 Dreikönigstag	noun	keep	noun	der Dreikönigstag	Epiphany	
@@ -497,7 +503,7 @@ Ei	noun	keep	noun	das Ei	egg
 Eichbaum	noun	keep	noun	der Eichbaum	oak tree	
 Eichbäum	noun	keep	noun	der Eichbaum	oak tree	lemma
 Eichhörnchen	noun	keep	noun	das Eichhörnchen	squirrel	
-Eid	noun	keep	noun	der Eid	sworn oath	
+Eid	noun	keep	noun	der Eid	oath	
 eigen	adj	keep	adj	eigen	own	
 eigentlich	adv	keep	adv	eigentlich	actually	
 eigentümlich	adj	keep	adj	eigentümlich	peculiar	
@@ -583,7 +589,7 @@ Erdenwelt	noun	keep	noun	die Erdenwelt	earthly world
 Erdreich	noun	keep	noun	das Erdreich	soil	
 erfahren	verb	keep	verb	erfahren	find out	
 erfassen	verb	keep	verb	erfassen	grip	
-erforschen	verb	keep	verb	erforschen	probe	
+erforschen	verb	keep	verb	erforschen	explore	
 erfüllen	verb	keep	verb	erfüllen	fulfill	
 ergehen	verb	keep	verb	ergehen	fare	
 ergreifen	verb	keep	verb	ergreifen	seize	
@@ -591,9 +597,11 @@ ergrimmen	verb	keep	verb	ergrimmen	grow furious
 erhaben	adj	keep	adj	erhaben	exalted	
 erhalten	verb	keep	verb	erhalten	receive	
 erheben	verb	keep	verb	sich erheben	rise	
+erhoben	adj	keep	adj	erhoben	raised	
 erholen	verb	keep	verb	sich erholen	recover	
 erinnern	verb	keep	verb	sich erinnern	remember	
 erkennen	verb	keep	verb	erkennen	recognize	
+erkiesen	verb	keep	verb	erkiesen	choose	
 erklommen	verb	keep	verb	erklimmen	scale	lemma
 erklären	verb	keep	verb	erklären	explain	
 erkranken	verb	keep	verb	erkranken	fall ill	
@@ -608,7 +616,7 @@ erpichen	verb	keep	adj	erpicht	keen	lemma
 erproben	verb	keep	verb	erproben	test	
 erquickend	adj	keep	verb	erquicken	refresh	lemma
 erreichen	verb	keep	verb	erreichen	reach	
-erschaffen	verb	keep	verb	erschaffen	bring into being	
+erschaffen	verb	keep	verb	erschaffen	create	
 erschaueren	verb	keep	verb	erschauern	shudder	lemma
 erschauern	verb	keep	verb	erschauern	shudder	
 erscheinen	verb	keep	verb	erscheinen	appear	
@@ -623,7 +631,8 @@ erstaunt	adj	keep	adj	erstaunt	astonished
 erstehen	verb	keep	verb	erstehen	rise up	
 erster	adj	drop				number
 ersticken	verb	keep	verb	ersticken	suffocate	
-ersäufen	verb	keep	verb	ersäufen	drown	
+ersäufen	verb	keep	verb	ersäufen	drown someone	ertrinken is drown
+ertrinken	verb	keep	verb	ertrinken	drown	
 erwachen	verb	keep	verb	erwachen	awaken	
 erwachsen	adj	keep	adj	erwachsen	grown-up	
 erwarten	verb	keep	verb	erwarten	expect	
@@ -698,6 +707,7 @@ Festtag	noun	keep	noun	der Festtag	feast day
 Festtagsrock	noun	keep	noun	der Festtagsrock	Sunday jacket	
 fett	adj	keep	adj	fett	fat	
 Fett	noun	keep	noun	das Fett	fat	
+Fette	noun	drop				tagger artifact: eine fette Gans
 Feuer	noun	keep	noun	das Feuer	fire	
 Feuergewalt	noun	keep	noun	die Feuergewalt	force of fire	
 Feuerreiter	noun	keep	noun	der Feuerreiter	fire rider	
@@ -801,7 +811,7 @@ furchtbar	adj	keep	adj	furchtbar	awful
 Futter	noun	keep	noun	das Futter	fodder	
 Futtermagd	noun	keep	noun	die Futtermagd	poultry maid	
 Fuß	noun	keep	noun	der Fuß	foot	
-Fußboden	noun	keep	noun	der Fußboden	flooring	
+Fußboden	noun	keep	noun	der Fußboden	floor	
 Fußreise	noun	keep	noun	die Fußreise	walking tour	
 fällen	verb	keep	verb	gefallen	please	lemma
 färben	verb	keep	verb	färben	dye	
@@ -847,17 +857,19 @@ gedeihen	verb	keep	verb	gedeihen	thrive
 gedenken	verb	keep	verb	gedenken	think of	
 Geduld	noun	keep	noun	die Geduld	patience	
 Gefahr	noun	keep	noun	die Gefahr	danger	
-Gefallen	noun	keep	noun	der Gefallen	good turn	
+Gefallen	noun	keep	noun	der Gefallen	favor	
 gefallen	verb	keep	verb	gefallen	please	
 gefesselt	adj	keep	verb	fesseln	shackle	participle
 Gefieder	noun	keep	noun	das Gefieder	plumage	
 gefräßig	adj	keep	adj	gefräßig	gluttonous	
 gefällt	adj	keep	verb	fällen	fell	lemma
 Gefängnis	noun	keep	noun	das Gefängnis	prison	
+Gefühl	noun	keep	noun	das Gefühl	feeling	
 Gegend	noun	keep	noun	die Gegend	region	
 Gegessen	noun	keep	verb	essen	eat	lemma
 gegossen	verb	keep	verb	gießen	cast	lemma
 geh	adv	keep	verb	gehen	go	lemma
+geheilt	adj	keep	adj	geheilt	cured	
 gehen	verb	keep	verb	gehen	go	
 Gehirn	noun	keep	noun	das Gehirn	brain	
 gehorchen	verb	keep	verb	gehorchen	obey	
@@ -885,7 +897,7 @@ gellend	adj	keep	adj	gellend	shrill
 gelten	verb	keep	verb	gelten	be valid	
 Gemahl	noun	keep	noun	der Gemahl	husband	
 Gemahlin	noun	keep	noun	die Gemahlin	consort	
-Gemächlichkeit	noun	keep	noun	die Gemächlichkeit	leisureliness	
+Gemächlichkeit	noun	keep	noun	die Gemächlichkeit	ease	
 Gemüt	noun	keep	noun	das Gemüt	disposition	
 genau	adj	keep	adj	genau	exact	
 genießen	verb	keep	verb	genießen	enjoy	
@@ -897,7 +909,7 @@ gerade	adv	keep	adv	gerade	straight
 geradeaussehen	verb	keep	verb	sehen	see	lemma
 geradezu	adv	keep	adv	geradezu	directly	
 geraten	verb	keep	verb	geraten	end up	
-gerecht	adj	keep	adj	gerecht	righteous	
+gerecht	adj	keep	adj	gerecht	fair	
 Gerechtigkeit	noun	keep	noun	die Gerechtigkeit	justice	
 gerichtet	adj	keep	verb	richten	execute	participle: die gerichteten Sünder
 gering	adj	keep	adj	gering	slight	
@@ -976,6 +988,7 @@ glühend	adj	keep	adj	glühend	glowing
 Gnade	noun	keep	noun	die Gnade	mercy	
 Gold	noun	keep	noun	das Gold	gold	
 golden	adj	keep	adj	golden	golden	
+Goldgier	noun	keep	noun	die Goldgier	greed for gold	
 Goldhelm	noun	keep	noun	der Goldhelm	golden helmet	
 Goldmaria	noun	drop				name
 Goldregen	noun	keep	noun	der Goldregen	shower of gold	
@@ -988,7 +1001,7 @@ Graben	noun	keep	noun	der Graben	ditch
 graben	verb	keep	verb	graben	dig	
 Gras	noun	keep	noun	das Gras	grass	
 Grashüpfer	noun	keep	noun	der Grashüpfer	grasshopper	
-grau	adj	keep	adj	grau	grey	
+grau	adj	keep	adj	grau	gray	
 Grauschimmel	noun	keep	noun	der Grauschimmel	gray horse	
 grausig	adj	keep	adj	grausig	gruesome	
 greifen	verb	keep	verb	greifen	reach for	
@@ -1069,7 +1082,7 @@ heimkommen	verb	keep	verb	heimkommen	come home
 Heimweg	noun	keep	noun	der Heimweg	way home	
 Heimweh	noun	keep	noun	das Heimweh	homesickness	
 Heirat	noun	keep	noun	die Heirat	marriage	
-heiß	adj	keep	verb	heißen	be called	lemma; so heiß ich nicht
+heiß	adj	keep	adj	heiß	hot	lemma; so heiß ich nicht
 heißen	verb	keep	verb	heißen	be called	
 Hel	noun	drop				name
 Held	noun	keep	noun	der Held	hero	
@@ -1129,10 +1142,11 @@ herumziehen	verb	keep	verb	herumziehen	roam
 herunterkommen	verb	keep	verb	herunterkommen	come down	
 herunterwerfen	verb	keep	verb	herunterwerfen	throw down	
 hervorkommen	verb	keep	verb	hervorkommen	emerge	
+hervorspringen	verb	keep	verb	hervorspringen	leap out	
 hervortreten	verb	keep	verb	hervortreten	step forth	
 hervorziehen	verb	keep	verb	hervorziehen	draw out	
 Herz	noun	keep	noun	das Herz	heart	
-herzlich	adj	keep	adj	herzlich	hearty	
+herzlich	adj	keep	adj	herzlich	heartfelt	
 herzn	verb	keep	verb	herzen	cuddle	lemma
 heulend	adj	keep	verb	heulen	howl	participle
 heute	adv	keep	adv	heute	today	
@@ -1169,12 +1183,13 @@ hineingehen	verb	keep	verb	hineingehen	go in
 hineinheiraten	adj	keep	verb	hineinheiraten	marry into	tagged adj
 hineinkommen	verb	keep	verb	hineinkommen	get in	
 hineinkriechen	verb	keep	verb	hineinkriechen	crawl in	
-hineinlegen	verb	keep	verb	hineinlegen	place inside	
+hineinlaufen	verb	keep	verb	hineinlaufen	run in	
+hineinlegen	verb	keep	verb	hineinlegen	put in	
 hineinreiten	verb	keep	verb	hineinreiten	ride in	
 hineinschauen	verb	keep	verb	hineinschauen	look in	
 hineinspringen	verb	keep	verb	hineinspringen	jump in	
 hineinstürzen	verb	keep	verb	hineinstürzen	rush in	
-hinfahren	verb	keep	verb	hinfahren	glide over	
+hinfahren	verb	drop				only with über ... hin
 hinfallen	verb	keep	verb	hinfallen	fall over	
 hinfliegen	verb	keep	verb	hinfliegen	fly there	
 hingeben	verb	keep	verb	hingeben	give up	
@@ -1221,7 +1236,7 @@ Huhn	noun	keep	noun	das Huhn	chicken
 Huhne	noun	keep	noun	das Huhn	chicken	lemma
 Hund	noun	keep	noun	der Hund	dog	
 Hundertjähriger	noun	drop				number
-hundsgebell	adj	keep	noun	das Hundsgebell	barking of dogs	tagged adj
+hundsgebell	adj	keep	noun	das Hundegebell	barking of dogs	tagged adj
 Hunger	noun	keep	noun	der Hunger	hunger	
 hungrig	adj	keep	adj	hungrig	hungry	
 huschen	verb	keep	verb	huschen	flit	
@@ -1249,10 +1264,10 @@ hüten	verb	keep	verb	hüten	guard
 Idafeld	noun	drop				name
 immer	adv	keep	adv	immer	always	
 immerdar	adj	keep	adv	immerdar	evermore	
-indes	adv	keep	adv	indes	however	
+indes	adv	keep	adv	indes	though	
 indessen	adv	keep	adv	indessen	meanwhile	
 Instrument	noun	keep	noun	das Instrument	instrument	
-inwendig	adj	keep	adj	inwendig	inward	
+inwendig	adj	keep	adj	inwendig	on the inside	
 irdisch	adj	keep	adj	irdisch	earthly	
 Irmin	noun	drop				name
 ja	adv	keep	adv	ja	indeed	particle
@@ -1263,10 +1278,10 @@ Jagdmesser	noun	keep	noun	das Jagdmesser	hunting knife
 jagen	verb	keep	verb	jagen	hunt	
 Jahr	noun	keep	noun	das Jahr	year	
 Jahrgänge	noun	keep	noun	der Jahrgang	annual volume	lemma
-Jammer	noun	keep	noun	der Jammer	lamentation	
+Jammer	noun	keep	noun	der Jammer	misery	
 jammern	verb	keep	verb	jammern	wail	
 je	adv	keep	adv	je	ever	
-jedoch	adv	keep	adv	jedoch	though	
+jedoch	adv	keep	adv	jedoch	however	
 jetzt	adv	keep	adv	jetzt	now	
 Jotunheim	noun	drop				name
 jubeln	verb	keep	verb	jubeln	cheer	
@@ -1328,6 +1343,7 @@ klagend	adj	keep	verb	klagen	lament	participle
 klar	adj	keep	adj	klar	clear	
 klatschen	verb	keep	verb	klatschen	clap	
 kleben	verb	keep	verb	kleben	cling	
+klebrig	adj	keep	adj	klebrig	sticky	
 Kleid	noun	keep	noun	das Kleid	dress	
 kleiden	verb	keep	verb	kleiden	clothe	
 klein	adj	keep	adj	klein	small	
@@ -1362,11 +1378,13 @@ Kohlenfeuer	noun	keep	noun	das Kohlenfeuer	coal fire
 komm	adj	keep	verb	kommen	come	lemma
 kommen	verb	keep	verb	kommen	come	
 Kopf	noun	keep	noun	der Kopf	head	
-Kopfkissen	noun	keep	noun	das Kopfkissen	bed pillow	pillow also prefilled for Kissen (03)
+Kopfkissen	noun	keep	noun	das Kopfkissen	pillow	pillow also prefilled for Kissen (03)
 Korn	noun	keep	noun	das Korn	grain	
 kosten	verb	keep	verb	kosten	cost	
+Kot	noun	keep	noun	der Kot	mire	
 krachen	verb	keep	verb	krachen	crash	
 Kraft	noun	keep	noun	die Kraft	strength	
+kraftlos	adj	keep	adj	kraftlos	powerless	
 krank	adj	keep	adj	krank	ill	
 Krankheit	noun	keep	noun	die Krankheit	illness	
 Krebsschale	noun	keep	noun	die Krebsschale	crayfish shell	
@@ -1378,7 +1396,7 @@ kriechen	verb	keep	verb	kriechen	crawl
 kriegen	verb	keep	verb	kriegen	obtain	
 Kriegsdienste	noun	keep	noun	der Kriegsdienst	military service	lemma
 Kriegsheld	noun	keep	noun	der Kriegsheld	war hero	
-Kriegsleute	noun	keep	noun	der Kriegsmann	man at arms	lemma
+Kriegsleute	noun	keep	noun	der Kriegsmann	warrior	lemma
 kristallen	adj	keep	adj	kristallen	crystal	like eisern iron
 Krone	noun	keep	noun	die Krone	crown	
 Krähe	noun	keep	noun	die Krähe	crow	
@@ -1448,6 +1466,7 @@ Laune	noun	keep	noun	die Laune	mood
 Laus	noun	keep	noun	die Laus	louse	
 lauschen	verb	keep	verb	lauschen	listen intently	
 laut	adj	keep	adj	laut	loud	
+Laute	noun	keep	noun	die Laute	lute	
 Leben	noun	keep	noun	das Leben	life	
 leben	verb	keep	verb	leben	live	
 Lebendes	noun	keep	adj	lebend	living	lemma: etwas Lebendes
@@ -1461,7 +1480,7 @@ leer	adj	keep	adj	leer	empty
 Leere	noun	keep	noun	die Leere	emptiness	
 legen	verb	keep	verb	legen	lay	
 lehnen	verb	keep	verb	lehnen	lean	
-Lehre	noun	keep	noun	die Lehre	teaching	
+Lehre	noun	keep	noun	die Lehre	lesson	
 lehren	verb	keep	verb	lehren	teach	
 Lehrjung	noun	keep	noun	der Lehrjunge	apprentice	lemma
 Lehrjunge	noun	keep	noun	der Lehrjunge	apprentice	
@@ -1491,6 +1510,7 @@ Licht	noun	keep	noun	das Licht	light
 Lichtgötter	noun	keep	noun	der Lichtgott	god of light	lemma
 Lichtlein	noun	keep	noun	das Lichtlein	little light	
 lieb	adj	keep	adj	lieb	dear	
+Lieb	noun	keep	noun	das Lieb	sweetheart	
 liebe	adj	keep	adj	lieb	dear	lemma
 Liebe	noun	keep	noun	die Liebe	love	
 lieben	verb	keep	verb	lieben	love	
@@ -1526,7 +1546,7 @@ lächelnd	adj	keep	verb	lächeln	smile	participle
 Lämmerschwänzchen	noun	keep	noun	das Lämmerschwänzchen	lamb's tail	
 Länge	noun	keep	noun	die Länge	length	
 längst	adv	keep	adv	längst	long ago	
-Lärm	noun	keep	noun	der Lärm	din	
+Lärm	noun	keep	noun	der Lärm	noise	
 läuten	verb	keep	verb	läuten	ring	
 Löwe	noun	keep	noun	der Löwe	lion	
 Lüst	noun	keep	noun	die Lust	desire	lemma
@@ -1711,6 +1731,7 @@ nähen	verb	keep	verb	nähen	sew
 nähern	verb	keep	verb	sich nähern	approach	
 nämlich	adj	keep	adj	nämlich	very same	
 närrisch	adj	keep	adj	närrisch	foolish	
+Nässe	noun	keep	noun	die Nässe	wetness	
 nötig	adj	keep	adj	nötig	necessary	
 nützlich	adj	keep	adj	nützlich	useful	
 oben	adv	keep	adv	oben	above	
@@ -1718,7 +1739,7 @@ obendrein	adv	keep	adv	obendrein	on top of that
 oberer	adj	keep	adj	obere	upper	
 Oberkiefer	noun	keep	noun	der Oberkiefer	upper jaw	
 Obstbrei	noun	keep	noun	der Obstbrei	fruit puree	
-Odem	noun	keep	noun	der Odem	poetic breath	breath is der Atem's
+Odem	noun	drop				same as Atem, poetic
 Ofen	noun	keep	noun	der Ofen	oven	
 offen	adj	keep	adj	offen	open	
 oft	adv	keep	adv	oft	often	
@@ -1728,7 +1749,7 @@ Opfer	noun	keep	noun	das Opfer	sacrifice	Ein Opfer muss her
 Opfergab	noun	keep	noun	die Opfergabe	sacrificial offering	lemma
 ordentlich	adj	keep	adj	ordentlich	proper	
 Ordnung	noun	keep	noun	die Ordnung	order	
-Ort	noun	keep	noun	der Ort	location	place is Platz's
+Ort	noun	keep	noun	der Ort	place	place is Platz's
 Packan	noun	drop				name
 packen	verb	keep	verb	packen	grab	
 Palast	noun	keep	noun	der Palast	palace	
@@ -1753,7 +1774,7 @@ pflanzt	adj	keep	verb	pflanzen	plant	lemma
 Pflasterstein	noun	keep	noun	der Pflasterstein	cobblestone	
 pflegen	verb	keep	verb	pflegen	tend	
 Pflug	noun	keep	noun	der Pflug	plow	
-Pforte	noun	keep	noun	die Pforte	wicket gate	
+Pforte	noun	keep	noun	die Pforte	gateway	
 Pfote	noun	keep	noun	die Pfote	paw	
 picken	verb	keep	verb	picken	peck	
 Piff	noun	drop				function word
@@ -1791,7 +1812,7 @@ Quell	noun	keep	noun	der Quell	wellspring
 quälen	verb	keep	verb	quälen	torment	
 Rabe	noun	keep	noun	der Rabe	raven	
 Rabenbrüder	noun	keep	noun	der Rabenbruder	raven brother	lemma
-Rabenjunge	noun	keep	noun	das Rabenjunge	young raven	
+Rabenjunge	noun	keep	noun	der Rabenjunge	raven boy	
 Rache	noun	keep	noun	die Rache	revenge	
 Rachen	noun	keep	noun	der Rachen	maw	
 Rad	noun	keep	noun	das Rad	wheel	
@@ -1846,10 +1867,12 @@ Reisig	noun	keep	noun	das Reisig	brushwood
 Reiten	noun	keep	verb	reiten	ride	lemma: das Reiten, the verb
 reiten	verb	keep	verb	reiten	ride	
 Reiter	noun	keep	noun	der Reiter	horseman	
+Reittier	noun	keep	noun	das Reittier	mount	
 reißen	verb	keep	verb	reißen	tear	
 reißend	adj	keep	adj	reißend	torrential	
 rennen	verb	keep	verb	rennen	race	
 rennend	adj	keep	verb	rennen	race	participle
+Reparatur	noun	keep	noun	die Reparatur	repair	
 Rest	noun	keep	noun	der Rest	remainder	
 retten	verb	keep	verb	retten	rescue	
 Reue	noun	keep	noun	die Reue	remorse	
@@ -1878,10 +1901,10 @@ Rinnstein	noun	keep	noun	der Rinnstein	gutter
 Rinnsteinbrücke	noun	keep	noun	die Rinnsteinbrücke	gutter bridge	
 Rippenbiest	noun	drop				name
 Ritter	noun	keep	noun	der Ritter	knight	
-Rittergut	noun	keep	noun	das Rittergut	manorial estate	
+Rittergut	noun	keep	noun	das Rittergut	manor	
 Rock	noun	keep	noun	der Rock	jacket	coat is Mantel's; the example's Rocken is der Rocken
 Rocktäschlein	noun	keep	noun	das Rocktäschlein	little coat pocket	
-roh	adj	keep	adj	roh	crude	
+roh	adj	keep	adj	roh	raw	
 Rohstoff	noun	keep	noun	der Rohstoff	raw material	
 rollen	verb	keep	verb	rollen	roll	
 Ross	noun	keep	noun	das Ross	steed	
@@ -2010,6 +2033,7 @@ schnell	adj	keep	adj	schnell	quick
 schnellen	verb	keep	verb	schnellen	leap	
 schnippisch	adj	keep	adj	schnippisch	snippy	
 Schnitt	noun	keep	noun	der Schnitt	cut	
+Schnupftabak	noun	keep	noun	der Schnupftabak	snuff	
 Schnupftabaksdose	noun	keep	noun	die Schnupftabaksdose	snuffbox	
 schnurren	verb	keep	verb	schnurren	whir	
 schnurrend	adj	keep	verb	schnurren	purr	lemma
@@ -2017,7 +2041,7 @@ schnüren	verb	keep	verb	schnüren	lace up
 Schnürriem	noun	keep	noun	der Schnürriemen	bodice lace	lemma
 Schnürriemen	noun	keep	noun	der Schnürriemen	bodice lace	
 schon	adv	keep	adv	schon	already	
-schonen	verb	keep	verb	schonen	go easy on	
+schonen	verb	keep	verb	schonen	spare	
 Schornstein	noun	keep	noun	der Schornstein	chimney	
 Schoß	noun	keep	noun	der Schoß	lap	
 Schrank	noun	keep	noun	der Schrank	cupboard	
@@ -2043,12 +2067,12 @@ Schuss	noun	keep	noun	der Schuss	shot
 Schutz	noun	keep	noun	der Schutz	protection	
 schwach	adj	keep	adj	schwach	weak	
 Schwan	noun	keep	noun	der Schwan	swan	
-Schwanz	noun	keep	noun	der Schwanz	animal tail	tail is der Schweif's
+Schwanz	noun	keep	noun	der Schwanz	tail	tail is der Schweif's
 Schwarm	noun	keep	noun	der Schwarm	swarm	
 schwarz	adj	keep	adj	schwarz	black	
 Schwarza	noun	drop				name
 schwarzhaarig	adj	keep	adj	schwarzhaarig	black-haired	
-Schweif	noun	keep	noun	der Schweif	tail	the horse's tail; Schwanz has tail
+Schweif	noun	keep	noun	der Schweif	horse's tail	the horse's tail; Schwanz has tail
 schweigen	verb	keep	verb	schweigen	be silent	
 Schwein	noun	keep	noun	das Schwein	pig	
 Schwelle	noun	keep	noun	die Schwelle	threshold	
@@ -2061,7 +2085,7 @@ Schwester	noun	keep	noun	die Schwester	sister
 Schwesterchen	noun	keep	noun	das Schwesterchen	little sister	
 schwimmen	verb	keep	verb	schwimmen	swim	
 schwingen	verb	keep	verb	schwingen	swing	
-schwirrten	verb	keep	verb	schwirren	whizz	lemma
+schwirrten	verb	keep	verb	schwirren	buzz	lemma
 schwitzen	verb	keep	verb	schwitzen	sweat	
 schwätzen	verb	keep	verb	schwätzen	prattle	
 Schädel	noun	keep	noun	der Schädel	skull	
@@ -2070,7 +2094,7 @@ schäumend	adj	keep	verb	schäumen	foam	participle
 schön	adj	keep	adj	schön	beautiful	
 Schönheit	noun	keep	noun	die Schönheit	beauty	
 schöpferisch	adj	keep	adj	schöpferisch	creative	
-Schöpfung	noun	keep	noun	die Schöpfung	divine creation	
+Schöpfung	noun	keep	noun	die Schöpfung	creation	
 Schürzchen	noun	keep	noun	das Schürzchen	little apron	
 Schürze	noun	keep	noun	die Schürze	apron	
 Schüssel	noun	keep	noun	die Schüssel	bowl	
@@ -2158,7 +2182,7 @@ Spinne	noun	keep	verb	spinnen	spin	lemma: wenn ich dir's spinne
 spinnen	verb	keep	verb	spinnen	spin	
 spitz	adj	keep	adj	spitz	pointed	
 Spitzbube	noun	keep	noun	der Spitzbube	rascal	
-Spitze	noun	keep	noun	die Spitze	tip	
+Spitze	noun	keep	noun	die Spitze	top	
 Sporn	noun	keep	noun	der Sporn	spur	
 Sprach	noun	keep	verb	sprechen	speak	lemma: sprach at the start of a sentence
 Sprache	noun	keep	noun	die Sprache	language	
@@ -2171,7 +2195,7 @@ Spukgestalt	noun	keep	noun	die Spukgestalt	phantom
 Spule	noun	keep	noun	die Spule	spool	
 Spur	noun	keep	noun	die Spur	trace	
 spät	adj	keep	adj	spät	late	
-Stab	noun	keep	noun	der Stab	staff	
+Stab	noun	keep	noun	der Stab	rod	
 Stadt	noun	keep	noun	die Stadt	town	
 Stadtbuch	noun	keep	noun	das Stadtbuch	town register	
 Stadtmusikant	noun	keep	noun	der Stadtmusikant	town musician	
@@ -2179,7 +2203,7 @@ Stadtältest	noun	keep	noun	der Stadtälteste	alderman	lemma
 Stadtälteste	noun	keep	noun	der Stadtälteste	town elder	
 Stall	noun	keep	noun	der Stall	stable	
 Stamm	noun	keep	noun	der Stamm	trunk	tales: tree trunks, not tribe
-Stand	noun	keep	noun	der Stand	standing	
+Stand	noun	keep	noun	der Stand	condition	
 standhaft	adj	keep	adj	standhaft	steadfast	
 stark	adj	keep	adj	stark	strong	
 Staub	noun	keep	noun	der Staub	dust	
@@ -2260,6 +2284,7 @@ Sturzbach	noun	keep	noun	der Sturzbach	torrent
 städtisch	adj	keep	adj	städtisch	municipal	
 Stärke	noun	keep	noun	die Stärke	might	tales: Kraft und Stärke; strength is Kraft's (01)
 stärken	verb	keep	verb	stärken	strengthen	
+stören	verb	keep	verb	stören	disturb	
 Stübchen	noun	keep	noun	das Stübchen	little room	
 Stück	noun	keep	noun	das Stück	piece	
 Stückchen	noun	keep	noun	das Stückchen	little piece	
@@ -2300,7 +2325,7 @@ Tat	noun	keep	noun	die Tat	deed
 Taube	noun	keep	noun	die Taube	dove	
 Taubenhaus	noun	keep	noun	das Taubenhaus	dovecote	
 taugen	verb	keep	verb	taugen	be any good	
-Tausch	noun	keep	noun	der Tausch	exchange	
+Tausch	noun	keep	noun	der Tausch	swap	
 tauschen	verb	keep	verb	tauschen	swap	
 Tausend	noun	drop				number
 tausendmal	adv	drop				number
@@ -2317,6 +2342,7 @@ Thock	noun	drop				name
 Thor	noun	drop				name
 Thron	noun	keep	noun	der Thron	throne	
 thronen	verb	keep	verb	thronen	sit enthroned	
+Thryms	noun	drop				name
 Thürschemann	noun	drop				name
 tief	adj	keep	adj	tief	deep	
 Tiefe	noun	keep	noun	die Tiefe	depth	
@@ -2354,7 +2380,7 @@ treten	verb	keep	verb	treten	step
 treu	adj	keep	adj	treu	faithful	
 Treue	noun	keep	noun	die Treue	loyalty	
 trinken	verb	keep	verb	trinken	drink	
-Trinkgeld	noun	keep	noun	das Trinkgeld	gratuity	
+Trinkgeld	noun	keep	noun	das Trinkgeld	tip	
 trocken	adj	keep	adj	trocken	dry	
 trocknen	verb	keep	verb	trocknen	dry	
 Trolle	noun	keep	noun	der Troll	troll	lemma
@@ -2401,7 +2427,7 @@ umherschwimmen	adj	keep	verb	umherschwimmen	swim about	tagged adj
 umkehren	verb	keep	verb	umkehren	turn back	
 umschaffen	adj	keep	verb	sich umschaffen	recreate oneself	tagged adj
 umschauen	verb	keep	verb	sich umschauen	glance around	
-umsehen	verb	keep	verb	sich umsehen	look about	
+umsehen	verb	keep	verb	sich umsehen	look around	
 umso	adv	keep	adv	umso	all the more	
 umsonst	adv	keep	adv	umsonst	in vain	
 umwenden	verb	keep	verb	umwenden	turn about	
@@ -2422,7 +2448,7 @@ ungeheuer	adj	keep	adj	ungeheuer	immense
 ungeschickt	adj	keep	adj	ungeschickt	clumsy	
 ungeschlacht	adj	keep	adj	ungeschlacht	uncouth	
 ungetreu	adj	keep	adj	ungetreu	unfaithful	
-Ungetüm	noun	keep	noun	das Ungetüm	monstrosity	
+Ungetüm	noun	keep	noun	das Ungetüm	monster	
 Unglück	noun	keep	noun	das Unglück	misfortune	
 unheilig	adj	keep	adj	unheilig	unholy	
 Unhold	noun	keep	noun	der Unhold	fiend	
@@ -2438,7 +2464,7 @@ Unterkiefer	noun	keep	noun	der Unterkiefer	lower jaw
 unterstellen	verb	keep	verb	unterstellen	put underneath	
 untertauchen	verb	keep	verb	untertauchen	dive under	
 unterwegs	adv	keep	adv	unterwegs	on the way	
-Untier	noun	keep	noun	das Untier	monster	
+Untier	noun	keep	noun	das Untier	beast	
 unverdrossen	adj	keep	adj	unverdrossen	uncomplaining	
 unvermerkt	adj	keep	adj	unvermerkt	unnoticed	
 Unwahrheit	noun	keep	noun	die Unwahrheit	untruth	
@@ -2472,6 +2498,7 @@ vergnügen	adj	keep	adj	vergnügt	pleased	lemma
 Vergnügen	noun	keep	noun	das Vergnügen	pleasure	
 vergnügt	adj	keep	adj	vergnügt	pleased	
 verholen	adj	keep	adj	verhohlen	concealed	lemma: old spelling of verhohlen
+Verhängnis	noun	keep	noun	das Verhängnis	doom	
 verkaufen	verb	keep	verb	verkaufen	sell	
 verkeilen	verb	keep	verb	verkeilen	wedge	
 verkleiden	adj	keep	verb	sich verkleiden	disguise oneself	participle
@@ -2497,12 +2524,12 @@ verschlingen	verb	keep	verb	verschlingen	devour
 verschlossen	adj	keep	adj	verschlossen	locked	
 verschlucken	verb	keep	verb	verschlucken	swallow up	
 verschwinden	verb	keep	verb	verschwinden	disappear	
-versehen	verb	keep	verb	versehen	equip	
+versehen	verb	keep	verb	versehen	make a mistake	
 versetzen	adj	keep	verb	versetzen	respond	lemma; versetzte = replied
 versetzen	verb	keep	verb	versetzen	respond	
 versichern	verb	keep	verb	versichern	assure	
 versiegen	verb	keep	verb	versiegen	run dry	
-versinken	verb	keep	verb	versinken	submerge	
+versinken	verb	keep	verb	versinken	sink into	
 versperrn	verb	keep	verb	versperren	block	lemma
 versponnen	verb	keep	verb	verspinnen	spin into	lemma
 Versprechen	noun	keep	noun	das Versprechen	promise	
@@ -2522,7 +2549,7 @@ verwunden	verb	keep	verb	verwunden	wound
 verwundern	verb	keep	verb	sich verwundern	be amazed	
 Verwunderung	noun	keep	noun	die Verwunderung	astonishment	
 verzaubern	verb	keep	verb	verzaubern	enchant	
-verzehren	verb	keep	verb	verzehren	eat up	
+verzehren	verb	keep	verb	verzehren	consume	
 verzeihen	verb	keep	verb	verzeihen	forgive	
 Verzeihung	noun	keep	noun	die Verzeihung	forgiveness	
 viel	adv	keep	adv	viel	much	
@@ -2578,7 +2605,7 @@ wachsend	adj	keep	verb	wachsen	grow	participle
 wackelen	verb	keep	verb	wackeln	wobble	lemma
 Waffe	noun	keep	noun	die Waffe	weapon	
 Waffenträger	noun	keep	noun	der Waffenträger	armor bearer	
-Wagen	noun	keep	noun	der Wagen	wagon	
+Wagen	noun	keep	noun	der Wagen	carriage	
 wagen	verb	keep	verb	wagen	dare	
 wahnsinnig	adj	keep	adj	wahnsinnig	insane	
 wahr	adj	keep	adj	wahr	true	
@@ -2655,7 +2682,7 @@ wenden	verb	keep	verb	wenden	turn
 werben	verb	keep	verb	werben	woo	
 werden	verb	keep	verb	werden	become	
 werfen	verb	keep	verb	werfen	throw	
-Werk	noun	keep	noun	das Werk	creation	
+Werk	noun	keep	noun	das Werk	handiwork	
 Werktag	noun	keep	noun	der Werktag	workday	
 Wesen	noun	keep	noun	das Wesen	being	
 weshalb	adv	keep	adv	weshalb	for what reason	
@@ -2727,6 +2754,7 @@ wuchern	verb	keep	verb	wuchern	grow rampant
 Wunde	noun	keep	noun	die Wunde	wound	
 Wunder	noun	keep	noun	das Wunder	miracle	
 wunderbar	adj	keep	adj	wunderbar	wonderful	
+Wundergabe	noun	keep	noun	die Wundergabe	miraculous gift	
 wunderlich	adj	keep	adj	wunderlich	odd	
 wundern	verb	keep	verb	sich wundern	be surprised	
 Wunsch	noun	keep	noun	der Wunsch	wish	
@@ -2769,13 +2797,13 @@ zerstörend	adj	keep	verb	zerstören	destroy	participle
 zertrümmern	verb	keep	verb	zertrümmern	demolish	
 zeugen	verb	keep	verb	zeugen	beget	
 Ziege	noun	keep	noun	die Ziege	goat	
-Ziegenbock	noun	keep	noun	der Ziegenbock	male goat	
+Ziegenbock	noun	keep	noun	der Ziegenbock	billy goat	
 Zieh	noun	keep	verb	ziehen	pull	lemma: imperative zieh
 ziehen	verb	keep	verb	ziehen	pull	
 Ziel	noun	keep	noun	das Ziel	goal	
 zierlich	adj	keep	adj	zierlich	dainty	
 Zimmer	noun	keep	noun	das Zimmer	room	
-Zinn	noun	keep	noun	das Zinn	pewter	
+Zinn	noun	keep	noun	das Zinn	tin	
 Zinnklumpe	noun	keep	noun	der Zinnklumpen	lump of tin	lemma
 Zinnlöffel	noun	keep	noun	der Zinnlöffel	tin spoon	
 Zinnsoldat	noun	keep	noun	der Zinnsoldat	tin soldier	
@@ -2799,9 +2827,10 @@ zuhaben	verb	keep	verb	haben	have	lemma
 zuhören	verb	keep	verb	zuhören	listen	
 Zukunft	noun	keep	noun	die Zukunft	future	
 zuletzt	adv	keep	adv	zuletzt	lastly	
-zumachen	verb	keep	verb	zumachen	close up	
+zumachen	verb	keep	verb	zumachen	shut	
 zumüssen	verb	keep	verb	müssen	must	lemma
 Zunge	noun	keep	noun	die Zunge	tongue	
+zunähen	verb	keep	verb	zunähen	sew up	
 zurufen	verb	keep	verb	zurufen	call out to	
 zurückgehen	verb	keep	verb	zurückgehen	go back	
 zurückgekehrt	adj	keep	verb	zurückkehren	return	participle
@@ -2818,12 +2847,13 @@ zusammentragen	verb	keep	verb	zusammentragen	gather
 zuschlagen	verb	keep	verb	zuschlagen	slam shut	
 zuschließen	verb	keep	verb	zuschließen	lock	
 zusehen	verb	keep	verb	zusehen	watch	
+zusein	verb	drop				tagger artifact: zu spät sein
 zusprechen	verb	keep	verb	zusprechen	encourage	
 zutragen	verb	keep	verb	sich zutragen	come to pass	
 zutun	verb	keep	verb	zutun	shut one's eyes	
 zuvor	adv	keep	adv	zuvor	previously	
 zuweilen	adv	keep	adv	zuweilen	at times	
-zuzusingen	verb	keep	verb	zusingen	sing to someone	lemma
+zuzusingen	verb	drop				same as vorsingen
 zwar	adv	keep	adv	zwar	admittedly	
 Zweig	noun	keep	noun	der Zweig	twig	
 zweimal	adv	drop				number
@@ -2852,6 +2882,7 @@ zürnen	verb	keep	verb	zürnen	be angry
 überdecken	verb	keep	verb	überdecken	cover over	
 überdrüssig	adj	keep	adj	überdrüssig	fed up	
 übergeben	verb	keep	verb	übergeben	hand over	
+überkommen	verb	keep	verb	überkommen	come over	
 überlassen	verb	keep	verb	überlassen	leave to	
 überlaut	adj	keep	adj	überlaut	very loud	
 überleben	verb	keep	verb	überleben	survive	
@@ -2865,5 +2896,5 @@ zürnen	verb	keep	verb	zürnen	be angry
 überspringen	verb	keep	verb	überspringen	jump over	
 übertreffen	verb	keep	verb	übertreffen	surpass	
 übrig	adj	keep	adj	übrig	left over	
-übrigbleiben	verb	keep	verb	übrigbleiben	be left over	
-übriglassen	verb	keep	verb	übriglassen	leave over	
+übrigbleiben	verb	keep	verb	übrig bleiben	be left over	
+übriglassen	verb	keep	verb	übrig lassen	leave over	

@@ -93,7 +93,7 @@ Wirte	drop					wrong lemma (Wirt)
 Handelsleut	drop					wrong lemma (Handelsmann)
 Ehrentitel	keep	der	Ehrentitel	honorary title		
 Mobilie	drop					wrong lemma (Mobilien)
-Kollation	keep	die	Kollationen	collation		dated: light meal
+Kollation	keep	die	Kollationen	light meal		dated: light meal
 Harnische	drop					wrong lemma (Harnisch)
 Waagschale	keep	die	Waagschalen	scale pan		
 Unsern	drop					tagger artifact (pronoun)
@@ -152,7 +152,7 @@ Munter	drop					adjective (munter)
 Zwischenrede	keep	die	Zwischenreden	interjection		
 Verharren	drop					verb (nominalized verharren)
 Artigkeit	keep	die	Artigkeiten	civility		
-Narzisse	keep	die	Narzissen	narcissus		some hits are the character Narziß
+Narzisse	drop					tagger's artifact, a name: Narzissen in the example is the acrobat Narziss (Wilhelm Meiste
 Sonnenblick	keep	der	Sonnenblicke	sunny spell		
 Gebild	drop					wrong lemma (Gebilde)
 Schuldigkeit	keep	die		duty		
@@ -197,7 +197,7 @@ Pfarrerin	keep	die	Pfarrerinnen	pastor's wife		dated sense; today a woman pastor
 Abgeschieden	drop					participle (der Abgeschiedene)
 Fragment	keep	das	Fragmente	fragment		
 Sockel	keep	der	Sockel	plinth		
-Zierat	keep	der	Zierate	ornamentation		
+Zierrat	keep	der	Zierrate	ornamentation		
 Symmetrie	keep	die	Symmetrien	symmetry		
 Jagdhause	drop					wrong lemma (Jagdhaus)
 Kammermädche	drop					wrong lemma (Kammermädchen)
@@ -268,7 +268,7 @@ Präparat	keep	das	Präparate	specimen		anatomical preparation
 Beschließerin	keep	die	Beschließerinnen	housekeeper		
 Verlöbnis	keep	das	Verlöbnisse	betrothal		
 Chaussee	keep	die	Chausseen	highway		
-Abgang	keep	der	Abgänge	exit		
+Abgang	keep	der	Abgänge	departure		
 Einigkeit	keep	die		unity		
 Achse	keep	die	Achsen	axis		also axle
 Fügung	keep	die	Fügungen	stroke of fate		
@@ -277,7 +277,7 @@ Positur	keep	die	Posituren	pose
 Ruhestätte	keep	die	Ruhestätten	resting place		
 Gamasche	keep	die	Gamaschen	gaiter		
 Ankömmlinge	drop					wrong lemma (Ankömmling)
-Treuherzigkeit	keep	die		guilelessness		
+Treuherzigkeit	keep	die		trusting nature		
 Zweideutigkeit	keep	die	Zweideutigkeiten	ambiguity		
 Standhaftigkeit	keep	die		steadfastness		
 Vorrät	drop					wrong lemma (Vorrat)
@@ -301,7 +301,7 @@ Mittagstafel	keep	die	Mittagstafeln	luncheon
 Hausrat	keep	der		household goods		
 Kreislauf	keep	der	Kreisläufe	cycle		
 Waldung	keep	die	Waldungen	woodland		
-Zensur	keep	die	Zensuren	censorship		the example has the old sense censure
+Zensur	keep	die		censorship		the example has the old sense censure
 Entzückung	keep	die		ecstasy		rapture is Entzücken
 Überrest	keep	der	Überreste	remnant		
 Nebenbuhler	keep	der	Nebenbuhler	rival		
@@ -382,7 +382,7 @@ Unabhängigkeit	keep	die		independence
 Streitigkeit	keep	die	Streitigkeiten	dispute		
 Weigerung	keep	die	Weigerungen	refusal		
 Sorglosigkeit	keep	die		carefreeness		
-Seitenweg	keep	der	Seitenwege	byway		
+Seitenweg	keep	der	Seitenwege	side path		
 Geburtstage	drop					wrong lemma (Geburtstag)
 Wiederherstellung	keep	die		restoration		
 Wollen	keep	das		volition		
@@ -390,7 +390,7 @@ Gestell	keep	das	Gestelle	frame
 Übermaß	keep	das		excess		
 Grabmal	keep	das	Grabmäler	tomb		
 Quaste	keep	die	Quasten	tassel		
-Disposition	keep	die	Dispositionen	layout		
+Disposition	drop					the example is a company in a good disposition (frame of mind), not a layout
 Irdisch	drop					tagger artifact (adjective irdisch)
 Anverwandte	keep	der	Anverwandten	relative		also die Anverwandte
 Lebendiges	drop					nominalized adjective (lebendig)
@@ -480,7 +480,7 @@ Lehrmeister	keep	der	Lehrmeister	mentor
 Irre	drop					only in 'in die Irre'
 Unglaube	keep	der		disbelief		
 Wirkungskreis	keep	der	Wirkungskreise	sphere of activity		
-Kammerfrau	keep	die	Kammerfrauen	lady's maid		
+Kammerfrau	keep	die	Kammerfrauen	waiting woman		
 Karawane	keep	die	Karawanen	caravan		
 Vorschuss	keep	der	Vorschüsse	advance		
 Gartenhaus	keep	das	Gartenhäuser	summerhouse		
@@ -490,7 +490,7 @@ Abendmahl	keep	das		Last Supper		the example's sense; also Holy Communion
 Flügeltür	keep	die	Flügeltüren	double door		
 Erbauer	keep	der	Erbauer	builder		
 Halbheit	keep	die	Halbheiten	half-measure		
-Vermehrung	keep	die		multiplication		
+Vermehrung	keep	die		increase		
 Gesinde	keep	das		domestic staff		collective
 Vermächtnis	keep	das	Vermächtnisse	legacy		
 Gesellschafterin	keep	die	Gesellschafterinnen	lady's companion		
@@ -555,7 +555,7 @@ Gerätschaft	keep	die	Gerätschaften	equipment
 Obelisk	keep	der	Obelisken	obelisk		
 Vorstellungsart	drop					obsolete compound (today Vorstellung or Auffassung)
 Gerüst	keep	das	Gerüste	scaffolding		
-Stallmeister	keep	der	Stallmeister	equerry		
+Stallmeister	keep	der	Stallmeister	stable master		
 Teilnehmung	drop					obsolete variant of Teilnahme
 Stegreife	drop					wrong lemma (Stegreif)
 Kalkfels	keep	der	Kalkfelsen	limestone rock		
@@ -597,19 +597,19 @@ Willkür	keep	die		arbitrariness
 Wilhelma	drop					name (Wilhelm)
 Zurückkunft	drop					duplicates Rückkunft
 Aurelien	drop					name (Aurelie)
-Feldbau	keep	der		arable farming		
+Feldbau	keep	der		crop farming		
 Kustode	keep	der	Kustoden	curator		
 Grille	keep	die	Grillen	whim		sense in the books; also cricket
 Großheit	drop					obsolete (today Größe)
 Marchese	drop					Italian title
 Reinlichkeit	keep	die		cleanliness		
-Übereinstimmung	keep	die	Übereinstimmungen	concordance		
+Übereinstimmung	keep	die	Übereinstimmungen	conformity		
 Mignon	drop					name
 Zierlichkeit	keep	die		daintiness		
 Seiniger	drop					tagger artifact (possessive pronoun seinige)
 Fache	drop					wrong lemma (Fach)
 Meinig	drop					tagger artifact (possessive pronoun meinige)
-Zirkel	keep	der	Zirkel	pair of compasses		
+Zirkel	keep	der	Zirkel	drawing compass		
 Karneval	keep	der	Karnevale	carnival		
 Gip	drop					wrong lemma (Gips)
 Wilhelmo	drop					name (Wilhelm)
@@ -628,15 +628,15 @@ Deklamation	keep	die	Deklamationen	declamation
 Gönner	keep	der	Gönner	patron		
 Publiko	drop					wrong lemma (Publikum)
 Chirurgus	drop					Latin; wrong lemma (Chirurg)
-Einstimmung	keep	die		attunement		
+Einstimmung	drop					Goethe's sense (agreement, harmony) is obsolete, today it means getting in the mood
 Saumrosse	drop					wrong lemma (Saumross)
 Lokalität	keep	die	Lokalitäten	locality		
 Landschaftsmaler	keep	der	Landschaftsmaler	landscape painter		
 Rubrike	drop					wrong lemma (Rubrik)
 Ihrige	drop					tagger artifact (possessive pronoun ihrige)
-Unart	keep	die	Unarten	naughtiness		
+Unart	keep	die	Unarten	bad habit		
 Vorsorge	keep	die		foresight		
-Handelsmann	keep	der	Handelsleute	tradesman		
+Handelsmann	keep	der	Handelsleute	merchant		
 Kalkstein	keep	der	Kalksteine	limestone		
 Reitknecht	keep	der	Reitknechte	groom		
 Haushaltung	keep	die	Haushaltungen	housekeeping		
@@ -647,11 +647,11 @@ Hausfreund	keep	der	Hausfreunde	family friend
 Widerrede	keep	die	Widerreden	back talk		
 Polterer	keep	der	Polterer	blusterer		
 Unschicklichkeit	keep	die	Unschicklichkeiten	impropriety		
-Amazone	keep	die	Amazonen	horsewoman		
+Amazone	keep	die	Amazonen	Amazon		
 Zudrang	drop					obsolete (today Andrang)
 Hauptquartier	keep	das	Hauptquartiere	headquarters		
 Bedienter	drop					wrong lemma (Bediente)
-Postillon	keep	der	Postillone	postilion		
+Postillon	keep	der	Postillone	stagecoach driver		
 Dichtkunst	keep	die		poetry		
 Hauptpunkt	keep	der	Hauptpunkte	main point		
 Abschrift	keep	die	Abschriften	transcript		
@@ -677,12 +677,12 @@ Kommunikation	keep	die	Kommunikationen	communication
 Fußpfade	drop					wrong lemma (Fußpfad)
 Puppenspiel	keep	das	Puppenspiele	puppet show		
 Rückkunft	keep	die		return		
-Zufälligkeit	keep	die	Zufälligkeiten	contingency		
+Zufälligkeit	keep	die	Zufälligkeiten	chance occurrence		
 Weizen	keep	der		wheat		
 Eigentümlichkeit	keep	die	Eigentümlichkeiten	idiosyncrasy		
 Apoll	drop					name
 Erquickung	keep	die	Erquickungen	invigoration		
-Belieben	keep	das		pleasure		mostly 'nach Belieben'
+Belieben	drop					for pleasure a German speaker says Vergnügen
 Lobe	drop					wrong lemma (Lob)
 Sonderbarkeit	keep	die	Sonderbarkeiten	eccentricity		
 Selbstgefälligkeit	keep	die		smugness		
@@ -716,7 +716,7 @@ Apprehension	drop					foreign word (obsolete for Besorgnis)
 Kastelle	drop					wrong lemma (Kastell)
 Zierlichste	drop					tagger artifact (adjective zierlich)
 Spaziergange	drop					wrong lemma (Spaziergang)
-Sinnesart	keep	die	Sinnesarten	frame of mind		
+Sinnesart	keep	die	Sinnesarten	mentality		
 Umgange	drop					wrong lemma (Umgang)
 Chaise	keep	die	Chaisen	chaise		old-fashioned
 Schöne	drop					adjective used as noun (eine Schöne)
@@ -760,7 +760,7 @@ Altertümer	drop					wrong lemma (Altertum)
 Vorschmack	drop					obsolete (today Vorgeschmack)
 Anzahl	keep	die		number		
 Missbrauch	keep	der	Missbräuche	misuse		
-Verknüpfung	keep	die	Verknüpfungen	linkage		
+Verknüpfung	keep	die	Verknüpfungen	link		
 Verdeck	keep	das	Verdecke	deck		
 Zettelchen	drop					diminutive (Zettel)
 Bauart	keep	die	Bauarten	building style		
@@ -832,7 +832,7 @@ Zitrone	keep	die	Zitronen	lemon	🍋
 Niederkunft	keep	die	Niederkünfte	childbirth		
 Entbehren	drop					nominalized infinitive (entbehren); noun is Entbehrung
 Nachbarinn	drop					wrong lemma (Nachbarin)
-Verstellung	keep	die		dissimulation		
+Verstellung	keep	die		pretense		
 Liebhabereie	drop					wrong lemma (Liebhaberei)
 Labsal	keep	das		solace		also die in Austria
 Physik	keep	die		physics		
@@ -921,10 +921,10 @@ Wahres	drop					nominalized adjective (wahr)
 Almosen	keep	das	Almosen	alms		
 Widersacher	keep	der	Widersacher	adversary		
 Erkundigung	keep	die	Erkundigungen	inquiry		
-Geschäftigkeit	keep	die		busyness		
+Geschäftigkeit	keep	die		bustle		
 Fabel	keep	die	Fabeln	fable		also the plot of a play
 Händeklatschen	keep	das		clapping	👏	
-Bedeutsamkeit	keep	die		meaningfulness		
+Bedeutsamkeit	keep	die		significance		
 Geschäftsträger	keep	der	Geschäftsträger	agent		today also chargé d'affaires
 Besonnenheit	keep	die		level-headedness		
 Zeitraum	keep	der	Zeiträume	time span		
@@ -984,7 +984,7 @@ Blatte	drop					wrong lemma (Blatt)
 Böde	drop					wrong lemma (Boden)
 Bücklinge	drop					wrong lemma (Bückling)
 Irrgäng	drop					wrong lemma (Irrgang)
-Behältnis	keep	das	Behältnisse	receptacle		
+Behältnis	keep	das	Behältnisse	container		
 Gewerke	drop					wrong lemma (Gewerk)
 Originalen	drop					wrong lemma (Original)
 Pilaster	keep	der	Pilaster	pilaster		
@@ -1040,7 +1040,7 @@ Abbildung	keep	die	Abbildungen	illustration
 Menschengeschlecht	keep	das		human race		
 Innersten	drop					wrong lemma (Innerste)
 Bleiben	drop					nominalized verb (bleiben)
-Entstehung	keep	die		genesis		
+Entstehung	keep	die		origin		
 Oberhaupt	keep	das	Oberhäupter	chief		
 Absätze	drop					wrong lemma (Absatz)
 Zither	keep	die	Zithern	zither		
@@ -1048,7 +1048,7 @@ Mißhelligkeit	drop					wrong lemma (Misshelligkeit)
 Denkungsart	drop					duplicates Denkweise
 Deinige	drop					tagger artifact (pronoun der Deinige)
 Hausgenoss	drop					wrong lemma (Hausgenosse)
-Zweckmäßigkeit	keep	die		expediency		
+Zweckmäßigkeit	keep	die		suitability		
 Gießbach	keep	der	Gießbäche	torrent		
 Vorlesen	drop					nominalized verb (vorlesen)
 Scheiden	drop					nominalized verb (scheiden)
@@ -1174,7 +1174,7 @@ Profit	keep	der	Profite	profit
 Ursach	drop					wrong lemma (Ursache)
 Poet	keep	der	Poeten	poet		
 Pfaffe	keep	der	Pfaffen	cleric		pejorative
-Beschaffenheit	keep	die	Beschaffenheiten	makeup		
+Beschaffenheit	keep	die	Beschaffenheiten	nature		
 Bereitung	keep	die		preparation		dated; today Zubereitung
 Ode	keep	die	Oden	ode		
 Ängstlichkeit	keep	die		anxiousness		
@@ -1209,7 +1209,7 @@ Schlacken	drop					wrong lemma (Schlacke)
 Behändigkeit	keep	die		nimbleness		
 Weinstock	keep	der	Weinstöcke	grapevine		
 Umriss	keep	der	Umrisse	outline		
-Hauswesen	keep	das		domestic affairs		
+Hauswesen	keep	das		household		
 Genüß	drop					wrong lemma (Genuss)
 Schicksalen	drop					wrong lemma (Schicksal)
 Vorstellungskraft	drop					duplicates Einbildungskraft
@@ -1237,7 +1237,7 @@ Erhöhung	keep	die	Erhöhungen	elevation
 Innerste	keep	das		innermost being		adjectival noun
 Verweis	keep	der	Verweise	reprimand		
 Unwert	keep	der		worthlessness		
-Kammerjungfer	keep	die	Kammerjungfern	chambermaid		
+Kammerjungfer	keep	die	Kammerjungfern	lady's maid		
 Ihrig	drop					tagger artifact (pronoun die Ihrige)
 Naivetät	drop					wrong lemma (Naivität)
 Fortschreiten	drop					nominalized verb (fortschreiten)
@@ -1286,7 +1286,7 @@ Weibchen	drop					diminutive (Weib)
 Briefwechsel	keep	der	Briefwechsel	exchange of letters		
 Landungsplatz	keep	der	Landungsplätze	landing place		
 Notdurft	drop					only in 'seine Notdurft verrichten'; Goethe's sense (necessities) obsolete
-Zwist	keep	der	Zwiste	discord		
+Zwist	keep	der	Zwiste	quarrel		
 Befohlen	drop					tagger artifact (participle of befehlen)
 Enthaltsamkeit	keep	die		abstinence		
 Versäumt	drop					tagger artifact (participle of versäumen)
@@ -1312,11 +1312,11 @@ Anwendung	keep	die	Anwendungen	application
 Kastell	keep	das	Kastelle	fort		in Italy also a castle
 Regenguss	keep	der	Regengüsse	downpour		
 Mannskleid	drop					obsolete (today Männerkleidung)
-Lusthaus	keep	das	Lusthäuser	pleasure house		dated: garden pavilion
+Lusthaus	keep	das	Lusthäuser	garden pavilion		dated: garden pavilion
 Abwesende	drop					nominalized adjective (abwesend)
 Gesims	keep	das	Gesimse	cornice		
 Karton	keep	der	Kartons	cartoon		the books' sense: full-size preparatory drawing (Goethe's plural Kartone); today mostly cardboard box
-Himmelsgegend	keep	die	Himmelsgegenden	cardinal point		
+Himmelsgegend	keep	die	Himmelsgegenden	compass direction		
 Amtshaus	keep	das	Amtshäuser	district office		seat of a local official
 Rechtsgelehrte	keep	der	Rechtsgelehrten	jurist		adjectival noun; also die Rechtsgelehrte
 Mobilien	keep	die		furniture		plural only; dated (today in law: movables)
@@ -1338,14 +1338,14 @@ Lilienstängel	drop					rare compound (Lilie + Stängel), not in a modern dictio
 Beobachter	keep	der	Beobachter	observer		
 Gutmütigkeit	keep	die		good nature		
 Kammermädchen	drop					duplicates Kammerjungfer
-Tapetentür	keep	die	Tapetentüren	jib door		door flush with the wallpaper
+Tapetentür	keep	die	Tapetentüren	concealed door		door flush with the wallpaper
 Zimmermann	keep	der	Zimmerleute	carpenter		
 Gefangene	keep	der	Gefangenen	prisoner		adjectival noun; also die Gefangene
 Terzerol	keep	das	Terzerole	pocket pistol		dated
 Hausleute	keep	die		occupants		plural only: the people of the house
 Soldatenstand	keep	der		military profession		
 Unpässlichkeit	keep	die	Unpässlichkeiten	indisposition		
-Nachhilfe	keep	die		coaching		Goethe's Nachhülfe: help, prompting; today mostly tutoring
+Nachhilfe	keep	die		tutoring		Goethe's Nachhülfe: help, prompting; today mostly tutoring
 Gewerk	keep	das	Gewerke	craft		today a building trade
 Befragen	drop					nominalized verb (befragen); only in 'auf Befragen'
 Missmut	keep	der		ill humor		
@@ -1354,7 +1354,7 @@ Neckerei	keep	die	Neckereien	teasing
 Büchelchen	drop					diminutive (Buch)
 Irrgang	keep	der	Irrgänge	wrong turn		mostly plural: winding paths where one goes astray
 Landmädchen	keep	das	Landmädchen	country girl		
-Leitstern	keep	der	Leitsterne	lodestar		
+Leitstern	keep	der	Leitsterne	guiding star		
 Jagdhaus	keep	das	Jagdhäuser	hunting lodge		
 Missbilligung	keep	die		disapproval		
 Bündelchen	drop					diminutive (Bündel)
@@ -1362,8 +1362,8 @@ Geistliche	keep	der	Geistlichen	clergyman		adjectival noun
 Ausfall	keep	der	Ausfälle	verbal attack		the example's sense; also a sortie; today mostly loss or failure
 Nächste	keep	der	Nächsten	fellow man		biblical 'neighbor'; adjectival noun
 Bewohnerin	keep	die	Bewohnerinnen	female inhabitant		
-Zurüstung	keep	die	Zurüstungen	fitting out		dated: preparations, equipping
-Wirtsleute	keep	die		landlord couple		plural only: innkeeper or landlord and his wife
+Zurüstung	drop					the example is preparations in the castle yard, not fitting out
+Wirtsleute	keep	die		innkeepers		plural only: innkeeper or landlord and his wife
 Personal	keep	das		personnel		
 Freudigkeit	keep	die		joyfulness		
 Schattenbild	keep	das	Schattenbilder	shadow image		
@@ -1393,15 +1393,15 @@ Fromme	drop					only in 'zu Nutz und Frommen' (das Frommen)
 Bahr	drop					wrong lemma (Bahre)
 Staatsmann	keep	der	Staatsmänner	statesman		
 Viereck	keep	das	Vierecke	quadrilateral		
-Latte	keep	die	Latten	lath		
+Latte	keep	die	Latten	slat		
 Brennholz	keep	das		firewood		
 Dolmetscher	keep	der	Dolmetscher	interpreter		
 Säft	drop					wrong lemma (Saft)
-Wohnsitz	keep	der	Wohnsitze	domicile		
+Wohnsitz	keep	der	Wohnsitze	residence		
 Anschein	keep	der		semblance		
 Projekt	keep	das	Projekte	project		
 Wäldchen	drop					diminutive (Wald)
-Abzug	keep	der	Abzüge	outlet		the example's sense (drain); also withdrawal, print, trigger
+Abzug	keep	der	Abzüge	withdrawal		the example's sense (drain); also withdrawal, print, trigger
 Direktion	keep	die	Direktionen	management		
 Vorrecht	keep	das	Vorrechte	privilege		
 Außenwelt	keep	die		outside world		
@@ -1480,7 +1480,7 @@ Einöde	keep	die	Einöden	wasteland
 Planke	keep	die	Planken	plank		
 Gattung	keep	die	Gattungen	genre		also genus or kind
 Feinheit	keep	die	Feinheiten	fineness		
-Geschoss	keep	das	Geschosse	storey		the example's sense; also projectile
+Geschoss	keep	das	Geschosse	floor		the example's sense; also projectile
 Schnecke	keep	die	Schnecken	snail	🐌	
 Fortgang	keep	der		progression		
 Sittlichkeit	keep	die		morality		
@@ -1509,7 +1509,7 @@ Reisig	keep	das		brushwood
 Festlichkeit	keep	die	Festlichkeiten	festivity		
 Naivität	keep	die		naivety		
 Zutritt	keep	der		access		
-Bahre	keep	die	Bahren	bier		also stretcher
+Bahre	keep	die	Bahren	stretcher		also stretcher
 Deutung	drop					duplicates Auslegung
 Psyche	drop					name (Psyche of myth, as in the example)
 Getier	keep	das		beasts		collective
@@ -1519,9 +1519,11 @@ Statthalter	keep	der	Statthalter	governor
 Flint	drop					wrong lemma (Flinte)
 Ausschweifung	keep	die	Ausschweifungen	debauchery		
 Ärgernis	keep	das	Ärgernisse	offense		
-Unglücksfall	keep	der	Unglücksfälle	mishap		
+Unglücksfall	keep	der	Unglücksfälle	misfortune		
 Unlust	keep	die		listlessness		
-Wachskerze	keep	die	Wachskerzen	wax candle	🕯️	
+Wachskerze	keep	die	Wachskerzen	wax candle		
 Klaue	keep	die	Klauen	claw		
 Aufruf	keep	der	Aufrufe	appeal		
 Lazarett	keep	das	Lazarette	military hospital		
+Mondschein	drop					same as Mondlicht, moonlight, in the core list
+Kenntnis	drop					same as Wissen, knowledge, in the core list

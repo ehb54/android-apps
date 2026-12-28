@@ -7,7 +7,6 @@ abbrechen-6dc693ac	abbrechen	Core verb forms; Core verbs
 abbüßen-9cd6967b	abbüßen	Goethe verb forms; Goethe verbs
 Abdankung-b9514be7	Abdankung	History articles
 Abdruck-0b0fbfcc	Abdruck	Goethe articles; History articles
-abdrucken-d8e95337	abdrucken	History verb forms; History verbs
 Abend-def24e2f	Abend	Core articles
 Abendbrot-d3efd4c4	Abendbrot	Core articles
 Abenddämmerung-edde037a	Abenddämmerung	Children's books articles; Fairy tales articles; Goethe articles
@@ -201,6 +200,7 @@ Andacht-ccbcdbc3	Andacht	Core articles
 Andenken-fe405ac3	Andenken	Core articles
 andeuten-58d5945e	andeuten	Core verb forms; Core verbs
 Andeutung-a9acc2bb	Andeutung	Core articles
+Anekdote-58f1a26c	Anekdote	Core articles
 Anemone-31a53320	Anemone	Children's books articles; Fairy tales articles
 Anerbieten-44316169	Anerbieten	Children's books articles; Fairy tales articles; Goethe articles
 anerkennen-f0f3ac3b	anerkennen	Core verb forms; Core verbs
@@ -607,7 +607,6 @@ Ausland-611350a5	Ausland	Core articles
 auslaufen-8adcbcdc	auslaufen	History verb forms; History verbs
 ausleeren-fc8c625a	ausleeren	Fairy tales verb forms; Fairy tales verbs
 auslegen-1adc2587	auslegen	Goethe verb forms; Goethe verbs
-Ausleger-7669351f	Ausleger	History articles
 Auslegung-9c6182d6	Auslegung	Goethe articles; History articles
 ausliefern-ac276afd	ausliefern	History verb forms; History verbs
 Auslieferung-add9612e	Auslieferung	History articles
@@ -642,6 +641,7 @@ ausschließen-a46bf769	ausschließen	Core verb forms; Core verbs
 Ausschluss-e2802930	Ausschluss	History articles
 ausschmücken-2858d551	ausschmücken	Fairy tales verb forms; Fairy tales verbs
 Ausschmückung-2122f14a	Ausschmückung	Children's books articles; Fairy tales articles
+Ausschnitt-fba13cb4	Ausschnitt	Core articles
 Ausschreitung-1bc3828c	Ausschreitung	History articles
 Ausschuss-51fcec55	Ausschuss	History articles
 Ausschweifung-ab078ab3	Ausschweifung	Goethe articles; History articles
@@ -873,7 +873,11 @@ Beförderung-2da03f51	Beförderung	History articles
 befürchten-b807846c	befürchten	Goethe verb forms; Goethe verbs; History verb forms; History verbs
 befürchtet_befürchtete_hat_befürchtet-2563fcb8	befürchtet, befürchtete, hat befürchtet	Goethe verb forms; History verb forms
 Befürchtung-146da27b	Befürchtung	Core articles
+befürworten-8cdbcdba	befürworten	History verb forms; History verbs
+befürwortet_befürwortete_hat_befürwortet-08aafecb	befürwortet, befürwortete, hat befürwortet	History verb forms
 Begabung-d5d60f9d	Begabung	Core articles
+begaffen-b3f45739	begaffen	Children's books verb forms; Children's books verbs
+begafft_begaffte_hat_begafft-fcbe865a	begafft, begaffte, hat begafft	Children's books verb forms
 Begebenheit-7ac6dd18	Begebenheit	Core articles
 begegnen-7e2c9252	begegnen	Core verb forms; Core verbs
 begegnet_begegnete_ist_begegnet-a69b02a3	begegnet, begegnete, ist begegnet	Core verb forms
@@ -971,6 +975,8 @@ bekennen-d5f4f7b0	bekennen	Core verb forms; Core verbs
 bekennt_bekannte_hat_bekannt-91aea994	bekennt, bekannte, hat bekannt	Core verb forms
 Bekenntnis-6afdead3	Bekenntnis	Core articles
 beklagt_sich_beklagte_sich_hat_sich_bekl-4fdda37b	beklagt sich, beklagte sich, hat sich beklagt	Core verb forms
+beklatschen-154bd9dc	beklatschen	Goethe verb forms; Goethe verbs
+beklatscht_beklatschte_hat_beklatscht-6a53ffc4	beklatscht, beklatschte, hat beklatscht	Goethe verb forms
 Bekleidung-087d7adc	Bekleidung	Goethe articles
 bekommen-870acc20	bekommen	Core verb forms; Core verbs
 bekommt_her_bekam_her_hat_herbekommen-c044bd33	bekommt her, bekam her, hat herbekommen	Fairy tales verb forms
@@ -1002,7 +1008,6 @@ beleuchten-b2a2ed62	beleuchten	Core verb forms; Core verbs
 beleuchtet_beleuchtete_hat_beleuchtet-e4711c7d	beleuchtet, beleuchtete, hat beleuchtet	Core verb forms
 Beleuchtung-2fa3d22c	Beleuchtung	Core articles
 Belgier-9d20bd38	Belgier	History articles
-Belieben-85e30d6a	Belieben	Goethe articles
 bellen-50bce528	bellen	Children's books verb forms; Children's books verb pictures ERNIE; Children's books verbs
 bellt_bellte_hat_gebellt-7d8d8b70	bellt, bellte, hat gebellt	Children's books verb forms
 belohnen-ef3cb9bb	belohnen	Children's books verb forms; Children's books verbs; Fairy tales verb forms; Fairy tales verbs; Goethe verb forms; Goethe verb pictures ERNIE; Goethe verbs
@@ -1705,7 +1710,7 @@ das_Antlitz-c81e37bd	das Antlitz	Core nouns; Core plurals
 das_Anzeichen-67d1bd26	das Anzeichen	Core nouns; Core plurals
 das_Arbeitsgebiet-f80d9b30	das Arbeitsgebiet	History nouns; History plurals
 das_Arbeitszimmer-e95dd83a	das Arbeitszimmer	Core nouns; Core plurals
-das_Archiv-04a6626d	das Archiv	Goethe nouns; Goethe plurals; History nouns; History pictures; History pictures ERNIE; History plurals
+das_Archiv-04a6626d	das Archiv	Goethe nouns; Goethe plurals; History nouns; History pictures ERNIE; History plurals
 das_Argument-b346dd69	das Argument	Core nouns; Core plurals
 das_Armband-2f649ac6	das Armband	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Armenhaus-993c93d4	das Armenhaus	Children's books nouns; Children's books plurals
@@ -1748,7 +1753,6 @@ das_Bein-7e7be5c1	das Bein	Core dictation; Core nouns; Core pictures; Core pictu
 das_Beinkleid-c02764d8	das Beinkleid	Core nouns; Core plurals
 das_Beispiel-b6aa8dc3	das Beispiel	Core nouns; Core plurals
 das_Bekenntnis-256604af	das Bekenntnis	Core nouns; Core plurals
-das_Belieben-67bd4469	das Belieben	Goethe nouns
 das_Benediktinerkloster-54e10e38	das Benediktinerkloster	Goethe nouns; Goethe pictures ERNIE; Goethe plurals
 das_Benehmen-4bdf91a4	das Benehmen	Core nouns
 das_Bergfest-cca05ebc	das Bergfest	Fairy tales nouns; Fairy tales plurals
@@ -1842,7 +1846,7 @@ das_Ehepaar-75940dc8	das Ehepaar	Core nouns; Core plurals
 das_Ehrenwort-a4bb3bf9	das Ehrenwort	Core nouns; Core plurals
 das_Ei-6ea462a8	das Ei	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 das_Eichenlaub-26f61075	das Eichenlaub	Children's books nouns; Children's books pictures ERNIE
-das_Eichhörnchen-6220a386	das Eichhörnchen	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures; Fairy tales pictures ERNIE; Fairy tales plurals
+das_Eichhörnchen-6220a386	das Eichhörnchen	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 das_Eigenleben-72a572b3	das Eigenleben	Steiner verses 7 Soul compounds
 das_Eigensein-74a5af9a	das Eigensein	Steiner verses 7 Soul compounds
 das_Eigentum-5bb84f5e	das Eigentum	Core nouns
@@ -2102,7 +2106,7 @@ das_Gleichgewicht-9da5bcd2	das Gleichgewicht	Core nouns
 das_Gleichnis-7cd8ead9	das Gleichnis	Core nouns; Core plurals
 das_Gleis-494e841a	das Gleis	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Glied-f72fd6f9	das Glied	Core nouns; Core plurals; Steiner verses 2 Common words
-das_Glück-463861e2	das Glück	Core nouns; Core pictures
+das_Glück-463861e2	das Glück	Core nouns
 das_Gold-d9e172c5	das Gold	Core dictation; Core nouns; Core pictures ERNIE
 das_Goldstück-581832a6	das Goldstück	Core nouns; Core plurals
 das_Gottes_Ich-d511a79b	das Gottes-Ich	Steiner verses 8 Other compounds
@@ -2233,10 +2237,11 @@ das_Katzenauge-2d28c40e	das Katzenauge	Fairy tales nouns; Fairy tales pictures E
 das_Kegelspiel-f38530fa	das Kegelspiel	Fairy tales nouns; Fairy tales pictures; Fairy tales pictures ERNIE; Fairy tales plurals
 das_Kennzeichen-6fb03360	das Kennzeichen	Goethe nouns; Goethe plurals
 das_Kilogramm-e2ecf06b	das Kilogramm	History nouns; History plurals
-das_Kind-c4d762fc	das Kind	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+das_Kind-c4d762fc	das Kind	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Kindbett-b2f2a3c7	das Kindbett	Fairy tales nouns
 das_Kinderauge-b605accc	das Kinderauge	Core nouns; Core plurals
 das_Kinderherz-5bd0fa58	das Kinderherz	Children's books nouns; Children's books plurals
+das_Kinderspiel-00479b76	das Kinderspiel	Fairy tales nouns; Fairy tales plurals
 das_Kinderzimmer-973e06e4	das Kinderzimmer	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
 das_Kindeskind-9df3e11c	das Kindeskind	Fairy tales nouns; Fairy tales plurals
 das_Kinn-33d24550	das Kinn	Core nouns; Core plurals
@@ -2256,7 +2261,6 @@ das_Kloster-99d3190a	das Kloster	Core dictation; Core nouns; Core pictures ERNIE
 das_Knie-6a6d70be	das Knie	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Knopfloch-7534809f	das Knopfloch	Core nouns; Core plurals
 das_Kohlenbecken-892b42bc	das Kohlenbecken	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
-das_Komitee-d6757ff4	das Komitee	History nouns; History plurals
 das_Kommando-6284aecd	das Kommando	Core nouns; Core plurals
 das_Kompliment-04647fa6	das Kompliment	Core nouns; Core plurals
 das_Konsulat-c64c8a0e	das Konsulat	History nouns; History plurals
@@ -2281,7 +2285,7 @@ das_Kriegsgeschrei-0d64a068	das Kriegsgeschrei	Children's books nouns
 das_Kriegsglück-a99b71af	das Kriegsglück	Goethe nouns
 das_Kriegsmaterial-7c4c2dbc	das Kriegsmaterial	History nouns
 das_Kriegsministerium-460ee401	das Kriegsministerium	History nouns; History plurals
-das_Kriegsschiff-e18fa0a2	das Kriegsschiff	History nouns; History pictures; History pictures ERNIE; History plurals
+das_Kriegsschiff-e18fa0a2	das Kriegsschiff	History nouns; History pictures ERNIE; History plurals
 das_Kristall-0c6e2232	das Kristall	Fairy tales nouns
 das_Kulturvolk-13ed39b8	das Kulturvolk	History nouns; History plurals
 das_Kunststück-c8d6f718	das Kunststück	Core nouns; Core plurals
@@ -2328,7 +2332,7 @@ das_Leuchten-2138e026	das Leuchten	Steiner verses 2 Common words
 das_Licht-6425dedd	das Licht	Core nouns; Core plurals; Steiner verses 1 Basic words
 das_Lid-33d3f1ee	das Lid	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Liebchen-218038c0	das Liebchen	Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals
-das_Lied-9bb766b7	das Lied	Core nouns; Core pictures; Core plurals
+das_Lied-9bb766b7	das Lied	Core nouns; Core plurals
 das_Lineal-32d795dc	das Lineal	Children's books nouns; Children's books pictures; Children's books pictures ERNIE; Children's books plurals
 das_Linienschiff-bfbf6f44	das Linienschiff	History nouns; History plurals
 das_Lob-5b6c48d3	das Lob	Core nouns
@@ -2483,7 +2487,7 @@ das_Pfund-1c6bef13	das Pfund	Core nouns; Core plurals
 das_Phantom-a36f8b18	das Phantom	Goethe nouns; Goethe pictures ERNIE; Goethe plurals
 das_Phänomen-1c8e4597	das Phänomen	Goethe nouns; Goethe plurals; History nouns; History plurals
 das_Piedestal-eecac9a0	das Piedestal	Goethe nouns; Goethe plurals
-das_Plakat-3973a5ca	das Plakat	Core nouns; Core pictures; Core plurals
+das_Plakat-3973a5ca	das Plakat	Core nouns; Core plurals
 das_Podium-6acb6ddd	das Podium	Core nouns; Core plurals
 das_Polster-152aea82	das Polster	Core nouns; Core plurals
 das_Portal-890584d9	das Portal	Core nouns; Core plurals
@@ -2569,7 +2573,7 @@ das_Schlafengehen-aee6f600	das Schlafengehen	Children's books nouns
 das_Schlafzimmer-df54bc71	das Schlafzimmer	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Schloss-d5d6ecd4	das Schloss	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 das_Schlosstor-cd0e1d3b	das Schlosstor	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
-das_Schluchzen-c92ae590	das Schluchzen	Core nouns; Core pictures
+das_Schluchzen-c92ae590	das Schluchzen	Core nouns
 das_Schlüsselloch-78c924f1	das Schlüsselloch	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 das_Schneefeld-a27ff68d	das Schneefeld	Children's books nouns; Children's books plurals
 das_Schneeglöckchen-2839f27b	das Schneeglöckchen	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
@@ -2604,7 +2608,7 @@ das_Seeschiff-ca75875c	das Seeschiff	History nouns; History plurals
 das_Segel-011756e5	das Segel	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Segelschiff-f6c41efa	das Segelschiff	History nouns; History pictures; History pictures ERNIE; History plurals
 das_Sehnen-57c32171	das Sehnen	Steiner verses 3 Less common words
-das_Seil-63e9a1c4	das Seil	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures; Fairy tales pictures ERNIE; Fairy tales plurals
+das_Seil-63e9a1c4	das Seil	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 das_Sein-28f4d3d6	das Sein	Steiner verses 2 Common words
 das_Seitengebäude-1ec9c631	das Seitengebäude	Goethe nouns; Goethe plurals
 das_Seitenstück-d829f35d	das Seitenstück	History nouns; History plurals
@@ -2886,7 +2890,7 @@ das_Zwischenspiel-812b8d4b	das Zwischenspiel	Goethe nouns; Goethe plurals
 das_Zündholz-8d54fea8	das Zündholz	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
 das_Ärgernis-72f7dad9	das Ärgernis	Goethe nouns; Goethe plurals
 das_Äußere-a6f316ec	das Äußere	Steiner verses 4 Uncommon words
-das_Öl-da0fde79	das Öl	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+das_Öl-da0fde79	das Öl	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 das_Übel-53ce2167	das Übel	Core nouns; Core plurals
 das_Überbleibsel-ee29a5dd	das Überbleibsel	Fairy tales nouns; Fairy tales plurals
 das_Übergewicht-cfd99e45	das Übergewicht	History nouns
@@ -2954,7 +2958,7 @@ der_Abendschein-f0ae400c	der Abendschein	Children's books nouns; Fairy tales nou
 der_Abendwind-1048aa39	der Abendwind	Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals
 der_Abenteurer-5fe6ae7f	der Abenteurer	Core nouns; Core plurals
 der_Aberglaube-6862843c	der Aberglaube	Core nouns
-der_Abfall-4415e270	der Abfall	History nouns; History plurals
+der_Abfall-4415e270	der Abfall	History nouns
 der_Abgang-dcfaeff2	der Abgang	Goethe nouns; Goethe plurals; History nouns; History plurals
 der_Abglanz-1c67b113	der Abglanz	Goethe nouns
 der_Abgrund-a79eeff8	der Abgrund	Core nouns; Core plurals
@@ -3003,7 +3007,7 @@ der_Anfangsbuchstabe-635098e6	der Anfangsbuchstabe	Children's books nouns; Child
 der_Anflug-68265618	der Anflug	Core nouns; Core plurals
 der_Anfänger-20002171	der Anfänger	Children's books nouns; Children's books plurals; Goethe nouns; Goethe plurals
 der_Anführer-aa3472ab	der Anführer	Core nouns; Core plurals
-der_Angelhaken-1549bfce	der Angelhaken	Children's books nouns; Children's books pictures; Children's books pictures ERNIE; Children's books plurals
+der_Angelhaken-1549bfce	der Angelhaken	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
 der_Angreifer-ef9bcfe9	der Angreifer	Core nouns; Core plurals
 der_Angriff-6ac30036	der Angriff	Core nouns; Core plurals
 der_Angstschweiß-5f5754de	der Angstschweiß	Fairy tales nouns; Fairy tales pictures
@@ -3094,12 +3098,12 @@ der_Ausflug-2c88f350	der Ausflug	Core nouns; Core plurals
 der_Ausgang-eb631d3b	der Ausgang	Core nouns; Core plurals
 der_Ausgangspunkt-f10bcb9f	der Ausgangspunkt	History nouns; History plurals
 der_Ausgleich-b90fc259	der Ausgleich	Core nouns
-der_Ausleger-44dafd14	der Ausleger	History nouns; History plurals
 der_Ausländer-6c4c5c2d	der Ausländer	Core nouns; Core plurals
 der_Ausreißer-03f1d3d1	der Ausreißer	Children's books nouns; Children's books plurals
 der_Ausruf-7b3e2435	der Ausruf	Core nouns; Core plurals
 der_Ausrufer-5f573d45	der Ausrufer	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 der_Ausschluss-09da660f	der Ausschluss	History nouns; History plurals
+der_Ausschnitt-e5916119	der Ausschnitt	Core nouns; Core plurals
 der_Ausschuss-50831c63	der Ausschuss	History nouns; History plurals
 der_Ausspruch-6955b34f	der Ausspruch	Core nouns; Core plurals
 der_Ausweg-ea90fbbe	der Ausweg	Core nouns; Core plurals
@@ -3112,7 +3116,7 @@ der_Backfisch-13509777	der Backfisch	Children's books nouns; Children's books pl
 der_Backofen-c277c52f	der Backofen	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 der_Backtrog-d1a64ade	der Backtrog	Fairy tales nouns; Fairy tales plurals
 der_Badegast-8f222ff3	der Badegast	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
-der_Bahnhof-4830e129	der Bahnhof	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+der_Bahnhof-4830e129	der Bahnhof	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Balken-43dfe232	der Balken	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Balkon-534aaf10	der Balkon	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Ball-70cb4e8f	der Ball	Core nouns; Core plurals
@@ -3154,7 +3158,7 @@ der_Beherrscher-9785ec14	der Beherrscher	Fairy tales nouns; Fairy tales plurals
 der_Beichtvater-8d40370a	der Beichtvater	Goethe nouns; Goethe plurals
 der_Beifall-0aaeebc0	der Beifall	Core dictation; Core nouns; Core pictures; Core pictures ERNIE
 der_Beiname-9df94aa0	der Beiname	History nouns; History plurals
-der_Beistand-a3b7f969	der Beistand	Core nouns; Core plurals
+der_Beistand-a3b7f969	der Beistand	Core nouns
 der_Beitrag-126532ca	der Beitrag	History nouns; History plurals
 der_Beitritt-02e0a7df	der Beitritt	History nouns; History plurals
 der_Belagerungszustand-c602097d	der Belagerungszustand	History nouns; History plurals
@@ -3233,7 +3237,7 @@ der_Brauch-35ad83c1	der Brauch	Core nouns; Core plurals
 der_Braune-1497fc35	der Braune	Children's books nouns; Children's books plurals
 der_Brautschatz-c595696d	der Brautschatz	Fairy tales nouns; Fairy tales plurals
 der_Brautwerber-754fb187	der Brautwerber	Fairy tales nouns; Fairy tales plurals
-der_Brei-1d7138d2	der Brei	Children's books nouns; Children's books pictures; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
+der_Brei-1d7138d2	der Brei	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 der_Brief-87058fbe	der Brief	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 der_Briefträger-0d44c23b	der Briefträger	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Briefwechsel-ab4d8517	der Briefwechsel	Goethe nouns; Goethe plurals; History nouns; History plurals
@@ -3571,7 +3575,7 @@ der_Geheimrat-2c65ea60	der Geheimrat	Core nouns; Core plurals
 der_Gehilfe-128cc3ee	der Gehilfe	Core nouns; Core plurals
 der_Gehorsam-082c62dd	der Gehorsam	Core nouns
 der_Geiger-d8551b5e	der Geiger	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
-der_Geist-8105846a	der Geist	Core nouns; Core pictures; Core plurals; Steiner verses 2 Common words
+der_Geist-8105846a	der Geist	Core nouns; Core plurals; Steiner verses 2 Common words
 der_Geistliche-35c2c69a	der Geistliche	Core nouns; Core plurals
 der_Geiz-b99dd283	der Geiz	Fairy tales nouns
 der_Geizhals-bf64cd6a	der Geizhals	Fairy tales nouns; Fairy tales plurals
@@ -3805,7 +3809,7 @@ der_Hunger-7f8d7432	der Hunger	Core nouns
 der_Hungertod-224e5775	der Hungertod	Fairy tales nouns
 der_Hunne-3346f38f	der Hunne	History nouns; History plurals
 der_Husar-0fef68fe	der Husar	Core nouns; Core plurals
-der_Hut-2b06060c	der Hut	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+der_Hut-2b06060c	der Hut	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Händedruck-0486a975	der Händedruck	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 der_Händler-045f6d29	der Händler	Core nouns; Core plurals
 der_Häscher-dfde6cda	der Häscher	Fairy tales nouns; Fairy tales plurals
@@ -3997,7 +4001,7 @@ der_Kreuzer-7aa67330	der Kreuzer	History nouns; History plurals
 der_Kreuzfahrer-ba6a7aaf	der Kreuzfahrer	History nouns; History pictures ERNIE; History plurals
 der_Kreuzweg-ea13c4ff	der Kreuzweg	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 der_Kreuzzug-96e6f41f	der Kreuzzug	History nouns; History plurals
-der_Krieg-56f3c201	der Krieg	Core nouns; Core pictures; Core plurals
+der_Krieg-56f3c201	der Krieg	Core nouns; Core plurals
 der_Krieger-9460ff1b	der Krieger	Core nouns; Core plurals
 der_Kriegsdienst-85f25c9b	der Kriegsdienst	Children's books nouns; Children's books plurals; History nouns; History plurals
 der_Kriegsheld-7aa73fb1	der Kriegsheld	Fairy tales nouns; Fairy tales plurals
@@ -4163,7 +4167,7 @@ der_Meeresgrund-4fc48024	der Meeresgrund	Fairy tales nouns; Fairy tales pictures
 der_Meeresstrand-94c72e96	der Meeresstrand	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 der_Meineid-f0ec03b8	der Meineid	Fairy tales nouns; Fairy tales plurals
 der_Meister-ba2d9454	der Meister	Core nouns; Core plurals
-der_Mensch-5cd32221	der Mensch	Core nouns; Core pictures; Core plurals; Steiner verses 1 Basic words
+der_Mensch-5cd32221	der Mensch	Core nouns; Core plurals; Steiner verses 1 Basic words
 der_Menschenfresser-d3a5190e	der Menschenfresser	Fairy tales nouns; Fairy tales plurals
 der_Menschengeist-e3d4d411	der Menschengeist	Goethe nouns
 der_Menschenknochen-1e65fef1	der Menschenknochen	Fairy tales nouns; Fairy tales plurals
@@ -4200,7 +4204,6 @@ der_Monarch-b990534e	der Monarch	History nouns; History pictures; History pictur
 der_Monat-e4082d28	der Monat	Core nouns; Core plurals
 der_Mond-9b13ca64	der Mond	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 der_Mondenschein-e56cc188	der Mondenschein	Children's books nouns; Fairy tales nouns; Fairy tales pictures ERNIE
-der_Mondschein-9f60145a	der Mondschein	Core nouns
 der_Mongole-284fd66d	der Mongole	History nouns; History plurals
 der_Monolog-f0d4abc1	der Monolog	Goethe nouns; Goethe plurals
 der_Montag-77626411	der Montag	Core nouns; Core plurals
@@ -4253,7 +4256,7 @@ der_Nasenflügel-2b685215	der Nasenflügel	Core nouns; Core plurals
 der_Naseweis-5edfff8a	der Naseweis	Children's books nouns; Children's books plurals
 der_Nationalökonom-7488c0ae	der Nationalökonom	History nouns; History plurals
 der_Naturforscher-d23247e0	der Naturforscher	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Goethe nouns; Goethe pictures ERNIE; Goethe plurals
-der_Nebel-03fbec9c	der Nebel	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals; Steiner verses 2 Common words
+der_Nebel-03fbec9c	der Nebel	Core dictation; Core nouns; Core pictures ERNIE; Core plurals; Steiner verses 2 Common words
 der_Nebelschleier-3b90ac75	der Nebelschleier	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
 der_Nebenbuhler-4a4c10b9	der Nebenbuhler	Goethe nouns; Goethe plurals
 der_Nebenmann-7a2ce3ae	der Nebenmann	Fairy tales nouns; Fairy tales plurals
@@ -4323,6 +4326,7 @@ der_Pate-1657897b	der Pate	Children's books nouns; Children's books plurals; Fai
 der_Pater-114abf4b	der Pater	Core nouns; Core plurals
 der_Patient-d227d655	der Patient	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Patriarch-a58425c9	der Patriarch	History nouns; History plurals
+der_Patriotismus-6b735fab	der Patriotismus	History nouns
 der_Patrizier-509ee282	der Patrizier	History nouns; History plurals
 der_Patron-aad9cff0	der Patron	Core nouns; Core plurals
 der_Pavillon-b152d0dc	der Pavillon	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
@@ -4388,7 +4392,7 @@ der_Preis-86293e3e	der Preis	Core nouns; Core plurals
 der_Preuße-c40d49ac	der Preuße	Core nouns; Core plurals
 der_Priester-d48b7b23	der Priester	Core nouns; Core plurals
 der_Primaner-1d0a4489	der Primaner	Children's books nouns; Children's books plurals
-der_Prinz-906d1ccf	der Prinz	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+der_Prinz-906d1ccf	der Prinz	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Professor-a7f810cf	der Professor	Core nouns; Core plurals
 der_Profit-9fff94e9	der Profit	Goethe nouns; Goethe plurals
 der_Prophet-b6796ca0	der Prophet	Core nouns; Core plurals
@@ -4412,7 +4416,6 @@ der_Putz-0680c148	der Putz	Fairy tales nouns; Goethe nouns
 der_Pächter-b6bbb41d	der Pächter	Core nouns; Core plurals
 der_Pöbel-f6fbdd26	der Pöbel	Core nouns
 der_Qualm-facdd0e4	der Qualm	Core nouns
-der_Quark-2846281d	der Quark	Fairy tales nouns
 der_Quell-e850549a	der Quell	Core nouns; Core plurals
 der_Quälgeist-8d05e772	der Quälgeist	Children's books nouns; Children's books plurals
 der_Rabbi-189bb734	der Rabbi	Core nouns; Core plurals
@@ -4503,7 +4506,7 @@ der_Rockzipfel-7dd8ffd5	der Rockzipfel	Fairy tales nouns; Fairy tales plurals
 der_Rockärmel-28e5dfe6	der Rockärmel	Children's books nouns; Children's books plurals
 der_Rohstoff-1bea7c01	der Rohstoff	History nouns; History plurals
 der_Roman-684a849d	der Roman	Core nouns; Core plurals
-der_Rosenkranz-5cc38496	der Rosenkranz	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+der_Rosenkranz-5cc38496	der Rosenkranz	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Rosenstrauch-5135bfd8	der Rosenstrauch	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 der_Rubin-1d6665d1	der Rubin	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 der_Ruck-e51639db	der Ruck	Core nouns; Core plurals
@@ -4682,7 +4685,7 @@ der_Schäfer-cc37841b	der Schäfer	Children's books nouns; Children's books pict
 der_Schönheitsglanz-91a9652a	der Schönheitsglanz	Steiner verses 8 Other compounds
 der_Schöpfer-6bb44258	der Schöpfer	Core nouns; Core plurals
 der_Schöpferwille-1fe74752	der Schöpferwille	Steiner verses 8 Other compounds
-der_Schößling-3d34fad9	der Schößling	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
+der_Schössling-884e030d	der Schössling	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
 der_Schüler-7e68357d	der Schüler	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Schütze-5da1b717	der Schütze	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Schützengraben-b636a558	der Schützengraben	History nouns; History pictures ERNIE; History plurals
@@ -4741,7 +4744,7 @@ der_Sommermorgen-dbe7afe0	der Sommermorgen	Children's books nouns; Children's bo
 der_Sommertag-9fe37b80	der Sommertag	Core nouns; Core plurals
 der_Sonderling-e18d3087	der Sonderling	Core nouns; Core plurals
 der_Sonnabend-5f8eb61f	der Sonnabend	Fairy tales nouns; Fairy tales plurals
-der_Sonnenaufgang-1ff263dd	der Sonnenaufgang	Core nouns; Core pictures; Core plurals
+der_Sonnenaufgang-1ff263dd	der Sonnenaufgang	Core nouns; Core plurals
 der_Sonnenblick-66ad95ac	der Sonnenblick	Goethe nouns; Goethe pictures ERNIE; Goethe plurals
 der_Sonnenschein-149dfab8	der Sonnenschein	Core nouns
 der_Sonnenstrahl-1f91064c	der Sonnenstrahl	Core nouns; Core plurals
@@ -4773,7 +4776,7 @@ der_Spiegel-955613a5	der Spiegel	Core dictation; Core nouns; Core pictures; Core
 der_Spieler-dddbb23c	der Spieler	Core nouns; Core plurals
 der_Spielgefährte-7576bdae	der Spielgefährte	Children's books nouns; Children's books plurals
 der_Spielmann-1276bc7a	der Spielmann	Core nouns; Core plurals
-der_Spielplatz-3c5477aa	der Spielplatz	Children's books nouns; Children's books pictures; Children's books pictures ERNIE; Children's books plurals
+der_Spielplatz-3c5477aa	der Spielplatz	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
 der_Spielraum-9552def3	der Spielraum	History nouns; History plurals
 der_Spieß-8ef844d2	der Spieß	Core nouns; Core plurals
 der_Spinnrocken-e431e354	der Spinnrocken	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
@@ -4933,7 +4936,7 @@ der_Tiger-97351dcb	der Tiger	Core dictation; Core nouns; Core pictures; Core pic
 der_Tisch-2715b44e	der Tisch	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Tischler-00a409f3	der Tischler	Children's books nouns; Children's books pictures ERNIE; Children's books plurals
 der_Titel-3c5f2872	der Titel	Core nouns; Core plurals
-der_Tod-fbcb8922	der Tod	Core nouns; Core pictures; Steiner verses 2 Common words
+der_Tod-fbcb8922	der Tod	Core nouns; Steiner verses 2 Common words
 der_Todesfall-6788debd	der Todesfall	Fairy tales nouns; Fairy tales plurals
 der_Todesschweiß-0bdd15bf	der Todesschweiß	Children's books nouns
 der_Todestag-457fce62	der Todestag	Fairy tales nouns; Fairy tales plurals
@@ -5248,7 +5251,7 @@ der_Zeuge-b90c53f4	der Zeuge	Core nouns; Core plurals
 der_Ziegel-61506b96	der Ziegel	Goethe nouns; Goethe pictures ERNIE; Goethe plurals
 der_Ziegelstein-829e75df	der Ziegelstein	Goethe nouns; Goethe plurals
 der_Ziegenbock-4feab3f4	der Ziegenbock	Children's books nouns; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
-der_Zierat-722bd632	der Zierat	Goethe nouns; Goethe plurals
+der_Zierrat-dc947e45	der Zierrat	Goethe nouns; Goethe plurals
 der_Zimmermann-494a3815	der Zimmermann	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals; Goethe nouns; Goethe pictures ERNIE; Goethe plurals
 der_Zins-2d24eabe	der Zins	Core nouns; Core plurals
 der_Zipfel-bb6179d8	der Zipfel	Core nouns; Core plurals
@@ -5290,7 +5293,7 @@ der_Zwirn-e47075cb	der Zwirn	Fairy tales nouns; Fairy tales pictures ERNIE; Fair
 der_Zwischenhandel-7d0ce4b1	der Zwischenhandel	History nouns
 der_Zwischenraum-5886a306	der Zwischenraum	Children's books nouns; Children's books plurals; Goethe nouns; Goethe plurals
 der_Zwist-640cffaf	der Zwist	Goethe nouns; Goethe plurals
-der_Zylinder-2da45907	der Zylinder	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
+der_Zylinder-2da45907	der Zylinder	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 der_Zögling-2884476b	der Zögling	Core nouns; Core plurals
 der_Zügel-39a9e870	der Zügel	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 der_Ägypter-d2bc79bf	der Ägypter	History nouns; History plurals
@@ -5356,7 +5359,6 @@ die_Abenteurer-7c94047c	die Abenteurer	Core plurals
 die_Abfahrt-6d82ac02	die Abfahrt	Children's books nouns; Children's books plurals
 die_Abfahrten-c590e982	die Abfahrten	Children's books plurals
 die_Abfassung-4c040e7e	die Abfassung	History nouns
-die_Abfälle-abe2e3b3	die Abfälle	History plurals
 die_Abgabe-56d47c64	die Abgabe	Children's books nouns; Children's books plurals; Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals; History nouns; History plurals
 die_Abgaben-61ea3dca	die Abgaben	Children's books plurals; Fairy tales plurals; Goethe plurals; History plurals
 die_Abgründe-2cc83290	die Abgründe	Core plurals
@@ -5510,6 +5512,8 @@ die_Andachten-293a7d1a	die Andachten	Core plurals
 die_Andenken-d736f9e5	die Andenken	Core plurals
 die_Andeutung-3d77fbdc	die Andeutung	Core nouns; Core plurals
 die_Andeutungen-5cdb1636	die Andeutungen	Core plurals
+die_Anekdote-63613370	die Anekdote	Core nouns; Core plurals
+die_Anekdoten-74f625ac	die Anekdoten	Core plurals
 die_Anemone-d8ce952e	die Anemone	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 die_Anemonen-1da13356	die Anemonen	Children's books plurals; Fairy tales plurals
 die_Anerbieten-71d64389	die Anerbieten	Children's books plurals; Fairy tales plurals; Goethe plurals
@@ -5819,7 +5823,6 @@ die_Ausgrabungen-4fd72ebc	die Ausgrabungen	History plurals
 die_Ausgänge-5661b486	die Ausgänge	Core plurals
 die_Auskunft-77dbc244	die Auskunft	Core nouns; Core plurals
 die_Auskünfte-df2e8786	die Auskünfte	Core plurals
-die_Ausleger-ee7051e4	die Ausleger	History plurals
 die_Auslegung-88a64a1e	die Auslegung	Goethe nouns; Goethe plurals; History nouns; History plurals
 die_Auslegungen-f54c3ce4	die Auslegungen	Goethe plurals; History plurals
 die_Auslieferung-5c56fa9a	die Auslieferung	History nouns; History plurals
@@ -5841,6 +5844,7 @@ die_Aussagen-531265b9	die Aussagen	Core plurals
 die_Ausschlüsse-12f2a1cd	die Ausschlüsse	History plurals
 die_Ausschmückung-44058bb5	die Ausschmückung	Children's books nouns; Children's books plurals; Fairy tales nouns; Fairy tales plurals
 die_Ausschmückungen-ae782519	die Ausschmückungen	Children's books plurals; Fairy tales plurals
+die_Ausschnitte-8b128a50	die Ausschnitte	Core plurals
 die_Ausschreitung-25149875	die Ausschreitung	History nouns; History plurals
 die_Ausschreitungen-751a8c8a	die Ausschreitungen	History plurals
 die_Ausschweifung-ef82bc56	die Ausschweifung	Goethe nouns; Goethe plurals; History nouns; History plurals
@@ -6042,7 +6046,6 @@ die_Beinamen-2595cb65	die Beinamen	History plurals
 die_Beine-045fd592	die Beine	Core plurals
 die_Beinkleider-73559e6e	die Beinkleider	Core plurals
 die_Beispiele-dd71bf83	die Beispiele	Core plurals
-die_Beistände-8f89e2be	die Beistände	Core plurals
 die_Beitritte-f93a1dc3	die Beitritte	History plurals
 die_Beiträge-de255e43	die Beiträge	History plurals
 die_Bekanntmachung-86dfb24c	die Bekanntmachung	History nouns; History plurals
@@ -6219,7 +6222,7 @@ die_Betrügerei-258f2a4d	die Betrügerei	Fairy tales nouns; Fairy tales plurals
 die_Betrügereien-db64b79f	die Betrügereien	Fairy tales plurals
 die_Bettdecke-b731fff7	die Bettdecke	Core nouns; Core plurals
 die_Bettdecken-19d6589a	die Bettdecken	Core plurals
-die_Bettelmänner-b3d5b66f	die Bettelmänner	Fairy tales plurals
+die_Bettelleute-65a71c88	die Bettelleute	Fairy tales plurals
 die_Betten-0225e77d	die Betten	Core plurals
 die_Bettler-27202321	die Bettler	Core plurals
 die_Betäubung-6f75cf8f	die Betäubung	Core nouns
@@ -6561,7 +6564,7 @@ die_Dekorationen-a49277af	die Dekorationen	Goethe plurals
 die_Demokraten-5e94284a	die Demokraten	History plurals
 die_Demokratie-078df44a	die Demokratie	History nouns; History plurals
 die_Demokratien-ef8dbfd5	die Demokratien	History plurals
-die_Demonstration-2a3b8c81	die Demonstration	History nouns; History pictures; History pictures ERNIE; History plurals
+die_Demonstration-2a3b8c81	die Demonstration	History nouns; History pictures ERNIE; History plurals
 die_Demonstrationen-4253b15b	die Demonstrationen	History plurals
 die_Demut-140dbd5f	die Demut	Core nouns
 die_Demütigung-38814d1d	die Demütigung	Core nouns; Core plurals
@@ -6624,8 +6627,6 @@ die_Direktoren-a2d40f30	die Direktoren	Core plurals
 die_Dirne-5e0b5222	die Dirne	Core nouns; Core plurals
 die_Dirnen-c709522b	die Dirnen	Core plurals
 die_Diskurse-2d2c9596	die Diskurse	Goethe plurals
-die_Disposition-d19c6eac	die Disposition	Goethe nouns; Goethe plurals
-die_Dispositionen-775b7224	die Dispositionen	Goethe plurals
 die_Distel-8b1870d9	die Distel	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 die_Disteln-45ffc58c	die Disteln	Children's books plurals; Fairy tales plurals
 die_Distrikte-2da44a5d	die Distrikte	History plurals
@@ -6831,7 +6832,6 @@ die_Einsiedeleien-ed683b16	die Einsiedeleien	Goethe plurals
 die_Einsiedler-7325cff9	die Einsiedler	Core plurals
 die_Einstellung-f9fd73f6	die Einstellung	History nouns; History plurals
 die_Einstellungen-7fc374ae	die Einstellungen	History plurals
-die_Einstimmung-6a041210	die Einstimmung	Goethe nouns
 die_Einsätze-56e0dccf	die Einsätze	Core plurals
 die_Einteilung-783621dc	die Einteilung	Goethe nouns; Goethe plurals; History nouns; History plurals
 die_Einteilungen-14c2f721	die Einteilungen	Goethe plurals; History plurals
@@ -7070,7 +7070,6 @@ die_Erwähnungen-f7c58834	die Erwähnungen	History plurals
 die_Erzbischöfe-76623179	die Erzbischöfe	Core plurals
 die_Erze-4fe3dce2	die Erze	Core plurals
 die_Erzeugnisse-dc2ffc45	die Erzeugnisse	Goethe plurals; History plurals
-die_Erzeugung-c2caee19	die Erzeugung	History nouns
 die_Erzherzöge-c8a24357	die Erzherzöge	History plurals
 die_Erzieher-3c162e39	die Erzieher	Goethe plurals
 die_Erzieherin-60ca00a9	die Erzieherin	Children's books nouns; Children's books plurals
@@ -7403,7 +7402,8 @@ die_Freitreppe-e697a7d6	die Freitreppe	Children's books nouns; Children's books 
 die_Freitreppen-0155fd33	die Freitreppen	Children's books plurals
 die_Fremden-1385832d	die Fremden	Core plurals
 die_Fremdlinge-3b6866e9	die Fremdlinge	Core plurals
-die_Freude-5072d47a	die Freude	Core nouns; Steiner verses 2 Common words
+die_Freude-5072d47a	die Freude	Core nouns; Core plurals; Steiner verses 2 Common words
+die_Freuden-30db69ef	die Freuden	Core plurals
 die_Freudenfeste-1151a5e1	die Freudenfeste	Children's books plurals; Fairy tales plurals
 die_Freudenschreie-3c2459b7	die Freudenschreie	Children's books plurals
 die_Freudentage-dc031c22	die Freudentage	Fairy tales plurals
@@ -8250,7 +8250,6 @@ die_Henne-a49200ad	die Henne	Children's books nouns; Children's books pictures; 
 die_Hennen-27aeb74a	die Hennen	Children's books plurals; Fairy tales plurals
 die_Herabsetzung-414e3378	die Herabsetzung	History nouns; History plurals
 die_Herabsetzungen-aab45226	die Herabsetzungen	History plurals
-die_Heranziehung-ef30f938	die Heranziehung	History nouns
 die_Herausgabe-6bbdc2e3	die Herausgabe	History nouns; History plurals
 die_Herausgaben-57d831d1	die Herausgaben	History plurals
 die_Herausgeber-9e78000c	die Herausgeber	History plurals
@@ -8298,7 +8297,7 @@ die_Heuhaufen-9ea3fb30	die Heuhaufen	Children's books plurals
 die_Heuschober-f3b65506	die Heuschober	Fairy tales plurals
 die_Heuschrecke-101a25b4	die Heuschrecke	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 die_Heuschrecken-5bf965f9	die Heuschrecken	Fairy tales plurals
-die_Hexe-bb9fa745	die Hexe	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+die_Hexe-bb9fa745	die Hexe	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 die_Hexen-8f9337bd	die Hexen	Core plurals
 die_Hexenmeister-8cac63da	die Hexenmeister	Fairy tales plurals
 die_Hexerei-a1da82e0	die Hexerei	Fairy tales nouns; Fairy tales plurals
@@ -8693,8 +8692,8 @@ die_Kellnerin-c47d1339	die Kellnerin	Core dictation; Core nouns; Core pictures E
 die_Kellnerinnen-fcd47294	die Kellnerinnen	Core plurals
 die_Kelten-464db2bf	die Kelten	History plurals
 die_Kenner-30c1fa9b	die Kenner	Core plurals
-die_Kenntnis-f9064b55	die Kenntnis	Core nouns; Core plurals
-die_Kenntnisse-4ac53850	die Kenntnisse	Core plurals
+die_Kenntnis-f9064b55	die Kenntnis	History nouns; History plurals
+die_Kenntnisse-4ac53850	die Kenntnisse	History plurals
 die_Kennzeichen-8e24fca0	die Kennzeichen	Goethe plurals
 die_Kerker-abda8933	die Kerker	Core plurals
 die_Kerle-0091089d	die Kerle	Core plurals
@@ -8723,6 +8722,7 @@ die_Kinderherzen-8aaa966f	die Kinderherzen	Children's books plurals
 die_Kinderjahre-c054212d	die Kinderjahre	Children's books nouns
 die_Kinderschar-1799b5e6	die Kinderschar	Children's books nouns; Children's books plurals
 die_Kinderscharen-821bc13b	die Kinderscharen	Children's books plurals
+die_Kinderspiele-13e38e14	die Kinderspiele	Fairy tales plurals
 die_Kinderstimme-279da317	die Kinderstimme	Children's books nouns; Children's books plurals
 die_Kinderstimmen-c9f68c8c	die Kinderstimmen	Children's books plurals
 die_Kinderwagen-b989527b	die Kinderwagen	Children's books plurals
@@ -8735,7 +8735,7 @@ die_Kinne-65c6bcdb	die Kinne	Core plurals
 die_Kirche-418eab82	die Kirche	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 die_Kirchen-854198ae	die Kirchen	Core plurals
 die_Kirchendiener-4c753e1b	die Kirchendiener	Children's books plurals
-die_Kirchenglocke-4c649158	die Kirchenglocke	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures; Fairy tales pictures ERNIE; Fairy tales plurals
+die_Kirchenglocke-4c649158	die Kirchenglocke	Children's books nouns; Children's books pictures ERNIE; Children's books plurals; Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 die_Kirchenglocken-34160a73	die Kirchenglocken	Children's books plurals; Fairy tales plurals
 die_Kirchentür-42e36250	die Kirchentür	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
 die_Kirchentüren-5c015389	die Kirchentüren	Fairy tales plurals
@@ -8840,7 +8840,6 @@ die_Kolonne-af29dce4	die Kolonne	Goethe nouns; Goethe plurals; History nouns; Hi
 die_Kolonnen-55dc74d8	die Kolonnen	Goethe plurals; History plurals
 die_Kombination-2b62e371	die Kombination	Goethe nouns; Goethe plurals; History nouns; History plurals
 die_Kombinationen-bf4e487d	die Kombinationen	Goethe plurals; History plurals
-die_Komitees-71ea4dd7	die Komitees	History plurals
 die_Kommandanten-9bde0b4a	die Kommandanten	Core plurals
 die_Kommandeure-11cb4bac	die Kommandeure	Core plurals
 die_Kommandos-bc905e52	die Kommandos	Core plurals
@@ -8986,7 +8985,7 @@ die_Krumen-eb5e98d9	die Krumen	Children's books plurals
 die_Kräche-5a339f89	die Kräche	Core plurals
 die_Kräfte-f0111933	die Kräfte	Core plurals
 die_Kräfte_Geister-6a136106	die Kräfte-Geister	Steiner verses 8 Other compounds
-die_Krähe-8269bb08	die Krähe	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+die_Krähe-8269bb08	die Krähe	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 die_Krähen-14454868	die Krähen	Core plurals
 die_Krämer-9086e2dd	die Krämer	Fairy tales plurals; Goethe plurals
 die_Krämerin-74515523	die Krämerin	Fairy tales nouns; Fairy tales pictures ERNIE; Fairy tales plurals
@@ -9021,7 +9020,7 @@ die_Kulturvölker-30649c49	die Kulturvölker	History plurals
 die_Kunde-319c4286	die Kunde	Core nouns; Steiner verses 5 Rare words
 die_Kundschaft-554dad6b	die Kundschaft	Core nouns
 die_Kundschafter-751f15be	die Kundschafter	Children's books plurals
-die_Kunst-9cfd238b	die Kunst	Core nouns; Core pictures; Core plurals
+die_Kunst-9cfd238b	die Kunst	Core nouns; Core plurals
 die_Kunstfertigkeit-40c1e43d	die Kunstfertigkeit	Fairy tales nouns; Fairy tales plurals
 die_Kunstfertigkeiten-b41bac7d	die Kunstfertigkeiten	Fairy tales plurals
 die_Kunstfreunde-a40133dd	die Kunstfreunde	Goethe plurals
@@ -9702,8 +9701,8 @@ die_Muttis-6e5c9c99	die Muttis	Core plurals
 die_Mystifikation-c9f95d8d	die Mystifikation	Goethe nouns; Goethe plurals
 die_Mystifikationen-dc45ca54	die Mystifikationen	Goethe plurals
 die_Mystik-93fcb1a7	die Mystik	History nouns
-die_Mythologie-d787aee3	die Mythologie	Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals
-die_Mythologien-596315f2	die Mythologien	Fairy tales plurals; Goethe plurals
+die_Mythologie-d787aee3	die Mythologie	Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals; History nouns; History plurals
+die_Mythologien-596315f2	die Mythologien	Fairy tales plurals; Goethe plurals; History plurals
 die_Mächte-be563a01	die Mächte	Core plurals
 die_Mädchen-54afd995	die Mädchen	Core plurals
 die_Mädchengestalt-c05f7ace	die Mädchengestalt	Children's books nouns; Children's books plurals
@@ -9831,8 +9830,6 @@ die_Narrenkappe-3054f2d6	die Narrenkappe	Fairy tales nouns; Fairy tales pictures
 die_Narrenkappen-6d56b7f3	die Narrenkappen	Fairy tales plurals
 die_Narrheit-4a73e5f2	die Narrheit	Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals
 die_Narrheiten-11b5c04f	die Narrheiten	Fairy tales plurals; Goethe plurals
-die_Narzisse-f91e745a	die Narzisse	Goethe nouns; Goethe pictures ERNIE; Goethe plurals
-die_Narzissen-2bc37acc	die Narzissen	Goethe plurals
 die_Nase-72a10a05	die Nase	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
 die_Nasen-fa429414	die Nasen	Core plurals
 die_Nasenflügel-e38b762b	die Nasenflügel	Core plurals
@@ -10214,7 +10211,7 @@ die_Pillen-562aee54	die Pillen	Children's books plurals
 die_Pilze-0b433185	die Pilze	Children's books plurals
 die_Pinsel-7ee2e645	die Pinsel	Core plurals
 die_Piraten-7f5e4860	die Piraten	Core plurals
-die_Pistole-937f6a57	die Pistole	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
+die_Pistole-937f6a57	die Pistole	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 die_Pistolen-98a1fb92	die Pistolen	Core plurals
 die_Plage-36adff67	die Plage	Children's books nouns; Children's books plurals; Fairy tales nouns; Fairy tales plurals
 die_Plagen-d48dbe77	die Plagen	Children's books plurals; Fairy tales plurals
@@ -11046,7 +11043,7 @@ die_Schöpfer-48c55f97	die Schöpfer	Core plurals
 die_Schöpfung-f1598941	die Schöpfung	Core nouns; Core plurals
 die_Schöpfungen-5c48aa37	die Schöpfungen	Core plurals
 die_Schöße-e883ad97	die Schöße	Core plurals
-die_Schößlinge-5f80ce9f	die Schößlinge	Children's books plurals
+die_Schösslinge-22a3ccef	die Schösslinge	Children's books plurals
 die_Schüchternheit-105a7442	die Schüchternheit	Core nouns
 die_Schüler-55124301	die Schüler	Core plurals
 die_Schülerin-a7fb5aae	die Schülerin	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
@@ -11090,7 +11087,8 @@ die_Seeschlachten-98565cc0	die Seeschlachten	History plurals
 die_Seewege-26afe06c	die Seewege	History plurals
 die_Segel-880f8229	die Segel	Core plurals
 die_Segelschiffe-cf73cf8b	die Segelschiffe	History plurals
-die_Sehnsucht-6ca0ef9f	die Sehnsucht	Core nouns
+die_Sehnsucht-6ca0ef9f	die Sehnsucht	Core nouns; Core plurals
+die_Sehnsüchte-891eb9a7	die Sehnsüchte	Core plurals
 die_Seide-6f8acd9c	die Seide	Core nouns
 die_Seidenstoffe-11f8c7bc	die Seidenstoffe	Fairy tales plurals
 die_Seife-2125af63	die Seife	Children's books nouns; Children's books pictures; Children's books pictures ERNIE; Children's books plurals
@@ -12443,7 +12441,7 @@ die_Waagschalen-10379ead	die Waagschalen	Goethe plurals
 die_Wache-9633eac1	die Wache	Core dictation; Core nouns; Core pictures ERNIE; Core plurals
 die_Wachen-7fd3c44c	die Wachen	Core plurals
 die_Wacholderbüsche-56fbd106	die Wacholderbüsche	Fairy tales plurals
-die_Wachskerze-9495cd8e	die Wachskerze	Goethe nouns; Goethe pictures; Goethe pictures ERNIE; Goethe plurals
+die_Wachskerze-9495cd8e	die Wachskerze	Goethe nouns; Goethe pictures ERNIE; Goethe plurals
 die_Wachskerzen-6c6e692b	die Wachskerzen	Goethe plurals
 die_Wachtmeister-1e61d1e0	die Wachtmeister	Core plurals
 die_Wachtposten-0196ce33	die Wachtposten	Children's books plurals
@@ -12653,6 +12651,8 @@ die_Wiederaufnahme-35adf196	die Wiederaufnahme	History nouns; History plurals
 die_Wiederaufnahmen-912b2a93	die Wiederaufnahmen	History plurals
 die_Wiedereroberung-620aa2a4	die Wiedereroberung	History nouns; History plurals
 die_Wiedereroberungen-ba14432c	die Wiedereroberungen	History plurals
+die_Wiedergeburt-3cd3fac2	die Wiedergeburt	History nouns; History plurals
+die_Wiedergeburten-ba36c734	die Wiedergeburten	History plurals
 die_Wiederherstellung-11df17d8	die Wiederherstellung	Children's books nouns; Goethe nouns; History nouns; History plurals
 die_Wiederherstellungen-36c8d604	die Wiederherstellungen	History plurals
 die_Wiederholung-bb7144ec	die Wiederholung	Core nouns; Core plurals
@@ -12839,7 +12839,7 @@ die_Zeigefinger-3a1cb9fa	die Zeigefinger	Core plurals
 die_Zeiger-5c7dbc49	die Zeiger	Core plurals
 die_Zeile-215c2444	die Zeile	Core nouns; Core plurals
 die_Zeilen-b766502e	die Zeilen	Core plurals
-die_Zeit-a3306702	die Zeit	Core nouns; Core pictures; Core plurals; Steiner verses 1 Basic words
+die_Zeit-a3306702	die Zeit	Core nouns; Core plurals; Steiner verses 1 Basic words
 die_Zeitabschnitte-65e0508e	die Zeitabschnitte	History plurals
 die_Zeitalter-a91c29c2	die Zeitalter	Core plurals
 die_Zeitbestimmung-ca1d1613	die Zeitbestimmung	History nouns; History plurals
@@ -12861,8 +12861,7 @@ die_Zelle-5f034266	die Zelle	Core nouns; Core plurals
 die_Zellen-87fdbc7b	die Zellen	Core plurals
 die_Zelte-76c617ef	die Zelte	Core plurals
 die_Zensoren-4c11ca50	die Zensoren	History plurals
-die_Zensur-642cdf2c	die Zensur	Goethe nouns; Goethe plurals; History nouns
-die_Zensuren-46e2d1ca	die Zensuren	Goethe plurals
+die_Zensur-642cdf2c	die Zensur	Goethe nouns; History nouns
 die_Zentimeter-4fa7b172	die Zentimeter	Children's books plurals
 die_Zentner-a854d71d	die Zentner	Fairy tales plurals
 die_Zentralisation-9481806a	die Zentralisation	History nouns
@@ -12892,12 +12891,12 @@ die_Ziehharmonikas-fdf55824	die Ziehharmonikas	Children's books plurals
 die_Ziele-0f33395d	die Ziele	Core plurals
 die_Zielscheibe-ecb03d7a	die Zielscheibe	Children's books nouns; Children's books pictures; Children's books pictures ERNIE; Children's books plurals
 die_Zielscheiben-385a5a05	die Zielscheiben	Children's books plurals
-die_Zierate-e5cb3c49	die Zierate	Goethe plurals
 die_Zierde-3f00023f	die Zierde	Children's books nouns; Children's books plurals; Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals
 die_Zierden-1099c789	die Zierden	Children's books plurals; Fairy tales plurals; Goethe plurals
 die_Ziererei-a31148dc	die Ziererei	Children's books nouns; Children's books plurals
 die_Zierereien-58f18e77	die Zierereien	Children's books plurals
 die_Zierlichkeit-26206b54	die Zierlichkeit	Children's books nouns; Fairy tales nouns; Goethe nouns
+die_Zierrate-6b4807ec	die Zierrate	Goethe plurals
 die_Ziffer-43afec8e	die Ziffer	Core nouns; Core plurals
 die_Ziffern-21e6ead9	die Ziffern	Core plurals
 die_Zigarette-1b426093	die Zigarette	Core dictation; Core nouns; Core pictures; Core pictures ERNIE; Core plurals
@@ -12973,8 +12972,6 @@ die_Zurückführung-515446e1	die Zurückführung	History nouns; History plurals
 die_Zurückführungen-3d7c61de	die Zurückführungen	History plurals
 die_Zurückhaltung-2d1e8195	die Zurückhaltung	Core nouns
 die_Zurückkunft-fc8a9d00	die Zurückkunft	Fairy tales nouns
-die_Zurüstung-755329e6	die Zurüstung	Goethe nouns; Goethe plurals
-die_Zurüstungen-b9406de0	die Zurüstungen	Goethe plurals
 die_Zusage-6ba381ba	die Zusage	Fairy tales nouns; Fairy tales plurals; Goethe nouns; Goethe plurals
 die_Zusagen-67092ea8	die Zusagen	Fairy tales plurals; Goethe plurals
 die_Zusammenarbeit-c9fe2fd8	die Zusammenarbeit	History nouns
@@ -13141,7 +13138,6 @@ Direktion-16300999	Direktion	Goethe articles
 Direktor-b132dc33	Direktor	Core articles
 Dirne-cec39c87	Dirne	Core articles
 Diskurs-84e8680f	Diskurs	Goethe articles
-Disposition-009ce48f	Disposition	Goethe articles
 Distel-ee878b50	Distel	Children's books articles; Fairy tales articles
 Distrikt-f55cde20	Distrikt	History articles
 Disziplin-ecc521f3	Disziplin	History articles
@@ -13205,7 +13201,6 @@ Druck-446c29d9	Druck	Core articles
 drucken-535ab653	drucken	History verb forms; History verb pictures ERNIE; History verbs
 Drucker-4b3d7598	Drucker	History articles
 Druckerei-ecf6938d	Druckerei	History articles
-druckt_ab_druckte_ab_hat_abgedruckt-adb7510b	druckt ab, druckte ab, hat abgedruckt	History verb forms
 druckt_druckte_hat_gedruckt-093c3c90	druckt, druckte, hat gedruckt	History verb forms
 drängen-3a1ff3d3	drängen	Core verb forms; Core verbs; Steiner verses 2 Common words
 drängt_sich_herbei_drängte_sich_herbei_h-d4a4bf78	drängt sich herbei, drängte sich herbei, hat sich herbeigedrängt	Goethe verb forms
@@ -13426,7 +13421,6 @@ einst-d13016d5	einst	Steiner verses 3 Less common words
 Einstellung-38638dd0	Einstellung	History articles
 einstens-e6f2dc0c	einstens	Steiner verses 5 Rare words
 einstimmen-df350e40	einstimmen	Children's books verb forms; Children's books verbs
-Einstimmung-02b92a39	Einstimmung	Goethe articles
 einteilen-5cc053e0	einteilen	History verb forms; History verbs
 Einteilung-be4b824b	Einteilung	Goethe articles; History articles
 Eintracht-817c7d05	Eintracht	Children's books articles
@@ -13942,7 +13936,6 @@ erzeigt_erzeigte_hat_erzeigt-456bf49b	erzeigt, erzeigte, hat erzeigt	Children's 
 erzeugen-964c0c65	erzeugen	Goethe verb forms; Goethe verbs; History verb forms; History verbs
 Erzeugnis-68aa9533	Erzeugnis	Goethe articles; History articles
 erzeugt_erzeugte_hat_erzeugt-9ddb812d	erzeugt, erzeugte, hat erzeugt	Goethe verb forms; History verb forms
-Erzeugung-9f0c7b3a	Erzeugung	History articles
 Erzherzog-0457921c	Erzherzog	History articles
 erziehen-05b5502c	erziehen	Core verb forms; Core verbs
 Erzieher-d8c98e38	Erzieher	Goethe articles
@@ -14126,7 +14119,6 @@ feststellen-92f61f85	feststellen	Core verb forms; Core verbs
 Feststellung-2bdc9824	Feststellung	History articles
 Festtag-3f8b9bb0	Festtag	Core articles
 Festung-64d08c0c	Festung	Core articles
-festzaubern-14c67bed	festzaubern	Fairy tales verb forms; Fairy tales verbs
 Fett-acf4dbde	Fett	Core articles
 Fetzen-e8d3d7ed	Fetzen	Core articles
 Feuchtigkeit-f7c81692	Feuchtigkeit	Core articles
@@ -14535,7 +14527,6 @@ Gebein-1fef0ddd	Gebein	Fairy tales articles; Goethe articles
 geben-2d37761f	geben	Core verb dictation; Core verb forms; Core verb pictures ERNIE; Core verbs; Steiner verses 1 Basic words
 Geber-0e185a34	Geber	Children's books articles; Goethe articles
 Gebet-1cf4de69	Gebet	Core articles
-gebiert_gebar_hat_geboren-604a9f8b	gebiert, gebar, hat geboren	Core verb forms
 Gebiet-17897766	Gebiet	Core articles
 gebieten-cee60b14	gebieten	Steiner verses 4 Uncommon words
 Gebieter-5984ef84	Gebieter	Core articles
@@ -14558,6 +14549,7 @@ Geburtstagsgeschenk-7c3a86a5	Geburtstagsgeschenk	Children's books articles
 Gebärde-3ec4414c	Gebärde	Core articles
 gebärdet_sich_gebärdete_sich_hat_sich_ge-5438e41c	gebärdet sich, gebärdete sich, hat sich gebärdet	Fairy tales verb forms
 gebären-e76d06c9	gebären	Core verb forms; Core verbs; Steiner verses 3 Less common words
+gebärt_gebar_hat_geboren-5c584edd	gebärt, gebar, hat geboren	Core verb forms
 Gebäude-c5a76331	Gebäude	Core articles
 gebühren-3b22e36c	gebühren	History verb forms; History verbs
 gebührt_gebührte_hat_gebührt-b2c15722	gebührt, gebührte, hat gebührt	History verb forms
@@ -14629,7 +14621,7 @@ geht_entgegen_ging_entgegen_ist_entgegen-77abd28b	geht entgegen, ging entgegen, 
 geht_fort_ging_fort_ist_fortgegangen-ebf795f5	geht fort, ging fort, ist fortgegangen	Core verb forms
 geht_heim_ging_heim_ist_heimgegangen-ac9fa9ff	geht heim, ging heim, ist heimgegangen	Children's books verb forms; Fairy tales verb forms
 geht_her_ging_her_ist_hergegangen-dd8f2790	geht her, ging her, ist hergegangen	Core verb forms
-geht_heraus_ging_heraus_ist_herausgegang-7722068a	geht heraus, ging heraus, ist herausgegangen	Fairy tales verb forms
+geht_heraus_ging_heraus_ist_herausgegang-7722068a	geht heraus, ging heraus, ist herausgegangen	Fairy tales verb forms; Goethe verb forms
 geht_herum_ging_herum_ist_herumgegangen-7bcfd32a	geht herum, ging herum, ist herumgegangen	Core verb forms
 geht_hervor_ging_hervor_ist_hervorgegang-babaf893	geht hervor, ging hervor, ist hervorgegangen	History verb forms
 geht_hin_ging_hin_ist_hingegangen-f1af2e3b	geht hin, ging hin, ist hingegangen	Core verb forms
@@ -14764,8 +14756,6 @@ gerben-c0198bda	gerben	Fairy tales verb forms; Fairy tales verbs
 gerbt_gerbte_hat_gegerbt-cd95397f	gerbt, gerbte, hat gegerbt	Fairy tales verb forms
 Gerechtigkeit-8bbf9c50	Gerechtigkeit	Core articles
 Gerede-47203cf4	Gerede	Core articles
-gereichen-3cfbfb57	gereichen	Goethe verb forms; Goethe verbs
-gereicht_gereichte_hat_gereicht-af874b24	gereicht, gereichte, hat gereicht	Goethe verb forms
 Gericht-e4c1a5d0	Gericht	Core articles
 Gerichtsbarkeit-7cc353de	Gerichtsbarkeit	History articles
 Gerichtsstube-e0fd0dc3	Gerichtsstube	Goethe articles
@@ -15357,11 +15347,9 @@ herankommen-42b945ba	herankommen	Core verb forms; Core verbs
 herantreten-6383e9b4	herantreten	Core verb forms; Core verbs
 heranwachsen-acc300a6	heranwachsen	Children's books verb forms; Children's books verbs; Fairy tales verb forms; Fairy tales verbs; Goethe verb forms; Goethe verbs
 heranziehen-b401562f	heranziehen	History verb forms; History verbs
-Heranziehung-4cf0988a	Heranziehung	History articles
 heraufdringen-4e8c39be	heraufdringen	Children's books verb forms; Children's books verbs
 heraufkommen-8a59b454	heraufkommen	Core verb forms; Core verbs
 heraufsteigen-c153262f	heraufsteigen	Goethe verb forms; Goethe verbs
-herauftönen-bac3af95	herauftönen	Children's books verb forms; Children's books verbs
 herausbringen-635b8c01	herausbringen	Core verb forms; Core verbs
 herausdringen-b2cf6a18	herausdringen	Children's books verb forms; Children's books verbs
 herausdrücken-06bbae29	herausdrücken	Children's books verb forms; Children's books verb pictures ERNIE; Children's books verbs
@@ -15369,7 +15357,7 @@ herausfallen-14d01aa0	herausfallen	Fairy tales verb forms; Fairy tales verbs
 Herausgabe-d5ad3f45	Herausgabe	History articles
 herausgeben-cef664a5	herausgeben	Fairy tales verb forms; Fairy tales verbs; History verb forms; History verbs
 Herausgeber-39aa3090	Herausgeber	History articles
-herausgehen-d3b74898	herausgehen	Fairy tales verb forms; Fairy tales verbs
+herausgehen-d3b74898	herausgehen	Fairy tales verb forms; Fairy tales verbs; Goethe verb forms; Goethe verbs
 herausholen-655e5fd1	herausholen	Children's books verb forms; Children's books verbs
 herauskommen-4d1d0843	herauskommen	Core verb forms; Core verbs
 herauslassen-c3b87b38	herauslassen	Children's books verb forms; Children's books verbs; Fairy tales verb forms; Fairy tales verbs
@@ -15399,7 +15387,6 @@ Herbstwind-4238a6e9	Herbstwind	Children's books articles
 Herd-106cc876	Herd	Core articles
 Herde-9b233bcf	Herde	Core articles
 hereinkommen-5abc88c0	hereinkommen	Core verb forms; Core verbs
-hereinlachen-f9687cbd	hereinlachen	Children's books verb forms; Children's books verbs
 hereinreiten-2612cc7b	hereinreiten	Goethe verb forms; Goethe verbs
 hereinstürzen-ab965084	hereinstürzen	Goethe verb forms; Goethe verb pictures ERNIE; Goethe verbs
 hereintreten-ed6d8e3d	hereintreten	Children's books verb forms; Children's books verbs; Fairy tales verb forms; Fairy tales verbs; Goethe verb forms; Goethe verbs
@@ -15422,8 +15409,10 @@ herrscht_vor_herrschte_vor_hat_vorgeherr-c5ea904b	herrscht vor, herrschte vor, h
 herrscht_herrschte_hat_geherrscht-e7512d3b	herrscht, herrschte, hat geherrscht	Core verb forms
 herrühren-50553fda	herrühren	Fairy tales verb forms; Fairy tales verbs; History verb forms; History verbs
 hersagen-5358239a	hersagen	Children's books verb forms; Children's books verbs
+herschicken-e12a4d4c	herschicken	Children's books verb forms; Children's books verbs
 herstellen-ad89e5f6	herstellen	Core verb forms; Core verbs
 Herstellung-f9ef8f97	Herstellung	Children's books articles; History articles
+hertanzen-4e79b08e	hertanzen	Fairy tales verb forms; Fairy tales verbs
 herumfliegen-69a126a1	herumfliegen	Children's books verb forms; Children's books verbs; Fairy tales verb forms; Fairy tales verbs
 herumführen-e1a25686	herumführen	Goethe verb forms; Goethe verbs
 herumgehen-55de1a01	herumgehen	Core verb forms; Core verbs
@@ -15441,6 +15430,7 @@ herunterfallen-2233542a	herunterfallen	Fairy tales verb forms; Fairy tales verbs
 herunterholen-bd3f2d82	herunterholen	Children's books verb forms; Children's books verbs
 herunterkommen-08ef415c	herunterkommen	Children's books verb forms; Children's books verbs
 herunterschlagen-ff624992	herunterschlagen	Fairy tales verb forms; Fairy tales verbs
+heruntersinken-6543cfa6	heruntersinken	Children's books verb forms; Children's books verbs
 hervorblicken-c2000872	hervorblicken	Goethe verb forms; Goethe verb pictures ERNIE; Goethe verbs
 hervorbringen-1773472e	hervorbringen	Core verb forms; Core verbs
 hervorgehen-023ca1e0	hervorgehen	History verb forms; History verbs
@@ -15451,7 +15441,6 @@ hervorlocken-ad432e09	hervorlocken	Goethe verb forms; Goethe verbs
 hervornehmen-57310158	hervornehmen	Fairy tales verb forms; Fairy tales verbs
 hervorragen-1a96101a	hervorragen	Fairy tales verb forms; Fairy tales verbs; Goethe verb forms; Goethe verbs
 hervorrufen-f362e239	hervorrufen	Core verb forms; Core verbs
-hervorschauen-b797605f	hervorschauen	Goethe verb forms; Goethe verbs
 hervorsteigen-0bee2d20	hervorsteigen	Goethe verb forms; Goethe verbs
 hervorstoßen-2844bc15	hervorstoßen	Core verb forms; Core verbs
 hervortreten-035a6781	hervortreten	Core verb forms; Core verbs
@@ -15547,7 +15536,6 @@ hineinsetzen-4f28ee31	hineinsetzen	Fairy tales verb forms; Fairy tales verbs
 hineinspringen-d72226aa	hineinspringen	Children's books verb forms; Children's books verb pictures ERNIE; Children's books verbs
 hineinstarren-3f3615fd	hineinstarren	Children's books verb forms; Children's books verbs
 hineinstecken-62966c09	hineinstecken	Children's books verb forms; Children's books verbs
-hineintreten-06660127	hineintreten	Goethe verb forms; Goethe verbs
 hineintun-346cf91d	hineintun	Children's books verb forms; Children's books verbs; Fairy tales verb forms; Fairy tales verbs
 hinfallen-428468b4	hinfallen	Children's books verb forms; Children's books verb pictures ERNIE; Children's books verbs; Fairy tales verb forms; Fairy tales verb pictures ERNIE; Fairy tales verbs
 hinfliegen-82b1d522	hinfliegen	Children's books verb forms; Children's books verbs; Fairy tales verb forms; Fairy tales verbs
@@ -15982,7 +15970,7 @@ kennen-1499514e	kennen	Core verb forms; Core verbs
 kennenlernen-16ba4d47	kennenlernen	Goethe verb forms; Goethe verbs
 Kenner-e54e7306	Kenner	Core articles
 kennt_kannte_hat_gekannt-943d05b0	kennt, kannte, hat gekannt	Core verb forms
-Kenntnis-b11b3b3f	Kenntnis	Core articles
+Kenntnis-b11b3b3f	Kenntnis	History articles
 Kennzeichen-de604456	Kennzeichen	Goethe articles
 kennzeichnen-627e80cd	kennzeichnen	History verb forms; History verbs
 kennzeichnet_kennzeichnete_hat_gekennzei-53091651	kennzeichnet, kennzeichnete, hat gekennzeichnet	History verb forms
@@ -16007,6 +15995,7 @@ Kindergesellschaft-ea8e9812	Kindergesellschaft	Children's books articles
 Kinderherz-d6a0cbd4	Kinderherz	Children's books articles
 Kinderjahre-e1f08885	Kinderjahre	Children's books articles
 Kinderschar-3b5af282	Kinderschar	Children's books articles
+Kinderspiel-113687d3	Kinderspiel	Fairy tales articles
 Kinderstimme-f2d7c9fa	Kinderstimme	Children's books articles
 Kinderwagen-f3024cdc	Kinderwagen	Children's books articles
 Kinderzimmer-67528bb3	Kinderzimmer	Children's books articles
@@ -16133,7 +16122,6 @@ Kolonisation-85cb35d2	Kolonisation	History articles
 Kolonist-d97474c9	Kolonist	History articles
 Kolonne-a1f2b201	Kolonne	Goethe articles; History articles
 Kombination-204ba58d	Kombination	Goethe articles; History articles
-Komitee-e982a640	Komitee	History articles
 Kommandant-2735a763	Kommandant	Core articles
 Kommandeur-a2cd52e7	Kommandeur	Core articles
 Kommando-bae4cc51	Kommando	Core articles
@@ -16428,7 +16416,6 @@ Lachen-824c2c9a	Lachen	Goethe articles
 Lachs-d2afa562	Lachs	Fairy tales articles
 lacht_auf_lachte_auf_hat_aufgelacht-4d1dca78	lacht auf, lachte auf, hat aufgelacht	Core verb forms
 lacht_aus_lachte_aus_hat_ausgelacht-01df0787	lacht aus, lachte aus, hat ausgelacht	Core verb forms
-lacht_herein_lachte_herein_hat_hereingel-e047e2fc	lacht herein, lachte herein, hat hereingelacht	Children's books verb forms
 lacht_mit_lachte_mit_hat_mitgelacht-ceb31d1f	lacht mit, lachte mit, hat mitgelacht	Children's books verb forms
 lacht_lachte_hat_gelacht-2be0a39f	lacht, lachte, hat gelacht	Core verb forms
 Lade-c48c064f	Lade	Fairy tales articles
@@ -17045,7 +17032,6 @@ Mond-204db366	Mond	Core articles
 Mondenschein-5737255a	Mondenschein	Children's books articles; Fairy tales articles
 Mondlicht-920c9e23	Mondlicht	Core articles
 Mondscheibe-18b95b8f	Mondscheibe	Children's books articles
-Mondschein-b1ae1ea7	Mondschein	Core articles
 Mongole-bb848588	Mongole	History articles
 Monolog-906031a6	Monolog	Goethe articles
 Monopol-0c6a8632	Monopol	History articles
@@ -17118,7 +17104,7 @@ Mutti-0d926579	Mutti	Core articles
 Mutwille-0bef6bfb	Mutwille	Children's books articles; Fairy tales articles; Goethe articles
 Mystifikation-bf789d6f	Mystifikation	Goethe articles
 Mystik-ea38381d	Mystik	History articles
-Mythologie-9820b25c	Mythologie	Fairy tales articles; Goethe articles
+Mythologie-9820b25c	Mythologie	Fairy tales articles; Goethe articles; History articles
 mächtig-0d96a94c	mächtig	Steiner verses 2 Common words
 Mädchen-669c8805	Mädchen	Core articles
 Mädchengestalt-a3a82d14	Mädchengestalt	Children's books articles
@@ -17236,7 +17222,6 @@ Narbe-053354f3	Narbe	Core articles
 Narr-9475ded3	Narr	Core articles
 Narrenkappe-6bc2d2ae	Narrenkappe	Fairy tales articles
 Narrheit-4e5cc876	Narrheit	Fairy tales articles; Goethe articles
-Narzisse-6feea89e	Narzisse	Goethe articles
 naschen-fa168e21	naschen	Children's books verb forms; Children's books verb pictures ERNIE; Children's books verbs
 nascht_naschte_hat_genascht-6aa6dc23	nascht, naschte, hat genascht	Children's books verb forms
 Nase-4a8937be	Nase	Core articles
@@ -17509,7 +17494,7 @@ Pass-d7cd56f2	Pass	Core articles
 Passagier-03f19ab0	Passagier	Core articles
 passen-6c152310	passen	Core verb forms; Core verbs
 passieren-d41bb2e3	passieren	Core verb forms; Core verbs
-passiert_passierte_hat_passiert-fae2e971	passiert, passierte, hat passiert	Core verb forms
+passiert_passierte_ist_passiert-3e9bb3a8	passiert, passierte, ist passiert	Core verb forms
 passt_auf_passte_auf_hat_aufgepasst-90c0ed3a	passt auf, passte auf, hat aufgepasst	Core verb forms
 passt_passte_hat_gepasst-bc5c994e	passt, passte, hat gepasst	Core verb forms
 Pastor-cf2a11e0	Pastor	Core articles
@@ -17523,6 +17508,7 @@ Patient-de5c57ff	Patient	Core articles
 Patientin-678014fb	Patientin	Children's books articles
 Patin-3e7fbfed	Patin	Children's books articles
 Patriarch-c773f3d0	Patriarch	History articles
+Patriotismus-bf2c2db1	Patriotismus	History articles
 Patrizier-48636ab8	Patrizier	History articles
 Patron-63c59464	Patron	Core articles
 Patrone-909ad441	Patrone	History articles
@@ -17787,7 +17773,6 @@ Qual-8bf15858	Qual	Core articles
 Qualität-b17ad979	Qualität	Core articles
 Qualm-01296e90	Qualm	Core articles
 Quantität-9b7425ce	Quantität	History articles
-Quark-5ae38d01	Quark	Fairy tales articles
 Quartier-e3b5ef46	Quartier	Core articles
 Quaste-a26b8270	Quaste	Goethe articles
 Quecksilber-4ec0dd09	Quecksilber	Goethe articles
@@ -18274,7 +18259,6 @@ Schauspielhaus-961ee3b3	Schauspielhaus	Goethe articles
 schaut_an_schaute_an_hat_angeschaut-70e76d5e	schaut an, schaute an, hat angeschaut	Children's books verb forms
 schaut_auf_schaute_auf_hat_aufgeschaut-514e18bd	schaut auf, schaute auf, hat aufgeschaut	Children's books verb forms
 schaut_aus_schaute_aus_hat_ausgeschaut-512f5954	schaut aus, schaute aus, hat ausgeschaut	Children's books verb forms
-schaut_hervor_schaute_hervor_hat_hervorg-d82de23f	schaut hervor, schaute hervor, hat hervorgeschaut	Goethe verb forms
 schaut_hin_schaute_hin_hat_hingeschaut-f1dd3847	schaut hin, schaute hin, hat hingeschaut	Children's books verb forms
 schaut_hinaus_schaute_hinaus_hat_hinausg-ff11ca6f	schaut hinaus, schaute hinaus, hat hinausgeschaut	Children's books verb forms
 schaut_hinein_schaute_hinein_hat_hineing-910df3d5	schaut hinein, schaute hinein, hat hineingeschaut	Fairy tales verb forms
@@ -18325,6 +18309,7 @@ schicken-4410424b	schicken	Core verb dictation; Core verb forms; Core verb pictu
 Schicklichkeit-51debc16	Schicklichkeit	Goethe articles
 Schicksal-5da2cfe8	Schicksal	Core articles
 schickt_aus_schickte_aus_hat_ausgeschick-d99aa6a1	schickt aus, schickte aus, hat ausgeschickt	Children's books verb forms
+schickt_her_schickte_her_hat_hergeschick-bc063238	schickt her, schickte her, hat hergeschickt	Children's books verb forms
 schickt_sich_an_schickte_sich_an_hat_sic-42d77859	schickt sich an, schickte sich an, hat sich angeschickt	Children's books verb forms
 schickt_schickte_hat_geschickt-49ada305	schickt, schickte, hat geschickt	Core verb forms
 schieben-10511f29	schieben	Core verb dictation; Core verb forms; Core verb pictures ERNIE; Core verbs
@@ -18671,7 +18656,7 @@ schöpfen-96488f1d	schöpfen	Core verb dictation; Core verb forms; Core verb pic
 Schöpfer-482459a7	Schöpfer	Core articles
 schöpft_schöpfte_hat_geschöpft-13d95d53	schöpft, schöpfte, hat geschöpft	Core verb forms
 Schöpfung-f00a1bcc	Schöpfung	Core articles
-Schößling-08b265a2	Schößling	Children's books articles
+Schössling-915f0d66	Schössling	Children's books articles
 Schüchternheit-376d857f	Schüchternheit	Core articles
 Schüler-2f211abd	Schüler	Core articles
 Schülerin-ff6ca07b	Schülerin	Core articles
@@ -18783,8 +18768,7 @@ setzt_fort_setzte_fort_hat_fortgesetzt-19c6f549	setzt fort, setzte fort, hat for
 setzt_herab_setzte_herab_hat_herabgesetz-c7915709	setzt herab, setzte herab, hat herabgesetzt	History verb forms
 setzt_hinaus_setzte_hinaus_hat_hinausges-bf670bd1	setzt hinaus, setzte hinaus, hat hinausgesetzt	Goethe verb forms
 setzt_hinein_setzte_hinein_hat_hineinges-5b0ca8f6	setzt hinein, setzte hinein, hat hineingesetzt	Fairy tales verb forms
-setzt_nach_setzte_nach_hat_nachgesetzt-47ee2902	setzt nach, setzte nach, hat nachgesetzt	Fairy tales verb forms
-setzt_nach_setzte_nach_ist_nachgesetzt-d58b6fed	setzt nach, setzte nach, ist nachgesetzt	Children's books verb forms
+setzt_nach_setzte_nach_hat_nachgesetzt-47ee2902	setzt nach, setzte nach, hat nachgesetzt	Children's books verb forms; Fairy tales verb forms
 setzt_nieder_setzte_nieder_hat_niederges-e708dcd3	setzt nieder, setzte nieder, hat niedergesetzt	Fairy tales verb forms; Goethe verb forms
 setzt_sich_hin_setzte_sich_hin_hat_sich_-7e2497f6	setzt sich hin, setzte sich hin, hat sich hingesetzt	Children's books verb forms; Fairy tales verb forms
 setzt_sich_nieder_setzte_sich_nieder_hat-26cb2e06	setzt sich nieder, setzte sich nieder, hat sich niedergesetzt	Children's books verb forms
@@ -18988,6 +18972,7 @@ singen-312965d0	singen	Core verb dictation; Core verb forms; Core verb pictures 
 singt_vor_sang_vor_hat_vorgesungen-6080c91f	singt vor, sang vor, hat vorgesungen	Fairy tales verb forms
 singt_sang_hat_gesungen-114a6812	singt, sang, hat gesungen	Core verb forms
 sinken-16896c24	sinken	Core verb dictation; Core verb forms; Core verb pictures ERNIE; Core verbs
+sinkt_herunter_sank_herunter_ist_herunte-849c3a7f	sinkt herunter, sank herunter, ist heruntergesunken	Children's books verb forms
 sinkt_hinab_sank_hinab_ist_hinabgesunken-c14021ff	sinkt hinab, sank hinab, ist hinabgesunken	Fairy tales verb forms
 sinkt_sank_ist_gesunken-64aed0ba	sinkt, sank, ist gesunken	Core verb forms
 Sinn-59b118d9	Sinn	Core articles
@@ -19327,6 +19312,7 @@ stellt_sich_heraus_stellte_sich_heraus_h-bbad2bf7	stellt sich heraus, stellte si
 stellt_sich_vor_stellte_sich_vor_hat_sic-28151733	stellt sich vor, stellte sich vor, hat sich vorgestellt	Core verb forms
 stellt_sicher_stellte_sicher_hat_sicherg-10b01852	stellt sicher, stellte sicher, hat sichergestellt	History verb forms
 stellt_wieder_her_stellte_wieder_her_hat-fd3a3920	stellt wieder her, stellte wieder her, hat wiederhergestellt	Goethe verb forms; History verb forms
+stellt_zu_stellte_zu_hat_zugestellt-7825d2f2	stellt zu, stellte zu, hat zugestellt	Goethe verb forms
 stellt_zusammen_stellte_zusammen_hat_zus-68c6109e	stellt zusammen, stellte zusammen, hat zusammengestellt	History verb forms
 stellt_stellte_hat_gestellt-df28094d	stellt, stellte, hat gestellt	Core verb forms
 Stellung-099ed94e	Stellung	Core articles
@@ -19543,8 +19529,6 @@ Sumpf-e0e6db17	Sumpf	Core articles
 Sund-705d6f4a	Sund	Fairy tales articles
 Suppe-21040a10	Suppe	Core articles
 Supplement-edc3945a	Supplement	Goethe articles
-supplieren-b6f7e971	supplieren	Goethe verb forms; Goethe verbs
-suppliert_supplierte_hat_suppliert-25084228	suppliert, supplierte, hat suppliert	Goethe verb forms
 Symbol-3f84ef53	Symbol	Core articles
 Symbolik-1bbe8e5c	Symbolik	History articles
 Symmetrie-a4ebc55e	Symmetrie	Goethe articles
@@ -19615,6 +19599,7 @@ tanzen-a14a1036	tanzen	Core verb dictation; Core verb forms; Core verb pictures 
 Tanzplatz-5287518a	Tanzplatz	Fairy tales articles
 Tanzsaal-1b1d07d1	Tanzsaal	Core articles
 Tanzstunde-79176de4	Tanzstunde	Children's books articles
+tanzt_her_tanzte_her_ist_hergetanzt-1cc0f9d2	tanzt her, tanzte her, ist hergetanzt	Fairy tales verb forms
 tanzt_herum_tanzte_herum_hat_herumgetanz-16cb56e0	tanzt herum, tanzte herum, hat herumgetanzt	Fairy tales verb forms
 tanzt_mit_tanzte_mit_hat_mitgetanzt-aa8cc7bf	tanzt mit, tanzte mit, hat mitgetanzt	Fairy tales verb forms
 tanzt_umher_tanzte_umher_ist_umhergetanz-d2da9f8b	tanzt umher, tanzte umher, ist umhergetanzt	Children's books verb forms
@@ -19810,7 +19795,6 @@ tritt_heran_trat_heran_ist_herangetreten-310069e4	tritt heran, trat heran, ist h
 tritt_herbei_trat_herbei_ist_herbeigetre-3bc49a0a	tritt herbei, trat herbei, ist herbeigetreten	Goethe verb forms
 tritt_herein_trat_herein_ist_hereingetre-7345de25	tritt herein, trat herein, ist hereingetreten	Children's books verb forms; Fairy tales verb forms; Goethe verb forms
 tritt_hervor_trat_hervor_ist_hervorgetre-d2a20f06	tritt hervor, trat hervor, ist hervorgetreten	Core verb forms
-tritt_hinein_trat_hinein_ist_hineingetre-12b5bcf6	tritt hinein, trat hinein, ist hineingetreten	Goethe verb forms
 tritt_vor_trat_vor_ist_vorgetreten-fe6bdced	tritt vor, trat vor, ist vorgetreten	Children's books verb forms
 tritt_zu_trat_zu_ist_zugetreten-3b39e953	tritt zu, trat zu, ist zugetreten	Core verb forms
 tritt_zurück_trat_zurück_ist_zurückgetre-f78fde8a	tritt zurück, trat zurück, ist zurückgetreten	Core verb forms
@@ -19893,7 +19877,6 @@ täuschen-57ceba29	täuschen	Core verb forms; Core verbs
 täuscht_täuschte_hat_getäuscht-4e513ddf	täuscht, täuschte, hat getäuscht	Core verb forms
 Täuschung-dc8c3171	Täuschung	Core articles
 tönen-211a4295	tönen	Core verb forms; Core verbs
-tönt_herauf_tönte_herauf_hat_heraufgetön-504cfaa9	tönt herauf, tönte herauf, hat heraufgetönt	Children's books verb forms
 tönt_zurück_tönte_zurück_hat_zurückgetön-4806919b	tönt zurück, tönte zurück, hat zurückgetönt	Children's books verb forms
 tönt_tönte_hat_getönt-653d172c	tönt, tönte, hat getönt	Core verb forms
 töten-86243e44	töten	Core verb forms; Core verbs
@@ -20046,7 +20029,7 @@ Unterkunft-17df29ed	Unterkunft	Children's books articles
 Unterlage-4a5ee8fa	Unterlage	Children's books articles; Goethe articles; History articles
 unterlassen-09853439	unterlassen	Goethe verb forms; Goethe verbs
 unterliegen-ac083f33	unterliegen	History verb forms; History verbs
-unterliegt_unterlag_ist_unterlegen-b66f02d3	unterliegt, unterlag, ist unterlegen	History verb forms
+unterliegt_unterlag_hat_unterlegen-6393f3f1	unterliegt, unterlag, hat unterlegen	History verb forms
 Unterlippe-7cbbc89a	Unterlippe	Core articles
 unterlässt_unterließ_hat_unterlassen-5db660c9	unterlässt, unterließ, hat unterlassen	Goethe verb forms
 Unternehmen-5a16c54e	Unternehmen	Core articles
@@ -20267,6 +20250,8 @@ Vergänglichkeit-b74c1fcb	Vergänglichkeit	Goethe articles
 vergönnen-2765e260	vergönnen	Goethe verb forms; Goethe verbs
 vergönnt_vergönnte_hat_vergönnt-ed4596f4	vergönnt, vergönnte, hat vergönnt	Goethe verb forms
 Vergünstigung-541e0aa0	Vergünstigung	Goethe articles
+vergüten-9aacd555	vergüten	Goethe verb forms; Goethe verbs
+vergütet_vergütete_hat_vergütet-d6c7bd3b	vergütet, vergütete, hat vergütet	Goethe verb forms
 verhaften-d57f854e	verhaften	History verb forms; History verb pictures ERNIE; History verbs
 verhaftet_verhaftete_hat_verhaftet-8c313370	verhaftet, verhaftete, hat verhaftet	History verb forms
 Verhaftung-ac7882c1	Verhaftung	Core articles
@@ -20844,7 +20829,6 @@ Wanderschaft-7bcf8b7b	Wanderschaft	Fairy tales articles; Goethe articles
 Wandersmann-4581a832	Wandersmann	Children's books articles; Fairy tales articles
 Wanderstab-00fde04e	Wanderstab	Fairy tales articles
 wandert_umher_wanderte_umher_ist_umherge-b7f57690	wandert umher, wanderte umher, ist umhergewandert	Children's books verb forms
-wandert_zu_wanderte_zu_ist_zugewandert-1dbf1e7a	wandert zu, wanderte zu, ist zugewandert	Children's books verb forms
 wandert_wanderte_ist_gewandert-5bc9f22d	wandert, wanderte, ist gewandert	Core verb forms
 Wanderung-1f31bd8f	Wanderung	Core articles
 Wandlung-6d57e208	Wandlung	Core articles
@@ -21067,6 +21051,7 @@ wiedererlangen-9818ad7b	wiedererlangen	Fairy tales verb forms; Fairy tales verbs
 Wiedereroberung-c4579646	Wiedereroberung	History articles
 wiederfinden-18c9076e	wiederfinden	Core verb forms; Core verbs; Steiner verses 3 Less common words
 wiedergeben-797b6f07	wiedergeben	Core verb forms; Core verbs
+Wiedergeburt-1a2b37d1	Wiedergeburt	History articles
 wiederherstellen-52c18872	wiederherstellen	Goethe verb forms; Goethe verbs; History verb forms; History verbs
 Wiederherstellung-2c1da317	Wiederherstellung	Children's books articles; Goethe articles; History articles
 wiederholen-18885769	wiederholen	Core verb forms; Core verbs
@@ -21262,7 +21247,6 @@ Zauberkunst-2d36a443	Zauberkunst	Fairy tales articles
 Zauberspiegel-f7d9dcd9	Zauberspiegel	Fairy tales articles
 Zauberspruch-d147f741	Zauberspruch	Fairy tales articles
 Zauberstab-2f8ae1fd	Zauberstab	Fairy tales articles
-zaubert_fest_zauberte_fest_hat_festgezau-02b98cf6	zaubert fest, zauberte fest, hat festgezaubert	Fairy tales verb forms
 Zauberwort-47d6bd4e	Zauberwort	Fairy tales articles
 zaudern-77ab7a94	zaudern	Goethe verb forms; Goethe verbs
 zaudert_zauderte_hat_gezaudert-b0c41ab8	zaudert, zauderte, hat gezaudert	Goethe verb forms
@@ -21373,11 +21357,11 @@ Ziel-44d12621	Ziel	Core articles
 Zielscheibe-9b9c629e	Zielscheibe	Children's books articles
 zielvoll-903526a2	zielvoll	Steiner verses 5 Rare words
 ziemt_sich_ziemte_sich_hat_sich_geziemt-f4d51e66	ziemt sich, ziemte sich, hat sich geziemt	Children's books verb forms; Goethe verb forms
-Zierat-725b1f1f	Zierat	Goethe articles
 Zierde-5aecb81d	Zierde	Children's books articles; Fairy tales articles; Goethe articles
 zieren-f996c61d	zieren	Goethe verb forms; Goethe verbs
 Ziererei-72a5c4fc	Ziererei	Children's books articles
 Zierlichkeit-13fe7614	Zierlichkeit	Children's books articles; Fairy tales articles; Goethe articles
+Zierrat-6699ac40	Zierrat	Goethe articles
 ziert_zierte_hat_geziert-10f42231	ziert, zierte, hat geziert	Goethe verb forms
 Ziffer-727f052b	Ziffer	Core articles
 Zigarette-b94f0277	Zigarette	Core articles
@@ -21492,7 +21476,6 @@ zurücktreten-641ec001	zurücktreten	Core verb forms; Core verbs
 zurücktönen-bd747859	zurücktönen	Children's books verb forms; Children's books verbs
 zurückweisen-0fe93f66	zurückweisen	History verb forms; History verbs
 zurückziehen-38604156	zurückziehen	Core verb forms; Core verbs
-Zurüstung-fcf4dea4	Zurüstung	Goethe articles
 Zusage-053fcab5	Zusage	Fairy tales articles; Goethe articles
 zusagen-825edc3a	zusagen	Fairy tales verb forms; Fairy tales verbs; Goethe verb forms; Goethe verbs
 Zusammenarbeit-433c38ac	Zusammenarbeit	History articles
@@ -21540,6 +21523,7 @@ Zusicherung-846a09b2	Zusicherung	Children's books articles
 zusprechen-56217815	zusprechen	Fairy tales verb forms; Fairy tales verbs
 Zustand-97574a90	Zustand	Core articles
 zustehen-130ea34b	zustehen	History verb forms; History verbs
+zustellen-fc8ef3a8	zustellen	Goethe verb forms; Goethe verbs
 Zustimmung-043f72f1	Zustimmung	Core articles
 zustoßen-ef900e04	zustoßen	Fairy tales verb forms; Fairy tales verbs
 zustutzen-cb251ae2	zustutzen	Goethe verb forms; Goethe verb pictures ERNIE; Goethe verbs
@@ -21553,7 +21537,6 @@ zutreten-558d2e3d	zutreten	Core verb forms; Core verbs
 Zutritt-ef9bed06	Zutritt	Children's books articles; Fairy tales articles; Goethe articles
 zutun-809cacaf	zutun	Fairy tales verb forms; Fairy tales verbs
 Zuversicht-79ec8296	Zuversicht	Core articles
-zuwandern-3445ee80	zuwandern	Children's books verb forms; Children's books verbs
 zuwerfen-122e6523	zuwerfen	Core verb forms; Core verbs
 Zuziehung-355d0d5d	Zuziehung	History articles
 Zuzug-7efec4e5	Zuzug	History articles

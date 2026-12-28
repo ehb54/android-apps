@@ -86,7 +86,7 @@ Polterer	noun	no		a character trait; a loud man is not plain
 Unschicklichkeit	noun	no		abstract
 Amazone	noun	yes	a woman with auburn hair pinned up, in a dark green riding habit and a small hat, riding a brown horse side-saddle	
 Hauptquartier	noun	no		abstract (a building is not plain as headquarters)
-Postillon	noun	yes	a man with a black moustache in a yellow coat, top hat and tall boots, riding the front horse of a coach, a small brass horn at his side	near: Postwagen, Posthorn, Reitknecht
+Postillon	noun	yes	a man in a yellow uniform coat and a black top hat riding a brown horse and blowing a small curved brass post horn, seen from the side	near: Postwagen, Posthorn, Reitknecht
 Dichtkunst	noun	no		abstract
 Hauptpunkt	noun	no		abstract
 Abschrift	noun	no		a handwritten copy is not told apart from any letter or page
@@ -274,7 +274,7 @@ Ehestand	noun	no		abstract
 Pfarrerin	noun	no		relational (pastor's wife)
 Fragment	noun	no		abstract (a broken piece of anything)
 Sockel	noun	yes	an empty square grey stone plinth with a moulded top and base, nothing standing on it	near: Piedestal, Monument
-Zierat	noun	no		abstract (ornament in general)
+Zierrat	noun	no		abstract (ornament in general)
 Symmetrie	noun	no		abstract
 Pomeranze	noun	yes	two bumpy-skinned deep orange bitter oranges on a leafy green branch	near: Zitrone
 Seelenleid	noun	no		abstract (emotion)
@@ -390,7 +390,7 @@ Reiseplan	noun	no		abstract
 Gerichtsstube	noun	scene	an old wood-panelled courtroom: an older man with grey hair, a judge in a black robe, sitting at a raised bench, an empty wooden dock in front	near: Richterstuhl, Amtshaus
 Inkonsequenz	noun	no		abstract
 Tapetentür	noun	scene	a wall covered in green striped wallpaper with a hidden door in it, the same wallpaper running over the door, which stands slightly ajar showing a dark gap	near: Haupttür, Hintertür, Flügeltür
-Schlussstein	noun	scene	a round stone arch of grey blocks whose single wedge-shaped keystone at the very top is red and slightly larger than the rest	near: Gesims, Fundament
+Schlussstein	noun	scene	a round stone arch built of grey wedge-shaped blocks, the middle block at the very top a little larger and colored orange, all blocks fitting tightly together	near: Gesims, Fundament
 Naturerscheinung	noun	no		abstract (category word)
 Vollständigkeit	noun	no		abstract
 Verschiedenheit	noun	no		abstract
@@ -481,7 +481,7 @@ Transport	noun	no		abstract
 Matratze	noun	yes	a thick blue-and-white striped mattress lying flat on the floor, no bed frame	near: Krankenlager
 Vorspiel	noun	no		abstract
 Missmut	noun	no		abstract (emotion)
-Rennbahn	noun	scene	a long oval horse-racing track with a white rail fence, two jockeys in bright silks galloping past a small roofed grandstand, side view	near: Arena, Amphitheater
+Rennbahn	noun	scene	an oval horse racetrack with white rails and a grandstand, several jockeys on horses all galloping the same way	near: Arena, Amphitheater
 Grundriss	noun	yes	a blueprint floor plan of a house: thin white lines on a deep blue sheet showing walls, doors and rooms from above, no labels	near: Entwurf, Abbildung
 Baulichkeit	noun	no		category word (any building)
 Völkerschaft	noun	no		sensitive
@@ -917,7 +917,7 @@ Heuchler	noun	no		abstract
 Tücke	noun	no		abstract
 Wuchs	noun	no		abstract
 Lazarett	noun	scene	a long hospital hall with two rows of iron beds with grey blankets, men resting in them, a nurse with red hair in a blue dress walking between	near: Krankenlager
-Hafer	noun	yes	a few stalks of ripe golden oats, loose open sprays of small drooping grain husks hanging from thin branching stems, no dense ear	near: Weizen
+Hafer	noun	yes	stalks of ripe oats with loose drooping panicles of single hanging grains	near: Weizen
 Verklärung	noun	no		sensitive
 Gerippe	noun	yes	a complete human skeleton on a metal stand like an anatomy class model, yellowish ivory bones with grey outlines	near: Gebein, Anatomie
 Hinterhalt	noun	no		abstract: a hidden person shows hiding, not the word
@@ -1057,7 +1057,7 @@ erdulden	verb	no		abstract
 herbeikommen	verb	no		coming toward the viewer cannot be shown
 einschränken	verb	no		abstract
 zurücklassen	verb	no		abstract
-belohnen	verb	scene	a grey-haired older woman hanging a gold medal on a red ribbon around the neck of a proud smiling boy with brown hair	near: hinreichen, verherrlichen
+belohnen	verb	scene	a woman hanging a gold medal round the neck of a smiling boy, the medal resting on his chest	near: hinreichen, verherrlichen
 schmeicheln	verb	no		speech
 einflößen	verb	no		abstract
 lindern	verb	no		abstract
@@ -1207,7 +1207,7 @@ vernachlässigen	verb	no		abstract
 weissagen	verb	no		abstract; a fortune teller would need a stereotype
 reinigen	verb	scene	a woman in her fifties with short curly grey hair scrubbing a dirty cooking pot with a brush in a sink full of soapy water	near: herausputzen
 illuminieren	verb	no		duplicates abbilden
-bespiegeln	verb	yes	a vain young man with slicked-back chestnut hair gazing admiringly at his own reflection in a hand mirror, smiling at himself	near: herausputzen, beschauen
+bespiegeln	verb	yes	a vain man with a proud smile standing in front of a tall mirror, seen from the side, one hand on his hip, his reflection showing the same pose	near: herausputzen, beschauen
 verleugnen	verb	no		abstract
 verkürzen	verb	no		shows only a result
 zunehmen	verb	no		abstract
@@ -1258,7 +1258,7 @@ zubereiten	verb	scene	a young man with a shaved head in an apron chopping carrot
 vorspiegeln	verb	no		abstract
 auseinanderhalten	verb	no		thinking
 mitfühlen	verb	no		emotion
-behorchen	verb	scene	a teenage girl with a long brown ponytail pressing her ear to a closed wooden door, eavesdropping, eyes wide	the only listening verb in the list
+behorchen	verb	scene	two women talking at a table, a man hiding behind a curtain beside them with one hand cupped behind his ear, secretly listening	the only listening verb in the list
 entwenden	verb	scene	a young man in a flat cap secretly slipping an apple from a market stall into his coat pocket while the stallholder looks away	near: hinwegnehmen, wegschleichen, aneignen
 heraufsteigen	verb	no		duplicates ersteigen
 überreden	verb	no		speech

@@ -5,11 +5,11 @@ Frau	keep	die	Frauen	woman	👩
 Auge	keep	das	Augen	eye	👁️	
 Mann	keep	der	Männer	man	👨	
 Tag	keep	der	Tage	day		
-Kind	keep	das	Kinder	child	🧒	
-Mensch	keep	der	Menschen	human	🧑	
+Kind	keep	das	Kinder	child		
+Mensch	keep	der	Menschen	human		
 Haus	keep	das	Häuser	house	🏠	
 Wort	keep	das	Wörter	word		
-Zeit	keep	die	Zeiten	time	⌛	
+Zeit	keep	die	Zeiten	time		
 Leben	keep	das		life		
 Gesicht	keep	das	Gesichter	face		
 Mutter	keep	die	Mütter	mother		
@@ -49,7 +49,7 @@ Himmel	keep	der		sky
 Sache	keep	die	Sachen	matter		
 Land	keep	das	Länder	country		
 Name	keep	der	Namen	name		
-Glück	keep	das		happiness	🍀	
+Glück	keep	das		happiness		
 Fuß	keep	der	Füße	foot	🦶	
 Geld	keep	das		money	💰	
 Arbeit	keep	die	Arbeiten	work		
@@ -58,7 +58,7 @@ Brief	keep	der	Briefe	letter	✉️
 Wasser	keep	das		water	💧	
 Mund	keep	der	Münder	mouth	👄	
 Art	keep	die	Arten	kind		
-Freude	keep	die		joy		
+Freude	keep	die	Freuden	joy		
 Bild	keep	das	Bilder	picture	🖼️	
 Junge	keep	der	Jungen	boy	👦	
 Straße	keep	die	Straßen	street		
@@ -74,7 +74,7 @@ Bett	keep	das	Betten	bed	🛏️
 Gefühl	keep	das	Gefühle	feeling		
 Wald	keep	der	Wälder	forest		
 Sonne	keep	die		sun	☀️	
-Tod	keep	der		death	💀	
+Tod	keep	der		death		
 Frage	keep	die	Fragen	question	❓	
 Doktor	keep	der	Doktoren	doctor		
 Morgen	keep	der	Morgen	morning		
@@ -103,7 +103,7 @@ Gestalt	keep	die	Gestalten	figure
 Baum	keep	der	Bäume	tree	🌳	
 Schulter	keep	die	Schultern	shoulder		
 Bewegung	keep	die	Bewegungen	movement		
-Geist	keep	der	Geister	spirit	👻	
+Geist	keep	der	Geister	spirit		
 Uhr	keep	die	Uhren	clock	🕰️	
 Finger	keep	der	Finger	finger		
 Ohr	keep	das	Ohren	ear	👂	
@@ -155,14 +155,14 @@ Gespräch	keep	das	Gespräche	conversation	💬
 Bein	keep	das	Beine	leg	🦵	
 Erinnerung	keep	die	Erinnerungen	memory		
 Meer	keep	das	Meere	sea		
-Sehnsucht	keep	die		longing		
+Sehnsucht	keep	die	Sehnsüchte	longing		
 Rücken	keep	der	Rücken	back		
 Werk	keep	das	Werke	creation		
 Schicksal	keep	das	Schicksale	fate		
-Blatt	keep	das	Blätter	sheet		
+Blatt	keep	das	Blätter	leaf		
 Stuhl	keep	der	Stühle	chair	🪑	
 Jugend	keep	die		youth		
-Krieg	keep	der	Kriege	war	⚔️	
+Krieg	keep	der	Kriege	war		
 Dorf	keep	das	Dörfer	village		
 Kampf	keep	der	Kämpfe	fight		
 Ausdruck	keep	der	Ausdrücke	expression		
@@ -176,19 +176,19 @@ Spiel	keep	das	Spiele	game
 Arzt	keep	der	Ärzte	physician	🧑‍⚕️	
 Mark	keep	die		mark		
 Glas	keep	das	Gläser	glass		
-Pfarrer	keep	der	Pfarrer	priest		
-Kunst	keep	die	Künste	art	🎨	
+Pfarrer	keep	der	Pfarrer	parson		
+Kunst	keep	die	Künste	art		
 Professor	keep	der	Professoren	professor		
 Hoffnung	keep	die	Hoffnungen	hope		
 Besuch	keep	der	Besuche	visit		
 Onkel	keep	der	Onkel	uncle		
 Macht	keep	die	Mächte	power		
 Papa	keep	der	Papas	dad		
-Gang	keep	der	Gänge	corridor		
+Gang	keep	der	Gänge	passageway		
 Schönheit	keep	die	Schönheiten	beauty		
 Nähe	keep	die		vicinity		
 Lehrer	keep	der	Lehrer	teacher	👨‍🏫	
-Hut	keep	der	Hüte	hat	🎩	
+Hut	keep	der	Hüte	hat		
 Mama	keep	die	Mamas	mom		
 Schiff	keep	das	Schiffe	ship	🚢	
 Schnee	keep	der		snow	❄️	
@@ -202,7 +202,7 @@ Kaiser	keep	der	Kaiser	emperor
 Schloss	keep	das	Schlösser	castle	🏰	
 Wein	keep	der	Weine	wine	🍷	
 Haupt	drop					archaic; duplicates Kopf
-Lied	keep	das	Lieder	song	🎵	
+Lied	keep	das	Lieder	song		
 Soldat	keep	der	Soldaten	soldier	💂	
 Monat	keep	der	Monate	month		
 Stern	keep	der	Sterne	star	⭐	
@@ -222,7 +222,7 @@ Kerl	keep	der	Kerle	fellow
 Geschäft	keep	das	Geschäfte	business		also shop
 Dienst	keep	der	Dienste	service		
 Mauer	keep	die	Mauern	stone wall		wall taken by Wand
-Stille	keep	die		stillness		silence left for Schweigen
+Stille	keep	die		silence		silence left for Schweigen
 Not	keep	die	Nöte	distress		
 Offizier	keep	der	Offiziere	officer		
 Hilfe	keep	die	Hilfen	help		
@@ -273,7 +273,7 @@ Zeichen	keep	das	Zeichen	sign
 Knie	keep	das	Knie	knee		
 Form	keep	die	Formen	form		
 Herzog	keep	der	Herzöge	duke		
-Gewalt	keep	die	Gewalten	force		also violence
+Gewalt	keep	die	Gewalten	violence		also violence
 Ferne	keep	die		far distance		distance left for Entfernung
 Dichter	keep	der	Dichter	poet		
 Antlitz	keep	das	Antlitze	countenance		
@@ -306,10 +306,10 @@ Mittel	keep	das	Mittel	means
 Spitze	keep	die	Spitzen	tip		example is the lace sense
 Absicht	keep	die	Absichten	intention		
 Befehl	keep	der	Befehle	command		
-Nebel	keep	der	Nebel	fog	🌫️	
+Nebel	keep	der	Nebel	fog		
 Bewußtsein	drop					wrong lemma (Bewusstsein)
 Mitte	keep	die		middle		
-Prinz	keep	der	Prinzen	prince	🤴	
+Prinz	keep	der	Prinzen	prince		
 Nachricht	keep	die	Nachrichten	news		
 Ufer	keep	das	Ufer	shore		
 Rose	keep	die	Rosen	rose	🌹	
@@ -351,7 +351,7 @@ Künstler	keep	der	Künstler	artist
 Paar	keep	das	Paare	pair		
 Direktor	keep	der	Direktoren	director		
 Satz	keep	der	Sätze	sentence		
-Priester	keep	der	Priester	cleric		priest is taken by Pfarrer; better Pfarrer parson and Priester priest
+Priester	keep	der	Priester	priest		priest is taken by Pfarrer; better Pfarrer parson and Priester priest
 Wut	keep	die		rage		
 Dunkel	keep	das		dark		darkness left for Dunkelheit
 Preis	keep	der	Preise	price		
@@ -553,7 +553,7 @@ Scheik	drop					wrong lemma (Scheich); book-specific (3 books)
 Ankunft	keep	die		arrival		
 Empfang	keep	der	Empfänge	reception		
 Bekanntschaft	keep	die	Bekanntschaften	acquaintance		
-Herd	keep	der	Herde	hearth		
+Herd	keep	der	Herde	kitchen stove		
 Knochen	keep	der	Knochen	bone	🦴	
 Schläfen	drop					wrong lemma (Schläfe)
 Leiter	keep	der	Leiter	manager		die Leiter (ladder) is also common
@@ -570,12 +570,12 @@ Gemach	drop					duplicates Kammer
 Pracht	keep	die		splendor		
 Hüfte	keep	die	Hüften	hip		
 Probe	keep	die	Proben	test		also rehearsal and sample
-Maul	keep	das	Mäuler	maw		
+Maul	keep	das	Mäuler	muzzle		
 Zügel	keep	der	Zügel	rein		
 Terrasse	keep	die	Terrassen	terrace		
 Höhle	keep	die	Höhlen	cave		
 Brauen	drop					wrong lemma (Braue)
-Vormittag	keep	der	Vormittage	forenoon		
+Vormittag	keep	der	Vormittage	late morning		
 Gegensatz	keep	der	Gegensätze	contrast		
 Forderung	keep	die	Forderungen	demand		
 Norden	keep	der		north		
@@ -614,7 +614,7 @@ Aufsehen	keep	das		stir
 Gemälde	keep	das	Gemälde	painting		
 Diele	keep	die	Dielen	floorboard		
 Pfahl	keep	der	Pfähle	stake		
-Gerät	keep	das	Geräte	implement		
+Gerät	keep	das	Geräte	device		
 Entschlossenheit	keep	die		determination		
 Tänzer	keep	der	Tänzer	dancer	🕺	
 Vorhaben	keep	das	Vorhaben	undertaking		
@@ -637,7 +637,7 @@ Ruine	keep	die	Ruinen	ruin
 Kappe	drop					duplicates Mütze
 Lichtschein	keep	der	Lichtscheine	gleam of light		
 Aufstieg	keep	der	Aufstiege	ascent		
-Öl	keep	das	Öle	oil	🛢️	
+Öl	keep	das	Öle	oil		
 Breite	keep	die	Breiten	width		
 Handgelenk	keep	das	Handgelenke	wrist		
 Block	keep	der	Blöcke	block		
@@ -650,11 +650,11 @@ Klopfen	keep	das		knocking
 Gabel	keep	die	Gabeln	fork		
 Geschwätz	keep	das		prattle		
 Gewühl	keep	das		throng		
-Flagge	keep	die	Flaggen	ensign		
+Flagge	keep	die	Flaggen	national flag		
 Wall	keep	der	Wälle	rampart		
 Warnung	keep	die	Warnungen	warning	⚠️	
 Leder	keep	das		leather		
-Einbildung	keep	die	Einbildungen	figment		figment of the imagination
+Einbildung	keep	die	Einbildungen	mere imagination		figment of the imagination
 Dreck	keep	der		muck		
 Viertel	keep	das	Viertel	quarter		
 Galopp	keep	der	Galopps	gallop		
@@ -861,7 +861,7 @@ Heftigkeit	keep	die		vehemence
 Inschrift	keep	die	Inschriften	inscription		
 Aufnahme	keep	die	Aufnahmen	admission		also reception, photograph
 Feier	keep	die	Feiern	celebration		
-Krähe	keep	die	Krähen	crow	🐦‍⬛	
+Krähe	keep	die	Krähen	crow		
 Restaurant	keep	das	Restaurants	restaurant		
 Muster	keep	das	Muster	pattern		
 Illusion	keep	die	Illusionen	illusion		
@@ -875,10 +875,10 @@ Ochse	keep	der	Ochsen	ox	🐂
 Pulver	keep	das	Pulver	powder		
 Latern	drop					wrong lemma (Laterne)
 Wild	keep	das		wild game		
-Großstadt	keep	die	Großstädte	city		
+Großstadt	keep	die	Großstädte	big city		
 Stütze	keep	die	Stützen	prop		
 Langeweile	keep	die		boredom		
-Rast	keep	die		rest stop		
+Rast	keep	die		rest break		
 Material	keep	das	Materialien	material		
 Lektüre	keep	die		reading matter		
 Laufbahn	keep	die	Laufbahnen	career path		
@@ -898,7 +898,7 @@ Wach	drop					wrong lemma (Wachs)
 Motiv	keep	das	Motive	motive		
 Verwalter	keep	der	Verwalter	administrator		
 Häupter	drop					wrong lemma (Haupt)
-Zylinder	keep	der	Zylinder	top hat		🎩 is taken by Hut
+Zylinder	keep	der	Zylinder	top hat	🎩	🎩 is taken by Hut
 Beruhigung	keep	die		reassurance		
 Störung	keep	die	Störungen	disturbance		
 Umschlag	keep	der	Umschläge	envelope		Kuvert (batch 12) is a synonym
@@ -964,7 +964,7 @@ Kreatur	drop					duplicates Geschöpf
 Taille	keep	die	Taillen	waist		
 Wohlwollen	keep	das		goodwill		
 Händedruck	keep	der	Händedrücke	handshake	🤝	
-Residenz	keep	die	Residenzen	residence		
+Residenz	keep	die	Residenzen	royal residence		
 Grase	drop					wrong lemma (Gras)
 Araber	keep	der	Araber	Arab		
 Gerede	keep	das		idle talk		
@@ -1021,7 +1021,7 @@ Unsinn	keep	der		nonsense
 Geschmack	keep	der	Geschmäcker	taste		
 Fisch	keep	der	Fische	fish	🐟	
 Vermögen	keep	das	Vermögen	fortune		
-Amt	keep	das	Ämter	office		
+Amt	keep	das	Ämter	public office		
 Bursche	keep	der	Burschen	chap		
 Würde	keep	die	Würden	dignity		
 Gebet	keep	das	Gebete	prayer	🙏	
@@ -1113,7 +1113,7 @@ Treue	keep	die		loyalty
 Persönlichkeit	keep	die	Persönlichkeiten	personality		
 Ader	keep	die	Adern	vein		
 Teller	keep	der	Teller	plate	🍽️	
-Hauch	keep	der		waft		
+Hauch	keep	der		breath of air		
 Gebiet	keep	das	Gebiete	territory		
 Kutscher	keep	der	Kutscher	coachman		
 Sir	drop					English form of address, not German
@@ -1135,14 +1135,14 @@ Kavalier	keep	der	Kavaliere	cavalier
 Dummheit	keep	die	Dummheiten	stupidity		
 Mitternacht	keep	die		midnight		
 Zigarette	keep	die	Zigaretten	cigarette	🚬	
-Kenntnis	keep	die	Kenntnisse	knowledge		
+Kenntnis	drop					duplicates Wissen
 Schweiß	keep	der		sweat		
 Schande	keep	die		disgrace		
 Streit	keep	der		quarrel		
 Stoff	keep	der	Stoffe	fabric		
 Sarg	keep	der	Särge	coffin	⚰️	
 Verbrechen	keep	das	Verbrechen	crime		
-Scherz	keep	der	Scherze	joke		
+Scherz	keep	der	Scherze	jest		
 Liebling	keep	der	Lieblinge	darling		
 Szene	keep	die	Szenen	scene		
 Kindheit	keep	die		childhood		
@@ -1156,7 +1156,7 @@ Melodie	keep	die	Melodien	melody
 Jungfrau	keep	die	Jungfrauen	virgin		
 Mitteilung	keep	die	Mitteilungen	notification		
 Narr	keep	der	Narren	fool		
-Geheimrat	keep	der	Geheimräte	privy councillor		
+Geheimrat	keep	der	Geheimräte	privy councilor		
 Witwe	keep	die	Witwen	widow		
 Zeug	keep	das		stuff		
 Geruch	keep	der	Gerüche	smell		
@@ -1181,7 +1181,7 @@ Jubel	keep	der		jubilation
 Tasse	keep	die	Tassen	cup		
 Heirat	keep	die	Heiraten	getting married		
 Anstrengung	keep	die	Anstrengungen	exertion		
-Scheu	keep	die		shyness		
+Scheu	keep	die		timidity		
 Unterschied	keep	der	Unterschiede	difference		
 Weihnachten	keep	das		Christmas		
 Begleiter	keep	der	Begleiter	companion		
@@ -1250,7 +1250,7 @@ Möglichkeit	keep	die	Möglichkeiten	possibility
 Vorwurf	keep	der	Vorwürfe	reproach		
 Hügel	keep	der	Hügel	hill		
 Gatte	keep	der	Gatten	husband		
-Lauf	keep	der	Läufe	course		
+Lauf	keep	der	Läufe	run		
 Güte	keep	die		kindness		
 Schreibtisch	keep	der	Schreibtische	desk		
 Wirt	keep	der	Wirte	innkeeper		
@@ -1268,7 +1268,7 @@ Bahn	keep	die	Bahnen	railway		also path, track
 Leutnant	keep	der	Leutnants	lieutenant		
 Schar	keep	die	Scharen	flock		
 Unterhaltung	keep	die	Unterhaltungen	entertainment		
-Bube	keep	der	Buben	knave		regional 'boy' in many books
+Bube	keep	der	Buben	young boy		regional 'boy' in many books
 Holz	keep	das	Hölzer	wood	🪵	
 Inhalt	keep	der	Inhalte	content		
 Kreuz	keep	das	Kreuze	cross	✝️	
@@ -1384,7 +1384,7 @@ Laden	keep	der	Läden	shop
 Flucht	keep	die		escape		
 Partei	keep	die	Parteien	party		
 Kugel	keep	die	Kugeln	sphere		also bullet
-Bahnhof	keep	der	Bahnhöfe	railway station	🚉	
+Bahnhof	keep	der	Bahnhöfe	railway station		
 Vaterland	keep	das	Vaterländer	fatherland		
 Landschaft	keep	die	Landschaften	landscape		
 Tatsache	keep	die	Tatsachen	fact		
@@ -1394,7 +1394,7 @@ Tafel	keep	die	Tafeln	board		also slate, dinner table
 Gräfin	keep	die	Gräfinnen	countess		
 Sprung	keep	der	Sprünge	jump		
 Nerv	keep	der	Nerven	nerve		
-Stand	keep	der	Stände	standing		also stall, state
+Stand	keep	der	Stände	social standing		also stall, state
 Tuch	keep	das	Tücher	cloth		
 Zahl	keep	die	Zahlen	number		
 Charakter	keep	der	Charaktere	character		
@@ -1502,7 +1502,7 @@ Strich	keep	der	Striche	stroke
 Prüfung	keep	die	Prüfungen	examination		
 Rufe	drop					wrong lemma (Ruf)
 Köchin	keep	die	Köchinnen	cook	👩‍🍳	
-Becher	keep	der	Becher	beaker		
+Becher	keep	der	Becher	drinking cup		
 Weh	keep	das		woe		
 Hang	keep	der		penchant		sense of the example; also slope (plural Hänge)
 Sänger	keep	der	Sänger	singer	👨‍🎤	
@@ -1531,13 +1531,13 @@ Palast	keep	der	Paläste	palace
 Dunkeln	drop					wrong lemma (Dunkel)
 Wiedersehen	keep	das	Wiedersehen	reunion		
 Studie	keep	die	Studien	research study		
-Helle	keep	die		brightness		
+Helle	keep	die		bright light		
 Untersuchung	keep	die	Untersuchungen	investigation		
 Weilchen	drop					diminutive (Weile)
 Gefährt	keep	das	Gefährte	conveyance		
 Nation	keep	die	Nationen	nation		
 Durst	keep	der		thirst		
-Hexe	keep	die	Hexen	witch	🧙‍♀	
+Hexe	keep	die	Hexen	witch		
 Fußboden	keep	der	Fußböden	floor		
 Stiege	drop					duplicates Treppe (regional)
 Leistung	keep	die	Leistungen	achievement		
@@ -1571,16 +1571,16 @@ Stätte	keep	die	Stätten	site
 Sklave	keep	der	Sklaven	slave		
 Chinese	keep	der	Chinesen	Chinese man		
 Fetzen	keep	der	Fetzen	shred		
-Saite	keep	die	Saiten	string		of an instrument
+Saite	keep	die	Saiten	instrument string		of an instrument
 Zeigefinger	keep	der	Zeigefinger	index finger	👉	
 Firma	keep	die	Firmen	firm		
 Besinnung	keep	die		awareness		
 Geständnis	keep	das	Geständnisse	confession		
 Amerikaner	keep	der	Amerikaner	American		
-Schluchzen	keep	das		sobbing	😭	
+Schluchzen	keep	das		sobbing		
 Mondlicht	keep	das		moonlight		
 Fahrzeug	keep	das	Fahrzeuge	vehicle		
-Tracht	keep	die	Trachten	garb		
+Tracht	keep	die	Trachten	traditional costume		
 Aufruhr	keep	der		uproar		
 Temperament	keep	das	Temperamente	temperament		
 Verlauf	keep	der	Verläufe	course of events		
@@ -1598,7 +1598,7 @@ Behagen	keep	das		relish
 Galerie	keep	die	Galerien	gallery		
 Gewicht	keep	das	Gewichte	weight		
 Eisenbahn	keep	die	Eisenbahnen	railroad	🛤	
-Testament	keep	das	Testamente	testament		will is taken by Wille
+Testament	keep	das	Testamente	last will		will is taken by Wille
 Oktober	keep	der		October		
 Revolution	keep	die	Revolutionen	revolution		
 Veranda	keep	die	Veranden	veranda		
@@ -1681,7 +1681,7 @@ Friedhof	keep	der	Friedhöfe	cemetery
 Atmosphäre	keep	die	Atmosphären	atmosphere		
 Dienstbot	drop					wrong lemma (Dienstbote)
 Los	keep	das	Lose	lottery ticket		also lot (fate)
-Pistole	keep	die	Pistolen	pistol	🔫	
+Pistole	keep	die	Pistolen	pistol		
 Abneigung	keep	die	Abneigungen	dislike		
 Apparat	keep	der	Apparate	apparatus		
 Bot	drop					wrong lemma (Bote)
@@ -1778,9 +1778,9 @@ Händchen	drop					diminutive
 Beobachtung	keep	die	Beobachtungen	observation		
 Topf	keep	der	Töpfe	pot		
 Hülle	keep	die	Hüllen	covering		
-Gefährte	keep	der	Gefährten	fellow traveler		companion taken by Begleiter
+Gefährte	keep	der	Gefährten	close companion		companion taken by Begleiter
 Erasmus	drop					name
-Aufforderung	keep	die	Aufforderungen	summons		request taken by Bitte
+Aufforderung	keep	die	Aufforderungen	prompting		request taken by Bitte
 Stübchen	drop					diminutive
 Erbarme	drop					wrong lemma (Erbarmen)
 Behandlung	keep	die	Behandlungen	treatment		
@@ -1808,7 +1808,7 @@ Schluss	keep	der	Schlüsse	conclusion
 Deutsch	keep	das		German		language
 Menschenkind	keep	das	Menschenkinder	mortal		
 Harmonie	keep	die	Harmonien	harmony		
-Antrag	keep	der	Anträge	motion		
+Antrag	keep	der	Anträge	formal request		
 Kilometer	keep	der	Kilometer	kilometer		
 Klinik	keep	die	Kliniken	clinic		
 Landhaus	keep	das	Landhäuser	country house		
@@ -1817,7 +1817,7 @@ Mißverständnis	drop					wrong lemma (Missverständnis)
 Brocken	keep	der	Brocken	chunk		
 Portemonnaie	keep	das	Portemonnaies	coin purse	👛	
 Muse	keep	die	Musen	muse		
-Sonnenaufgang	keep	der	Sonnenaufgänge	sunrise	🌅	
+Sonnenaufgang	keep	der	Sonnenaufgänge	sunrise		
 Biegung	keep	die	Biegungen	bend		
 Zoll	keep	der	Zoll	inch		also customs duty (plural Zölle)
 Spuk	keep	der		haunting		
@@ -1830,9 +1830,9 @@ Schneck	drop					dialect (southern form of Schnecke)
 Geschicklichkeit	keep	die		dexterity		
 Anwandlung	keep	die	Anwandlungen	impulse		a sudden fit or whim
 Eigenart	keep	die	Eigenarten	distinctiveness		
-Brillant	keep	der	Brillanten	brilliant		cut diamond
+Brillant	keep	der	Brillanten	cut diamond		cut diamond
 Zeugin	keep	die	Zeuginnen	female witness		witness for Zeuge
-Granate	keep	die	Granaten	grenade		also artillery shell
+Granate	keep	die	Granaten	artillery shell		also artillery shell
 Spital	keep	das	Spitäler	infirmary		chiefly Austrian and Swiss
 End	drop					wrong lemma (Ende); elided form in 'am End'
 Handlungsweise	keep	die	Handlungsweisen	way of acting		
@@ -1846,7 +1846,7 @@ Stabsarzt	keep	der	Stabsärzte	staff surgeon
 Kurfürst	keep	der	Kurfürsten	prince-elector		
 Tischtuch	keep	das	Tischtücher	tablecloth		
 Geldstück	drop					duplicates Münze
-Maßnahme	keep	die	Maßnahmen	measures		usually plural; measure is taken by Maß
+Maßnahme	keep	die	Maßnahmen	measure taken		usually plural; measure is taken by Maß
 Krampf	keep	der	Krämpfe	cramp		
 Vorstadt	keep	die	Vorstädte	suburb		
 Kommission	keep	die	Kommissionen	commission		
@@ -1854,7 +1854,7 @@ Gemüse	keep	das		vegetables
 Krankenhaus	keep	das	Krankenhäuser	hospital	🏥	
 Mien	drop					wrong lemma (Miene)
 Aristokrat	keep	der	Aristokraten	aristocrat		
-Zusammensein	keep	das		togetherness		
+Zusammensein	keep	das		being together		
 Ellenbogen	drop					duplicates Ellbogen (spelling variant)
 Umfang	keep	der	Umfänge	extent		
 Sendung	keep	die	Sendungen	calling		mission in the books; today broadcast or consignment
@@ -1883,7 +1883,7 @@ Bestrebung	keep	die	Bestrebungen	aspiration
 Alpen	drop					name
 Oberrichter	drop					book-specific (3 books; Swiss court title)
 Seminar	keep	das	Seminare	seminary		teachers' or priests' college; today also seminar
-Verband	keep	der	Verbände	dressing		wound dressing; also association
+Verband	keep	der	Verbände	wound dressing		wound dressing; also association
 Strophe	keep	die	Strophen	stanza		
 Gewässer	keep	das	Gewässer	body of water		
 Komteß	drop					wrong lemma (Komtess)
@@ -1951,7 +1951,7 @@ Selbständigkeit	keep	die		independence		also spelled Selbstständigkeit
 Mehl	keep	das		flour		
 Weiblein	drop					diminutive
 Logik	keep	die		logic		
-Phrase	keep	die	Phrasen	phrase		often an empty phrase
+Phrase	keep	die	Phrasen	empty phrase		often an empty phrase
 Spion	keep	der	Spione	spy		
 Zofe	keep	die	Zofen	lady's maid		
 Feldmarschall	keep	der	Feldmarschälle	field marshal		
@@ -1965,13 +1965,13 @@ Krankenzimmer	keep	das	Krankenzimmer	sickroom
 Pöbel	keep	der		mob		
 Annäherung	keep	die	Annäherungen	approach		
 Sommertag	keep	der	Sommertage	summer day		
-Schonung	keep	die		preservation		sparing, rest
+Schonung	keep	die		gentle treatment		sparing, rest
 Widerhall	keep	der		reverberation		
 Brausen	keep	das		roaring		
 Vollmond	keep	der	Vollmonde	full moon	🌕	
 Tau	keep	der		dew		das Tau is a rope
 Gletscher	keep	der	Gletscher	glacier		
-Rosenkranz	keep	der	Rosenkränze	rosary	📿	
+Rosenkranz	keep	der	Rosenkränze	rosary		
 Kurfürste	drop					wrong lemma (Kurfürst)
 Parkett	keep	das	Parkette	parquet		also the stalls in a theater
 Butterbrot	keep	das	Butterbrote	bread and butter		
@@ -1992,7 +1992,7 @@ Schwimmer	keep	der	Schwimmer	swimmer	🏊
 Speicher	keep	der	Speicher	granary		also attic
 Hufe	drop					wrong lemma (Huf)
 Kundschaft	keep	die		clientele		
-Gelassenheit	keep	die		equanimity		
+Gelassenheit	keep	die		serenity		
 Häßlichkeit	drop					wrong lemma (Hässlichkeit)
 Baby	keep	das	Babys	baby	👶	
 Bedrängnis	keep	die	Bedrängnisse	predicament		
@@ -2005,7 +2005,7 @@ Rückweg	keep	der	Rückwege	way back
 Argument	keep	das	Argumente	argument		
 Duell	keep	das	Duelle	duel		
 Erbschaft	keep	die	Erbschaften	legacy		
-Durcheinander	keep	das		muddle		
+Durcheinander	keep	das		mess		
 Erholung	keep	die		relaxation		
 Lady	drop					English title; duplicates Dame
 Börse	keep	die	Börsen	purse		book sense; today mainly stock exchange
@@ -2064,11 +2064,11 @@ Baptist	drop					book-specific (4 books)
 Falle	keep	die	Fallen	trap	🪤	example is dative of Fall
 Einheit	keep	die	Einheiten	unity		
 Unternehmung	keep	die	Unternehmungen	venture		
-Genick	keep	das		scruff		
+Genick	keep	das		back of neck		
 Nische	keep	die	Nischen	niche		
 Samstag	keep	der	Samstage	Saturday		
 Horde	keep	die	Horden	horde		
-Kurs	keep	der	Kurse	heading		course taken by Lauf
+Kurs	keep	der	Kurse	course		course taken by Lauf
 Strande	drop					wrong lemma (Strand)
 Stachel	keep	der	Stacheln	prickle		
 Anregung	keep	die	Anregungen	stimulation		
@@ -2104,7 +2104,7 @@ Süßigkeit	keep	die	Süßigkeiten	candy	🍬	literary also sweetness (Süße)
 Traube	keep	die	Trauben	grape	🍇	
 Frist	keep	die	Fristen	time limit		
 Öffnung	keep	die	Öffnungen	opening		
-Schachtel	keep	die	Schachteln	carton		
+Schachtel	keep	die	Schachteln	small box		
 Spalt	keep	der	Spalte	slit		
 Sach	drop					wrong lemma (Sache): dialect apocope
 Aberglaube	keep	der		superstition		
@@ -2143,7 +2143,7 @@ Schläfe	drop					duplicates Tempel (English has only temple)
 Feigheit	keep	die		cowardice		
 Pfeiler	keep	der	Pfeiler	pillar		
 Befürchtung	keep	die	Befürchtungen	apprehension		
-Getöse	keep	das		tumult		
+Getöse	keep	das		roar		
 Speisezimmer	keep	das	Speisezimmer	dining room		
 Flotte	keep	die	Flotten	fleet		
 Speisesaal	keep	der	Speisesäle	dining hall		
@@ -2233,7 +2233,7 @@ Geschwindigkeit	keep	die	Geschwindigkeiten	speed
 Klippe	keep	die	Klippen	cliff		
 Hörer	drop					duplicates Zuhörer
 Bezirk	keep	der	Bezirke	district		
-Riss	keep	der	Risse	rift		
+Riss	keep	der	Risse	crack		
 Kabine	keep	die	Kabinen	cabin		
 Heizer	keep	der	Heizer	stoker		
 Tadel	keep	der		censure		
@@ -2254,7 +2254,7 @@ Schacht	keep	der	Schächte	shaft
 Oberin	keep	die	Oberinnen	mother superior		
 Bildnis	keep	das	Bildnisse	likeness		
 Drache	keep	der	Drachen	dragon	🐉	
-Kur	keep	die	Kuren	cure		
+Kur	keep	die	Kuren	course of treatment		
 Aufsicht	keep	die		supervision		
 Akademie	keep	die	Akademien	academy		
 Besserung	keep	die		improvement		
@@ -2299,7 +2299,7 @@ Sphäre	keep	die	Sphären	realm
 Königreich	keep	das	Königreiche	kingdom		
 Samt	keep	der		velvet		
 Lunge	keep	die	Lungen	lung	🫁	
-Beschluss	keep	der	Beschlüsse	decree		
+Beschluss	keep	der	Beschlüsse	formal decision		
 Pächter	keep	der	Pächter	tenant farmer		
 Bettchen	drop					diminutive
 Vertrauen	keep	das		trust		
@@ -2339,7 +2339,7 @@ Anrede	keep	die	Anreden	form of address
 Staun	drop					wrong lemma (Staunen); tagger cut it short
 Morgenstunde	keep	die	Morgenstunden	morning hour		
 Zöpf	drop					wrong lemma (Zopf)
-Geliebte	keep	die	Geliebten	lady love		the woman; der Geliebte is a separate entry
+Geliebte	keep	die	Geliebten	beloved		the woman; der Geliebte is a separate entry
 Vergnügung	keep	die	Vergnügungen	amusement		
 Formel	keep	die	Formeln	formula		
 Manöver	keep	das	Manöver	maneuver		
@@ -2378,7 +2378,7 @@ Autor	drop					duplicates Verfasser
 Streichholz	keep	das	Streichhölzer	matchstick		
 Podium	keep	das	Podien	podium		
 Gräben	drop					wrong lemma (Graben)
-Schwur	keep	der	Schwüre	oath		
+Schwur	keep	der	Schwüre	solemn oath		
 Pathos	keep	das		pathos		
 Ew	drop					abbreviation (Euer)
 Pfarrhof	drop					regional; duplicates Pfarrhaus
@@ -2494,11 +2494,11 @@ Verein	keep	der	Vereine	association
 Beschäftigung	keep	die	Beschäftigungen	occupation		
 Zuschauer	keep	der	Zuschauer	spectator		
 Wüste	keep	die	Wüsten	desert	🏜️	
-Sage	keep	die	Sagen	saga		legend left for Legende
+Sage	keep	die	Sagen	folk legend		legend left for Legende
 Eiche	keep	die	Eichen	oak		
 Brille	keep	die	Brillen	eyeglasses	👓	
 Dunst	keep	der	Dünste	haze		
-Scheitel	keep	der	Scheitel	hair parting		
+Scheitel	keep	der	Scheitel	hair part		
 Trennung	keep	die	Trennungen	separation		
 Titel	keep	der	Titel	title		
 Bündel	keep	das	Bündel	bundle		
@@ -2510,7 +2510,7 @@ Staatsanwalt	keep	der	Staatsanwälte	prosecutor
 Therese	drop					name
 Pflege	keep	die		care		
 Geburt	keep	die	Geburten	birth		
-Witz	keep	der	Witze	wit		joke is taken by Scherz
+Witz	keep	der	Witze	joke		joke is taken by Scherz
 Haushalt	keep	der	Haushalte	household		
 Empfinden	keep	das		sentiment		
 Säule	keep	die	Säulen	column		
@@ -2574,13 +2574,13 @@ Befriedigung	keep	die		satisfaction
 Handel	keep	der		trade		
 Begleitung	keep	die	Begleitungen	accompaniment		
 Lump	keep	der	Lumpen	lowlife		scoundrel and rogue are taken; counts include der Lumpen (rag)
-Korridor	keep	der	Korridore	passageway		corridor is taken by Gang
+Korridor	keep	der	Korridore	corridor		corridor is taken by Gang
 Mundwinkel	keep	der	Mundwinkel	corner of mouth		
 Klamm	drop					name (Klamm in Kafka's Das Schloss)
 Urlaub	keep	der	Urlaube	vacation		
 Wanderung	keep	die	Wanderungen	hike		
 Ehrfurcht	keep	die		reverence		
-Ferien	keep	die		school holidays		plural only; holiday is Feiertag
+Ferien	keep	die		school vacation		plural only; holiday is Feiertag
 Toilette	keep	die	Toiletten	toilet		in the books mostly grooming and dress
 Rührung	keep	die		emotion		
 Fassung	keep	die		composure		
@@ -2604,23 +2604,23 @@ Asche	keep	die		ash
 Kaserne	keep	die	Kasernen	barracks		
 Flug	keep	der	Flüge	flight		
 Kamin	keep	der	Kamine	fireplace		
-Beistand	keep	der	Beistände	assistance		
+Beistand	keep	der		assistance		
 Affäre	keep	die	Affären	love affair		
 Intelligenz	keep	die		intelligence		
 Unterlippe	keep	die	Unterlippen	lower lip		
 Knöchel	keep	der	Knöchel	ankle		
 Schlinge	keep	die	Schlingen	noose		
-Briefträger	keep	der	Briefträger	postman		
+Briefträger	keep	der	Briefträger	mail carrier		
 Gewimmel	keep	das		swarming		
 Kenner	keep	der	Kenner	connoisseur		
 Voraussetzung	keep	die	Voraussetzungen	presupposition		
 Ungerechtigkeit	keep	die	Ungerechtigkeiten	injustice		
 Wandel	keep	der		shift		
-Auszeichnung	keep	die	Auszeichnungen	distinction		
+Auszeichnung	keep	die	Auszeichnungen	award		
 Leinen	keep	das		linen		
 Sinnlichkeit	keep	die		sensuality		
 Sommernacht	keep	die	Sommernächte	summer night		
-Plakat	keep	das	Plakate	poster	🪧	
+Plakat	keep	das	Plakate	poster		
 Leuchter	keep	der	Leuchter	candlestick		
 Tonfall	keep	der	Tonfälle	intonation		
 Lesen	keep	das		reading		
@@ -2643,7 +2643,7 @@ Stier	keep	der	Stiere	bull
 Gebrüll	keep	das		bellowing		
 Glückliche	drop					nominalized adjective (glücklich)
 Zeitalter	keep	das	Zeitalter	era		
-Erörterung	keep	die	Erörterungen	debate		
+Erörterung	keep	die	Erörterungen	detailed discussion		
 Kompliment	keep	das	Komplimente	compliment		
 Feldherr	keep	der	Feldherren	military commander		
 Klause	keep	die	Klausen	hermitage		
@@ -2655,11 +2655,11 @@ Grausen	drop					duplicates Grauen
 Absatz	keep	der	Absätze	shoe heel		sense in the example
 Ausstattung	keep	die	Ausstattungen	equipment		
 Kanne	keep	die	Kannen	pitcher		
-Erbitterung	keep	die		embitterment		
+Erbitterung	keep	die		bitter anger		
 Anforderung	keep	die	Anforderungen	requirement		
 Turme	drop					wrong lemma (Turm)
 Behaglichkeit	keep	die		coziness		
-Innigkeit	keep	die		intimacy		
+Innigkeit	keep	die		depth of feeling		
 Einwohner	keep	der	Einwohner	resident		
 Einsatz	keep	der	Einsätze	stakes		
 Kluft	keep	die	Klüfte	chasm		
@@ -2672,14 +2672,14 @@ Feigling	keep	der	Feiglinge	coward
 Übergang	keep	der	Übergänge	transition		
 Vornehmheit	keep	die		gentility		
 Krach	keep	der	Kräche	crash		
-Anliegen	keep	das	Anliegen	petition		
+Anliegen	keep	das	Anliegen	personal request		
 Küster	keep	der	Küster	sexton		
-Genesung	keep	die		convalescence		
+Genesung	keep	die		recovery		
 Chaos	keep	das		chaos		
 Gottheit	keep	die	Gottheiten	deity		
 Schweig	drop					tagger artifact (imperative of schweigen)
 Barbier	keep	der	Barbiere	barber		
-Ansprache	keep	die	Ansprachen	oration		
+Ansprache	keep	die	Ansprachen	short speech		
 Dorn	keep	der	Dornen	thorn		
 Japaner	keep	der	Japaner	Japanese		
 Do	drop					name
@@ -2711,7 +2711,7 @@ Roheit	drop					wrong lemma (Rohheit)
 Öde	keep	die		desolation		
 Lokomotive	keep	die	Lokomotiven	locomotive		
 Bergwald	keep	der	Bergwälder	mountain forest		
-Landwirt	keep	der	Landwirte	agriculturist		
+Landwirt	keep	der	Landwirte	professional farmer		
 Senator	keep	der	Senatoren	senator		
 Fremd	drop					wrong lemma (Fremde)
 Insekt	keep	das	Insekten	insect		
@@ -2756,8 +2756,8 @@ Speck	keep	der		bacon	🥓
 Sensation	keep	die	Sensationen	sensational event		
 Individuum	keep	das	Individuen	individual		
 Ehrlichkeit	keep	die		honesty		
-Mitgefühl	keep	das		fellow feeling		
-Verderben	keep	das		perdition		
+Mitgefühl	keep	das		sympathy		
+Verderben	keep	das		utter ruin		
 Obstbaum	keep	der	Obstbäume	fruit tree		
 Aufstand	keep	der	Aufstände	uprising		
 Ringen	keep	das		struggle		
@@ -2804,13 +2804,13 @@ Lichter	drop					wrong lemma (Licht)
 Unbefangenheit	keep	die		unselfconsciousness		
 Werbung	keep	die	Werbungen	courtship		
 Infanterie	keep	die		infantry		
-Wissen	keep	das		learning		knowledge (Kenntnis has it)
-Mondschein	keep	der		moonshine		light of the moon; Mondlicht is moonlight
+Wissen	keep	das		knowledge		knowledge (Kenntnis has it)
+Mondschein	drop					in American English moonshine is illicit liquor
 Resultat	keep	das	Resultate	outcome		Ergebnis is result
 Tänzerin	keep	die	Tänzerinnen	female dancer		
 Hausflur	keep	der	Hausflure	entrance hall		
 Mute	drop					wrong lemma (Mut): old dative in 'zu Mute' (today zumute)
-Andeutung	keep	die	Andeutungen	intimation		hint
+Andeutung	keep	die	Andeutungen	veiled hint		hint
 Torheit	keep	die	Torheiten	folly		
 Marsch	keep	der	Märsche	march		die Marsch is marshland
 Prinzip	keep	das	Prinzipien	principle		
@@ -2886,7 +2886,7 @@ Frische	keep	die		freshness
 Erleichterung	keep	die	Erleichterungen	relief		
 Abscheu	keep	der		loathing		
 Ausstellung	keep	die	Ausstellungen	exhibition		
-Zögling	keep	der	Zöglinge	ward		pupil in someone's care
+Zögling	keep	der	Zöglinge	boarding student		pupil in someone's care
 Kuche	drop					wrong lemma (Kuchen)
 Befreiung	keep	die		liberation		
 Hauptstadt	keep	die	Hauptstädte	capital city		
@@ -2955,8 +2955,8 @@ Neger	drop					racial slur today
 Scherbe	keep	die	Scherben	shard		
 Überlegenheit	keep	die		superiority		
 Weste	keep	die	Westen	vest		waistcoat
-Mannschaft	keep	die	Mannschaften	crew		also team, troops
-Gymnasium	keep	das	Gymnasien	grammar school		
+Mannschaft	keep	die	Mannschaften	team		also team, troops
+Gymnasium	keep	das	Gymnasien	high school		
 Liebkosung	keep	die	Liebkosungen	caress		
 Laster	keep	das	Laster	vice		
 Berechnung	keep	die	Berechnungen	calculation		
@@ -2968,7 +2968,7 @@ Korps	keep	das	Korps	corps
 Schuß	drop					wrong lemma (Schuss)
 Schülerin	keep	die	Schülerinnen	female pupil		
 Brauch	keep	der	Bräuche	folk custom		Sitte has custom
-Zins	keep	der	Zinsen	interest rate		mostly plural Zinsen, interest
+Zins	keep	der	Zinsen	bank interest		mostly plural Zinsen, interest
 Krüppel	drop					offensive today
 Jud	drop					wrong lemma (Jude)
 Severin	drop					name
@@ -3019,7 +3019,7 @@ Apothekerin	keep	die	Apothekerinnen	pharmacist's wife		the books' sense; today a
 Knöpfe	drop					wrong lemma (Knopf)
 Vorsätz	drop					wrong lemma (Vorsatz)
 Läufer	keep	der	Läufer	runner	🏃	also runner rug, bishop in chess
-Geschirr	keep	das		crockery		also harness
+Geschirr	keep	das		dishes		also harness
 Spinne	keep	die	Spinnen	spider	🕷️	
 Weihnachtsabend	keep	der	Weihnachtsabende	Christmas Eve		
 Dinger	drop					wrong lemma (Ding)
@@ -3240,14 +3240,14 @@ Pfoste	drop					wrong lemma (Pfosten)
 Beethove	drop					name (Beethoven)
 Wollen	drop					nominalized verb; will taken by Wille
 Ungetüm	keep	das	Ungetüme	monstrosity		monster taken by Ungeheuer
-Anteilnahme	keep	die		sympathy		
+Anteilnahme	keep	die		sympathetic interest		
 Jugendzeit	keep	die		days of youth		youth taken by Jugend
 Junggeselle	keep	der	Junggesellen	bachelor		
 Päckchen	keep	das	Päckchen	packet		lexicalized (postal packet); 📦 taken by Paket
 Rückseite	keep	die	Rückseiten	rear		back taken by Rücken
 Vorsehung	keep	die		providence		
 Bankdirektor	keep	der	Bankdirektoren	bank director		
-Lebensmittel	keep	das	Lebensmittel	foodstuffs		food taken by Essen
+Lebensmittel	keep	das	Lebensmittel	groceries		food taken by Essen
 Vorgänger	keep	der	Vorgänger	predecessor		
 Bildhauer	keep	der	Bildhauer	sculptor		
 Dukaten	drop					obsolete coin
@@ -3259,7 +3259,7 @@ Diamant	keep	der	Diamanten	diamond	💎
 Erbteil	keep	das	Erbteile	share of inheritance		inheritance taken by Erbe
 Muße	keep	die		leisure		
 Qualität	keep	die	Qualitäten	quality		
-Tumult	keep	der	Tumulte	commotion		tumult taken by Getöse; uproar by Aufruhr
+Tumult	keep	der	Tumulte	tumult		tumult taken by Getöse; uproar by Aufruhr
 Kanapee	keep	das	Kanapees	settee		sofa taken by Sofa
 Gemisch	keep	das	Gemische	mix		mixture taken by Mischung
 Straßenecke	keep	die	Straßenecken	street corner		
@@ -3286,7 +3286,7 @@ Athlet	keep	der	Athleten	athlete
 Landsmann	keep	der	Landsleute	compatriot		
 Dukat	drop					obsolete coin (Dukaten)
 Prinzeß	drop					wrong lemma (Prinzessin): old short form
-Eid	keep	der	Eide	sworn oath		oath taken by Schwur
+Eid	keep	der	Eide	oath		oath taken by Schwur
 Gedräng	drop					wrong lemma (Gedränge)
 Fee	keep	die	Feen	fairy	🧚	
 Klima	keep	das	Klimas	climate		
@@ -3334,7 +3334,7 @@ Bettdecke	keep	die	Bettdecken	duvet		blanket taken by Decke
 Feuerschein	keep	der		firelight		
 Gleichnis	keep	das	Gleichnisse	parable		
 Gurgel	keep	die	Gurgeln	gullet		throat taken by Kehle
-Aufwand	keep	der		outlay		expenditure taken by Ausgabe; effort by Mühe
+Aufwand	keep	der		effort and expense		expenditure taken by Ausgabe; effort by Mühe
 Hack	drop					wrong lemma (Hacke): heel, as in 'auf den Hacken'
 Dialekt	keep	der	Dialekte	dialect		
 Poet	drop					duplicates Dichter (poet)
@@ -3363,7 +3363,7 @@ Beachtung	keep	die		heed		attention taken by Aufmerksamkeit
 Erdgeschoß	drop					wrong lemma (Erdgeschoss)
 Rumpf	keep	der	Rümpfe	torso		also hull
 Herzklopfe	drop					wrong lemma (Herzklopfen)
-Schüchternheit	keep	die		bashfulness		shyness taken by Scheu
+Schüchternheit	keep	die		shyness		shyness taken by Scheu
 Stalle	drop					wrong lemma (Stall)
 Hirte	drop					wrong lemma (Hirt): variant form; Hirt is kept as shepherd
 Steuermann	keep	der	Steuermänner	helmsman		
@@ -3380,9 +3380,9 @@ Hoch	keep	das	Hochs	cheer		a toast (ein Hoch); also a weather high
 Glücke	drop					wrong lemma (Glück)
 Bürde	drop					duplicates Last (burden)
 Insasse	keep	der	Insassen	occupant		
-Kutte	keep	die	Kutten	cowl		
+Kutte	keep	die	Kutten	monk's habit		
 Schutt	keep	der		debris		rubble taken by Trümmer
-Kostbarkeit	keep	die	Kostbarkeiten	valuable		
+Kostbarkeit	keep	die	Kostbarkeiten	precious object		
 Schulkind	keep	das	Schulkinder	schoolchild		
 Harfe	keep	die	Harfen	harp	🪉	
 Erzähler	keep	der	Erzähler	narrator		
@@ -3429,8 +3429,8 @@ Kannst	drop					tagger artifact (verb können)
 Tast	drop					wrong lemma (Taste)
 Birne	keep	die	Birnen	pear	🍐	also light bulb, as in the example
 Brat	drop					wrong lemma (Braten)
-Gleichmut	keep	der		imperturbability		equanimity taken by Gelassenheit
-Anstoß	keep	der	Anstöße	stimulus		push taken by Stoß; impetus by Antrieb; also offence (Anstoß nehmen)
+Gleichmut	keep	der		equanimity		equanimity taken by Gelassenheit
+Anstoß	keep	der	Anstöße	nudge		push taken by Stoß; impetus by Antrieb; also offence (Anstoß nehmen)
 Beten	drop					nominalized verb beten; duplicates Gebet
 Bucht	keep	die	Buchten	bay		
 Scholl	drop					wrong lemma (Scholle)
@@ -3453,7 +3453,7 @@ Lung	drop					wrong lemma (Lunge)
 Würmer	drop					wrong lemma (Wurm)
 Ähnliches	drop					tagger artifact (adjective ähnlich: etwas Ähnliches)
 Neige	drop					only in 'zur Neige gehen'; the example is the verb neigen
-Gewebe	keep	das	Gewebe	tissue		fabric taken by Stoff
+Gewebe	keep	das	Gewebe	woven fabric		fabric taken by Stoff
 Geleit	keep	das		escort		
 Gatten	drop					wrong lemma (Gatte)
 Nässe	keep	die		wetness		
@@ -3476,7 +3476,7 @@ Kralle	keep	die	Krallen	claw
 Unglückliche	drop					adjective used as noun (der/die Unglückliche)
 Äther	keep	der		ether		
 Veranstaltung	keep	die	Veranstaltungen	organized event		event taken by Ereignis
-Helligkeit	keep	die		luminosity		brightness taken by Helle
+Helligkeit	keep	die		brightness		brightness taken by Helle
 Baß	drop					wrong lemma (Bass)
 Ergriffenheit	drop					duplicates Rührung (emotion)
 Einbruch	keep	der	Einbrüche	burglary		also onset (Einbruch der Nacht)
@@ -3552,7 +3552,7 @@ Dirne	keep	die	Dirnen	harlot		old-fashioned; in older texts also lass
 Gewissheit	keep	die	Gewissheiten	certainty		
 Scheich	drop					book-specific (4 books); Scheik was dropped the same way
 Pforte	keep	die	Pforten	gateway		gate is taken by Tor
-Büro	keep	das	Büros	bureau		office is taken by Amt
+Büro	keep	das	Büros	office		office is taken by Amt
 Fotografie	keep	die	Fotografien	photograph		also photography
 Depesche	keep	die	Depeschen	wire		old-fashioned for telegram; telegram and dispatch are taken
 Kuchen	keep	der	Kuchen	cake	🍰	
@@ -3591,12 +3591,12 @@ Regenbogen	keep	der	Regenbogen	rainbow	🌈
 Verdruss	keep	der		chagrin		annoyance and vexation are taken
 Bergmann	keep	der	Bergleute	miner		
 Kinderauge	keep	das	Kinderaugen	child's eye		
-Gesinde	keep	das		menials		collective: farm and household servants
+Gesinde	keep	das		farm servants		collective: farm and household servants
 Mücke	keep	die	Mücken	mosquito	🦟	
 Sporn	keep	der	Sporen	spur		
 Rabe	keep	der	Raben	raven		
 Seemann	keep	der	Seeleute	seaman		sailor is taken by Matrose
-Spieß	keep	der	Spieße	spear		also spit (for roasting)
+Spieß	keep	der	Spieße	pike		also spit (for roasting)
 Nuss	keep	die	Nüsse	nut		
 Erdgeschoss	keep	das	Erdgeschosse	ground floor		
 Komtess	keep	die	Komtessen	count's daughter		unmarried daughter of a count; countess is taken by Gräfin
@@ -3631,10 +3631,10 @@ Beet	keep	das	Beete	flower bed		also a vegetable bed
 Nächste	drop					adjective used as noun (der/die/das Nächste); the biblical sense duplicates Mitmensch
 Vaterhaus	keep	das	Vaterhäuser	father's house		elevated for Elternhaus
 Geistliche	keep	der	Geistlichen	clergyman		adjectival noun (ein Geistlicher)
-Speer	keep	der	Speere	javelin		spear is taken by Spieß; better Spieß pike and Speer spear
+Speer	keep	der	Speere	spear		spear is taken by Spieß; better Spieß pike and Speer spear
 Wölkchen	drop					diminutive (Wolke)
 Armband	keep	das	Armbänder	bracelet		
-Equipage	keep	die	Equipagen	equipage		an elegant carriage with horses and servants
+Equipage	keep	die	Equipagen	elegant carriage		an elegant carriage with horses and servants
 Blättchen	drop					diminutive (Blatt)
 Pfütze	keep	die	Pfützen	puddle		
 Fledermaus	keep	die	Fledermäuse	bat	🦇	

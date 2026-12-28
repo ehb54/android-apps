@@ -22,7 +22,7 @@ auftragen	auftragen	serve up	trägt auf, trug auf, hat aufgetragen
 heranwachsen	heranwachsen	grow up	wächst heran, wuchs heran, ist herangewachsen
 anmachen	anmachen	light	macht an, machte an, hat angemacht
 belohnen	belohnen	reward	belohnt, belohnte, hat belohnt
-beschenken	beschenken	present	beschenkt, beschenkte, hat beschenkt
+beschenken	beschenken	give presents to	beschenkt, beschenkte, hat beschenkt
 hereintreten	hereintreten	step in	tritt herein, trat herein, ist hereingetreten
 erlustigen	sich erlustigen	make merry	erlustigt sich, erlustigte sich, hat sich erlustigt
 mähen	mähen	mow	mäht, mähte, hat gemäht
@@ -32,7 +32,7 @@ besteigen	besteigen	mount	besteigt, bestieg, hat bestiegen
 ergrimmen	ergrimmen	grow furious	ergrimmt, ergrimmte, ist ergrimmt
 hüpfen	hüpfen	hop	hüpft, hüpfte, ist gehüpft
 verrichten	verrichten	perform	verrichtet, verrichtete, hat verrichtet
-auffressen	auffressen	eat up	frisst auf, fraß auf, hat aufgefressen
+auffressen	auffressen	devour	frisst auf, fraß auf, hat aufgefressen
 erstaunen	erstaunen	be astonished	erstaunt, erstaunte, ist erstaunt
 ernähren	ernähren	nourish	ernährt, ernährte, hat ernährt
 absteigen	absteigen	dismount	steigt ab, stieg ab, ist abgestiegen
@@ -82,7 +82,7 @@ zufügen	zufügen	inflict	fügt zu, fügte zu, hat zugefügt
 stärken	stärken	strengthen	stärkt, stärkte, hat gestärkt
 weiterziehen	weiterziehen	move on	zieht weiter, zog weiter, ist weitergezogen
 mahlen	mahlen	grind	mahlt, mahlte, hat gemahlen
-vermeinen	vermeinen	fancy	vermeint, vermeinte, hat vermeint
+vermeinen	vermeinen	imagine	vermeint, vermeinte, hat vermeint
 frommen	frommen	avail	frommt, frommte, hat gefrommt
 vergelten	vergelten	repay	vergilt, vergalt, hat vergolten
 beschlagen	beschlagen	shoe	beschlägt, beschlug, hat beschlagen
@@ -125,7 +125,7 @@ herbeirufen	herbeirufen	summon	ruft herbei, rief herbei, hat herbeigerufen
 verzieren	verzieren	decorate	verziert, verzierte, hat verziert
 beschauen	beschauen	behold	beschaut, beschaute, hat beschaut
 überlisten	überlisten	outwit	überlistet, überlistete, hat überlistet
-niederfallen	niederfallen	fall prostrate	fällt nieder, fiel nieder, ist niedergefallen
+niederfallen	niederfallen	drop down	fällt nieder, fiel nieder, ist niedergefallen
 geloben	geloben	vow	gelobt, gelobte, hat gelobt
 pflanzen	pflanzen	plant	pflanzt, pflanzte, hat gepflanzt
 beißen	beißen	bite	beißt, biss, hat gebissen
@@ -139,7 +139,6 @@ herausspringen	herausspringen	jump out	springt heraus, sprang heraus, ist heraus
 pflügen	pflügen	plow	pflügt, pflügte, hat gepflügt
 festbinden	festbinden	tie up	bindet fest, band fest, hat festgebunden
 ausschmücken	ausschmücken	embellish	schmückt aus, schmückte aus, hat ausgeschmückt
-festzaubern	festzaubern	spellbind	zaubert fest, zauberte fest, hat festgezaubert
 anschirren	anschirren	harness	schirrt an, schirrte an, hat angeschirrt
 ausleeren	ausleeren	empty out	leert aus, leerte aus, hat ausgeleert
 heimgehen	heimgehen	go home	geht heim, ging heim, ist heimgegangen
@@ -152,7 +151,7 @@ erwürgen	erwürgen	strangle	erwürgt, erwürgte, hat erwürgt
 verschmachten	verschmachten	languish	verschmachtet, verschmachtete, ist verschmachtet
 weissagen	weissagen	prophesy	weissagt, weissagte, hat geweissagt
 fortmachen	sich fortmachen	make off	macht sich fort, machte sich fort, hat sich fortgemacht
-äffen	äffen	hoodwink	äfft, äffte, hat geäfft
+äffen	äffen	fool	äfft, äffte, hat geäfft
 verbannen	verbannen	banish	verbannt, verbannte, hat verbannt
 zubereiten	zubereiten	prepare	bereitet zu, bereitete zu, hat zubereitet
 hineinlegen	hineinlegen	place inside	legt hinein, legte hinein, hat hineingelegt
@@ -222,7 +221,7 @@ einreiben	einreiben	rub in	reibt ein, rieb ein, hat eingerieben
 behexen	behexen	bewitch	behext, behexte, hat behext
 nachlaufen	nachlaufen	run after	läuft nach, lief nach, ist nachgelaufen
 aussenden	aussenden	send out	sendet aus, sandte aus, hat ausgesandt
-erkiesen	erkiesen	elect	erkiest, erkor, hat erkoren
+erkiesen	erkiesen	choose	erkiest, erkor, hat erkoren
 entgegenziehen	entgegenziehen	march toward	zieht entgegen, zog entgegen, ist entgegengezogen
 ergötzen	sich ergötzen	take delight	ergötzt sich, ergötzte sich, hat sich ergötzt
 einmauern	einmauern	wall in	mauert ein, mauerte ein, hat eingemauert
@@ -281,9 +280,9 @@ herauswerfen	herauswerfen	throw out	wirft heraus, warf heraus, hat herausgeworfe
 entbieten	entbieten	bid	entbietet, entbot, hat entboten
 ausfahren	ausfahren	take a drive	fährt aus, fuhr aus, ist ausgefahren
 zusprechen	zusprechen	award	spricht zu, sprach zu, hat zugesprochen
-gebärden	sich gebärden	conduct oneself	gebärdet sich, gebärdete sich, hat sich gebärdet
+gebärden	sich gebärden	behave	gebärdet sich, gebärdete sich, hat sich gebärdet
 auflauern	auflauern	lie in wait	lauert auf, lauerte auf, hat aufgelauert
-aufessen	aufessen	finish eating	isst auf, aß auf, hat aufgegessen
+aufessen	aufessen	eat up	isst auf, aß auf, hat aufgegessen
 hineintun	hineintun	put in	tut hinein, tat hinein, hat hineingetan
 zureiten	zureiten	ride toward	reitet zu, ritt zu, ist zugeritten
 vorfallen	vorfallen	occur	fällt vor, fiel vor, ist vorgefallen
@@ -298,4 +297,5 @@ forttreiben	forttreiben	drive away	treibt fort, trieb fort, hat fortgetrieben
 übersetzen	übersetzen	translate	übersetzt, übersetzte, hat übersetzt
 bestreichen	bestreichen	coat	bestreicht, bestrich, hat bestrichen
 zapfen	zapfen	tap	zapft, zapfte, hat gezapft
-bewillkommnen	bewillkommnen	bid welcome	bewillkommnet, bewillkommnete, hat bewillkommnet
+bewillkommnen	bewillkommnen	welcome	bewillkommnet, bewillkommnete, hat bewillkommnet
+hertanzen	hertanzen	dance along	tanzt her, tanzte her, ist hergetanzt

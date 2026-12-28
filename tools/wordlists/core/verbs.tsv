@@ -33,7 +33,7 @@ rufen	rufen	call	ruft, rief, hat gerufen
 dürfen	dürfen	be allowed	darf, durfte, hat gedurft
 fühlen	fühlen	feel	fühlt, fühlte, hat gefühlt
 bringen	bringen	bring	bringt, brachte, hat gebracht
-meinen	meinen	mean	meint, meinte, hat gemeint
+meinen	meinen	suppose	meint, meinte, hat gemeint
 tragen	tragen	carry	trägt, trug, hat getragen
 kennen	kennen	be familiar with	kennt, kannte, hat gekannt
 beginnen	beginnen	begin	beginnt, begann, hat begonnen
@@ -91,7 +91,7 @@ merken	merken	notice	merkt, merkte, hat gemerkt
 klingen	klingen	sound	klingt, klang, hat geklungen
 wenden	wenden	turn	wendet, wandte, hat gewandt
 schreien	schreien	shout	schreit, schrie, hat geschrien
-bemerken	bemerken	remark	bemerkt, bemerkte, hat bemerkt
+bemerken	bemerken	spot	bemerkt, bemerkte, hat bemerkt
 erklären	erklären	explain	erklärt, erklärte, hat erklärt
 versuchen	versuchen	try	versucht, versuchte, hat versucht
 schütteln	schütteln	shake	schüttelt, schüttelte, hat geschüttelt
@@ -135,7 +135,7 @@ greifen	greifen	reach for	greift, griff, hat gegriffen
 blicken	blicken	glance	blickt, blickte, hat geblickt
 verlangen	verlangen	demand	verlangt, verlangte, hat verlangt
 fortfahren	fortfahren	continue	fährt fort, fuhr fort, hat fortgefahren
-empfinden	empfinden	perceive	empfindet, empfand, hat empfunden
+empfinden	empfinden	feel deeply	empfindet, empfand, hat empfunden
 nicken	nicken	nod	nickt, nickte, hat genickt
 zurückkehren	zurückkehren	return	kehrt zurück, kehrte zurück, ist zurückgekehrt
 vermögen	vermögen	be capable	vermag, vermochte, hat vermocht
@@ -181,11 +181,11 @@ geraten	geraten	end up	gerät, geriet, ist geraten
 aufnehmen	aufnehmen	take up	nimmt auf, nahm auf, hat aufgenommen
 erleben	erleben	experience	erlebt, erlebte, hat erlebt
 empfangen	empfangen	receive guests	empfängt, empfing, hat empfangen
-bedeuten	bedeuten	signify	bedeutet, bedeutete, hat bedeutet
+bedeuten	bedeuten	mean	bedeutet, bedeutete, hat bedeutet
 zucken	zucken	twitch	zuckt, zuckte, hat gezuckt
 heiraten	heiraten	marry	heiratet, heiratete, hat geheiratet
 leuchten	leuchten	glow	leuchtet, leuchtete, hat geleuchtet
-bieten	bieten	offer	bietet, bot, hat geboten
+bieten	bieten	provide	bietet, bot, hat geboten
 gelingen	gelingen	succeed	gelingt, gelang, ist gelungen
 versprechen	versprechen	promise	verspricht, versprach, hat versprochen
 packen	packen	grab	packt, packte, hat gepackt
@@ -284,7 +284,7 @@ reisen	reisen	travel	reist, reiste, ist gereist
 quälen	quälen	torment	quält, quälte, hat gequält
 stützen	stützen	prop up	stützt, stützte, hat gestützt
 aufgeben	aufgeben	give up	gibt auf, gab auf, hat aufgegeben
-bereiten	bereiten	prepare	bereitet, bereitete, hat bereitet
+bereiten	bereiten	make ready	bereitet, bereitete, hat bereitet
 begeben	sich begeben	proceed	begibt sich, begab sich, hat sich begeben
 wecken	wecken	wake	weckt, weckte, hat geweckt
 malen	malen	paint	malt, malte, hat gemalt
@@ -303,7 +303,7 @@ nachdenken	nachdenken	reflect	denkt nach, dachte nach, hat nachgedacht
 wehren	sich wehren	resist	wehrt sich, wehrte sich, hat sich gewehrt
 behandeln	behandeln	treat	behandelt, behandelte, hat behandelt
 verfolgen	verfolgen	pursue	verfolgt, verfolgte, hat verfolgt
-gebären	gebären	give birth	gebiert, gebar, hat geboren
+gebären	gebären	give birth	gebärt, gebar, hat geboren
 abnehmen	abnehmen	take off	nimmt ab, nahm ab, hat abgenommen
 betreten	betreten	set foot in	betritt, betrat, hat betreten
 entscheiden	entscheiden	decide	entscheidet, entschied, hat entschieden
@@ -320,7 +320,7 @@ beweisen	beweisen	prove	beweist, bewies, hat bewiesen
 klagen	klagen	lament	klagt, klagte, hat geklagt
 einladen	einladen	invite	lädt ein, lud ein, hat eingeladen
 nähern	sich nähern	approach	nähert sich, näherte sich, hat sich genähert
-vornehmen	sich vornehmen	intend	nimmt sich vor, nahm sich vor, hat sich vorgenommen
+vornehmen	sich vornehmen	make a resolution	nimmt sich vor, nahm sich vor, hat sich vorgenommen
 verzeihen	verzeihen	forgive	verzeiht, verzieh, hat verziehen
 auffallen	auffallen	stand out	fällt auf, fiel auf, ist aufgefallen
 genügen	genügen	suffice	genügt, genügte, hat genügt
@@ -347,7 +347,7 @@ aushalten	aushalten	bear	hält aus, hielt aus, hat ausgehalten
 hassen	hassen	hate	hasst, hasste, hat gehasst
 achten	achten	respect	achtet, achtete, hat geachtet
 versichern	versichern	assure	versichert, versicherte, hat versichert
-horchen	horchen	hark	horcht, horchte, hat gehorcht
+horchen	horchen	listen closely	horcht, horchte, hat gehorcht
 feiern	feiern	celebrate	feiert, feierte, hat gefeiert
 ausbrechen	ausbrechen	break out	bricht aus, brach aus, ist ausgebrochen
 aufsteigen	aufsteigen	ascend	steigt auf, stieg auf, ist aufgestiegen
@@ -370,7 +370,7 @@ lehren	lehren	teach	lehrt, lehrte, hat gelehrt
 besinnen	sich besinnen	recollect	besinnt sich, besann sich, hat sich besonnen
 überlassen	überlassen	leave to	überlässt, überließ, hat überlassen
 bestellen	bestellen	order	bestellt, bestellte, hat bestellt
-versinken	versinken	submerge	versinkt, versank, ist versunken
+versinken	versinken	sink into	versinkt, versank, ist versunken
 bedürfen	bedürfen	require	bedarf, bedurfte, hat bedurft
 entfernen	entfernen	remove	entfernt, entfernte, hat entfernt
 rücken	rücken	shift	rückt, rückte, ist gerückt
@@ -422,7 +422,7 @@ streifen	streifen	brush against	streift, streifte, hat gestreift
 versagen	versagen	fail	versagt, versagte, hat versagt
 zögern	zögern	hesitate	zögert, zögerte, hat gezögert
 begehen	begehen	commit	begeht, beging, hat begangen
-anbieten	anbieten	proffer	bietet an, bot an, hat angeboten
+anbieten	anbieten	offer	bietet an, bot an, hat angeboten
 dulden	dulden	tolerate	duldet, duldete, hat geduldet
 rauschen	rauschen	rustle	rauscht, rauschte, hat gerauscht
 abbrechen	abbrechen	break off	bricht ab, brach ab, hat abgebrochen
@@ -434,8 +434,8 @@ locken	locken	lure	lockt, lockte, hat gelockt
 niederlassen	sich niederlassen	settle	lässt sich nieder, ließ sich nieder, hat sich niedergelassen
 verheiraten	verheiraten	marry off	verheiratet, verheiratete, hat verheiratet
 aufstellen	aufstellen	set up	stellt auf, stellte auf, hat aufgestellt
-auffahren	auffahren	start up	fährt auf, fuhr auf, ist aufgefahren
-vorbereiten	vorbereiten	get ready	bereitet vor, bereitete vor, hat vorbereitet
+auffahren	auffahren	give a start	fährt auf, fuhr auf, ist aufgefahren
+vorbereiten	vorbereiten	prepare	bereitet vor, bereitete vor, hat vorbereitet
 strahlen	strahlen	beam	strahlt, strahlte, hat gestrahlt
 fortgehen	fortgehen	go away	geht fort, ging fort, ist fortgegangen
 schimmern	schimmern	shimmer	schimmert, schimmerte, hat geschimmert
@@ -470,7 +470,7 @@ hereinkommen	hereinkommen	come in	kommt herein, kam herein, ist hereingekommen
 üben	üben	practice	übt, übte, hat geübt
 zurückbleiben	zurückbleiben	stay behind	bleibt zurück, blieb zurück, ist zurückgeblieben
 auflachen	auflachen	give a laugh	lacht auf, lachte auf, hat aufgelacht
-passieren	passieren	pass through	passiert, passierte, hat passiert
+passieren	passieren	happen to	passiert, passierte, ist passiert
 verbrennen	verbrennen	burn up	verbrennt, verbrannte, hat verbrannt
 verlegen	verlegen	relocate	verlegt, verlegte, hat verlegt
 raten	raten	advise	rät, riet, hat geraten
@@ -647,11 +647,11 @@ spannen	spannen	tighten	spannt, spannte, hat gespannt
 strömen	strömen	stream	strömt, strömte, ist geströmt
 stürmen	stürmen	storm	stürmt, stürmte, ist gestürmt
 regnen	regnen	rain	regnet, regnete, hat geregnet
-versäumen	versäumen	neglect	versäumt, versäumte, hat versäumt
+versäumen	versäumen	miss out on	versäumt, versäumte, hat versäumt
 vollenden	vollenden	complete	vollendet, vollendete, hat vollendet
 scherzen	scherzen	joke	scherzt, scherzte, hat gescherzt
 verpflichten	verpflichten	oblige	verpflichtet, verpflichtete, hat verpflichtet
-wahrnehmen	wahrnehmen	become aware of	nimmt wahr, nahm wahr, hat wahrgenommen
+wahrnehmen	wahrnehmen	perceive	nimmt wahr, nahm wahr, hat wahrgenommen
 ausweichen	ausweichen	dodge	weicht aus, wich aus, ist ausgewichen
 fressen	fressen	gobble	frisst, fraß, hat gefressen
 übergeben	übergeben	hand over	übergibt, übergab, hat übergeben
@@ -664,7 +664,7 @@ klatschen	klatschen	clap	klatscht, klatschte, hat geklatscht
 schneiden	schneiden	cut	schneidet, schnitt, hat geschnitten
 absehen	absehen	disregard	sieht ab, sah ab, hat abgesehen
 rauben	rauben	rob	raubt, raubte, hat geraubt
-begehren	begehren	covet	begehrt, begehrte, hat begehrt
+begehren	begehren	desire	begehrt, begehrte, hat begehrt
 veranlassen	veranlassen	prompt	veranlasst, veranlasste, hat veranlasst
 dasitzen	dasitzen	sit there	sitzt da, saß da, hat dagesessen
 einlassen	einlassen	let in	lässt ein, ließ ein, hat eingelassen
@@ -677,7 +677,7 @@ hervorbringen	hervorbringen	bring forth	bringt hervor, brachte hervor, hat hervo
 betäuben	betäuben	stun	betäubt, betäubte, hat betäubt
 anhaben	anhaben	have on	hat an, hatte an, hat angehabt
 siegen	siegen	triumph	siegt, siegte, hat gesiegt
-gewahren	gewahren	espy	gewahrt, gewahrte, hat gewahrt
+gewahren	gewahren	suddenly notice	gewahrt, gewahrte, hat gewahrt
 hinstellen	hinstellen	set down	stellt hin, stellte hin, hat hingestellt
 bergen	bergen	shelter	birgt, barg, hat geborgen
 flattern	flattern	flutter	flattert, flatterte, ist geflattert
@@ -695,7 +695,7 @@ beschreiben	beschreiben	describe	beschreibt, beschrieb, hat beschrieben
 umgehen	umgehen	handle	geht um, ging um, ist umgegangen
 entgehen	entgehen	escape	entgeht, entging, ist entgangen
 widmen	widmen	dedicate	widmet, widmete, hat gewidmet
-besetzen	besetzen	take possession	besetzt, besetzte, hat besetzt
+besetzen	besetzen	occupy	besetzt, besetzte, hat besetzt
 fesseln	fesseln	shackle	fesselt, fesselte, hat gefesselt
 stillstehen	stillstehen	stand still	steht still, stand still, hat stillgestanden
 losgehen	losgehen	get going	geht los, ging los, ist losgegangen
@@ -728,10 +728,10 @@ frieren	frieren	freeze	friert, fror, hat gefroren
 aufbauen	aufbauen	build up	baut auf, baute auf, hat aufgebaut
 huschen	huschen	flit	huscht, huschte, ist gehuscht
 vertreten	vertreten	represent	vertritt, vertrat, hat vertreten
-ausmachen	ausmachen	switch off	macht aus, machte aus, hat ausgemacht
+ausmachen	ausmachen	agree on	macht aus, machte aus, hat ausgemacht
 unterrichten	unterrichten	instruct	unterrichtet, unterrichtete, hat unterrichtet
 emporsteigen	emporsteigen	rise up	steigt empor, stieg empor, ist emporgestiegen
-zuwerfen	zuwerfen	toss	wirft zu, warf zu, hat zugeworfen
+zuwerfen	zuwerfen	throw to	wirft zu, warf zu, hat zugeworfen
 verleihen	verleihen	lend	verleiht, verlieh, hat verliehen
 hegen	hegen	harbor	hegt, hegte, hat gehegt
 niederlegen	niederlegen	lay down	legt nieder, legte nieder, hat niedergelegt
@@ -766,7 +766,7 @@ beleben	beleben	enliven	belebt, belebte, hat belebt
 eingestehen	eingestehen	concede	gesteht ein, gestand ein, hat eingestanden
 berufen	berufen	appoint	beruft, berief, hat berufen
 klammern	sich klammern	cling	klammert sich, klammerte sich, hat sich geklammert
-scheuen	scheuen	shun	scheut, scheute, hat gescheut
+scheuen	scheuen	shy away from	scheut, scheute, hat gescheut
 putzen	putzen	clean	putzt, putzte, hat geputzt
 schwatzen	schwatzen	chatter	schwatzt, schwatzte, hat geschwatzt
 beschwören	beschwören	implore	beschwört, beschwor, hat beschworen
@@ -933,7 +933,7 @@ ablenken	ablenken	distract	lenkt ab, lenkte ab, hat abgelenkt
 hinaufgehen	hinaufgehen	go up	geht hinauf, ging hinauf, ist hinaufgegangen
 aufklären	aufklären	enlighten	klärt auf, klärte auf, hat aufgeklärt
 überwältigen	überwältigen	overwhelm	überwältigt, überwältigte, hat überwältigt
-zutrauen	zutrauen	credit with	traut zu, traute zu, hat zugetraut
+zutrauen	zutrauen	think capable of	traut zu, traute zu, hat zugetraut
 ausbleiben	ausbleiben	fail to appear	bleibt aus, blieb aus, ist ausgeblieben
 ausnehmen	ausnehmen	exempt	nimmt aus, nahm aus, hat ausgenommen
 hinuntergehen	hinuntergehen	go down	geht hinunter, ging hinunter, ist hinuntergegangen
@@ -949,7 +949,7 @@ riechen	riechen	smell	riecht, roch, hat gerochen
 aussteigen	aussteigen	get off	steigt aus, stieg aus, ist ausgestiegen
 plagen	plagen	plague	plagt, plagte, hat geplagt
 auslöschen	auslöschen	extinguish	löscht aus, löschte aus, hat ausgelöscht
-schwenken	schwenken	swivel	schwenkt, schwenkte, hat geschwenkt
+schwenken	schwenken	wave around	schwenkt, schwenkte, hat geschwenkt
 taugen	taugen	be any good	taugt, taugte, hat getaugt
 erstehen	erstehen	purchase	ersteht, erstand, hat erstanden
 vorbeugen	sich vorbeugen	lean forward	beugt sich vor, beugte sich vor, hat sich vorgebeugt
@@ -970,7 +970,7 @@ zusammenschlagen	zusammenschlagen	strike together	schlägt zusammen, schlug zusa
 aufführen	aufführen	perform	führt auf, führte auf, hat aufgeführt
 überreichen	überreichen	present	überreicht, überreichte, hat überreicht
 zeugen	zeugen	bear witness	zeugt, zeugte, hat gezeugt
-vorhaben	vorhaben	have in mind	hat vor, hatte vor, hat vorgehabt
+vorhaben	vorhaben	intend	hat vor, hatte vor, hat vorgehabt
 bemächtigen	sich bemächtigen	take hold of	bemächtigt sich, bemächtigte sich, hat sich bemächtigt
 summen	summen	hum	summt, summte, hat gesummt
 hinaussehen	hinaussehen	look outside	sieht hinaus, sah hinaus, hat hinausgesehen

@@ -8,7 +8,7 @@ melken	keep	melken	milk	melkt, melkte, hat gemolken
 umschauen	keep	sich umschauen	look around	schaut sich um, schaute sich um, hat sich umgeschaut	
 niesen	keep	niesen	sneeze	niest, nieste, hat geniest	
 daherkommen	keep	daherkommen	come along	kommt daher, kam daher, ist dahergekommen	
-niedersetzen	keep	sich niedersetzen	seat oneself	setzt sich nieder, setzte sich nieder, hat sich niedergesetzt	
+niedersetzen	keep	sich niedersetzen	take a seat	setzt sich nieder, setzte sich nieder, hat sich niedergesetzt	
 stricken	keep	stricken	knit	strickt, strickte, hat gestrickt	
 weiterfliegen	keep	weiterfliegen	fly on	fliegt weiter, flog weiter, ist weitergeflogen	
 herunterkommen	keep	herunterkommen	come down	kommt herunter, kam herunter, ist heruntergekommen	
@@ -66,7 +66,7 @@ zutragen	keep	sich zutragen	take place	trägt sich zu, trug sich zu, hat sich zu
 zuschauen	keep	zuschauen	watch	schaut zu, schaute zu, hat zugeschaut	
 hervornehmen	drop				duplicates herausnehmen
 weideten	drop				wrong lemma (weiden)
-zuwandern	keep	zuwandern	wander toward	wandert zu, wanderte zu, ist zugewandert	today mostly immigrate
+zuwandern	drop				today zuwandern means immigrate
 zurückfliegen	keep	zurückfliegen	fly back	fliegt zurück, flog zurück, ist zurückgeflogen	
 nachfolgen	keep	nachfolgen	follow after	folgt nach, folgte nach, ist nachgefolgt	
 hinaufkommen	keep	hinaufkommen	come up	kommt hinauf, kam hinauf, ist hinaufgekommen	
@@ -81,7 +81,7 @@ heuln	drop				wrong lemma (heulen)
 hinausfliegen	keep	hinausfliegen	fly out	fliegt hinaus, flog hinaus, ist hinausgeflogen	
 zurannen	drop				wrong lemma (zurennen)
 anmachen	keep	anmachen	light	macht an, machte an, hat angemacht	
-herausdringen	keep	herausdringen	issue forth	dringt heraus, drang heraus, ist herausgedrungen	
+herausdringen	keep	herausdringen	emerge	dringt heraus, drang heraus, ist herausgedrungen	
 hineinfliegen	keep	hineinfliegen	fly in	fliegt hinein, flog hinein, ist hineingeflogen	
 heimtragen	keep	heimtragen	carry home	trägt heim, trug heim, hat heimgetragen	
 beistehen	keep	beistehen	stand by	steht bei, stand bei, hat beigestanden	
@@ -210,7 +210,7 @@ zueilen	keep	zueilen	hurry toward	eilt zu, eilte zu, ist zugeeilt
 hinschauen	keep	hinschauen	look toward	schaut hin, schaute hin, hat hingeschaut	
 zusammenpacken	keep	zusammenpacken	pack up	packt zusammen, packte zusammen, hat zusammengepackt	
 herunterspringen	drop				duplicates hinunterspringen
-nachsetzen	keep	nachsetzen	give chase	setzt nach, setzte nach, ist nachgesetzt	jemandem nachsetzen
+nachsetzen	keep	nachsetzen	give chase	setzt nach, setzte nach, hat nachgesetzt	jemandem nachsetzen
 herunterholen	keep	herunterholen	fetch down	holt herunter, holte herunter, hat heruntergeholt	
 dransein	drop				tagger artifact (dran sein, two words today)
 niederschauen	drop				duplicates hinunterschauen
@@ -229,7 +229,7 @@ hinunterschauen	keep	hinunterschauen	look down	schaut hinunter, schaute hinunter
 hervorschauen	drop				duplicates hervorgucken
 fortsein	drop				tagger artifact (fort sein, two words today)
 necken	keep	necken	tease	neckt, neckte, hat geneckt	
-zusammentreffen	keep	zusammentreffen	encounter	trifft zusammen, traf zusammen, ist zusammengetroffen	
+zusammentreffen	keep	zusammentreffen	coincide	trifft zusammen, traf zusammen, ist zusammengetroffen	
 zustürzen	keep	zustürzen	rush toward	stürzt zu, stürzte zu, ist zugestürzt	
 hineinrufen	keep	hineinrufen	call in	ruft hinein, rief hinein, hat hineingerufen	
 fertigen	keep	fertigen	manufacture	fertigt, fertigte, hat gefertigt	
@@ -340,7 +340,7 @@ schaun	drop				wrong lemma (schauen)
 ausschauen	keep	ausschauen	watch for	schaut aus, schaute aus, hat ausgeschaut	nach jemandem ausschauen; southern also for aussehen
 hineingekommen	drop				wrong lemma (hineinkommen)
 aufladen	keep	aufladen	load up	lädt auf, lud auf, hat aufgeladen	
-herauftönen	keep	herauftönen	sound from below	tönt herauf, tönte herauf, hat heraufgetönt	
+herauftönen	drop				a chance compound (7 uses), not in DWDS
 umherhüpfen	drop				duplicates herumhüpfen
 hinausstecken	drop				duplicates herausstecken
 auszuteilen	drop				wrong lemma (austeilen)
@@ -365,7 +365,7 @@ hineinmüssen	keep	hineinmüssen	must go in	muss hinein, musste hinein, hat hine
 jemmerten	drop				wrong lemma (jammern)
 wegnehmen	keep	wegnehmen	take away	nimmt weg, nahm weg, hat weggenommen	
 trauten	drop				wrong lemma (trauen)
-anstaunen	keep	anstaunen	gape at	staunt an, staunte an, hat angestaunt	
+anstaunen	keep	anstaunen	marvel at	staunt an, staunte an, hat angestaunt	
 mitspielen	keep	mitspielen	play along	spielt mit, spielte mit, hat mitgespielt	
 einwickeln	keep	einwickeln	wrap up	wickelt ein, wickelte ein, hat eingewickelt	
 tadelen	drop				wrong lemma (tadeln)
@@ -471,7 +471,7 @@ heruntergenommen	drop				wrong lemma (herunternehmen)
 herausdrücken	keep	herausdrücken	squeeze out	drückt heraus, drückte heraus, hat herausgedrückt	
 herwerfen	drop				tagger artifact (her belongs to 'hinter ... her')
 fortsagen	drop				tagger artifact (sagte ... fort)
-hereinlachen	keep	hereinlachen	beam in	lacht herein, lachte herein, hat hereingelacht	of the sun
+hereinlachen	drop				a figure of speech for sunshine (4 uses), not in DWDS
 aufschließen	keep	aufschließen	unlock	schließt auf, schloss auf, hat aufgeschlossen	
 nacheilen	keep	nacheilen	hurry after	eilt nach, eilte nach, ist nachgeeilt	
 flechten	keep	flechten	braid	flicht, flocht, hat geflochten	

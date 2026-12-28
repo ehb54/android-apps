@@ -6,7 +6,7 @@ and so one quiz, per stanza, chapter or part of a long one.
 
 | Folder | Work | Tabs | Cards |
 |---|---|---|---|
-| `sd` | *The Secret Doctrine* (London 1888), abridged and edited as suggested by Rudolf Steiner: Volume I, Cosmogenesis (tabs 01 to 14), Volume II, Anthropogenesis (15 to 32) | 32 | 1,369 |
+| `sd` | *The Secret Doctrine* (London 1888), abridged and edited as suggested by Rudolf Steiner: Volume I, Cosmogenesis (tabs 01 to 14), Volume II, Anthropogenesis (15 to 32) | 32 | 1,467 |
 
 - **Source:** the edition's edited text, `SD1-edited.md` and `SD2-edited.md` (book.json's
   `volumes`). Blavatsky's text of 1888 is in the public domain; the selection, the editing and

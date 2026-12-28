@@ -8,7 +8,7 @@ listening (sound → picture) and dictation (sound → word) quizzes. A noun car
 says "der Hund", so its sound also teaches the gender.
 
 **Stage: German.** `de/` holds the German texts of all sample quizzes
-(21,364 texts on 39,922 card sides) and makes their sounds; see *A
+(21,707 texts on 42,542 card sides) and makes their sounds; see *A
 language's sounds*. The voices were chosen in a pilot first: 52 core words
 (`core/pilot.txt`) made with each candidate voice and set beside the
 recordings Wikimedia has (the sections from *Sources* to *KugelAudio needs a

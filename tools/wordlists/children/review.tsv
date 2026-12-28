@@ -2,7 +2,7 @@ lemma	decision	article	plural	english	emoji	note
 Nöthiger	drop					tagger artifact (adjective nötig, old spelling)
 Zuckerwerk	keep	das		confectionery		
 Purzelbäume	drop					wrong lemma (Purzelbaum)
-Dickkopf	keep	der	Dickköpfe	pigheaded person		
+Dickkopf	keep	der	Dickköpfe	stubborn person		
 Schüchter	drop					tagger artifact (adjective schüchtern)
 Blättche	drop					wrong lemma (Blättchen); diminutive of Blatt
 Erquickung	keep	die	Erquickungen	invigoration		refreshment is Erfrischung (batch 04)
@@ -33,7 +33,7 @@ Hummel	keep	die	Hummeln	bumblebee
 Klügste	drop					nominalized adjective (klug)
 Wicht	keep	der	Wichte	wretch		
 Schülerinne	drop					wrong lemma (Schülerin)
-Ferienzeit	keep	die	Ferienzeiten	holiday time		
+Ferienzeit	keep	die	Ferienzeiten	vacation time		
 Nachtquartier	keep	das	Nachtquartiere	night's lodging		
 Wildnis	keep	die	Wildnisse	wilderness		
 Sopha	drop					wrong lemma (Sofa)
@@ -161,7 +161,7 @@ Abhänge	drop					wrong lemma (Abhang)
 Junges	drop					wrong lemma (das Junge)
 Stimmlein	drop					diminutive (Stimme)
 Gerätschaft	keep	die	Gerätschaften	equipment		mostly plural
-Unterweisung	keep	die	Unterweisungen	tuition		
+Unterweisung	keep	die	Unterweisungen	teaching		
 Specht	keep	der	Spechte	woodpecker		
 Espenlaub	drop					only in 'zittern wie Espenlaub'
 Prahlhan	drop					wrong lemma (Prahlhans)
@@ -326,7 +326,7 @@ Thran	drop					wrong lemma (Träne)
 Neuem	drop					tagger artifact (von Neuem)
 Gesichtchen	drop					diminutive
 Ente	keep	die	Enten	duck	🦆	
-Spielplatz	keep	der	Spielplätze	playground	🛝	
+Spielplatz	keep	der	Spielplätze	playground		
 Städtchen	drop					diminutive
 Griffel	keep	der	Griffel	slate pencil		
 Schulzimmer	keep	das	Schulzimmer	schoolroom		
@@ -419,7 +419,7 @@ Ihn	drop					tagger artifact (pronoun)
 Baumstumpf	keep	der	Baumstümpfe	tree stump		
 Zehe	keep	die	Zehen	toe		
 Beinchen	drop					diminutive
-Verdeck	keep	das	Verdecke	upper deck		
+Verdeck	keep	das	Verdecke	deck		
 Vorschein	drop					only in 'zum Vorschein kommen'
 Beide	drop					tagger artifact (pronoun)
 Mittagsmahl	keep	das		midday meal		
@@ -611,8 +611,8 @@ Urgroßvater	keep	der	Urgroßväter	great-grandfather
 Streifzug	keep	der	Streifzüge	foray		
 Westwind	keep	der	Westwinde	west wind		
 Zutraulichkeit	keep	die		trustfulness		
-Mittelding	keep	das	Mitteldinge	cross between		
-Staubtuch	keep	das	Staubtücher	duster		
+Mittelding	keep	das	Mitteldinge	something in between		
+Staubtuch	keep	das	Staubtücher	dust cloth		
 Zubettgehen	drop					duplicates Schlafengehen
 Rühr	drop					tagger artifact
 Bösewichter	drop					wrong lemma (Bösewicht)
@@ -637,13 +637,13 @@ Seufzen	drop					tagger artifact (verb seufzen)
 Tannenbaum	keep	der	Tannenbäume	fir tree	🌲	
 Schlund	keep	der	Schlünde	gullet		
 Ungemach	keep	das		adversity		
-Feuerwehr	keep	die	Feuerwehren	fire brigade		
+Feuerwehr	keep	die	Feuerwehren	fire department		
 Abendmahlzeit	keep	die	Abendmahlzeiten	evening meal		
 Fingerchen	drop					diminutive
 Fahrkarte	keep	die	Fahrkarten	ticket	🎫	
 Derselbe	drop					tagger artifact (pronoun)
 Gartenzaun	keep	der	Gartenzäune	garden fence		
-Morgenrot	keep	das		sunrise glow		
+Morgenrot	keep	das		red dawn		
 Geschöpfen	drop					wrong lemma (Geschöpf)
 Trabe	drop					wrong lemma (Trab)
 Zweiglein	drop					diminutive
@@ -651,12 +651,12 @@ Oel	drop					wrong lemma (Öl)
 Umhüllung	keep	die	Umhüllungen	wrapping		
 Ungezogenheit	keep	die	Ungezogenheiten	naughtiness		
 Petersilie	keep	die		parsley		
-Laubwerk	keep	das		leafage		
+Laubwerk	keep	das		foliage		
 Zirpen	drop					tagger artifact (verb zirpen)
 Dunkelwerde	drop					tagger artifact (cut short: Dunkelwerden)
-Zwischenraum	keep	der	Zwischenräume	space between		
+Zwischenraum	keep	der	Zwischenräume	gap		
 Halse	drop					wrong lemma (Hals)
-Neider	keep	der	Neider	envier		
+Neider	keep	der	Neider	envious person		
 Schreibzeug	keep	das	Schreibzeuge	writing materials		
 Vermerk	keep	der	Vermerke	notation		
 Spinngewebe	keep	das	Spinngewebe	cobweb	🕸️	
@@ -737,7 +737,7 @@ Volksschule	keep	die	Volksschulen	elementary school
 Trink	drop					tagger artifact (verb trinken)
 Löch	drop					wrong lemma (Loch)
 Ballsaal	keep	der	Ballsäle	ballroom		
-Volksschullehrer	keep	der	Volksschullehrer	elementary teacher		
+Volksschullehrer	keep	der	Volksschullehrer	elementary school teacher		
 Regenmantel	keep	der	Regenmäntel	raincoat		
 Fort	drop					tagger artifact (adverb)
 Seil	keep	das	Seile	rope		
@@ -891,7 +891,7 @@ Herze	drop					wrong lemma (Herz)
 Ungehorsam	keep	der		disobedience		
 Sträußchen	drop					diminutive (Strauß)
 Geschwind	drop					tagger artifact (adverb)
-Bauart	keep	die	Bauarten	design		
+Bauart	keep	die	Bauarten	type of construction		
 Mäuslein	drop					diminutive (Maus)
 Kehrt	drop					only in 'kehrtmachen'
 Reisegesellschaft	keep	die	Reisegesellschaften	traveling party		
@@ -923,7 +923,7 @@ Backfisch	keep	der	Backfische	teenage girl		old-fashioned
 Pfingst	drop					wrong lemma (Pfingsten)
 Sklaverei	keep	die		slavery		
 Dörflein	drop					diminutive (Dorf)
-Primaner	keep	der	Primaner	sixth-former		
+Primaner	keep	der	Primaner	high school senior		
 Fußes	drop					wrong lemma (Fuß)
 Erwartete	drop					tagger artifact (participle)
 Vollbild	drop					Gutenberg markup (illustration caption)
@@ -951,7 +951,7 @@ Strang	keep	der	Stränge	cord
 Fenstersims	keep	der	Fenstersimse	windowsill		also das Fenstersims
 Herzchen	drop					diminutive (Herz)
 Gerste	keep	die		barley		
-Zuhörerin	keep	die	Zuhörerinnen	listener		
+Zuhörerin	keep	die	Zuhörerinnen	female listener		
 Behändigkeit	keep	die		nimbleness		
 Schmeicheleie	drop					wrong lemma (Schmeichelei)
 Pfeffer	keep	der		pepper		
@@ -966,7 +966,7 @@ Begehr	drop					obsolete (Begehren)
 Vormittage	drop					wrong lemma (Vormittag)
 Lockenkopf	keep	der	Lockenköpfe	curly head	🧑‍🦱	
 Glasscherbe	keep	die	Glasscherben	glass shard		
-Residenzstadt	keep	die	Residenzstädte	residence city		seat of a ruler's court
+Residenzstadt	keep	die	Residenzstädte	royal capital		seat of a ruler's court
 Ansteckung	keep	die	Ansteckungen	contagion		
 Zielscheibe	keep	die	Zielscheiben	target	🎯	
 Neugierde	keep	die		curiosity		
@@ -1025,7 +1025,7 @@ Gefieder	keep	das		plumage
 Stärkung	keep	die	Stärkungen	pick-me-up		
 Lebenszeichen	keep	das	Lebenszeichen	sign of life		
 Festlichkeit	keep	die	Festlichkeiten	festivity		
-Patientin	keep	die	Patientinnen	patient		
+Patientin	keep	die	Patientinnen	female patient		
 Esser	keep	der	Esser	eater		
 Waldbaum	keep	der	Waldbäume	forest tree		
 Juchzer	drop					duplicates Jubelschrei
@@ -1061,7 +1061,7 @@ Album	keep	das	Alben	album
 Wasserfläche	keep	die	Wasserflächen	sheet of water		
 Billet	drop					wrong lemma (Billett)
 Hämmer	drop					wrong lemma (Hammer)
-Arbeiterin	keep	die	Arbeiterinnen	worker		
+Arbeiterin	keep	die	Arbeiterinnen	female worker		
 Napf	keep	der	Näpfe	bowl		
 Wiederherstellung	keep	die		recovery		
 Gesumm	keep	das		buzzing		
@@ -1115,27 +1115,27 @@ Schneeglöckche	drop					wrong lemma (Schneeglöckchen)
 Bub	drop					regional (southern) for Junge; core dropped it the same way
 Mine	drop					name (a maid called Mine)
 Vogelnest	keep	das	Vogelnester	bird's nest	🪺	
-Mutwille	keep	der		mischievousness		
+Mutwille	keep	der		mischief		
 Hausglocke	keep	die	Hausglocken	doorbell		
 Verschlage	drop					wrong lemma (Verschlag)
 Haupteingang	keep	der	Haupteingänge	main entrance		
 Musikstunde	keep	die	Musikstunden	music lesson		
 Indianergeschicht	drop					wrong lemma (Indianergeschichte)
-Angelhaken	keep	der	Angelhaken	fishhook	🪝	
+Angelhaken	keep	der	Angelhaken	fishhook		
 Herrje	drop					tagger artifact (interjection)
 Weihnachtsbaum	keep	der	Weihnachtsbäume	Christmas tree	🎄	
 Lobe	drop					wrong lemma (Lob)
 Missetat	keep	die	Missetaten	misdeed		
 Fensterchen	drop					diminutive (Fenster)
 Strauß	keep	der	Strauße	ostrich		the example's sense (Lessing); bouquet is Blumenstrauß
-Barke	keep	die	Barken	barque		small boat
+Barke	keep	die	Barken	small boat		small boat
 Töpfchen	drop					diminutive (Topf)
 Baumwipfel	keep	der	Baumwipfel	treetop		
 Pfeifchen	drop					diminutive (Pfeife)
 Wolldecke	keep	die	Wolldecken	wool blanket		
 Besenstiel	keep	der	Besenstiele	broomstick		
 Ruheplatz	keep	der	Ruheplätze	resting place		
-Luftsprung	keep	der	Luftsprünge	caper		einen Luftsprung machen: jump for joy
+Luftsprung	keep	der	Luftsprünge	leap for joy		einen Luftsprung machen: jump for joy
 Ordentliches	drop					nominalized adjective (ordentlich)
 Vertiefung	keep	die	Vertiefungen	hollow		
 Getier	keep	das		creatures		collective noun
@@ -1167,7 +1167,7 @@ Schäflein	drop					diminutive (Schaf)
 Seemann	keep	der	Seeleute	seaman		in the core list, so select skips it
 Angeredete	drop					nominalized participle (angeredet)
 Zurufe	drop					wrong lemma (Zuruf)
-Kinderwagen	keep	der	Kinderwagen	pram		
+Kinderwagen	keep	der	Kinderwagen	baby carriage		
 Stäbe	drop					wrong lemma (Stab)
 Nachtlager	keep	das	Nachtlager	sleeping place		bed for the night
 Spielsache	keep	die	Spielsachen	toy		mostly plural
@@ -1215,7 +1215,7 @@ Einbrecher	keep	der	Einbrecher	burglar
 Aermel	drop					wrong lemma (Ärmel)
 Pate	keep	der	Paten	godfather		
 Geck	keep	der	Gecken	dandy		
-Unwohlsein	keep	das		indisposition		
+Unwohlsein	keep	das		malaise		
 Kräutlein	drop					diminutive (Kraut)
 Spielgefährte	keep	der	Spielgefährten	playmate		
 Kühe	drop					wrong lemma (Kuh)
@@ -1273,12 +1273,12 @@ Ackerbau	keep	der		arable farming
 Pfirsiche	drop					wrong lemma (Pfirsich)
 Nachtgebet	keep	das	Nachtgebete	bedtime prayer		
 Dankgebet	keep	das	Dankgebete	prayer of thanks		
-Tischler	keep	der	Tischler	joiner		
+Tischler	keep	der	Tischler	cabinetmaker		
 Weihnachtsfest	keep	das	Weihnachtsfeste	Christmas festival		
 Herstellung	keep	die	Herstellungen	production		
 Schlachthaus	keep	das	Schlachthäuser	slaughterhouse		
 Ungeschick	keep	das		clumsiness		
-Brei	keep	der	Breie	porridge	🥣	
+Brei	keep	der	Breie	porridge		
 Lade	drop					regional or dated for Schublade
 Schnecke	keep	die	Schnecken	snail	🐌	
 Unkenntnis	keep	die		lack of knowledge		
@@ -1322,7 +1322,7 @@ Deinige	drop					tagger artifact (possessive pronoun deinige)
 Gesichtlein	drop					diminutive (Gesicht)
 Heuschober	drop					duplicates Heuhaufen (southern regional)
 Schnaufen	drop					nominalized verb (schnaufen)
-Schößling	keep	der	Schößlinge	young shoot		
+Schössling	keep	der	Schösslinge	young shoot		
 Kauen	drop					nominalized verb (kauen)
 Füßchen	drop					diminutive (Fuß)
 Kupfermünze	keep	die	Kupfermünzen	copper coin		
@@ -1424,10 +1424,10 @@ Glockenblume	keep	die	Glockenblumen	bellflower
 Anziehungskraft	keep	die	Anziehungskräfte	attraction		
 Meinetwegen	drop					tagger artifact (adverb meinetwegen)
 Hoftor	keep	das	Hoftore	courtyard gate		
-Etage	keep	die	Etagen	storey		
+Etage	keep	die	Etagen	floor		
 Müh	drop					wrong lemma (Mühe)
 Reitpeitsch	drop					wrong lemma (Reitpeitsche)
-Federbett	keep	das	Federbetten	featherbed		
+Federbett	keep	das	Federbetten	down comforter		
 Naht	keep	die	Nähte	seam		
 Abenddämmerung	keep	die		dusk		
 Kämme	drop					wrong lemma (Kamm)
@@ -1568,7 +1568,7 @@ Missgeschick	keep	das	Missgeschicke	mishap
 Holzschuppen	keep	der	Holzschuppen	woodshed		
 Kinderchen	drop					diminutive (Kind)
 Prahlhans	keep	der	Prahlhänse	braggart		
-Vorübergehende	keep	der	Vorübergehenden	passer-by		nominalized participle; die Vorübergehende
+Vorübergehende	keep	der	Vorübergehenden	passerby		nominalized participle; die Vorübergehende
 Schlingpflanze	keep	die	Schlingpflanzen	climbing plant		
 Aue	keep	die	Auen	water meadow		also in the core list; the example is the interjection au
 Kindergesichtchen	drop					diminutive (Kindergesicht)
@@ -1576,7 +1576,7 @@ Indianergeschichte	keep	die	Indianergeschichten	Indian story
 Bändchen	drop					diminutive (Band)
 Essware	drop					duplicates Nahrungsmittel
 Missbilligung	keep	die	Missbilligungen	disapproval		
-Tagesgrauen	keep	das		first light		
+Tagesgrauen	keep	das		daybreak		
 Stadtkind	keep	das	Stadtkinder	city child		
 Christbaum	drop					duplicates Weihnachtsbaum
 Schneeglöckchen	keep	das	Schneeglöckchen	snowdrop		
@@ -1601,8 +1601,8 @@ Kinnbacke	keep	die	Kinnbacken	jaw		also der Kinnbacken
 Wölkchen	drop					diminutive (Wolke)
 Dienstag	keep	der	Dienstage	Tuesday		
 Gartenanlage	keep	die	Gartenanlagen	landscaped garden		
-Brillenglas	keep	das	Brillengläser	spectacle lens		
-Leiterwagen	keep	der	Leiterwagen	rack wagon		
+Brillenglas	keep	das	Brillengläser	eyeglass lens		
+Leiterwagen	keep	der	Leiterwagen	hay wagon		
 Gruft	keep	die	Grüfte	crypt		
 Zimmermann	keep	der	Zimmerleute	carpenter		
 Gewandtheit	keep	die		adroitness		
@@ -1622,7 +1622,7 @@ Türklinke	keep	die	Türklinken	door handle
 Tautropfen	keep	der	Tautropfen	dewdrop		
 Konfirmand	keep	der	Konfirmanden	confirmand		
 Gleis	keep	das	Gleise	track		also in the core list
-Ausfall	keep	der	Ausfälle	sally		sortie or lunge in these books; today mostly failure or loss
+Ausfall	keep	der	Ausfälle	lunge		sortie or lunge in these books; today mostly failure or loss
 Gesichtszug	keep	der	Gesichtszüge	facial feature		
 Regenguss	drop					duplicates Platzregen
 Märchenbuch	keep	das	Märchenbücher	fairy-tale book		
@@ -1670,7 +1670,7 @@ Hündchen	drop					diminutive (Hund)
 Eiland	keep	das	Eilande	isle		poetic
 Hofdame	keep	die	Hofdamen	lady-in-waiting		
 Stimmchen	drop					diminutive (Stimme)
-Einbildungskraft	keep	die		power of imagination		
+Einbildungskraft	keep	die		imagination		
 Aeußerung	drop					wrong lemma (Äußerung)
 Ästen	drop					wrong lemma (Ast)
 Schularbeit	keep	die	Schularbeiten	schoolwork		
@@ -1695,7 +1695,7 @@ Verstehen	drop					nominalized verb (verstehen)
 Steinboden	keep	der	Steinböden	stone floor		
 Seebad	keep	das	Seebäder	seaside resort		
 Selbstzufriedenheit	keep	die		self-satisfaction		
-Söller	keep	der	Söller	upper balcony		
+Söller	keep	der	Söller	balcony		
 Waldwinkel	keep	der	Waldwinkel	forest nook		
 Rockes	drop					wrong lemma (Rock)
 Aufdringlichkeit	keep	die	Aufdringlichkeiten	pushiness		
@@ -1736,7 +1736,7 @@ Himmelreich	keep	das		kingdom of heaven
 Rocktasche	keep	die	Rocktaschen	coat pocket		
 Entgegnung	keep	die	Entgegnungen	rejoinder		
 Eintracht	keep	die		concord		
-Viereck	keep	das	Vierecke	quadrangle		
+Viereck	keep	das	Vierecke	quadrilateral		
 Wart	drop					tagger artifact (imperative of warten)
 Tunnel	keep	der	Tunnel	tunnel		
 Ueberlegung	drop					wrong lemma (Überlegung)
@@ -1746,3 +1746,5 @@ Kirchenglocke	keep	die	Kirchenglocken	church bell
 Umwandlung	keep	die	Umwandlungen	conversion		
 Spektakel	keep	der	Spektakel	racket		noise, row; das Spektakel is a spectacle
 Becken	keep	das	Becken	basin		also pelvis, cymbal
+Mondschein	drop					same as Mondlicht, moonlight, in the core list
+Kenntnis	drop					same as Wissen, knowledge, in the core list

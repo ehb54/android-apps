@@ -1,5 +1,5 @@
 lemma	infinitive	english	forms
-vermehren	vermehren	augment	vermehrt, vermehrte, hat vermehrt
+vermehren	vermehren	multiply	vermehrt, vermehrte, hat vermehrt
 zubringen	zubringen	spend time	bringt zu, brachte zu, hat zugebracht
 begünstigen	begünstigen	favor	begünstigt, begünstigte, hat begünstigt
 verweilen	verweilen	linger	verweilt, verweilte, hat verweilt
@@ -62,7 +62,6 @@ ausspenden	ausspenden	dispense	spendet aus, spendete aus, hat ausgespendet
 modifizieren	modifizieren	modify	modifiziert, modifizierte, hat modifiziert
 aufzehren	aufzehren	consume	zehrt auf, zehrte auf, hat aufgezehrt
 verharren	verharren	remain	verharrt, verharrte, hat verharrt
-hineintreten	hineintreten	step inside	tritt hinein, trat hinein, ist hineingetreten
 loswerden	loswerden	get rid of	wird los, wurde los, ist losgeworden
 ersuchen	ersuchen	request	ersucht, ersuchte, hat ersucht
 auffinden	auffinden	track down	findet auf, fand auf, hat aufgefunden
@@ -72,7 +71,6 @@ säumen	säumen	delay	säumt, säumte, hat gesäumt
 durchgehen	durchgehen	go through	geht durch, ging durch, ist durchgegangen
 anführen	anführen	cite	führt an, führte an, hat angeführt
 pflanzen	pflanzen	plant	pflanzt, pflanzte, hat gepflanzt
-gereichen	gereichen	redound	gereicht, gereichte, hat gereicht
 absondern	absondern	isolate	sondert ab, sonderte ab, hat abgesondert
 nachbilden	nachbilden	copy	bildet nach, bildete nach, hat nachgebildet
 verfehlen	verfehlen	miss	verfehlt, verfehlte, hat verfehlt
@@ -93,7 +91,7 @@ zuschreiben	zuschreiben	attribute	schreibt zu, schrieb zu, hat zugeschrieben
 verkennen	verkennen	misjudge	verkennt, verkannte, hat verkannt
 berechnen	berechnen	calculate	berechnet, berechnete, hat berechnet
 zerrütten	zerrütten	wreck	zerrüttet, zerrüttete, hat zerrüttet
-darbieten	darbieten	proffer	bietet dar, bot dar, hat dargeboten
+darbieten	darbieten	present	bietet dar, bot dar, hat dargeboten
 heranwachsen	heranwachsen	grow up	wächst heran, wuchs heran, ist herangewachsen
 sondern	sondern	separate	sondert, sonderte, hat gesondert
 produzieren	produzieren	produce	produziert, produzierte, hat produziert
@@ -104,7 +102,7 @@ wegbegeben	sich wegbegeben	withdraw	begibt sich weg, begab sich weg, hat sich we
 vorwalten	vorwalten	predominate	waltet vor, waltete vor, hat vorgewaltet
 zusammensetzen	zusammensetzen	put together	setzt zusammen, setzte zusammen, hat zusammengesetzt
 anschaffen	anschaffen	acquire	schafft an, schaffte an, hat angeschafft
-entschließen	sich entschließen	resolve	entschließt sich, entschloss sich, hat sich entschlossen
+entschließen	sich entschließen	decide	entschließt sich, entschloss sich, hat sich entschlossen
 veredeln	veredeln	ennoble	veredelt, veredelte, hat veredelt
 bequemen	sich bequemen	deign	bequemt sich, bequemte sich, hat sich bequemt
 beistehen	beistehen	stand by	steht bei, stand bei, hat beigestanden
@@ -132,10 +130,10 @@ herbeitreten	herbeitreten	step closer	tritt herbei, trat herbei, ist herbeigetre
 ausweiten	ausweiten	widen	weitet aus, weitete aus, hat ausgeweitet
 abbilden	abbilden	depict	bildet ab, bildete ab, hat abgebildet
 ausdauern	ausdauern	hold out	dauert aus, dauerte aus, hat ausgedauert
-erlustigen	sich erlustigen	make merry	erlustigt sich, erlustigte sich, hat sich erlustigt
+erlustigen	sich erlustigen	amuse oneself	erlustigt sich, erlustigte sich, hat sich erlustigt
 zusammenhalten	zusammenhalten	hold together	hält zusammen, hielt zusammen, hat zusammengehalten
 weglassen	weglassen	leave out	lässt weg, ließ weg, hat weggelassen
-verrichten	verrichten	carry out	verrichtet, verrichtete, hat verrichtet
+verrichten	verrichten	perform	verrichtet, verrichtete, hat verrichtet
 vorschweben	vorschweben	have in mind	schwebt vor, schwebte vor, hat vorgeschwebt
 abtragen	abtragen	wear out	trägt ab, trug ab, hat abgetragen
 herausputzen	herausputzen	deck out	putzt heraus, putzte heraus, hat herausgeputzt
@@ -151,16 +149,15 @@ vermannigfaltigen	vermannigfaltigen	diversify	vermannigfaltigt, vermannigfaltigt
 herumschweben	herumschweben	float around	schwebt herum, schwebte herum, ist herumgeschwebt
 hereinreiten	hereinreiten	ride in	reitet herein, ritt herein, ist hereingeritten
 wegschleichen	wegschleichen	sneak away	schleicht weg, schlich weg, ist weggeschlichen
-supplieren	supplieren	supplement	suppliert, supplierte, hat suppliert
 zustutzen	zustutzen	trim	stutzt zu, stutzte zu, hat zugestutzt
 anbringen	anbringen	attach	bringt an, brachte an, hat angebracht
 erstrecken	sich erstrecken	stretch	erstreckt sich, erstreckte sich, hat sich erstreckt
-ziemen	sich ziemen	be seemly	ziemt sich, ziemte sich, hat sich geziemt
+ziemen	sich ziemen	be proper	ziemt sich, ziemte sich, hat sich geziemt
 auftragen	auftragen	serve up	trägt auf, trug auf, hat aufgetragen
 beitragen	beitragen	contribute	trägt bei, trug bei, hat beigetragen
 entgegenrufen	entgegenrufen	call out to	ruft entgegen, rief entgegen, hat entgegengerufen
 befürchten	befürchten	fear	befürchtet, befürchtete, hat befürchtet
-bessern	bessern	improve	bessert, besserte, hat gebessert
+bessern	bessern	reform	bessert, besserte, hat gebessert
 zurückrufen	zurückrufen	recall	ruft zurück, rief zurück, hat zurückgerufen
 zieren	zieren	adorn	ziert, zierte, hat geziert
 durchziehen	durchziehen	traverse	durchzieht, durchzog, hat durchzogen
@@ -186,7 +183,7 @@ herbeidrängen	sich herbeidrängen	push forward	drängt sich herbei, drängte si
 abwechseln	abwechseln	alternate	wechselt ab, wechselte ab, hat abgewechselt
 verführen	verführen	seduce	verführt, verführte, hat verführt
 entgegenstehen	entgegenstehen	stand opposed	steht entgegen, stand entgegen, hat entgegengestanden
-übereinkommen	übereinkommen	agree	kommt überein, kam überein, ist übereingekommen
+übereinkommen	übereinkommen	reach an agreement	kommt überein, kam überein, ist übereingekommen
 ausstehen	ausstehen	put up with	steht aus, stand aus, hat ausgestanden
 verwickeln	verwickeln	entangle	verwickelt, verwickelte, hat verwickelt
 vergönnen	vergönnen	grant	vergönnt, vergönnte, hat vergönnt
@@ -202,7 +199,6 @@ fertigen	fertigen	manufacture	fertigt, fertigte, hat gefertigt
 eindrücken	eindrücken	push in	drückt ein, drückte ein, hat eingedrückt
 unterschieben	unterschieben	foist	schiebt unter, schob unter, hat untergeschoben
 durcharbeiten	durcharbeiten	work through	arbeitet durch, arbeitete durch, hat durchgearbeitet
-hervorschauen	hervorschauen	peek out	schaut hervor, schaute hervor, hat hervorgeschaut
 zusammenkommen	zusammenkommen	come together	kommt zusammen, kam zusammen, ist zusammengekommen
 unterlassen	unterlassen	refrain from	unterlässt, unterließ, hat unterlassen
 vorerzählen	vorerzählen	tell stories	erzählt vor, erzählte vor, hat vorerzählt
@@ -224,7 +220,7 @@ beiseitelegen	beiseitelegen	put aside	legt beiseite, legte beiseite, hat beiseit
 wegtreiben	wegtreiben	chase away	treibt weg, trieb weg, hat weggetrieben
 einpacken	einpacken	pack	packt ein, packte ein, hat eingepackt
 erstaunen	erstaunen	be astonished	erstaunt, erstaunte, ist erstaunt
-verstellen	sich verstellen	dissemble	verstellt sich, verstellte sich, hat sich verstellt
+verstellen	sich verstellen	pretend	verstellt sich, verstellte sich, hat sich verstellt
 beordern	beordern	order	beordert, beorderte, hat beordert
 wegfahren	wegfahren	drive away	fährt weg, fuhr weg, ist weggefahren
 vernachlässigen	vernachlässigen	neglect	vernachlässigt, vernachlässigte, hat vernachlässigt
@@ -283,7 +279,7 @@ vorspiegeln	vorspiegeln	feign	spiegelt vor, spiegelte vor, hat vorgespiegelt
 auseinanderhalten	auseinanderhalten	tell apart	hält auseinander, hielt auseinander, hat auseinandergehalten
 mitfühlen	mitfühlen	sympathize	fühlt mit, fühlte mit, hat mitgefühlt
 behorchen	behorchen	eavesdrop on	behorcht, behorchte, hat behorcht
-entwenden	entwenden	purloin	entwendet, entwendete, hat entwendet
+entwenden	entwenden	steal	entwendet, entwendete, hat entwendet
 heraufsteigen	heraufsteigen	climb up	steigt herauf, stieg herauf, ist heraufgestiegen
 überreden	überreden	persuade	überredet, überredete, hat überredet
 missfallen	missfallen	displease	missfällt, missfiel, hat missfallen
@@ -293,9 +289,13 @@ fortleben	fortleben	live on	lebt fort, lebte fort, hat fortgelebt
 ansiedeln	sich ansiedeln	settle	siedelt sich an, siedelte sich an, hat sich angesiedelt
 statthaben	statthaben	take place	hat statt, hatte statt, hat stattgehabt
 voreilen	voreilen	hurry ahead	eilt vor, eilte vor, ist vorgeeilt
-verbessern	verbessern	correct	verbessert, verbesserte, hat verbessert
-durchführen	durchführen	conduct	führt durch, führte durch, hat durchgeführt
+verbessern	verbessern	improve	verbessert, verbesserte, hat verbessert
+durchführen	durchführen	carry out	führt durch, führte durch, hat durchgeführt
 niederstürzen	niederstürzen	fall down	stürzt nieder, stürzte nieder, ist niedergestürzt
 ausbitten	sich ausbitten	ask for	bittet sich aus, bat sich aus, hat sich ausgebeten
-übereinstimmen	übereinstimmen	concur	stimmt überein, stimmte überein, hat übereingestimmt
+übereinstimmen	übereinstimmen	agree	stimmt überein, stimmte überein, hat übereingestimmt
 absprechen	absprechen	pass judgment	spricht ab, sprach ab, hat abgesprochen
+herausgehen	herausgehen	step out	geht heraus, ging heraus, ist herausgegangen
+zustellen	zustellen	deliver	stellt zu, stellte zu, hat zugestellt
+vergüten	vergüten	compensate	vergütet, vergütete, hat vergütet
+beklatschen	beklatschen	applaud	beklatscht, beklatschte, hat beklatscht
