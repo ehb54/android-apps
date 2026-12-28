@@ -301,7 +301,7 @@ Zorne	drop					wrong lemma (Zorn)
 Karfreitag	keep	der	Karfreitage	Good Friday		
 Thaler	drop					wrong lemma (Taler)
 Schiffchen	drop					diminutive
-Abendzeit	keep	die		eventide		
+Abendzeit	keep	die		evening time		
 Kälber	drop					wrong lemma (Kalb)
 Zwillingsbruder	keep	der	Zwillingsbrüder	twin brother		
 Gewimmer	keep	das		whimpering		
@@ -321,7 +321,7 @@ Söller	keep	der	Söller	balcony
 Dorfkinder	drop					wrong lemma (Dorfkind)
 Reisegesellschaft	keep	die	Reisegesellschaften	traveling party		
 Städtchen	drop					diminutive
-Dose	keep	die	Dosen	tin		
+Dose	keep	die	Dosen	small box		
 Gaste	drop					wrong lemma (Gast)
 Wölf	drop					wrong lemma (Wolf)
 Gulden	keep	der	Gulden	guilder		
@@ -408,7 +408,7 @@ Rumor	drop					tagger artifact (verb rumoren)
 Juwele	drop					wrong lemma (Juwel)
 Übeltat	keep	die	Übeltaten	misdeed		
 Liedchen	drop					diminutive
-Ritze	keep	die	Ritzen	chink		
+Ritze	keep	die	Ritzen	crack		
 Münster	keep	das	Münster	minster		
 Pfefferkuchen	keep	der	Pfefferkuchen	gingerbread		
 Weber	keep	der	Weber	weaver		
@@ -479,13 +479,13 @@ Maikäfer	keep	der	Maikäfer	cockchafer
 Schuldner	keep	der	Schuldner	debtor		
 Urgroßvater	keep	der	Urgroßväter	great-grandfather		
 Töchterchen	drop					diminutive
-Getümmel	keep	das		throng		
+Getümmel	keep	das		tumult		
 Körner	drop					wrong lemma (Korn)
 Specht	keep	der	Spechte	woodpecker		
 Seidenstoff	keep	der	Seidenstoffe	silk fabric		
 Flüchtig	drop					wrong lemma (Flüchtige)
 Fast	drop					tagger artifact (adverb fast; noun Fasten)
-Backofen	keep	der	Backöfen	baking oven		
+Backofen	keep	der	Backöfen	oven		
 Märchenbuch	drop					mostly book titles (Gutenberg front matter)
 Gutem	drop					tagger artifact (adjective)
 Bächlein	drop					diminutive
@@ -494,9 +494,9 @@ Wach	drop					wrong lemma (Wache)
 Habicht	keep	der	Habichte	hawk		
 Haarlocke	keep	die	Haarlocken	lock of hair		
 Zage	drop					tagger artifact (adjective zage, verb zagen)
-Vorgebirge	keep	das	Vorgebirge	foothills		
+Vorgebirge	keep	das	Vorgebirge	promontory		
 Gastrecht	keep	das		right of hospitality		
-Gesichtsbildung	keep	die		physiognomy		
+Gesichtsbildung	keep	die		facial features		
 Fersengeld	drop					only in 'Fersengeld geben'
 Handwerksgeselle	drop					duplicates Handwerksbursche
 Ablaß	drop					wrong lemma (Ablass)
@@ -542,7 +542,7 @@ Ursprunge	drop					wrong lemma (Ursprung)
 Gesangbuche	drop					wrong lemma (Gesangbuch)
 Melke	drop					tagger artifact (verb melken)
 Bewandnis	drop					wrong lemma (Bewandtnis)
-Brautwerber	keep	der	Brautwerber	wooer		
+Brautwerber	keep	der	Brautwerber	matchmaker		
 Wirthshause	drop					wrong lemma (Wirtshaus)
 Menschenknoche	drop					wrong lemma (Menschenknochen)
 Felsenquelle	keep	die	Felsenquellen	rock spring		
@@ -590,7 +590,7 @@ Fäßchen	drop					diminutive
 Liedlein	drop					diminutive
 Edelgestein	drop					duplicates Edelstein
 Knirps	keep	der	Knirpse	little fellow		
-Erretter	keep	der	Erretter	deliverer		
+Erretter	keep	der	Erretter	rescuer		
 Strauche	drop					wrong lemma (Strauch)
 Zeitlang	drop					only in 'eine Zeitlang'
 Eier	drop					wrong lemma (Ei)
@@ -630,7 +630,7 @@ Anerbieten	keep	das	Anerbieten	offer
 Oeffnung	drop					wrong lemma (Öffnung)
 Himbeer	drop					wrong lemma (Himbeere)
 Heilkraft	keep	die	Heilkräfte	healing power		
-Bediente	keep	der	Bedienten	footman		
+Bediente	keep	der	Bedienten	servant		
 Tröpflein	drop					diminutive
 Frevler	keep	der	Frevler	transgressor		
 Mondenschein	keep	der		moonlight		poetic for Mondschein
@@ -673,7 +673,7 @@ Trommelschläger	keep	der	Trommelschläger	drummer
 Katzengestalt	drop					only in 'in Katzengestalt'
 Abmahnung	keep	die	Abmahnungen	warning		
 Bierkanne	keep	die	Bierkannen	beer jug		
-Mummerei	keep	die	Mummereien	mummery		
+Mummerei	keep	die	Mummereien	masquerade		
 Schöner	drop					tagger artifact (adjective schön)
 Saale	drop					wrong lemma (Saal)
 Lebensunterhalt	keep	der		livelihood		
@@ -784,7 +784,7 @@ Gemahl	keep	der	Gemahle	husband		elevated
 Rab	drop					wrong lemma (Rabe)
 Götter	drop					wrong lemma (Gott)
 Prinzessinne	drop					wrong lemma (Prinzessin)
-Nixe	keep	die	Nixen	water nymph	🧜‍♀️	
+Nixe	keep	die	Nixen	mermaid	🧜‍♀️	
 Gesell	drop					wrong lemma (Geselle)
 Hühnchen	drop					diminutive
 Schlangenkönig	keep	der	Schlangenkönige	snake king		
@@ -848,7 +848,7 @@ Sklav	drop					wrong lemma (Sklave)
 Glücke	drop					wrong lemma (Glück)
 Zwerglein	drop					diminutive
 Throne	drop					wrong lemma (Thron)
-Gemach	keep	das	Gemächer	room		elevated
+Gemach	keep	das	Gemächer	chamber		elevated
 Sprüchlein	drop					diminutive
 Entstehung	keep	die		origin		
 Schatze	drop					wrong lemma (Schatz)
@@ -983,7 +983,7 @@ Städtlein	drop					diminutive
 Wechselbalg	keep	der	Wechselbälger	changeling		
 Reim	keep	der	Reime	rhyme		
 Feen	drop					wrong lemma (Fee)
-Beherrscher	keep	der	Beherrscher	sovereign		
+Beherrscher	keep	der	Beherrscher	ruler		
 Bearbeitung	drop					editorial apparatus (edition), not tale text
 Hirse	keep	die		millet		
 Backtrog	keep	der	Backtröge	kneading trough		
@@ -1059,8 +1059,8 @@ Geiz	keep	der		stinginess
 Pate	keep	der	Paten	godparent		
 Schalk	keep	der	Schalke	prankster		
 Stallknecht	keep	der	Stallknechte	stable hand		
-Gottesacker	keep	der	Gottesäcker	God's acre		
-Postillon	keep	der	Postillone	postilion		
+Gottesacker	keep	der	Gottesäcker	graveyard		
+Postillon	keep	der	Postillone	stagecoach driver		
 Kuchen	keep	der	Kuchen	cake	🍰	
 Raube	drop					wrong lemma (Raub)
 Mühlstein	keep	der	Mühlsteine	millstone		
@@ -1073,8 +1073,8 @@ Lachs	keep	der	Lachse	salmon
 Hofstaat	keep	der		royal household		
 Felsenwand	keep	die	Felsenwände	rock face		
 Tanze	drop					wrong lemma (Tanz)
-Stallmeister	keep	der	Stallmeister	equerry		
-Eichhörnchen	keep	das	Eichhörnchen	squirrel	🐿️	
+Stallmeister	keep	der	Stallmeister	stable master		
+Eichhörnchen	keep	das	Eichhörnchen	squirrel		
 Früchte	drop					wrong lemma (Frucht)
 Spange	keep	die	Spangen	clasp		
 Gegende	drop					wrong lemma (Gegend)
@@ -1163,7 +1163,7 @@ Schabernack	keep	der	Schabernacke	prank
 Häuslein	drop					diminutive
 Wohlthat	drop					wrong lemma (Wohltat)
 Elle	keep	die	Ellen	ell		
-Schlaftrunk	keep	der	Schlaftrünke	sleeping draught		
+Schlaftrunk	keep	der	Schlaftrünke	sleeping potion		
 Würste	drop					wrong lemma (Wurst)
 Rathause	drop					wrong lemma (Rathaus)
 Elster	keep	die	Elstern	magpie		
@@ -1206,7 +1206,7 @@ Kikeriki	drop					tagger artifact (interjection)
 Wolfsgrube	keep	die	Wolfsgruben	wolf pit		
 Betrügerei	keep	die	Betrügereien	swindle		
 Gnädigster	drop					tagger artifact (adjective)
-Heidelbeere	keep	die	Heidelbeeren	bilberry	🫐	
+Heidelbeere	keep	die	Heidelbeeren	blueberry	🫐	
 Kaufmanne	drop					wrong lemma (Kaufmann)
 Haselstock	keep	der	Haselstöcke	hazel stick		
 Ungethüm	drop					wrong lemma (Ungetüm)
@@ -1238,14 +1238,14 @@ Span	keep	der	Späne	wood chip
 Püppchen	drop					diminutive
 Edelleute	drop					wrong lemma (Edelmann)
 Gewächse	drop					wrong lemma (Gewächs)
-Bettelmann	keep	der	Bettelmänner	beggar		
+Bettelmann	keep	der	Bettelleute	beggar		
 Stöcklein	drop					diminutive
 Sechse	drop					tagger artifact (numeral)
 Oberwelt	keep	die		upper world		
 Siebenschläfer	keep	der	Siebenschläfer	sleepyhead		
 Unholde	drop					wrong lemma (Unhold)
 Stubentüre	drop					wrong lemma (Stubentür)
-Verwünschung	keep	die	Verwünschungen	imprecation		
+Verwünschung	keep	die	Verwünschungen	curse		
 Heuschober	keep	der	Heuschober	haystack		
 Hörn	drop					wrong lemma (Horn)
 Smaragde	drop					wrong lemma (Smaragd)
@@ -1311,7 +1311,7 @@ Buhlerin	keep	die	Buhlerinnen	paramour
 Diebsgesindel	keep	das		pack of thieves		
 Tages	drop					wrong lemma (Tag)
 Zechbrüder	drop					wrong lemma (Zechbruder)
-Seil	keep	das	Seile	rope	🪢	
+Seil	keep	das	Seile	rope		
 Herzenslust	drop					only in 'nach Herzenslust'
 Tüchlein	drop					diminutive
 Scheuer	keep	die	Scheuern	barn		regional for Scheune
@@ -1421,7 +1421,7 @@ Zehe	keep	die	Zehen	toe
 Christnacht	keep	die		Christmas Eve		
 Wunderding	keep	das	Wunderdinge	marvel		
 Saitenspiel	keep	das		string music		
-Zinn	keep	das		pewter		
+Zinn	keep	das		tin		
 Aeuglein	drop					diminutive
 Verzauberung	keep	die	Verzauberungen	enchantment		
 Ochs	drop					wrong lemma (Ochse)
@@ -1478,13 +1478,13 @@ Spinngeweb	drop					wrong lemma (Spinngewebe)
 Erdbeben	keep	das	Erdbeben	earthquake		
 Mär	keep	die	Mären	tale		
 Todesstunde	keep	die	Todesstunden	hour of death		
-Wappenschild	keep	der	Wappenschilde	escutcheon		
-Danksagung	keep	die	Danksagungen	thanksgiving		
+Wappenschild	keep	der	Wappenschilde	heraldic shield		
+Danksagung	keep	die	Danksagungen	expression of thanks		
 Wisset	drop					tagger artifact (verb wissen)
 Schweinchen	drop					diminutive
 Lusthaus	keep	das	Lusthäuser	summerhouse		
 Unholden	drop					wrong lemma (Unhold)
-Kirchenglocke	keep	die	Kirchenglocken	church bell	🔔	
+Kirchenglocke	keep	die	Kirchenglocken	church bell		
 Reisegeld	keep	das		travel money		
 Kübel	keep	der	Kübel	pail	🪣	
 Schildwache	keep	die	Schildwachen	sentry		
@@ -1502,7 +1502,7 @@ Schneeflocken	drop					wrong lemma (Schneeflocke)
 Todesfall	keep	der	Todesfälle	case of death		
 Zwiebel	keep	die	Zwiebeln	onion	🧅	
 Sense	keep	die	Sensen	scythe		
-Wohnsitz	keep	der	Wohnsitze	domicile		
+Wohnsitz	keep	der	Wohnsitze	residence		
 Nahe	drop					tagger artifact (adverb nahe)
 Streite	drop					wrong lemma (Streit)
 Kranze	drop					wrong lemma (Kranz)
@@ -1556,7 +1556,7 @@ Nachtquartier	drop					duplicates Nachtlager
 Gespenstergeschicht	drop					wrong lemma (Gespenstergeschichte)
 Handgeld	keep	das	Handgelder	earnest money		
 Schafe	drop					wrong lemma (Schaf)
-Quark	keep	der		trifle		tales use the sense 'trifle, nonsense', not curd cheese
+Quark	drop					only in the idiom um einen Quark
 Johannistag	keep	der	Johannistage	Midsummer Day		
 Bereitung	drop					duplicates Zubereitung
 Kindbett	keep	das		childbed		
@@ -1638,14 +1638,14 @@ Verrichtung	keep	die	Verrichtungen	chore
 Pokal	keep	der	Pokale	goblet		
 Festlichkeite	drop					wrong lemma (Festlichkeit)
 Ungewitter	keep	das	Ungewitter	tempest		
-Teuerung	keep	die	Teuerungen	dearth		
+Teuerung	keep	die	Teuerungen	rising prices		
 Sterbebette	drop					wrong lemma (Sterbebett)
 Kläger	keep	der	Kläger	plaintiff		
 Ausschmückung	keep	die	Ausschmückungen	embellishment		
 Ameisenhaufen	keep	der	Ameisenhaufen	anthill		
 Hirschfänger	keep	der	Hirschfänger	hunting sword		
 Gottseibeiuns	keep	der		Old Nick		euphemism for the devil
-Rennbahn	keep	die	Rennbahnen	racecourse		
+Rennbahn	keep	die	Rennbahnen	racetrack		
 Höfling	keep	der	Höflinge	courtier		
 Belieben	drop					only in 'nach Belieben'
 Schnupftuch	keep	das	Schnupftücher	handkerchief		
@@ -1693,7 +1693,7 @@ Gottvertrauen	keep	das		trust in God
 Sonnabend	keep	der	Sonnabende	Saturday		
 Beitrag	drop					editorial apparatus (citations of 'Beiträge zur ...'), not tale text
 Schnecke	keep	die	Schnecken	snail	🐌	
-Fügung	keep	die	Fügungen	dispensation		
+Fügung	keep	die	Fügungen	act of providence		
 Trag	drop					tagger artifact (verb tragen)
 Urenkel	keep	der	Urenkel	great-grandson		
 Zierlichkeit	keep	die		daintiness		
@@ -1734,7 +1734,7 @@ Todesnot	keep	die		mortal distress
 Rosenblatt	keep	das	Rosenblätter	rose petal		
 Heeresmacht	keep	die	Heeresmächte	military force		
 Haselnuß	drop					wrong lemma (Haselnuss)
-Zusage	keep	die	Zusagen	assurance		
+Zusage	keep	die	Zusagen	commitment		
 Stäbe	drop					wrong lemma (Stab)
 Gotteswill	drop					wrong lemma (Gotteswillen), only in 'um Gottes willen'
 Kämmerchen	drop					diminutive
@@ -1761,7 +1761,7 @@ Bilderbuch	keep	das	Bilderbücher	picture book
 Morgenrot	keep	das		red dawn	🌅	
 Rentier	keep	das	Rentiere	reindeer		
 Unterirdische	keep	der	Unterirdischen	underground dweller		folk-belief being (die Unterirdischen)
-Überlieferung	keep	die	Überlieferungen	lore		
+Überlieferung	keep	die	Überlieferungen	tradition		
 Nuss	keep	die	Nüsse	nut		now in the core list
 Küchenjunge	keep	der	Küchenjungen	kitchen boy		
 Gnom	keep	der	Gnomen	gnome		
@@ -1805,7 +1805,7 @@ Anverwandte	keep	der	Anverwandten	kinsman
 Almosen	keep	das	Almosen	alms		
 Lebenstag	keep	der	Lebenstage	day of life		
 Zechbruder	keep	der	Zechbrüder	drinking companion		
-Eigentümer	keep	der	Eigentümer	proprietor		
+Eigentümer	keep	der	Eigentümer	owner		
 Krücke	keep	die	Krücken	crutch	🩼	now in the core list
 Fußsteig	keep	der	Fußsteige	footpath		
 Verdruss	keep	der		vexation		now in the core list
@@ -1841,11 +1841,11 @@ Bekümmernis	keep	die	Bekümmernisse	distress
 Ablass	keep	der	Ablässe	indulgence		
 Vorderbein	keep	das	Vorderbeine	foreleg		
 Heller	keep	der	Heller	heller		
-Juwel	keep	das	Juwelen	gem		jewel is Kleinod
+Juwel	keep	das	Juwelen	jewel		jewel is Kleinod
 Kupfermünze	keep	die	Kupfermünzen	copper coin		
 Tannenzapfe	drop					wrong lemma (Tannenzapfen)
 Verlobungsring	keep	der	Verlobungsringe	engagement ring	💍	
-Nebenmann	keep	der	Nebenmänner	person alongside		
+Nebenmann	keep	der	Nebenmänner	person beside you		
 Näht	drop					wrong lemma (Naht)
 Fürsprecher	keep	der	Fürsprecher	intercessor		
 Wiederkommen	drop					nominalized verb (wiederkommen)
@@ -1941,7 +1941,7 @@ Frösch	drop					wrong lemma (Frosch)
 Schiffsherr	drop					obsolete (shipowner; the word is Reeder)
 Taugenichts	keep	der	Taugenichtse	good-for-nothing		
 Liede	drop					wrong lemma (Lied)
-Rasenplatz	keep	der	Rasenplätze	grass plot		
+Rasenplatz	keep	der	Rasenplätze	lawn		
 Sterblicher	drop					wrong lemma (Sterbliche)
 Gefälligkeit	keep	die	Gefälligkeiten	good turn		
 Stimmchen	drop					diminutive
@@ -1950,7 +1950,7 @@ Mittagsmahl	keep	das		midday meal
 Pförtner	keep	der	Pförtner	gatekeeper		
 Steigbügel	keep	der	Steigbügel	stirrup		
 Spitzbub	drop					wrong lemma (Spitzbube)
-Hecht	keep	der	Hechte	northern pike		
+Hecht	keep	der	Hechte	pike		
 Schelle	keep	die	Schellen	jingle bell		
 Arznei	keep	die	Arzneien	medicine	💊	
 Geläute	keep	das		peal of bells		
@@ -1988,7 +1988,7 @@ Eßwar	drop					wrong lemma (Esswaren)
 Wassereimer	keep	der	Wassereimer	water bucket		
 Recke	keep	der	Recken	valiant warrior		
 Reitersmann	keep	der	Reitersleute	horseman		
-Weidwerk	keep	das		hunting craft		
+Weidwerk	keep	das		art of hunting		
 Fürlieb	drop					tagger artifact (verb fürliebnehmen)
 Helme	drop					wrong lemma (Helm)
 Flieg	drop					tagger artifact (verb fliegen)
@@ -2002,7 +2002,7 @@ Zaunkönig	keep	der	Zaunkönige	wren
 Schöneres	drop					tagger artifact (adjective schön)
 Finster	drop					tagger artifact (adjective finster, 'im Finstern')
 Türhüter	drop					duplicates Türsteher
-Filz	keep	der	Filze	skinflint		old sense; also felt
+Filz	keep	der	Filze	felt		old sense; also felt
 Uebermut	drop					wrong lemma (Übermut)
 Säuseln	drop					nominalized verb (säuseln)
 Vorelter	drop					wrong lemma (Voreltern)
@@ -2035,7 +2035,7 @@ Ungläubige	keep	der	Ungläubigen	infidel
 Fang	keep	der	Fänge	catch		
 Elende	keep	der	Elenden	wretched person		
 Nussschale	keep	die	Nussschalen	nutshell		
-Essware	keep	die	Esswaren	eatables		mostly plural
+Essware	keep	die	Esswaren	foodstuff		mostly plural
 Voreltern	keep	die		forebears		plural only
 Kanzel	keep	die	Kanzeln	pulpit		
 Fegefeuer	keep	das		purgatory		
@@ -2045,7 +2045,7 @@ Gespenstergeschichte	keep	die	Gespenstergeschichten	ghost story
 Kinderchen	drop					diminutive
 Eisblock	keep	der	Eisblöcke	block of ice	🧊	
 Neuvermählte	keep	der	Neuvermählten	newlywed		
-Vorübergehende	keep	der	Vorübergehenden	passer-by		
+Vorübergehende	keep	der	Vorübergehenden	passerby		
 Spross	keep	der	Sprosse	shoot	🌱	
 Gliedmaße	keep	die	Gliedmaßen	limb		
 Luftsprung	keep	der	Luftsprünge	leap for joy		
@@ -2188,3 +2188,4 @@ Scheide	keep	die	Scheiden	scabbard
 Becken	keep	das	Becken	basin		
 Ungetüm	drop					duplicates Ungeheuer
 Reis	drop					mixes das Reis (twig) and old Reis for Reise
+Mondschein	drop					same as Mondlicht, moonlight, in the core list

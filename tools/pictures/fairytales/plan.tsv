@@ -34,7 +34,7 @@ Taler	noun	no		duplicates Geldstück
 Gemach	noun	scene	a cutaway view of a stately castle room with a tapestry on the wall, a carved chair, a table and a tall arched window, no bed	near: Schlafkammer, Hochzeitssaal, Spinnstube
 Nix	noun	yes	an older man with a long green beard and a bare chest, a merman with a green fish tail instead of legs, sitting on a rock in a river	near: Nixe
 Hufeisen	noun	yes	a single grey iron horseshoe with nail holes, on its own	
-Glashütte	noun	scene	inside an old glassworks: a young man with a blond ponytail blowing a bubble of glowing orange glass on a long tube before a glowing furnace	
+Glashütte	noun	scene	a glassblower in a leather apron blowing into one end of a long straight metal pipe, a glowing orange glass bubble at the other end, a brick furnace with fire behind him	
 Untier	noun	yes	a huge shaggy beast on four legs with curved horns, glowing eyes, long fangs and claws	near: Lindwurm, Unhold, Troll
 Muhme	noun	no		relational
 Köhler	noun	scene	a soot-blackened man with short grey hair, a charcoal burner with a shovel beside a smoking dome-shaped pile of earth-covered logs in a forest clearing	
@@ -125,7 +125,7 @@ Jägersmann	noun	yes	a man with a dark beard, a huntsman in a green jacket and a
 Zauberkunst	noun	no		abstract
 Geiger	noun	yes	a young man with curly red hair playing a violin with a bow, standing	near: Fiedler, Fiedel
 Unhold	noun	no		no fixed look (reads as Troll or Untier)
-Feuerzeug	noun	yes	an old tinderbox: a flint and a curved steel striker making sparks above a small open tin box of tinder	
+Feuerzeug	noun	yes	an open old metal tinderbox with a flint stone, a curved steel striker and charred tinder, a few sparks	
 Dukaten	noun	yes	a single shiny gold coin stamped with a crowned head, on its own	near: Gulden, Geldstück
 Weiher	noun	scene	a small round pond with reeds and water lilies, surrounded by grass	near: Felsenquelle, Wasserspiegel
 Schwabe	noun	no		sensitive
@@ -297,9 +297,9 @@ Blitzstrahl	noun	scene	a jagged bright yellow lightning bolt striking down from 
 Blendwerk	noun	no		abstract
 Krämer	noun	no		duplicates Verkäufer
 Vorwitz	noun	no		abstract
-Natter	noun	yes	a grey-brown snake with a dark zigzag pattern along its back, coiled on the ground	near: Schlangenkönig
+Natter	noun	yes	a slender olive-grey grass snake with a yellow collar behind its head slithering to the right, body in a simple open wave, one thin tail	near: Schlangenkönig
 Nachtzeit	noun	no		time word
-Spinnrocken	noun	yes	a wooden spinning wheel with a tall distaff holding a bundle of raw grey flax, on its own, no person	near: Spinnerin, Spindel
+Spinnrocken	noun	yes	an upright wooden distaff staff on a small foot, a thick bundle of raw flax wrapped round its top and tied with a ribbon	near: Spinnerin, Spindel
 Backofen	noun	yes	a domed brick bread oven with an arched opening and a fire glowing inside	near: Esse
 Knirps	noun	no		no plain sign (a small child)
 Erretter	noun	no		abstract
@@ -342,8 +342,8 @@ Strohmann	noun	yes	a life-size figure stuffed with straw, dressed in old clothes
 Ergötzlichkeit	noun	no		abstract
 Pavillon	noun	yes	an open round garden pavilion with slender columns and a green domed roof, standing on a lawn	near: Lusthaus, Gartenhaus
 Wohlleben	noun	no		abstract
-Donnerbüchse	noun	yes	an old blunderbuss gun lying sideways, its short brass barrel opening into a wide flared bell-shaped mouth like a trumpet	
-Trommelschläger	noun	yes	a young man with curly red hair in a blue uniform jacket beating a drum that hangs at his hip, a drumstick in each hand	near: Pauke
+Donnerbüchse	noun	yes	an old flintlock long gun with a wooden shoulder stock and one short brass barrel that ends in a wide trumpet-shaped muzzle	
+Trommelschläger	noun	yes	a drummer in a red uniform with a drum on a strap, one drumstick in each hand	near: Pauke
 Abmahnung	noun	no		abstract
 Bierkanne	noun	yes	a tall grey pewter beer jug with a hinged lid and a handle, light brown foam spilling over the rim	near: Weinfass, Pokal
 Mummerei	noun	no		duplicates Fastnacht
@@ -357,7 +357,7 @@ Hebamme	noun	no		not plain by dress (a woman with a baby reads as Wöchnerin)
 Groschen	noun	no		duplicates Geldstück
 Gewächs	noun	yes	a leafy green plant with broad leaves growing in a brown clay flowerpot, no flowers	near: Spross, Gesträuch
 Gitterfenster	noun	yes	a small window in a grey stone wall with thick black iron bars across it	near: Eisengitter
-Brosame	noun	yes	a small scatter of golden bread crumbs on a dark wooden table, close up, no loaf and no slice anywhere	near: Bissen
+Brosame	noun	yes	a cut loaf of brown bread on a table with small bread crumbs scattered beside it	near: Bissen
 Katzenauge	noun	yes	an extreme close-up of one cat's eye filling the picture: a yellow-green iris with a narrow black slit pupil, ringed by grey fur	
 Schweinefleisch	noun	yes	a raw pink pork chop with a rim of fat and a small bone, lying on a wooden cutting board	near: Wildbret
 Trog	noun	yes	a long open wooden trough on two short legs, half full of water, standing in a farmyard	near: Mulde, Backtrog, Krippe, Zuber
@@ -501,7 +501,7 @@ Habgier	noun	no		abstract
 Weinfass	noun	yes	a large oak wine cask lying on its side on a wooden cradle, a brass tap in front dripping red wine	near: Tonne, Bierkanne
 Nussknacker	noun	yes	a wooden nutcracker figure shaped like a soldier with a tall black hat, red jacket and big jaw, a walnut beside it	
 Burgtor	noun	no		duplicates Schlosstor
-Bauersmann	noun	yes	an older man with a grey beard in a linen smock and a felt hat, holding a pitchfork, standing on a field	near: Dorfbewohner, Schnitter
+Bauersmann	noun	yes	an old peasant in a smock and straw hat holding a wooden hay fork upright, tines at the top	near: Dorfbewohner, Schnitter
 Vergissmeinnicht	noun	yes	a small clump of forget-me-not flowers: tiny sky-blue five-petalled blossoms with yellow centres on green stems	
 Hengst	noun	no		duplicates Stute
 Keil	noun	yes	a triangular wooden wedge on its own, lying on its side	near: Klotz, Pflock
@@ -592,14 +592,14 @@ Zauberstab	noun	yes	a slim black magic wand with a golden tip giving off small s
 Distel	noun	yes	a thistle with a spiky purple flower head and prickly green leaves	near: Nessel
 Rippe	noun	no		part (a lone rib bone is not plain; a rib cage reads as a skeleton)
 Eheleute	noun	no		relational
-Sau	noun	yes	a large pink female farm pig with floppy ears and a curly tail, standing in straw	near: Eber, Wildschwein, Ferkel
+Sau	noun	yes	a big pink sow lying on her side in straw with a row of little piglets suckling	near: Eber, Wildschwein, Ferkel
 Seltenheit	noun	no		abstract
 Gekrächze	noun	no		a sound
 Felsstück	noun	no		duplicates Felsblock
 Galgenvogel	noun	no		a character, not a look
 Schwedenkönig	noun	no		sensitive (nationality)
 Labetrunk	noun	no		vague (any drink)
-Pauke	noun	yes	a big copper kettledrum shaped like a huge round bowl with a tight pale skin across its top, on three short legs, two soft mallets resting on it	near: Trommelschläger
+Pauke	noun	yes	a kettledrum: a large copper bowl with a flat white skin on top, standing on a tripod, two felt mallets beside it	near: Trommelschläger
 Morgenland	noun	no		abstract (a region)
 Schlossberg	noun	no		duplicates Königsschloss (a hill with a castle reads as the castle)
 Teilung	noun	no		abstract
@@ -613,7 +613,7 @@ Brei	noun	yes	a wooden bowl of thick beige porridge with a wooden spoon standing
 Jagdhund	noun	yes	a brown-and-white pointer hunting dog standing in the pointing pose, one front paw raised and tail straight	near: Pudel
 Wasserleitung	noun	no		not plain (a pipe reads as Röhre)
 Raubvogel	noun	no		duplicates Falke
-Laus	noun	yes	a single head louse drawn large: a small flat greyish-brown wingless insect with six clawed legs	
+Laus	noun	yes	a much enlarged pale head louse with a small head, broad segmented abdomen and six short hooked legs, clinging to a hair	
 Gerte	noun	no		vague (a thin stick reads as Wanderstab)
 Scherge	noun	no		not plain by dress
 Behändigkeit	noun	no		abstract
@@ -648,11 +648,11 @@ Fehde	noun	no		abstract
 Wohnort	noun	no		abstract
 Wildbret	noun	no		duplicates Schweinefleisch (cooked game looks like any meat)
 Stillschweigen	noun	no		abstract
-Maulwurf	noun	yes	a black velvety mole with big pink digging paws and a pointed pink snout, peeking out of a molehill	
+Maulwurf	noun	yes	side view of a mole crawling out of a molehill, plump smooth black body like a potato, head without any ears, pointed pink snout, large pink shovel hands	
 Tannenzapfen	noun	yes	a single brown fir cone with overlapping woody scales, on its own	near: Zapfen
 Grotte	noun	no		duplicates Felsenhöhle
 Hochzeitstag	noun	no		abstract (time word)
-Armbrust	noun	yes	a medieval wooden crossbow with a steel bow and a bolt loaded, on its own	near: Köcher
+Armbrust	noun	yes	a medieval crossbow seen from the side, wooden stock with a trigger underneath, short steel bow at the front, bowstring drawn back	near: Köcher
 Fingerhut	noun	yes	a single silver metal thimble with a dimpled surface, on its own	
 Gewitterwolke	noun	yes	a huge dark grey thundercloud high in a blue sky, its top spreading out flat like an anvil, a tiny distant green field far below	near: Blitzstrahl, Regenwetter, Ungewitter
 Bekümmernis	noun	no		emotion
@@ -703,7 +703,7 @@ Abendwind	noun	no		wind at a time of day; not plain
 Stubentür	noun	yes	a closed wooden interior door with panels and a brass handle, set in a plain room wall	near: Kammertür, Kirchentür, Falltür
 Befreier	noun	no		relational
 Ringfinger	noun	no		part; drawn as a hand (Menschenhand)
-Fußstapfe	noun	yes	a single bare human footprint pressed into smooth wet sand, close up, toes clearly visible	
+Fußstapfe	noun	yes	one bare human footprint pressed deep into wet sand, five toe marks, seen from above	
 Vogelgesang	noun	no		a sound; a picture shows a bird
 Frauenbild	noun	no		a picture shows a woman
 Hasenfuß	noun	no		figurative (coward); a character, not a look
@@ -858,15 +858,15 @@ Kläger	noun	no		a role not shown by dress
 Ausschmückung	noun	no		abstract
 Ameisenhaufen	noun	yes	a large mound of brown pine needles on a forest floor with many ants crawling over it	
 Hirschfänger	noun	yes	a short straight hunting sword with a stag-antler grip and a brass guard, beside its brown leather sheath	
-Gottseibeiuns	noun	yes	a fairy-tale devil with red skin, two small horns, a pointed tail, a goat beard and one hoof, grinning	near: Unhold, Teufelskerl
-Rennbahn	noun	scene	a long oval horse-racing track with a white rail fence, two jockeys in bright silks galloping past a small roofed grandstand, side view	near: Wettlauf
+Gottseibeiuns	noun	yes	a red devil with two horns, a goatee, one hoof and a single long pointed tail, grinning	near: Unhold, Teufelskerl
+Rennbahn	noun	scene	an oval horse racetrack with white rails and a grandstand, several jockeys on horses all galloping the same way	near: Wettlauf
 Höfling	noun	no		a man in court dress; not plain apart from Edle, Landesherr
 Schnupftuch	noun	yes	an older man with grey hair holding a large blue checked handkerchief to his nose	near: Halstuch, Handtuch
 Häscher	noun	no		not plain apart from Scherge, Schildwache
 Spanne	noun	no		measure
 Bedenkzeit	noun	no		time word
 Gliedmaße	noun	no		any arm or leg; not plain
-Zither	noun	yes	a flat wooden zither with many strings stretched over a sound box, lying flat	near: Fiedel, Saitenspiel
+Zither	noun	yes	close-up from above of two hands plucking a flat wooden box covered with many long thin parallel strings, the box lying on a table	near: Fiedel, Saitenspiel
 Luftsprung	noun	yes	a young woman with a black ponytail leaping high in the air for joy, arms thrown up	
 Reisewagen	noun	yes	a large closed horse-drawn carriage, dark green, with luggage strapped on the roof, pulled by two brown horses	near: Fuhrmann, Postillon, Fuder
 Mannigfaltigkeit	noun	no		abstract
@@ -874,7 +874,7 @@ Todestag	noun	no		sensitive
 Drossel	noun	yes	a song thrush bird with a brown back and a cream breast covered in dark spots, perched on a twig	near: Sperling, Grasmücke, Zaunkönig
 Reisende	noun	no		duplicates Wandersmann
 Karpfen	noun	yes	a thick, deep-bodied golden-brown carp with large scales and small barbels at its mouth, seen from the side	near: Hecht, Lachs
-Aal	noun	yes	a long smooth snake-like grey-brown eel swimming in blue water, with a thin fin along its back	near: Natter, Hecht
+Aal	noun	yes	one long dark eel with a thin fin along its back and a pale belly swimming in clear blue water, simple S-curve	near: Natter, Hecht
 Belustigung	noun	no		abstract
 Brautkleid	noun	yes	a long cream wedding dress with gold embroidery, pink flower trim and a veil, on a dress form	near: Festkleid, Brautleute
 Neider	noun	no		a character, not a look
@@ -934,7 +934,7 @@ Abendschein	noun	no		light at a time of day
 Leibwache	noun	no		a role not plain apart from Schildwache
 Drangsal	noun	no		abstract
 Platzregen	noun	no		duplicates Regenwetter
-Mistgabel	noun	yes	a pitchfork with a long wooden handle and three long curved iron prongs	near: Rechen, Ofengabel
+Mistgabel	noun	yes	one pitchfork with a single straight wooden handle and four curved steel tines, leaning against a heap of straw dung	near: Rechen, Ofengabel
 Kronprinz	noun	no		duplicates Königssohn
 Gartenhaus	noun	yes	a small wooden garden house with a pitched red roof, a door and a window, among flower beds	near: Lusthaus, Pavillon, Waldhütte
 Glockenblume	noun	yes	a stem of blue-violet bellflowers with several drooping bell-shaped blossoms	near: Anemone, Schelle
@@ -994,7 +994,7 @@ Ermordung	noun	no		sensitive
 Einweihung	noun	no		abstract
 Christenmensch	noun	no		sensitive
 Zunft	noun	no		abstract
-Hochzeitszug	noun	scene	a wedding procession on a village lane toward a church: a red-haired bride and a black-haired groom in front, a grey-bearded fiddler and guests following in a line	near: Brautleute, Hochzeitsfest
+Hochzeitszug	noun	scene	a wedding procession walking along a village road seen from the side, a fiddler in front, then the bride and groom, then guests in pairs	near: Brautleute, Hochzeitsfest
 Waldmeister	noun	no		a small herb not told apart from other plants
 Steinwurf	noun	no		measure
 Obst	noun	yes	a wooden bowl filled with mixed fruit: a red apple, a yellow pear, a banana and a bunch of grapes	near: Pflaume, Feige, Erdbeere
@@ -1060,8 +1060,8 @@ abhauen	verb	no		duplicates fällen
 wegfliegen	verb	no		direction not shown (reads as fliegen)
 fortziehen	verb	no		moving away looks like walking; direction cannot be shown
 verstreichen	verb	no		time (elapse)
-verzaubern	verb	scene	a young woman with golden hair, a fairy with gauzy wings, touching a pumpkin with her magic wand, sparkles bursting around it	near: behexen, festzaubern
-melken	verb	scene	a young woman with a blond braid sitting on a low stool milking a brown cow into a wooden bucket	
+verzaubern	verb	scene	a fairy touching a pumpkin with her magic wand, the pumpkin half turned into a coach, sparkles	near: behexen, festzaubern
+melken	verb	scene	a milkmaid in a headscarf sitting on a low stool at the back half of a cow, milking the udder with both hands into a wooden bucket below it	
 zubringen	verb	no		time (spend)
 herausgehen	verb	no		direction not shown
 herbeikommen	verb	no		direction toward the viewer cannot be shown
@@ -1230,7 +1230,7 @@ ratschlagen	verb	no		speech (deliberate)
 aufschneiden	verb	scene	a middle-aged woman with short brown hair cutting a big green watermelon open with a long knife, the red inside showing	near: spalten, beschneiden
 herumreiten	verb	no		direction not shown
 herausgeben	verb	no		abstract (hand over)
-hineinkriechen	verb	scene	a small boy with red hair crawling on hands and knees into a low cave opening, his legs still outside	near: hineinschlüpfen, hervorkommen
+hineinkriechen	verb	scene	a child on all fours seen from behind crawling into a cave, head and shoulders already in the opening	near: hineinschlüpfen, hervorkommen
 herbeieilen	verb	no		duplicates weglaufen
 bestatten	verb	no		sensitive (burial)
 beerdigen	verb	no		sensitive (burial)
@@ -1259,9 +1259,9 @@ beschneiden	verb	scene	an older woman with grey hair in a bun cutting back the b
 fortschleppen	verb	yes	a middle-aged man with a brown beard dragging a heavy sack along the ground behind him, leaning forward with effort	near: wegtragen
 speisen	verb	no		duplicates aufessen
 schnitzen	verb	yes	a bald old man with a bushy grey moustache whittling a small wooden horse with a pocket knife, wood shavings falling	near: aushauen
-hinfallen	verb	yes	a young woman with red hair tripping over a tree root and falling forward, arms flung out	near: ausgleiten, herunterfallen, niederfallen
+hinfallen	verb	yes	a child who has tripped over a stone falling forward onto hands and knees, unhappy face	near: ausgleiten, herunterfallen, niederfallen
 hinaufreiten	verb	no		direction not shown
-zerspringen	verb	yes	a blue glass vase hitting a stone floor and shattering into many sharp pieces	near: bersten
+zerspringen	verb	yes	a blue vase on the floor bursting into pieces, broken wide open, shards flying outwards	near: bersten
 herunterschlagen	verb	no		sensitive (the example knocks off a head)
 abladen	verb	no		unloading reads as wegtragen or aufladen
 geleiten	verb	no		escorting looks like walking side by side
@@ -1297,5 +1297,5 @@ vorzeigen	verb	no		holding something up is only a pose; looks like hinweisen
 forttreiben	verb	no		abstract here; driving animals reads as nachjagen
 übersetzen	verb	no		speech (translate)
 bestreichen	verb	scene	a young girl with blond braids spreading yellow butter on a slice of bread with a knife	near: einreiben
-zapfen	verb	scene	a middle-aged man with a red beard filling a mug with foaming beer from the wooden tap of a barrel	near: anfüllen, schütten
+zapfen	verb	scene	a wooden barrel lying on a stand with a brass tap fixed in its front, golden beer flowing from the tap into a glass mug that a man holds under it	near: anfüllen, schütten
 bewillkommnen	verb	no		a welcome looks like umhalsen

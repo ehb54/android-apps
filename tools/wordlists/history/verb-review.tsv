@@ -9,7 +9,7 @@ benennen	keep	benennen	name	benennt, benannte, hat benannt
 umwandeln	keep	umwandeln	convert	wandelt um, wandelte um, hat umgewandelt	
 vorrücken	keep	vorrücken	advance	rückt vor, rückte vor, ist vorgerückt	
 aneignen	keep	sich aneignen	appropriate	eignet sich an, eignete sich an, hat sich angeeignet	
-festlegen	keep	festlegen	lay down	legt fest, legte fest, hat festgelegt	
+festlegen	keep	festlegen	define	legt fest, legte fest, hat festgelegt	
 beschaffen	keep	beschaffen	procure	beschafft, beschaffte, hat beschafft	
 durchziehen	keep	durchziehen	traverse	durchzieht, durchzog, hat durchzogen	inseparable sense
 ausstatten	keep	ausstatten	furnish	stattet aus, stattete aus, hat ausgestattet	
@@ -42,12 +42,12 @@ hinzukommen	keep	hinzukommen	be added	kommt hinzu, kam hinzu, ist hinzugekommen
 hemmen	keep	hemmen	inhibit	hemmt, hemmte, hat gehemmt	
 erwirken	keep	erwirken	obtain	erwirkt, erwirkte, hat erwirkt	
 vermählen	keep	sich vermählen	wed	vermählt sich, vermählte sich, hat sich vermählt	
-zustehen	keep	zustehen	be entitled	steht zu, stand zu, hat zugestanden	es steht ihm zu = he is entitled to it
+zustehen	keep	zustehen	be one's right	steht zu, stand zu, hat zugestanden	es steht ihm zu = he is entitled to it
 bedingen	keep	bedingen	entail	bedingt, bedingte, hat bedingt	
 hinzutreten	drop				duplicates hinzukommen
 übersteigen	keep	übersteigen	exceed	übersteigt, überstieg, hat überstiegen	
-obliegen	keep	obliegen	be incumbent on	obliegt, oblag, hat oblegen	
-aufrechterhalten	keep	aufrechterhalten	uphold	erhält aufrecht, erhielt aufrecht, hat aufrechterhalten	
+obliegen	keep	obliegen	be one's duty	obliegt, oblag, hat oblegen	
+aufrechterhalten	keep	aufrechterhalten	maintain	erhält aufrecht, erhielt aufrecht, hat aufrechterhalten	
 anschlossen	drop				wrong lemma (anschließen)
 auffassen	keep	auffassen	interpret	fasst auf, fasste auf, hat aufgefasst	
 betrauen	keep	betrauen	entrust	betraut, betraute, hat betraut	
@@ -76,7 +76,7 @@ entspringen	keep	entspringen	spring from	entspringt, entsprang, ist entsprungen	
 unterbringen	keep	unterbringen	accommodate	bringt unter, brachte unter, hat untergebracht	
 belassen	keep	belassen	leave as is	belässt, beließ, hat belassen	
 gewährleisten	keep	gewährleisten	guarantee	gewährleistet, gewährleistete, hat gewährleistet	
-entgegenstehen	keep	entgegenstehen	obstruct	steht entgegen, stand entgegen, hat entgegengestanden	stand in the way of
+entgegenstehen	keep	entgegenstehen	be an obstacle	steht entgegen, stand entgegen, hat entgegengestanden	stand in the way of
 gebühren	keep	gebühren	be due	gebührt, gebührte, hat gebührt	
 umgestalten	keep	umgestalten	reshape	gestaltet um, gestaltete um, hat umgestaltet	
 aufgefassen	drop				wrong lemma (auffassen)
@@ -122,7 +122,7 @@ bereichern	keep	sich bereichern	enrich oneself	bereichert sich, bereicherte sich
 ankündigen	keep	ankündigen	announce	kündigt an, kündigte an, hat angekündigt	
 wegfallen	keep	wegfallen	be dropped	fällt weg, fiel weg, ist weggefallen	
 ersuchen	keep	ersuchen	request	ersucht, ersuchte, hat ersucht	
-eintragen	keep	eintragen	enter	trägt ein, trug ein, hat eingetragen	in a register or list
+eintragen	keep	eintragen	register	trägt ein, trug ein, hat eingetragen	in a register or list
 betätigen	keep	sich betätigen	be active	betätigt sich, betätigte sich, hat sich betätigt	
 entgegenwirken	keep	entgegenwirken	counteract	wirkt entgegen, wirkte entgegen, hat entgegengewirkt	
 anregen	keep	anregen	stimulate	regt an, regte an, hat angeregt	
@@ -227,12 +227,12 @@ entsenden	keep	entsenden	dispatch	entsendet, entsandte, hat entsandt
 zurückführen	keep	zurückführen	trace back	führt zurück, führte zurück, hat zurückgeführt	
 verwirklichen	keep	verwirklichen	realize	verwirklicht, verwirklichte, hat verwirklicht	
 räumen	keep	räumen	vacate	räumt, räumte, hat geräumt	
-erschweren	keep	erschweren	complicate	erschwert, erschwerte, hat erschwert	
+erschweren	keep	erschweren	make difficult	erschwert, erschwerte, hat erschwert	
 berechnen	keep	berechnen	calculate	berechnet, berechnete, hat berechnet	
 umfassen	keep	umfassen	comprise	umfasst, umfasste, hat umfasst	
 befördern	keep	befördern	promote	befördert, beförderte, hat befördert	in rank; also: transport
 belaufen	keep	sich belaufen	total	beläuft sich, belief sich, hat sich belaufen	
-verfassen	keep	verfassen	author	verfasst, verfasste, hat verfasst	
+verfassen	keep	verfassen	compose	verfasst, verfasste, hat verfasst	
 bewilligen	keep	bewilligen	grant	bewilligt, bewilligte, hat bewilligt	
 vertheidigen	drop				wrong lemma (verteidigen)
 steuern	keep	steuern	steer	steuert, steuerte, hat gesteuert	
@@ -262,7 +262,7 @@ anordnen	keep	anordnen	order	ordnet an, ordnete an, hat angeordnet
 eingreifen	keep	eingreifen	intervene	greift ein, griff ein, hat eingegriffen	
 marschieren	keep	marschieren	march	marschiert, marschierte, ist marschiert	
 unterstellen	keep	unterstellen	subordinate	unterstellt, unterstellte, hat unterstellt	
-verwerfen	keep	verwerfen	reject	verwirft, verwarf, hat verworfen	
+verwerfen	keep	verwerfen	discard	verwirft, verwarf, hat verworfen	
 beauftragen	keep	beauftragen	commission	beauftragt, beauftragte, hat beauftragt	
 erbauen	keep	erbauen	build	erbaut, erbaute, hat erbaut	
 vermindern	keep	vermindern	diminish	vermindert, verminderte, hat vermindert	
@@ -291,11 +291,11 @@ kennzeichnen	keep	kennzeichnen	mark	kennzeichnet, kennzeichnete, hat gekennzeich
 verzeichnen	keep	verzeichnen	list	verzeichnet, verzeichnete, hat verzeichnet	
 taufen	keep	taufen	baptize	tauft, taufte, hat getauft	
 hervorzuheben	drop				wrong lemma (hervorheben)
-zusammensetzen	keep	zusammensetzen	compose	setzt zusammen, setzte zusammen, hat zusammengesetzt	
+zusammensetzen	keep	zusammensetzen	put together	setzt zusammen, setzte zusammen, hat zusammengesetzt	
 beibehalten	keep	beibehalten	retain	behält bei, behielt bei, hat beibehalten	
 datieren	keep	datieren	date	datiert, datierte, hat datiert	
 vereiteln	keep	vereiteln	thwart	vereitelt, vereitelte, hat vereitelt	
-unterliegen	keep	unterliegen	be subject to	unterliegt, unterlag, ist unterlegen	also: be defeated
+unterliegen	keep	unterliegen	be subject to	unterliegt, unterlag, hat unterlegen	also: be defeated
 wiederherstellen	keep	wiederherstellen	restore	stellt wieder her, stellte wieder her, hat wiederhergestellt	
 plündern	keep	plündern	plunder	plündert, plünderte, hat geplündert	
 ermitteln	keep	ermitteln	ascertain	ermittelt, ermittelte, hat ermittelt	
@@ -303,15 +303,15 @@ anstreben	keep	anstreben	seek	strebt an, strebte an, hat angestrebt
 verweisen	keep	verweisen	refer	verweist, verwies, hat verwiesen	
 vermehren	keep	vermehren	multiply	vermehrt, vermehrte, hat vermehrt	
 verdrängen	keep	verdrängen	displace	verdrängt, verdrängte, hat verdrängt	
-zurückweisen	keep	zurückweisen	repudiate	weist zurück, wies zurück, hat zurückgewiesen	
+zurückweisen	keep	zurückweisen	reject	weist zurück, wies zurück, hat zurückgewiesen	
 heissen	drop				wrong lemma (heißen)
-anzeigen	keep	anzeigen	notify	zeigt an, zeigte an, hat angezeigt	
+anzeigen	keep	anzeigen	indicate	zeigt an, zeigte an, hat angezeigt	
 auslaufen	keep	auslaufen	set sail	läuft aus, lief aus, ist ausgelaufen	
 zusammenstellen	keep	zusammenstellen	compile	stellt zusammen, stellte zusammen, hat zusammengestellt	
 berechtigen	keep	berechtigen	entitle	berechtigt, berechtigte, hat berechtigt	
 erneuern	keep	erneuern	renew	erneuert, erneuerte, hat erneuert	
 abtreten	keep	abtreten	cede	tritt ab, trat ab, hat abgetreten	
-abdrucken	keep	abdrucken	reprint	druckt ab, druckte ab, hat abgedruckt	
+abdrucken	drop				abdrucken is to print in a paper or magazine, as in the example
 verbessern	keep	verbessern	improve	verbessert, verbesserte, hat verbessert	
 vorbehalten	keep	sich vorbehalten	reserve	behält sich vor, behielt sich vor, hat sich vorbehalten	
 ausbeuten	keep	ausbeuten	exploit	beutet aus, beutete aus, hat ausgebeutet	
@@ -340,13 +340,13 @@ verbleiben	keep	verbleiben	remain	verbleibt, verblieb, ist verblieben
 ableiten	keep	ableiten	derive	leitet ab, leitete ab, hat abgeleitet	
 segeln	keep	segeln	sail	segelt, segelte, ist gesegelt	
 zuführen	keep	zuführen	supply	führt zu, führte zu, hat zugeführt	
-fortdauern	keep	fortdauern	endure	dauert fort, dauerte fort, hat fortgedauert	
+fortdauern	keep	fortdauern	persist	dauert fort, dauerte fort, hat fortgedauert	
 vorfinden	keep	vorfinden	encounter	findet vor, fand vor, hat vorgefunden	
 erstürmen	keep	erstürmen	storm	erstürmt, erstürmte, hat erstürmt	
 zuzuschreiben	drop				wrong lemma (zuschreiben)
 beeinträchtigen	keep	beeinträchtigen	impair	beeinträchtigt, beeinträchtigte, hat beeinträchtigt	
 einlaufen	keep	einlaufen	put into port	läuft ein, lief ein, ist eingelaufen	
-niedermachen	keep	niedermachen	cut down	macht nieder, machte nieder, hat niedergemacht	
+niedermachen	keep	niedermachen	massacre	macht nieder, machte nieder, hat niedergemacht	
 billigen	keep	billigen	approve of	billigt, billigte, hat gebilligt	
 eignen	keep	sich eignen	be suitable	eignet sich, eignete sich, hat sich geeignet	
 befürchten	keep	befürchten	fear	befürchtet, befürchtete, hat befürchtet	
@@ -371,7 +371,7 @@ veranstalten	keep	veranstalten	stage	veranstaltet, veranstaltete, hat veranstalt
 darbieten	keep	darbieten	present	bietet dar, bot dar, hat dargeboten	
 berauben	keep	berauben	deprive	beraubt, beraubte, hat beraubt	
 herausstellen	keep	sich herausstellen	turn out	stellt sich heraus, stellte sich heraus, hat sich herausgestellt	
-überweisen	keep	überweisen	remit	überweist, überwies, hat überwiesen	
+überweisen	keep	überweisen	transfer money	überweist, überwies, hat überwiesen	
 ausarbeiten	keep	ausarbeiten	work out	arbeitet aus, arbeitete aus, hat ausgearbeitet	
 ansiedeln	keep	ansiedeln	settle	siedelt an, siedelte an, hat angesiedelt	
 ausgleichen	keep	ausgleichen	balance	gleicht aus, glich aus, hat ausgeglichen	

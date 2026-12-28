@@ -6,9 +6,9 @@ movement, one folder per text, each built into an online Quiz sample: a workbook
 
 | Folder | Text | Tabs | Cards |
 |---|---|---|---|
-| `fama` | *Fama Fraternitatis*, or a Discovery of the Fraternity of the Rosy Cross (1614) | 2: Brother C.R.'s life and the first brothers; the vault and what the brothers declare | 87 |
-| `confessio` | *Confessio Fraternitatis*, the Confession of the Fraternity, written to the learned of Europe (1615), with its preface | 1 | 47 |
-| `wedding` | *The Chymical Wedding of Christian Rosenkreutz*, anno 1459 (1616), seven days | 8: a day each, the long third day in two | 369 |
+| `fama` | *Fama Fraternitatis*, or a Discovery of the Fraternity of the Rosy Cross (1614) | 2: Brother C.R.'s life and the first brothers; the vault and what the brothers declare | 94 |
+| `confessio` | *Confessio Fraternitatis*, the Confession of the Fraternity, written to the learned of Europe (1615), with its preface | 1 | 51 |
+| `wedding` | *The Chymical Wedding of Christian Rosenkreutz*, anno 1459 (1616), seven days | 8: a day each, the long third day in two | 384 |
 
 - **Sources**, both in the public domain, so cards may quote them:
   - the Fama and the Confessio in Thomas Vaughan's translation (as Eugenius Philalethes,

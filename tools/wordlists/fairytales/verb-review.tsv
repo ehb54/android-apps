@@ -29,7 +29,7 @@ weissagen	keep	weissagen	prophesy	weissagt, weissagte, hat geweissagt
 fortmachen	keep	sich fortmachen	make off	macht sich fort, machte sich fort, hat sich fortgemacht	
 unbeschädigen	drop				adjective (unbeschädigt)
 höreen	drop				wrong lemma (hören)
-äffen	keep	äffen	hoodwink	äfft, äffte, hat geäfft	old sense: fool, delude
+äffen	keep	äffen	fool	äfft, äffte, hat geäfft	old sense: fool, delude
 verbannen	keep	verbannen	banish	verbannt, verbannte, hat verbannt	
 umsein	drop				tagger artifact (um sein)
 hineinkommen	keep	hineinkommen	get in	kommt hinein, kam hinein, ist hineingekommen	
@@ -216,7 +216,7 @@ abheiben	drop				wrong lemma (abhauen)
 anmachen	keep	anmachen	light	macht an, machte an, hat angemacht	Feuer anmachen
 belohnen	keep	belohnen	reward	belohnt, belohnte, hat belohnt	
 umgehauen	drop				wrong lemma (umhauen)
-beschenken	keep	beschenken	present	beschenkt, beschenkte, hat beschenkt	present someone with gifts
+beschenken	keep	beschenken	give presents to	beschenkt, beschenkte, hat beschenkt	present someone with gifts
 gedachen	drop				wrong lemma (gedenken)
 erlustigen	keep	sich erlustigen	make merry	erlustigt sich, erlustigte sich, hat sich erlustigt	veraltet
 geritten	drop				wrong lemma (reiten)
@@ -299,7 +299,7 @@ stärken	keep	stärken	strengthen	stärkt, stärkte, hat gestärkt
 weiterziehen	keep	weiterziehen	move on	zieht weiter, zog weiter, ist weitergezogen	
 mahlen	keep	mahlen	grind	mahlt, mahlte, hat gemahlen	
 aufgefressen	drop				wrong lemma (auffressen)
-vermeinen	keep	vermeinen	fancy	vermeint, vermeinte, hat vermeint	gehoben: believe mistakenly
+vermeinen	keep	vermeinen	imagine	vermeint, vermeinte, hat vermeint	gehoben: believe mistakenly
 frommen	keep	frommen	avail	frommt, frommte, hat gefrommt	veraltet: was frommt es mir
 beschlagen	keep	beschlagen	shoe	beschlägt, beschlug, hat beschlagen	horses; fit with iron
 herbringen	keep	herbringen	bring here	bringt her, brachte her, hat hergebracht	
@@ -359,7 +359,7 @@ sehn	drop				wrong lemma (sehen)
 zappeln	keep	zappeln	wriggle	zappelt, zappelte, hat gezappelt	
 wiederfragen	drop				tagger artifact (wieder fragen, two words)
 gewahrn	drop				wrong lemma (gewahren)
-niederfallen	keep	niederfallen	fall prostrate	fällt nieder, fiel nieder, ist niedergefallen	
+niederfallen	keep	niederfallen	drop down	fällt nieder, fiel nieder, ist niedergefallen	
 herausfallen	keep	herausfallen	fall out	fällt heraus, fiel heraus, ist herausgefallen	
 herausgehen	keep	herausgehen	go out	geht heraus, ging heraus, ist herausgegangen	
 dasehen	drop				tagger artifact (siehe da)
@@ -382,7 +382,7 @@ angossen	drop				wrong lemma (angießen)
 umbringen	keep	umbringen	kill	bringt um, brachte um, hat umgebracht	
 dünken	keep	dünken	seem	dünkt, dünkte, hat gedünkt	mich dünkt; old forms deucht, deuchte, gedeucht
 fortreiten	keep	fortreiten	ride away	reitet fort, ritt fort, ist fortgeritten	
-auffressen	keep	auffressen	eat up	frisst auf, fraß auf, hat aufgefressen	of animals: devour
+auffressen	keep	auffressen	devour	frisst auf, fraß auf, hat aufgefressen	of animals: devour
 aushauen	keep	aushauen	hew out	haut aus, hieb aus, hat ausgehauen	in Stein aushauen; also haute aus
 ausschicken	drop				duplicates aussenden
 vergelten	keep	vergelten	repay	vergilt, vergalt, hat vergolten	
@@ -393,7 +393,7 @@ herausnehmen	drop				duplicates hervornehmen
 ableiten	keep	ableiten	derive	leitet ab, leitete ab, hat abgeleitet	also divert (as in the example)
 verfließen	drop				duplicates verstreichen
 angießen	drop				only in 'wie angegossen'
-festzaubern	keep	festzaubern	spellbind	zaubert fest, zauberte fest, hat festgezaubert	hold fast by magic
+festzaubern	drop				a chance compound (5 uses, 4 books), no real entry in DWDS
 ersteigen	keep	ersteigen	ascend	ersteigt, erstieg, hat erstiegen	
 necken	keep	necken	tease	neckt, neckte, hat geneckt	
 dazusingen	drop				tagger artifact (dazu singen, two words)
@@ -453,7 +453,7 @@ herunterstürzen	drop				duplicates hinabstürzen
 herauswerfen	keep	herauswerfen	throw out	wirft heraus, warf heraus, hat herausgeworfen	
 entbieten	keep	entbieten	bid	entbietet, entbot, hat entboten	einen Gruß entbieten; old: summon
 ausfahren	keep	ausfahren	take a drive	fährt aus, fuhr aus, ist ausgefahren	
-gebärden	keep	sich gebärden	conduct oneself	gebärdet sich, gebärdete sich, hat sich gebärdet	
+gebärden	keep	sich gebärden	behave	gebärdet sich, gebärdete sich, hat sich gebärdet	
 zurücklaufen	keep	zurücklaufen	run back	läuft zurück, lief zurück, ist zurückgelaufen	
 zureiten	keep	zureiten	ride toward	reitet zu, ritt zu, ist zugeritten	also break in a horse (hat)
 vorfallen	keep	vorfallen	occur	fällt vor, fiel vor, ist vorgefallen	
@@ -496,17 +496,17 @@ herauslaufen	keep	herauslaufen	run out	läuft heraus, lief heraus, ist herausgel
 ausschlagen	keep	ausschlagen	decline	schlägt aus, schlug aus, hat ausgeschlagen	an offer; abschlagen = turn down a request
 fortjagen	keep	fortjagen	chase away	jagt fort, jagte fort, hat fortgejagt	
 erschallen	keep	erschallen	resound	erschallt, erschallte, ist erschallt	
-erkiesen	keep	erkiesen	elect	erkiest, erkor, hat erkoren	elevated, old-fashioned; mostly erkor, erkoren
+erkiesen	keep	erkiesen	choose	erkiest, erkor, hat erkoren	elevated, old-fashioned; mostly erkor, erkoren
 bersten	keep	bersten	burst	birst, barst, ist geborsten	
 bewirten	keep	bewirten	entertain guests	bewirtet, bewirtete, hat bewirtet	
 trauern	keep	trauern	mourn	trauert, trauerte, hat getrauert	
 herauslassen	keep	herauslassen	let out	lässt heraus, ließ heraus, hat herausgelassen	
 abfordern	keep	abfordern	demand from	fordert ab, forderte ab, hat abgefordert	
 auflauern	keep	auflauern	lie in wait	lauert auf, lauerte auf, hat aufgelauert	
-aufessen	keep	aufessen	finish eating	isst auf, aß auf, hat aufgegessen	auffressen has 'eat up'
+aufessen	keep	aufessen	eat up	isst auf, aß auf, hat aufgegessen	auffressen has 'eat up'
 hineintun	keep	hineintun	put in	tut hinein, tat hinein, hat hineingetan	
 herlaufen	drop				duplicates nachlaufen ('hinter jemandem herlaufen')
-bewillkommnen	keep	bewillkommnen	bid welcome	bewillkommnet, bewillkommnete, hat bewillkommnet	
+bewillkommnen	keep	bewillkommnen	welcome	bewillkommnet, bewillkommnete, hat bewillkommnet	
 hineinwerfen	keep	hineinwerfen	throw in	wirft hinein, warf hinein, hat hineingeworfen	
 säugen	keep	säugen	suckle	säugt, säugte, hat gesäugt	
 übrigsein	drop				tagger artifact (übrig sein)

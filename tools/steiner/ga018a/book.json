@@ -1,6 +1,6 @@
 {
   "file": "GA 018a Worldviews 19th Century.xlsx",
-  "base": "https://rsarchive.org/Books/GA018a/English/SOL2024/",
+  "base": "https://rsarchive.org/Books/GA018a/English/SOL/",
   "tabs": [
     {"id": "01", "name": "GA 018a Preface, Introduction", "page": "GA018a0101.html GA018a0102.html"},
     {"id": "02", "name": "GA 018a Kant and Goethe 1", "page": "GA018a0103.html", "to": 13},

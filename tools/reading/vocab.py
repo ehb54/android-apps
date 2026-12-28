@@ -245,7 +245,7 @@ def pending(outdir, batch=250):
 ENGLISH = re.compile(r"[A-Za-z][A-Za-z' -]*[A-Za-z.]|[A-Za-z]")
 GERMAN = {
     "noun": re.compile(r"(der|die|das) [A-ZÄÖÜ][a-zäöüß]+(-[A-ZÄÖÜ][a-zäöüß]+)*"),
-    "verb": re.compile(r"(sich )?[a-zäöüß]+n"),
+    "verb": re.compile(r"(sich )?([a-zäöüß]+ )?[a-zäöüß]+n"),  # übrig bleiben
     "adj": re.compile(r"[a-zäöüß]+"),
     "adv": re.compile(r"[a-zäöüß]+( [a-zäöüß]+)?"),
 }

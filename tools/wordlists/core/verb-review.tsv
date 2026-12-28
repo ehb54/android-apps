@@ -35,7 +35,7 @@ bringen	keep	bringen	bring	bringt, brachte, hat gebracht
 dürfen	keep	dürfen	be allowed	darf, durfte, hat gedurft	
 tragen	keep	tragen	carry	trägt, trug, hat getragen	also wear
 kennen	keep	kennen	be familiar with	kennt, kannte, hat gekannt	wissen has know
-meinen	keep	meinen	mean	meint, meinte, hat gemeint	bedeuten has signify
+meinen	keep	meinen	suppose	meint, meinte, hat gemeint	bedeuten has signify
 beginnen	keep	beginnen	begin	beginnt, begann, hat begonnen	anfangen has start
 legen	keep	legen	lay	legt, legte, hat gelegt	
 fallen	keep	fallen	fall	fällt, fiel, ist gefallen	
@@ -88,7 +88,7 @@ freuen	keep	sich freuen	be glad	freut sich, freute sich, hat sich gefreut
 merken	keep	merken	notice	merkt, merkte, hat gemerkt	
 singen	keep	singen	sing	singt, sang, hat gesungen	
 wenden	keep	wenden	turn	wendet, wandte, hat gewandt	also wendete, gewendet
-bemerken	keep	bemerken	remark	bemerkt, bemerkte, hat bemerkt	also notice (merken has it)
+bemerken	keep	bemerken	spot	bemerkt, bemerkte, hat bemerkt	also notice (merken has it)
 erklären	keep	erklären	explain	erklärt, erklärte, hat erklärt	
 versuchen	keep	versuchen	try	versucht, versuchte, hat versucht	
 schütteln	keep	schütteln	shake	schüttelt, schüttelte, hat geschüttelt	
@@ -130,7 +130,7 @@ greifen	keep	greifen	reach for	greift, griff, hat gegriffen
 blicken	keep	blicken	glance	blickt, blickte, hat geblickt	
 verlangen	keep	verlangen	demand	verlangt, verlangte, hat verlangt	
 fortfahren	keep	fortfahren	continue	fährt fort, fuhr fort, hat fortgefahren	sense of going on (speaking)
-empfinden	keep	empfinden	perceive	empfindet, empfand, hat empfunden	wahrnehmen may want perceive
+empfinden	keep	empfinden	feel deeply	empfindet, empfand, hat empfunden	wahrnehmen may want perceive
 schauen	keep	schauen	look	schaut, schaute, hat geschaut	
 nicken	keep	nicken	nod	nickt, nickte, hat genickt	
 zurückkehren	keep	zurückkehren	return	kehrt zurück, kehrte zurück, ist zurückgekehrt	
@@ -179,9 +179,9 @@ geraten	keep	geraten	end up	gerät, geriet, ist geraten
 aufnehmen	keep	aufnehmen	take up	nimmt auf, nahm auf, hat aufgenommen	
 erleben	keep	erleben	experience	erlebt, erlebte, hat erlebt	
 empfangen	keep	empfangen	receive guests	empfängt, empfing, hat empfangen	erhalten has receive
-bedeuten	keep	bedeuten	signify	bedeutet, bedeutete, hat bedeutet	meinen has mean
+bedeuten	keep	bedeuten	mean	bedeutet, bedeutete, hat bedeutet	meinen has mean
 zucken	keep	zucken	twitch	zuckt, zuckte, hat gezuckt	
-bieten	keep	bieten	offer	bietet, bot, hat geboten	anbieten may want offer
+bieten	keep	bieten	provide	bietet, bot, hat geboten	anbieten may want offer
 gelingen	keep	gelingen	succeed	gelingt, gelang, ist gelungen	
 packen	keep	packen	grab	packt, packte, hat gepackt	also pack
 heiraten	keep	heiraten	marry	heiratet, heiratete, hat geheiratet	
@@ -207,7 +207,7 @@ klirren	keep	klirren	clink	klirrt, klirrte, hat geklirrt
 sichern	keep	sichern	secure	sichert, sicherte, hat gesichert	
 beleben	keep	beleben	enliven	belebt, belebte, hat belebt	
 hersein	drop				tagger artifact (her + sein, written apart: es ist lange her)
-scheuen	keep	scheuen	shun	scheut, scheute, hat gescheut	
+scheuen	keep	scheuen	shy away from	scheut, scheute, hat gescheut	
 putzen	keep	putzen	clean	putzt, putzte, hat geputzt	
 schwatzen	keep	schwatzen	chatter	schwatzt, schwatzte, hat geschwatzt	
 beschwören	keep	beschwören	implore	beschwört, beschwor, hat beschworen	
@@ -328,7 +328,7 @@ ehren	keep	ehren	honor	ehrt, ehrte, hat geehrt
 wiederfinden	keep	wiederfinden	find again	findet wieder, fand wieder, hat wiedergefunden	
 nötigen	keep	nötigen	compel	nötigt, nötigte, hat genötigt	
 verhalten	keep	sich verhalten	conduct oneself	verhält sich, verhielt sich, hat sich verhalten	
-begehren	keep	begehren	covet	begehrt, begehrte, hat begehrt	
+begehren	keep	begehren	desire	begehrt, begehrte, hat begehrt	
 stopfen	keep	stopfen	stuff	stopft, stopfte, hat gestopft	
 lohnen	keep	sich lohnen	be worthwhile	lohnt sich, lohnte sich, hat sich gelohnt	
 anerkennen	keep	anerkennen	acknowledge	erkennt an, erkannte an, hat anerkannt	
@@ -476,7 +476,7 @@ quälen	keep	quälen	torment	quält, quälte, hat gequält
 gefallen	keep	gefallen	please	gefällt, gefiel, hat gefallen	es gefällt mir = I like it
 stützen	keep	stützen	prop up	stützt, stützte, hat gestützt	
 aufgeben	keep	aufgeben	give up	gibt auf, gab auf, hat aufgegeben	
-bereiten	keep	bereiten	prepare	bereitet, bereitete, hat bereitet	vorbereiten needs another gloss
+bereiten	keep	bereiten	make ready	bereitet, bereitete, hat bereitet	vorbereiten needs another gloss
 wecken	keep	wecken	wake	weckt, weckte, hat geweckt	transitive
 neigen	keep	neigen	incline	neigt, neigte, hat geneigt	
 lächeln	keep	lächeln	smile	lächelt, lächelte, hat gelächelt	
@@ -495,7 +495,7 @@ wehren	keep	sich wehren	resist	wehrt sich, wehrte sich, hat sich gewehrt
 behandeln	keep	behandeln	treat	behandelt, behandelte, hat behandelt	
 verfolgen	keep	verfolgen	pursue	verfolgt, verfolgte, hat verfolgt	
 willen	drop				wrong lemma (wollen)
-gebären	keep	gebären	give birth	gebiert, gebar, hat geboren	gebärt also used today
+gebären	keep	gebären	give birth	gebärt, gebar, hat geboren	gebärt also used today
 betreten	keep	betreten	set foot in	betritt, betrat, hat betreten	eintreten has enter
 entscheiden	keep	entscheiden	decide	entscheidet, entschied, hat entschieden	
 erblicken	keep	erblicken	catch sight of	erblickt, erblickte, hat erblickt	
@@ -515,7 +515,7 @@ wiederkommen	keep	wiederkommen	come again	kommt wieder, kam wieder, ist wiederge
 dastehen	keep	dastehen	stand there	steht da, stand da, hat dagestanden	southern ist dagestanden
 einladen	keep	einladen	invite	lädt ein, lud ein, hat eingeladen	
 grüßen	keep	grüßen	greet	grüßt, grüßte, hat gegrüßt	
-vornehmen	keep	sich vornehmen	intend	nimmt sich vor, nahm sich vor, hat sich vorgenommen	
+vornehmen	keep	sich vornehmen	make a resolution	nimmt sich vor, nahm sich vor, hat sich vorgenommen	
 mitbringen	keep	mitbringen	bring along	bringt mit, brachte mit, hat mitgebracht	
 verzeihen	keep	verzeihen	forgive	verzeiht, verzieh, hat verziehen	
 auffallen	keep	auffallen	stand out	fällt auf, fiel auf, ist aufgefallen	es fiel mir auf = it struck me
@@ -543,7 +543,7 @@ befehlen	keep	befehlen	command	befiehlt, befahl, hat befohlen
 achten	keep	achten	respect	achtet, achtete, hat geachtet	achten auf = pay attention to
 hingehen	keep	hingehen	go there	geht hin, ging hin, ist hingegangen	
 versichern	keep	versichern	assure	versichert, versicherte, hat versichert	also insure
-horchen	keep	horchen	hark	horcht, horchte, hat gehorcht	listen hard
+horchen	keep	horchen	listen closely	horcht, horchte, hat gehorcht	listen hard
 starren	keep	starren	stare	starrt, starrte, hat gestarrt	
 feiern	keep	feiern	celebrate	feiert, feierte, hat gefeiert	
 ausbrechen	keep	ausbrechen	break out	bricht aus, brach aus, ist ausgebrochen	
@@ -568,7 +568,7 @@ wandern	keep	wandern	hike	wandert, wanderte, ist gewandert	also wander
 bestellen	keep	bestellen	order	bestellt, bestellte, hat bestellt	
 aufschlagen	keep	aufschlagen	open up	schlägt auf, schlug auf, hat aufgeschlagen	eyes or a book; also pitch a tent
 zurufen	keep	zurufen	call out to	ruft zu, rief zu, hat zugerufen	
-versinken	keep	versinken	submerge	versinkt, versank, ist versunken	sinken has sink; versunken = absorbed
+versinken	keep	versinken	sink into	versinkt, versank, ist versunken	sinken has sink; versunken = absorbed
 entfernen	keep	entfernen	remove	entfernt, entfernte, hat entfernt	sich entfernen = go away
 rücken	keep	rücken	shift	rückt, rückte, ist gerückt	hat gerückt when moving something
 gleiten	keep	gleiten	glide	gleitet, glitt, ist geglitten	
@@ -675,13 +675,13 @@ spannen	keep	spannen	tighten	spannt, spannte, hat gespannt
 strömen	keep	strömen	stream	strömt, strömte, ist geströmt	
 stürmen	keep	stürmen	storm	stürmt, stürmte, ist gestürmt	
 regnen	keep	regnen	rain	regnet, regnete, hat geregnet	
-versäumen	keep	versäumen	neglect	versäumt, versäumte, hat versäumt	also miss (a chance)
+versäumen	keep	versäumen	miss out on	versäumt, versäumte, hat versäumt	also miss (a chance)
 gethan	drop				wrong lemma (tun)
 vollenden	keep	vollenden	complete	vollendet, vollendete, hat vollendet	
 scherzen	keep	scherzen	joke	scherzt, scherzte, hat gescherzt	
 wiedersehen	keep	wiedersehen	see again	sieht wieder, sah wieder, hat wiedergesehen	
 verpflichten	keep	verpflichten	oblige	verpflichtet, verpflichtete, hat verpflichtet	
-wahrnehmen	keep	wahrnehmen	become aware of	nimmt wahr, nahm wahr, hat wahrgenommen	perceive is empfinden, discern vernehmen
+wahrnehmen	keep	wahrnehmen	perceive	nimmt wahr, nahm wahr, hat wahrgenommen	perceive is empfinden, discern vernehmen
 übergeben	keep	übergeben	hand over	übergibt, übergab, hat übergeben	
 betrügen	keep	betrügen	cheat	betrügt, betrog, hat betrogen	
 vermuten	keep	vermuten	presume	vermutet, vermutete, hat vermutet	
@@ -720,7 +720,7 @@ gegessen	drop				wrong lemma (essen)
 entgehen	keep	entgehen	escape	entgeht, entging, ist entgangen	
 sin	drop				wrong lemma (sein)
 widmen	keep	widmen	dedicate	widmet, widmete, hat gewidmet	
-besetzen	keep	besetzen	take possession	besetzt, besetzte, hat besetzt	occupy is einnehmen
+besetzen	keep	besetzen	occupy	besetzt, besetzte, hat besetzt	occupy is einnehmen
 fesseln	keep	fesseln	shackle	fesselt, fesselte, hat gefesselt	also captivate
 verdanken	keep	verdanken	owe	verdankt, verdankte, hat verdankt	jemandem etwas verdanken
 klettern	keep	klettern	clamber	klettert, kletterte, ist geklettert	climb is steigen
@@ -758,10 +758,10 @@ huschen	keep	huschen	flit	huscht, huschte, ist gehuscht
 rannen	drop				wrong lemma (rennen)
 vertreten	keep	vertreten	represent	vertritt, vertrat, hat vertreten	also stand in for
 mitmachen	keep	mitmachen	join in	macht mit, machte mit, hat mitgemacht	
-ausmachen	keep	ausmachen	switch off	macht aus, machte aus, hat ausgemacht	also agree on, matter
+ausmachen	keep	ausmachen	agree on	macht aus, machte aus, hat ausgemacht	also agree on, matter
 unterrichten	keep	unterrichten	instruct	unterrichtet, unterrichtete, hat unterrichtet	
 emporsteigen	keep	emporsteigen	rise up	steigt empor, stieg empor, ist emporgestiegen	
-zuwerfen	keep	zuwerfen	toss	wirft zu, warf zu, hat zugeworfen	
+zuwerfen	keep	zuwerfen	throw to	wirft zu, warf zu, hat zugeworfen	
 empfehen	drop				wrong lemma (empfinden)
 verleihen	keep	verleihen	lend	verleiht, verlieh, hat verliehen	also bestow, award
 hegen	keep	hegen	harbor	hegt, hegte, hat gehegt	
@@ -825,7 +825,7 @@ streifen	keep	streifen	brush against	streift, streifte, hat gestreift	also roam 
 versagen	keep	versagen	fail	versagt, versagte, hat versagt	
 weitergehen	keep	weitergehen	go on	geht weiter, ging weiter, ist weitergegangen	
 begehen	keep	begehen	commit	begeht, beging, hat begangen	
-anbieten	keep	anbieten	proffer	bietet an, bot an, hat angeboten	offer is bieten
+anbieten	keep	anbieten	offer	bietet an, bot an, hat angeboten	offer is bieten
 dulden	keep	dulden	tolerate	duldet, duldete, hat geduldet	
 rauschen	keep	rauschen	rustle	rauscht, rauschte, hat gerauscht	
 abbrechen	keep	abbrechen	break off	bricht ab, brach ab, hat abgebrochen	
@@ -837,12 +837,12 @@ locken	keep	locken	lure	lockt, lockte, hat gelockt
 siehen	drop				wrong lemma (sehen)
 niederlassen	keep	sich niederlassen	settle	lässt sich nieder, ließ sich nieder, hat sich niedergelassen	
 aufstellen	keep	aufstellen	set up	stellt auf, stellte auf, hat aufgestellt	
-vorbereiten	keep	vorbereiten	get ready	bereitet vor, bereitete vor, hat vorbereitet	prepare is bereiten
+vorbereiten	keep	vorbereiten	prepare	bereitet vor, bereitete vor, hat vorbereitet	prepare is bereiten
 strahlen	keep	strahlen	beam	strahlt, strahlte, hat gestrahlt	
 benutzen	keep	benutzen	use	benutzt, benutzte, hat benutzt	
 verheiraten	keep	verheiraten	marry off	verheiratet, verheiratete, hat verheiratet	marry is heiraten
 fortgehen	keep	fortgehen	go away	geht fort, ging fort, ist fortgegangen	
-auffahren	keep	auffahren	start up	fährt auf, fuhr auf, ist aufgefahren	jump up with a start
+auffahren	keep	auffahren	give a start	fährt auf, fuhr auf, ist aufgefahren	jump up with a start
 abwenden	keep	sich abwenden	turn away	wendet sich ab, wandte sich ab, hat sich abgewandt	
 beben	keep	beben	quake	bebt, bebte, hat gebebt	
 ersticken	keep	ersticken	suffocate	erstickt, erstickte, ist erstickt	
@@ -870,7 +870,7 @@ loben	keep	loben	praise	lobt, lobte, hat gelobt
 abwarten	keep	abwarten	await	wartet ab, wartete ab, hat abgewartet	
 üben	keep	üben	practice	übt, übte, hat geübt	
 zurückbleiben	keep	zurückbleiben	stay behind	bleibt zurück, blieb zurück, ist zurückgeblieben	
-passieren	keep	passieren	pass through	passiert, passierte, hat passiert	also happen (ist passiert), left to geschehen
+passieren	keep	passieren	happen to	passiert, passierte, ist passiert	also happen (ist passiert), left to geschehen
 auflachen	keep	auflachen	give a laugh	lacht auf, lachte auf, hat aufgelacht	
 verlegen	keep	verlegen	relocate	verlegt, verlegte, hat verlegt	also mislay
 verlieben	keep	sich verlieben	fall in love	verliebt sich, verliebte sich, hat sich verliebt	
@@ -1017,7 +1017,7 @@ aussteigen	keep	aussteigen	get off	steigt aus, stieg aus, ist ausgestiegen
 besessen	drop				wrong lemma (besitzen)
 aussuchen	keep	aussuchen	pick out	sucht aus, suchte aus, hat ausgesucht	
 sangen	drop				wrong lemma (singen)
-schwenken	keep	schwenken	swivel	schwenkt, schwenkte, hat geschwenkt	also wave (a hat); turn (ist geschwenkt)
+schwenken	keep	schwenken	wave around	schwenkt, schwenkte, hat geschwenkt	also wave (a hat); turn (ist geschwenkt)
 taugen	keep	taugen	be any good	taugt, taugte, hat getaugt	
 heßen	drop				wrong lemma (hassen)
 erstehen	keep	erstehen	purchase	ersteht, erstand, hat erstanden	also arise (ist erstanden)
@@ -1039,7 +1039,7 @@ andeuten	keep	andeuten	hint at	deutet an, deutete an, hat angedeutet
 zusammenschlagen	keep	zusammenschlagen	strike together	schlägt zusammen, schlug zusammen, hat zusammengeschlagen	die Hände zusammenschlagen; also beat up
 überreichen	keep	überreichen	present	überreicht, überreichte, hat überreicht	
 zeugen	keep	zeugen	bear witness	zeugt, zeugte, hat gezeugt	von etwas zeugen; also beget
-vorhaben	keep	vorhaben	have in mind	hat vor, hatte vor, hat vorgehabt	leaves plan for planen
+vorhaben	keep	vorhaben	intend	hat vor, hatte vor, hat vorgehabt	leaves plan for planen
 bemächtigen	keep	sich bemächtigen	take hold of	bemächtigt sich, bemächtigte sich, hat sich bemächtigt	with genitive
 summen	keep	summen	hum	summt, summte, hat gesummt	also buzz
 vorlegen	keep	vorlegen	submit	legt vor, legte vor, hat vorgelegt	
@@ -1074,7 +1074,7 @@ weggehen	keep	weggehen	walk away	geht weg, ging weg, ist weggegangen	fortgehen h
 entnehmen	keep	entnehmen	take from	entnimmt, entnahm, hat entnommen	also gather from (infer)
 jubeln	keep	jubeln	cheer	jubelt, jubelte, hat gejubelt	
 kommn	drop				wrong lemma (kommen)
-zutrauen	keep	zutrauen	credit with	traut zu, traute zu, hat zugetraut	jemandem etwas zutrauen
+zutrauen	keep	zutrauen	think capable of	traut zu, traute zu, hat zugetraut	jemandem etwas zutrauen
 verweigern	keep	verweigern	refuse to give	verweigert, verweigerte, hat verweigert	sich weigern has refuse
 bannen	keep	bannen	banish	bannt, bannte, hat gebannt	gebannt = spellbound
 taumeln	keep	taumeln	stagger	taumelt, taumelte, ist getaumelt	
@@ -1117,7 +1117,7 @@ zögern	keep	zögern	hesitate	zögert, zögerte, hat gezögert
 schimmern	keep	schimmern	shimmer	schimmert, schimmerte, hat geschimmert	
 einschlafen	keep	einschlafen	fall asleep	schläft ein, schlief ein, ist eingeschlafen	
 mustern	keep	mustern	scrutinize	mustert, musterte, hat gemustert	
-gewahren	keep	gewahren	espy	gewahrt, gewahrte, hat gewahrt	
+gewahren	keep	gewahren	suddenly notice	gewahrt, gewahrte, hat gewahrt	
 jammern	keep	jammern	wail	jammert, jammerte, hat gejammert	
 klammern	keep	sich klammern	cling	klammert sich, klammerte sich, hat sich geklammert	
 erlöschen	keep	erlöschen	be extinguished	erlischt, erlosch, ist erloschen	

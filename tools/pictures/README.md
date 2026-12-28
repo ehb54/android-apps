@@ -141,3 +141,23 @@ riding off or riding up. Same model, settings and review as the core list.
 
 Each list gets `<Title> pictures ERNIE.zip` and `<Title> verb pictures
 ERNIE.zip` as new quizzes; its emoji `<Title> pictures.zip` is unchanged.
+
+## The re-check (December 2026)
+
+Every picture was looked at again beside its word and gloss. 94 of the drawn
+ones were redrawn because they showed something else or drew it wrong (a mole
+with bear's ears, a zither that was a koto, a swimmer with a leg growing out of
+the shoulder), all with a new prompt; `picks.tsv` holds the new picks. 31 emoji
+that show another thing than the word were taken off the emoji lists, and one was
+added (Zylinder, the top hat). What helped when a prompt kept failing:
+
+- Showing the word in use instead of alone: hands plucking a zither, a man
+  behind a curtain with a hand behind his ear (behorchen).
+- Leaving out the part the model gets wrong: a lynx's head and chest has no
+  tail to draw too long.
+- Naming a well-known shape: a club "shaped like a bowling pin".
+- Saying what is where: "at the back half of a cow", "the middle block at the
+  very top colored orange".
+
+Goethe's Narzisse has a pick but is no longer on its word list, so
+`Goethe pictures ERNIE.zip` has 203 pictures.

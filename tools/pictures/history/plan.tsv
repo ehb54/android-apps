@@ -296,7 +296,7 @@ Steigerung	noun	no		abstract
 Benennung	noun	no		abstract
 Erhöhung	noun	no		abstract
 Bedarf	noun	no		abstract
-Broschüre	noun	yes	a thin stapled booklet with a soft bright blue paper cover patterned with orange circles, lying slightly open	near: Journal, Rundschreiben, Band
+Broschüre	noun	yes	a thin folded leaflet standing half open like a small booklet, with colored photos and grey lines on its pages	near: Journal, Rundschreiben, Band
 Augenzeuge	noun	no		relational
 Urheber	noun	no		relational
 Durchmesser	noun	no		measure
@@ -430,7 +430,7 @@ Erwähnung	noun	no		abstract (speech)
 Zählung	noun	no		abstract
 Farmer	noun	yes	a man with sandy hair and a sunburnt face, a farmer in a wide straw hat, checked shirt and blue dungarees, holding a pitchfork	near: Ackerbauer, Ansiedler, Kolonist, Viehzucht
 Kriegsminister	noun	no		role has no plain sign
-Hebel	noun	scene	a man with short black hair pressing down on one end of a long wooden pole resting on a small stone, lifting a heavy grey boulder at the other end	near: Kurbel, Vorrichtung; sense lever per gloss
+Hebel	noun	scene	a long wooden plank balanced on a small triangular block like a seesaw, a man on the left pushing his end down with both hands, a heavy boulder lifted into the air on the right end	near: Kurbel, Vorrichtung; sense lever per gloss
 Abschrift	noun	no		abstract (a copied text)
 Friedensvertrag	noun	no		abstract
 Südwesten	noun	no		abstract (direction)
@@ -1033,7 +1033,7 @@ erweitern	verb	no		abstract
 ausbilden	verb	no		abstract
 bekämpfen	verb	no		abstract
 scheitern	verb	no		abstract
-landen	verb	scene	a young man with shaggy red hair and a red beard jumping from a wooden rowing boat onto a sandy beach, the boat's bow just touching the shore, waves behind	near: segeln, eintreffen
+landen	verb	scene	a white passenger jet seen from the side touching down on a runway, nose slightly raised, rear wheels on the ground with small puffs of smoke	near: segeln, eintreffen
 verstärken	verb	no		abstract
 festsetzen	verb	no		abstract
 organisieren	verb	no		abstract
@@ -1247,7 +1247,7 @@ beendigen	verb	no		abstract
 transportieren	verb	scene	a brown horse pulling a wooden cart loaded with crates and barrels along a dirt road, driven by an older man with grey hair and a ginger beard holding the reins	near: befördern
 vervollkommnen	verb	no		abstract
 verherrlichen	verb	no		abstract
-entkommen	verb	scene	a young man with messy blond hair climbing down from a high stone tower window on a rope of knotted striped bedsheets, looking back over his shoulder	near: entspringen
+entkommen	verb	scene	a prisoner in striped clothes climbing down a rope of knotted sheets from a barred tower window, both hands on the rope	near: entspringen
 fortbestehen	verb	no		abstract
 verwüsten	verb	no		result only
 beigeben	verb	no		abstract

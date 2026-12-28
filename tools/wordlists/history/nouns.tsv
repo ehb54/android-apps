@@ -1,6 +1,6 @@
 lemma	article	plural	english	emoji
 Armenier	der	Armenier	Armenian	
-Gefecht	das	Gefechte	engagement	
+Gefecht	das	Gefechte	combat	
 Geschwader	das	Geschwader	squadron	
 Expedition	die	Expeditionen	expedition	
 Linienschiff	das	Linienschiffe	ship of the line	
@@ -8,15 +8,15 @@ Marine	die		navy
 Einführung	die	Einführungen	introduction	
 Kongress	der	Kongresse	congress	
 Abbildung	die	Abbildungen	illustration	
-Kriegsschiff	das	Kriegsschiffe	warship	🚢
+Kriegsschiff	das	Kriegsschiffe	warship	
 Senat	der	Senate	senate	
-Anzahl	die		quantity	
+Anzahl	die		number	
 Anwendung	die	Anwendungen	application	
 Maßregel	die	Maßregeln	measure	
 Herstellung	die		manufacture	
 Beitrag	der	Beiträge	contribution	
 Abschnitt	der	Abschnitte	section	
-Reichskanzler	der	Reichskanzler	chancellor	
+Reichskanzler	der	Reichskanzler	Reich chancellor	
 Gründung	die	Gründungen	founding	
 Periode	die	Perioden	period	
 Fregatte	die	Fregatten	frigate	
@@ -29,7 +29,7 @@ Gesetzgebung	die		legislation
 Gewerkschaft	die	Gewerkschaften	trade union	
 Verbesserung	die	Verbesserungen	improvement	
 Belagerung	die	Belagerungen	siege	
-Durchführung	die		execution	
+Durchführung	die		implementation	
 Verstärkung	die	Verstärkungen	reinforcement	
 Buchdrucker	der	Buchdrucker	book printer	
 Befestigung	die	Befestigungen	fortification	
@@ -41,7 +41,7 @@ Portugiese	der	Portugiesen	Portuguese
 Islam	der		Islam	
 Entstehung	die		origin	
 Epoche	die	Epochen	epoch	
-Archiv	das	Archive	archive	🗄️
+Archiv	das	Archive	archive	
 Missionar	der	Missionare	missionary	
 Reform	die	Reformen	reform	
 Kriegführung	die		warfare	
@@ -51,6 +51,7 @@ Staatsmann	der	Staatsmänner	statesman
 Arbeiterin	die	Arbeiterinnen	female worker	
 Verbreitung	die		spread	
 Artillerie	die		artillery	
+Kenntnis	die	Kenntnisse	knowledge	
 Botschafter	der	Botschafter	ambassador	
 Batterie	die	Batterien	battery	
 Tendenz	die	Tendenzen	tendency	
@@ -71,7 +72,7 @@ Abhandlung	die	Abhandlungen	treatise
 Überlieferung	die	Überlieferungen	tradition	
 Agitation	die		agitation	
 Oberbefehl	der		supreme command	
-Förderung	die		promotion	
+Förderung	die		advancement	
 Generalversammlung	die	Generalversammlungen	general assembly	
 Mongole	der	Mongolen	Mongol	
 Dynastie	die	Dynastien	dynasty	
@@ -107,7 +108,7 @@ Phalanx	die	Phalangen	phalanx
 Halbinsel	die	Halbinseln	peninsula	
 Schaffung	die		creation	
 Ausfuhr	die	Ausfuhren	export	
-Vorstand	der	Vorstände	chairman	
+Vorstand	der	Vorstände	executive board	
 Vertretung	die	Vertretungen	representation	
 Streitigkeit	die	Streitigkeiten	dispute	
 Statistik	die	Statistiken	statistics	
@@ -145,7 +146,6 @@ Zunahme	die	Zunahmen	increase
 Landgraf	der	Landgrafen	landgrave	
 Beteiligung	die	Beteiligungen	participation	
 Seeherrschaft	die		naval supremacy	
-Komitee	das	Komitees	committee	
 Dampfmaschine	die	Dampfmaschinen	steam engine	
 Verständigung	die	Verständigungen	understanding	
 Entwurf	der	Entwürfe	draft	
@@ -157,7 +157,7 @@ Denkschrift	die	Denkschriften	memorandum
 Seemeile	die	Seemeilen	nautical mile	
 Kaiserzeit	die		imperial era	
 Übersicht	die	Übersichten	overview	
-Befehlshaber	der	Befehlshaber	commanding officer	
+Befehlshaber	der	Befehlshaber	commander	
 Zentrum	das	Zentren	center	
 Mitwirkung	die		involvement	
 Bundestag	der	Bundestage	federal diet	
@@ -186,7 +186,7 @@ Tonne	die	Tonnen	ton
 Abstimmung	die	Abstimmungen	vote	
 Zusammenstoß	der	Zusammenstöße	clash	
 Hauptquartier	das	Hauptquartiere	headquarters	
-Anschluss	der	Anschlüsse	annexation	
+Anschluss	der	Anschlüsse	connection	
 Zusatz	der	Zusätze	addition	
 Demokratie	die	Demokratien	democracy	
 Unabhängigkeit	die		independence	
@@ -206,7 +206,7 @@ Antike	die		classical antiquity
 Zusammensetzung	die	Zusammensetzungen	composition	
 Friedensverhandlung	die	Friedensverhandlungen	peace negotiation	
 Beurteilung	die	Beurteilungen	assessment	
-Befugnis	die	Befugnisse	authorization	
+Befugnis	die	Befugnisse	authority	
 Historiker	der	Historiker	historian	
 Handbuch	das	Handbücher	handbook	
 Leistungsfähigkeit	die		capability	
@@ -216,7 +216,7 @@ Genehmigung	die	Genehmigungen	permit
 Teilung	die	Teilungen	partition	
 Ergänzung	die	Ergänzungen	supplement	
 Bekämpfung	die		combating	
-Ausschuss	der	Ausschüsse	panel	
+Ausschuss	der	Ausschüsse	committee	
 Übernahme	die	Übernahmen	takeover	
 Aufstellung	die	Aufstellungen	deployment	
 Orient	der		Orient	
@@ -268,7 +268,7 @@ Veröffentlichung	die	Veröffentlichungen	publication
 Seehandel	der		maritime trade	
 Einteilung	die	Einteilungen	subdivision	
 Reliquie	die	Reliquien	relic	
-Hinrichtung	die	Hinrichtungen	judicial execution	
+Hinrichtung	die	Hinrichtungen	execution	
 Blockade	die	Blockaden	blockade	
 Synode	die	Synoden	synod	
 Entdecker	der	Entdecker	discoverer	
@@ -300,7 +300,7 @@ Broschüre	die	Broschüren	pamphlet
 Augenzeuge	der	Augenzeugen	eyewitness	
 Urheber	der	Urheber	originator	
 Durchmesser	der	Durchmesser	diameter	
-Beförderung	die	Beförderungen	advancement	
+Beförderung	die	Beförderungen	promotion	
 Landtag	der	Landtage	state parliament	
 Reibung	die	Reibungen	friction	
 Gesandte	der	Gesandten	envoy	
@@ -393,7 +393,7 @@ Symbolik	die		symbolism
 Patrizier	der	Patrizier	patrician	
 Kommunismus	der		communism	
 Südosten	der		southeast	
-Abdruck	der	Abdrucke	reprint	
+Abdruck	der	Abdrucke	printing	
 Dominikaner	der	Dominikaner	Dominican	
 Herabsetzung	die	Herabsetzungen	lowering	
 Kolonist	der	Kolonisten	colonist	
@@ -444,7 +444,6 @@ Milliarde	die	Milliarden	billion
 Nordosten	der		northeast	
 Farm	die	Farmen	farm	
 Ausgangspunkt	der	Ausgangspunkte	starting point	
-Erzeugung	die		generation	
 Anarchie	die		anarchy	
 Geldmittel	die		financial means	
 Kategorie	die	Kategorien	category	
@@ -462,7 +461,7 @@ Unterstand	der	Unterstände	dugout
 Niederwerfung	die		crushing	
 Auslegung	die	Auslegungen	interpretation	
 Seeverkehr	der		maritime traffic	
-Pressefreiheit	die		press freedom	
+Pressefreiheit	die		freedom of the press	
 Beiname	der	Beinamen	epithet	
 Briefwechsel	der	Briefwechsel	exchange of letters	
 Gliederung	die	Gliederungen	structuring	
@@ -505,7 +504,7 @@ Herbeiführung	die		bringing about
 Abgang	der	Abgänge	departure	
 Intervention	die	Interventionen	intervention	
 Ausschreitung	die	Ausschreitungen	excess	
-Abfall	der	Abfälle	defection	
+Abfall	der		defection	
 Bedrohung	die	Bedrohungen	threat	
 Attentat	das	Attentate	assassination attempt	
 Eigentümlichkeit	die	Eigentümlichkeiten	peculiarity	
@@ -517,7 +516,6 @@ Epos	das	Epen	epic
 Abmessung	die	Abmessungen	dimension	
 Liberalismus	der		liberalism	
 Korporation	die	Korporationen	corporation	
-Ausleger	der	Ausleger	interpreter	
 Kriegszustand	der		state of war	
 Reaktion	die	Reaktionen	reaction	
 Nachtrag	der	Nachträge	addendum	
@@ -562,7 +560,7 @@ Diakon	der	Diakone	deacon
 Kreuzer	der	Kreuzer	cruiser	
 Gattung	die	Gattungen	kind	
 Vorgeschichte	die		prehistory	
-Verletzung	die	Verletzungen	violation	
+Verletzung	die	Verletzungen	injury	
 Volksstamm	der	Volksstämme	tribe	
 Handhabung	die		handling	
 Umwandlung	die	Umwandlungen	transformation	
@@ -581,7 +579,7 @@ Normanne	der	Normannen	Norman
 Proletariat	das		proletariat	
 Bergbau	der		mining	
 Kaisertum	das	Kaisertümer	emperorship	
-Konzeption	die	Konzeptionen	concept	
+Konzeption	die	Konzeptionen	conception	
 Verschwörung	die	Verschwörungen	conspiracy	
 Zugeständnis	das	Zugeständnisse	concession	
 Bestrafung	die	Bestrafungen	punishment	
@@ -632,7 +630,7 @@ Reichsregierung	die		imperial government
 Mechanik	die		mechanics	
 Beschädigung	die	Beschädigungen	damage	
 Dividende	die	Dividenden	dividend	
-Fußvolk	das		infantry	
+Fußvolk	das		foot soldiers	
 Rechtsgelehrte	der	Rechtsgelehrten	legal scholar	
 Vertrieb	der		sales	
 Vollständigkeit	die		completeness	
@@ -698,9 +696,9 @@ Hauptmasse	die	Hauptmassen	bulk
 Wegfall	der		discontinuation	
 Rundschreiben	das	Rundschreiben	circular	
 Astrologie	die		astrology	
-Tiefgang	der		draught	
+Tiefgang	der		ship's draft	
 Neuerung	die	Neuerungen	innovation	
-Demonstration	die	Demonstrationen	demonstration	🪧
+Demonstration	die	Demonstrationen	demonstration	
 Bekanntmachung	die	Bekanntmachungen	announcement	
 Gegenstoß	der	Gegenstöße	counterattack	
 Biograph	der	Biographen	biographer	
@@ -721,11 +719,11 @@ Kleinstaat	der	Kleinstaaten	small state
 Dogmatik	die		dogmatics	
 Sittenlosigkeit	die		immorality	
 Verkehrsweg	der	Verkehrswege	transport route	
-Quantität	die	Quantitäten	amount	
+Quantität	die	Quantitäten	quantity	
 Besteuerung	die		taxation	
 Zeitrechnung	die	Zeitrechnungen	chronology	
 Struktur	die	Strukturen	structure	
-Inhaber	der	Inhaber	proprietor	
+Inhaber	der	Inhaber	holder	
 Einkünfte	die		earnings	
 Staatskasse	die	Staatskassen	treasury	
 Nachbarstaat	der	Nachbarstaaten	neighboring state	
@@ -745,13 +743,12 @@ Gesetzgeber	der	Gesetzgeber	legislator
 Friedenszeit	die	Friedenszeiten	peacetime	
 Kapitulation	die	Kapitulationen	capitulation	
 Würdigung	die	Würdigungen	appreciation	
-Heranziehung	die		enlistment	
 Seeschiff	das	Seeschiffe	seagoing ship	
-Departement	das	Departements	département	
+Departement	das	Departements	French department	
 Einigkeit	die		unity	
 Vorlage	die	Vorlagen	bill	
 Wörterbuch	das	Wörterbücher	dictionary	
-Machthaber	der	Machthaber	potentate	
+Machthaber	der	Machthaber	person in power	
 Vermeidung	die		avoidance	
 Demokrat	der	Demokraten	democrat	
 Erneuerung	die	Erneuerungen	renewal	
@@ -771,7 +768,7 @@ Regentschaft	die	Regentschaften	regency
 Mitarbeit	die		collaboration	
 Teilnehmer	der	Teilnehmer	participant	
 Grundstück	das	Grundstücke	plot of land	
-Denkweise	die	Denkweisen	mentality	
+Denkweise	die	Denkweisen	way of thinking	
 Atheismus	der		atheism	
 Durchbildung	die		full development	
 Dogma	das	Dogmen	dogma	
@@ -837,10 +834,10 @@ Billigkeit	die		fairness
 Uneinigkeit	die	Uneinigkeiten	disunity	
 Objekt	das	Objekte	object	
 Gleichstellung	die		equal status	
-Endpunkt	der	Endpunkte	terminus	
+Endpunkt	der	Endpunkte	end point	
 Definition	die	Definitionen	definition	
 Ausrottung	die		extermination	
-Verurteilung	die	Verurteilungen	conviction	
+Verurteilung	die	Verurteilungen	condemnation	
 Spielraum	der	Spielräume	leeway	
 Gleichheit	die		equality	
 Verbannung	die	Verbannungen	banishment	
@@ -967,7 +964,7 @@ Schätzung	die	Schätzungen	estimate
 Ablösung	die	Ablösungen	replacement	
 Sprengel	der	Sprengel	ecclesiastical district	
 Kupfer	das		copper	
-Absetzung	die	Absetzungen	deposition	
+Absetzung	die	Absetzungen	removal from office	
 Abstellung	die	Abstellungen	redress	
 Notstand	der	Notstände	state of emergency	
 Nachschub	der		resupply	
@@ -999,3 +996,6 @@ Index	der	Indexe	index
 Gesuch	das	Gesuche	request	
 Ackerbauer	der	Ackerbauern	arable farmer	
 Übersetzer	der	Übersetzer	translator	
+Wiedergeburt	die	Wiedergeburten	rebirth	
+Patriotismus	der		patriotism	
+Mythologie	die	Mythologien	mythology	

@@ -15,7 +15,7 @@ Sklavin	die	Sklavinnen	female slave
 Gemahl	der	Gemahle	husband	
 Goldschmied	der	Goldschmiede	goldsmith	
 Gevatter	der	Gevattern	godfather	
-Nixe	die	Nixen	water nymph	🧜‍♀️
+Nixe	die	Nixen	mermaid	🧜‍♀️
 Pate	der	Paten	godparent	
 Schlangenkönig	der	Schlangenkönige	snake king	
 Schatzkammer	die	Schatzkammern	treasury	
@@ -30,8 +30,8 @@ Königsschloss	das	Königsschlösser	royal castle
 Leichnam	der	Leichname	corpse	
 Schauplatz	der	Schauplätze	scene	
 Taler	der	Taler	thaler	
-Überlieferung	die	Überlieferungen	lore	
-Gemach	das	Gemächer	room	
+Überlieferung	die	Überlieferungen	tradition	
+Gemach	das	Gemächer	chamber	
 Nix	der	Nixe	merman	
 Hufeisen	das	Hufeisen	horseshoe	
 Glashütte	die	Glashütten	glassworks	
@@ -134,7 +134,7 @@ Zauberkraft	die	Zauberkräfte	magic power
 Zeche	die	Zechen	tab	
 Wechselbalg	der	Wechselbälger	changeling	
 Reim	der	Reime	rhyme	
-Beherrscher	der	Beherrscher	sovereign	
+Beherrscher	der	Beherrscher	ruler	
 Hirse	die		millet	
 Backtrog	der	Backtröge	kneading trough	
 Wams	das	Wämser	doublet	
@@ -171,22 +171,22 @@ Fährmann	der	Fährmänner	ferryman
 Geiz	der		stinginess	
 Schalk	der	Schalke	prankster	
 Stallknecht	der	Stallknechte	stable hand	
-Gottesacker	der	Gottesäcker	God's acre	
+Gottesacker	der	Gottesäcker	graveyard	
 Kätzchen	das	Kätzchen	kitten	
-Postillon	der	Postillone	postilion	
+Postillon	der	Postillone	stagecoach driver	
 Mühlstein	der	Mühlsteine	millstone	
 Silbergeld	das		silver money	
 Füllen	das	Füllen	foal	
 Lachs	der	Lachse	salmon	
 Hofstaat	der		royal household	
 Felsenwand	die	Felsenwände	rock face	
-Stallmeister	der	Stallmeister	equerry	
+Stallmeister	der	Stallmeister	stable master	
 Vertiefung	die	Vertiefungen	indentation	
-Eichhörnchen	das	Eichhörnchen	squirrel	🐿️
+Eichhörnchen	das	Eichhörnchen	squirrel	
 Zimmermann	der	Zimmerleute	carpenter	
 Schlosstor	das	Schlosstore	palace gate	
 Leib	der	Leiber	body	
-Bediente	der	Bedienten	footman	
+Bediente	der	Bedienten	servant	
 Spange	die	Spangen	clasp	
 Getreide	das		grain	
 Docht	der	Dochte	wick	
@@ -226,7 +226,7 @@ Felsenhöhle	die	Felsenhöhlen	rock cave
 Stute	die	Stuten	mare	
 Grausen	das		dread	
 Schabernack	der	Schabernacke	prank	
-Schlaftrunk	der	Schlaftrünke	sleeping draught	
+Schlaftrunk	der	Schlaftrünke	sleeping potion	
 Elster	die	Elstern	magpie	
 Hahnenschrei	der	Hahnenschreie	cockcrow	
 Siebenmeilenstiefel	der	Siebenmeilenstiefel	seven-league boot	
@@ -246,7 +246,7 @@ Zuber	der	Zuber	washtub
 Kriegsmann	der	Kriegsleute	man-at-arms	
 Wolfsgrube	die	Wolfsgruben	wolf pit	
 Betrügerei	die	Betrügereien	swindle	
-Heidelbeere	die	Heidelbeeren	bilberry	🫐
+Heidelbeere	die	Heidelbeeren	blueberry	🫐
 Haselstock	der	Haselstöcke	hazel stick	
 Hirtenknabe	der	Hirtenknaben	shepherd boy	
 Krämerin	die	Krämerinnen	peddler woman	
@@ -257,10 +257,10 @@ Lagerplatz	der	Lagerplätze	campsite
 Kieselstein	der	Kieselsteine	pebble	
 Freudengeschrei	das		shouts of joy	
 Zaum	der	Zäume	bridle	
-Bettelmann	der	Bettelmänner	beggar	
+Bettelmann	der	Bettelleute	beggar	
 Oberwelt	die		upper world	
 Siebenschläfer	der	Siebenschläfer	sleepyhead	
-Verwünschung	die	Verwünschungen	imprecation	
+Verwünschung	die	Verwünschungen	curse	
 Vorderfuß	der	Vorderfüße	forefoot	
 Heuschober	der	Heuschober	haystack	
 Hinterfuß	der	Hinterfüße	hind foot	
@@ -279,7 +279,7 @@ Marder	der	Marder	marten
 Kranich	der	Kraniche	crane	
 Schlossgarten	der	Schlossgärten	castle garden	
 Milchsuppe	die	Milchsuppen	milk soup	
-Brautwerber	der	Brautwerber	wooer	
+Brautwerber	der	Brautwerber	matchmaker	
 Felsenquelle	die	Felsenquellen	rock spring	
 Hochzeitssaal	der	Hochzeitssäle	wedding hall	
 Zurückkunft	die		return	
@@ -300,9 +300,9 @@ Vorwitz	der		impertinence
 Natter	die	Nattern	adder	
 Nachtzeit	die		nighttime	
 Spinnrocken	der	Spinnrocken	distaff	
-Backofen	der	Backöfen	baking oven	
+Backofen	der	Backöfen	oven	
 Knirps	der	Knirpse	little fellow	
-Erretter	der	Erretter	deliverer	
+Erretter	der	Erretter	rescuer	
 Wirbelwind	der	Wirbelwinde	whirlwind	🌪️
 Betrüger	der	Betrüger	swindler	
 Verdeck	das	Verdecke	deck	
@@ -346,7 +346,7 @@ Donnerbüchse	die	Donnerbüchsen	blunderbuss
 Trommelschläger	der	Trommelschläger	drummer	
 Abmahnung	die	Abmahnungen	warning	
 Bierkanne	die	Bierkannen	beer jug	
-Mummerei	die	Mummereien	mummery	
+Mummerei	die	Mummereien	masquerade	
 Lebensunterhalt	der		livelihood	
 Schneidergeselle	der	Schneidergesellen	journeyman tailor	
 Grauschimmel	der	Grauschimmel	gray horse	
@@ -424,9 +424,9 @@ Wetzstein	der	Wetzsteine	whetstone
 Buhlerin	die	Buhlerinnen	paramour	
 Diebsgesindel	das		pack of thieves	
 Zechbruder	der	Zechbrüder	drinking companion	
-Seil	das	Seile	rope	🪢
+Seil	das	Seile	rope	
 Scheuer	die	Scheuern	barn	
-Eigentümer	der	Eigentümer	proprietor	
+Eigentümer	der	Eigentümer	owner	
 Schnalle	die	Schnallen	buckle	
 Tanzplatz	der	Tanzplätze	dancing ground	
 Turban	der	Turbane	turban	👳
@@ -487,7 +487,7 @@ Zugbrücke	die	Zugbrücken	drawbridge
 Zehe	die	Zehen	toe	
 Christnacht	die		Christmas Eve	
 Saitenspiel	das		string music	
-Zinn	das		pewter	
+Zinn	das		tin	
 Blumenkranz	der	Blumenkränze	flower wreath	
 Verzauberung	die	Verzauberungen	enchantment	
 Schweinestall	der	Schweineställe	pigsty	
@@ -521,12 +521,12 @@ Springbrunnen	der	Springbrunnen	fountain
 Erdbeben	das	Erdbeben	earthquake	
 Mär	die	Mären	tale	
 Todesstunde	die	Todesstunden	hour of death	
-Wappenschild	der	Wappenschilde	escutcheon	
-Danksagung	die	Danksagungen	thanksgiving	
+Wappenschild	der	Wappenschilde	heraldic shield	
+Danksagung	die	Danksagungen	expression of thanks	
 Dorfkind	das	Dorfkinder	village child	
 Eichel	die	Eicheln	acorn	
 Weizenkorn	das	Weizenkörner	grain of wheat	
-Kirchenglocke	die	Kirchenglocken	church bell	🔔
+Kirchenglocke	die	Kirchenglocken	church bell	
 Reisegeld	das		travel money	
 Kübel	der	Kübel	pail	🪣
 Schildwache	die	Schildwachen	sentry	
@@ -559,7 +559,7 @@ Schreckbild	das	Schreckbilder	terrifying vision
 Wehegeschrei	das		cries of woe	
 Weissagung	die	Weissagungen	prophecy	
 Karfreitag	der	Karfreitage	Good Friday	
-Abendzeit	die		eventide	
+Abendzeit	die		evening time	
 Zwillingsbruder	der	Zwillingsbrüder	twin brother	
 Gewimmer	das		whimpering	
 Fiedel	die	Fiedeln	fiddle	🎻
@@ -569,7 +569,7 @@ Baumstumpf	der	Baumstümpfe	tree stump
 Waschbecken	das	Waschbecken	washbasin	
 Söller	der	Söller	balcony	
 Reisegesellschaft	die	Reisegesellschaften	traveling party	
-Dose	die	Dosen	tin	
+Dose	die	Dosen	small box	
 Freudenträne	die	Freudentränen	tear of joy	🥲
 Gulden	der	Gulden	guilder	
 Tatze	die	Tatzen	paw	
@@ -620,7 +620,7 @@ Behändigkeit	die		nimbleness
 Ehrerbietung	die		deference	
 Grabstein	der	Grabsteine	gravestone	🪦
 Übeltat	die	Übeltaten	misdeed	
-Ritze	die	Ritzen	chink	
+Ritze	die	Ritzen	crack	
 Kloß	der	Klöße	dumpling	
 Münster	das	Münster	minster	
 Pfefferkuchen	der	Pfefferkuchen	gingerbread	
@@ -670,22 +670,22 @@ Flecken	der	Flecken	market town
 Maikäfer	der	Maikäfer	cockchafer	
 Schuldner	der	Schuldner	debtor	
 Urgroßvater	der	Urgroßväter	great-grandfather	
-Getümmel	das		throng	
+Getümmel	das		tumult	
 Specht	der	Spechte	woodpecker	
 Seidenstoff	der	Seidenstoffe	silk fabric	
 Habicht	der	Habichte	hawk	
 Haarlocke	die	Haarlocken	lock of hair	
-Vorgebirge	das	Vorgebirge	foothills	
+Vorgebirge	das	Vorgebirge	promontory	
 Gastrecht	das		right of hospitality	
-Gesichtsbildung	die		physiognomy	
+Gesichtsbildung	die		facial features	
 Ablass	der	Ablässe	indulgence	
 Menschenhand	die	Menschenhände	human hand	
 Vorderbein	das	Vorderbeine	foreleg	
 Heller	der	Heller	heller	
-Juwel	das	Juwelen	gem	
+Juwel	das	Juwelen	jewel	
 Kupfermünze	die	Kupfermünzen	copper coin	
 Verlobungsring	der	Verlobungsringe	engagement ring	💍
-Nebenmann	der	Nebenmänner	person alongside	
+Nebenmann	der	Nebenmänner	person beside you	
 Fürsprecher	der	Fürsprecher	intercessor	
 Handwerksmann	der	Handwerksleute	artisan	
 Ungebühr	die		impropriety	
@@ -739,13 +739,13 @@ Bütte	die	Bütten	tub
 Landwein	der	Landweine	country wine	
 Jagdtasche	die	Jagdtaschen	game bag	
 Taugenichts	der	Taugenichtse	good-for-nothing	
-Rasenplatz	der	Rasenplätze	grass plot	
+Rasenplatz	der	Rasenplätze	lawn	
 Gefälligkeit	die	Gefälligkeiten	good turn	
 Gestank	der		stench	
 Mittagsmahl	das		midday meal	
 Pförtner	der	Pförtner	gatekeeper	
 Steigbügel	der	Steigbügel	stirrup	
-Hecht	der	Hechte	northern pike	
+Hecht	der	Hechte	pike	
 Schelle	die	Schellen	jingle bell	
 Geläute	das		peal of bells	
 Ungläubige	der	Ungläubigen	infidel	
@@ -765,22 +765,22 @@ Nussschale	die	Nussschalen	nutshell
 Schlupfwinkel	der	Schlupfwinkel	hideout	
 Merkwürdigkeit	die	Merkwürdigkeiten	oddity	
 Uneinigkeit	die	Uneinigkeiten	disagreement	
-Essware	die	Esswaren	eatables	
+Essware	die	Esswaren	foodstuff	
 Wassereimer	der	Wassereimer	water bucket	
 Reitersmann	der	Reitersleute	horseman	
-Weidwerk	das		hunting craft	
+Weidwerk	das		art of hunting	
 Brunnenwasser	das		well water	
 Ruheplatz	der	Ruheplätze	resting place	
 Pfeifer	der	Pfeifer	piper	
 Körperbau	der		physique	
 Zaunkönig	der	Zaunkönige	wren	
-Filz	der	Filze	skinflint	
+Filz	der	Filze	felt	
 Voreltern	die		forebears	
 Neujahrsnacht	die	Neujahrsnächte	New Year's night	
 Kanzel	die	Kanzeln	pulpit	
 Ferkel	das	Ferkel	piglet	
 Fegefeuer	das		purgatory	
-Wohnsitz	der	Wohnsitze	domicile	
+Wohnsitz	der	Wohnsitze	residence	
 Grundstein	der	Grundsteine	foundation stone	
 Gespinst	das	Gespinste	spun thread	
 Oberaufseher	der	Oberaufseher	chief overseer	
@@ -803,7 +803,6 @@ Esche	die	Eschen	ash tree
 Angstschweiß	der		cold sweat	😰
 Gespenstergeschichte	die	Gespenstergeschichten	ghost story	
 Handgeld	das	Handgelder	earnest money	
-Quark	der		trifle	
 Johannistag	der	Johannistage	Midsummer Day	
 Kindbett	das		childbed	
 Zierde	die	Zierden	ornament	
@@ -849,17 +848,17 @@ Hagelwetter	das	Hagelwetter	hailstorm
 Plage	die	Plagen	plague	
 Sachse	der	Sachsen	Saxon	
 Verrichtung	die	Verrichtungen	chore	
-Vorübergehende	der	Vorübergehenden	passer-by	
+Vorübergehende	der	Vorübergehenden	passerby	
 Spross	der	Sprosse	shoot	🌱
 Pokal	der	Pokale	goblet	
 Ungewitter	das	Ungewitter	tempest	
-Teuerung	die	Teuerungen	dearth	
+Teuerung	die	Teuerungen	rising prices	
 Kläger	der	Kläger	plaintiff	
 Ausschmückung	die	Ausschmückungen	embellishment	
 Ameisenhaufen	der	Ameisenhaufen	anthill	
 Hirschfänger	der	Hirschfänger	hunting sword	
 Gottseibeiuns	der		Old Nick	
-Rennbahn	die	Rennbahnen	racecourse	
+Rennbahn	die	Rennbahnen	racetrack	
 Höfling	der	Höflinge	courtier	
 Schnupftuch	das	Schnupftücher	handkerchief	
 Häscher	der	Häscher	constable	
@@ -890,7 +889,7 @@ Lichtglanz	der		radiance
 Gottvertrauen	das		trust in God	
 Sonnabend	der	Sonnabende	Saturday	
 Schnecke	die	Schnecken	snail	🐌
-Fügung	die	Fügungen	dispensation	
+Fügung	die	Fügungen	act of providence	
 Urenkel	der	Urenkel	great-grandson	
 Zierlichkeit	die		daintiness	
 Anemone	die	Anemonen	anemone	
@@ -917,7 +916,7 @@ Todesnot	die		mortal distress
 Rosenblatt	das	Rosenblätter	rose petal	
 Heeresmacht	die	Heeresmächte	military force	
 Haselnuss	die	Haselnüsse	hazelnut	
-Zusage	die	Zusagen	assurance	
+Zusage	die	Zusagen	commitment	
 Bissen	der	Bissen	morsel	
 Streu	die		straw bedding	
 Zutrauen	das		confidence	
@@ -999,3 +998,4 @@ Waldmeister	der		woodruff
 Steinwurf	der	Steinwürfe	stone's throw	
 Obst	das		fruit	
 Röhre	die	Röhren	pipe	
+Kinderspiel	das	Kinderspiele	child's play	

@@ -1,6 +1,6 @@
 lemma	decision	infinitive	english	forms	note
 weggeschlichen	drop				wrong lemma (wegschleichen)
-supplieren	keep	supplieren	supplement	suppliert, supplierte, hat suppliert	Goethe's sense (dated); today mostly Austrian 'substitute-teach'
+supplieren	drop				obsolete in this sense (3 uses)
 losgesprochen	drop				wrong lemma (lossprechen)
 zurechten	drop				wrong lemma (zurechtmachen)
 liegengeblieben	drop				wrong lemma (liegen bleiben, two words today)
@@ -12,7 +12,7 @@ hindeuteten	drop				wrong lemma (hindeuten)
 obwalen	drop				wrong lemma (obwalten)
 erstrecken	keep	sich erstrecken	stretch	erstreckt sich, erstreckte sich, hat sich erstreckt	
 umgiben	drop				wrong lemma (umgeben)
-ziemen	keep	sich ziemen	be seemly	ziemt sich, ziemte sich, hat sich geziemt	
+ziemen	keep	sich ziemen	be proper	ziemt sich, ziemte sich, hat sich geziemt	
 durchzugehen	drop				wrong lemma (durchgehen)
 auftragen	keep	auftragen	serve up	trägt auf, trug auf, hat aufgetragen	
 beitragen	keep	beitragen	contribute	trägt bei, trug bei, hat beigetragen	
@@ -20,7 +20,7 @@ beitragen	keep	beitragen	contribute	trägt bei, trug bei, hat beigetragen
 abzutragen	drop				wrong lemma (abtragen)
 entgegenrufen	keep	entgegenrufen	call out to	ruft entgegen, rief entgegen, hat entgegengerufen	
 befürchten	keep	befürchten	fear	befürchtet, befürchtete, hat befürchtet	
-bessern	keep	bessern	improve	bessert, besserte, hat gebessert	
+bessern	keep	bessern	reform	bessert, besserte, hat gebessert	
 abbilden	keep	abbilden	depict	bildet ab, bildete ab, hat abgebildet	
 sonderen	drop				wrong lemma (sondern)
 gesehn	drop				wrong lemma (sehen)
@@ -47,13 +47,13 @@ zurückrufen	keep	zurückrufen	recall	ruft zurück, rief zurück, hat zurückger
 aufzuschließen	drop				wrong lemma (aufschließen)
 ausdauern	keep	ausdauern	hold out	dauert aus, dauerte aus, hat ausgedauert	
 herbeidrängen	keep	sich herbeidrängen	push forward	drängt sich herbei, drängte sich herbei, hat sich herbeigedrängt	
-darbieten	keep	darbieten	proffer	bietet dar, bot dar, hat dargeboten	
+darbieten	keep	darbieten	present	bietet dar, bot dar, hat dargeboten	
 konnten	drop				wrong lemma (können)
 abwechseln	keep	abwechseln	alternate	wechselt ab, wechselte ab, hat abgewechselt	
 umzusehen	drop				wrong lemma (umsehen)
 anzubringen	drop				wrong lemma (anbringen)
 entgegenstehen	keep	entgegenstehen	stand opposed	steht entgegen, stand entgegen, hat entgegengestanden	
-übereinkommen	keep	übereinkommen	agree	kommt überein, kam überein, ist übereingekommen	
+übereinkommen	keep	übereinkommen	reach an agreement	kommt überein, kam überein, ist übereingekommen	
 anzustellen	drop				wrong lemma (anstellen)
 verwickeln	keep	verwickeln	entangle	verwickelt, verwickelte, hat verwickelt	
 vergönnen	keep	vergönnen	grant	vergönnt, vergönnte, hat vergönnt	
@@ -73,7 +73,7 @@ hinaufführen	keep	hinaufführen	lead up	führt hinauf, führte hinauf, hat hina
 fertigen	keep	fertigen	manufacture	fertigt, fertigte, hat gefertigt	
 eindrücken	keep	eindrücken	push in	drückt ein, drückte ein, hat eingedrückt	
 durcharbeiten	keep	durcharbeiten	work through	arbeitet durch, arbeitete durch, hat durchgearbeitet	
-hervorschauen	keep	hervorschauen	peek out	schaut hervor, schaute hervor, hat hervorgeschaut	
+hervorschauen	drop				duplicates hervorblicken: peek out and peer out cannot be told apart
 zusammenkommen	keep	zusammenkommen	come together	kommt zusammen, kam zusammen, ist zusammengekommen	
 unterlassen	keep	unterlassen	refrain from	unterlässt, unterließ, hat unterlassen	
 vorerzählen	keep	vorerzählen	tell stories	erzählt vor, erzählte vor, hat vorerzählt	
@@ -102,7 +102,7 @@ beiseitelegen	keep	beiseitelegen	put aside	legt beiseite, legte beiseite, hat be
 wegtreiben	keep	wegtreiben	chase away	treibt weg, trieb weg, hat weggetrieben	
 aufmunteren	drop				wrong lemma (aufmuntern)
 erstaunen	keep	erstaunen	be astonished	erstaunt, erstaunte, ist erstaunt	
-verstellen	keep	sich verstellen	dissemble	verstellt sich, verstellte sich, hat sich verstellt	
+verstellen	keep	sich verstellen	pretend	verstellt sich, verstellte sich, hat sich verstellt	
 beordern	keep	beordern	order	beordert, beorderte, hat beordert	
 wegfahren	keep	wegfahren	drive away	fährt weg, fuhr weg, ist weggefahren	
 vernachlässigen	keep	vernachlässigen	neglect	vernachlässigt, vernachlässigte, hat vernachlässigt	
@@ -186,7 +186,7 @@ mißfallen	drop				wrong lemma (missfallen)
 mitfühlen	keep	mitfühlen	sympathize	fühlt mit, fühlte mit, hat mitgefühlt	
 behorchen	keep	behorchen	eavesdrop on	behorcht, behorchte, hat behorcht	
 anempfohlen	drop				wrong lemma (anempfehlen)
-entwenden	keep	entwenden	purloin	entwendet, entwendete, hat entwendet	
+entwenden	keep	entwenden	steal	entwendet, entwendete, hat entwendet	
 heraufsteigen	keep	heraufsteigen	climb up	steigt herauf, stieg herauf, ist heraufgestiegen	
 vorkamen	drop				wrong lemma (vorkommen)
 überreden	keep	überreden	persuade	überredet, überredete, hat überredet	
@@ -199,7 +199,7 @@ aufgedrungen	drop				wrong lemma (aufdringen)
 zugehauen	drop				wrong lemma (zuhauen)
 umschaffen	keep	umschaffen	transform	schafft um, schuf um, hat umgeschaffen	
 statthaben	keep	statthaben	take place	hat statt, hatte statt, hat stattgehabt	dated
-vermehren	keep	vermehren	augment	vermehrt, vermehrte, hat vermehrt	
+vermehren	keep	vermehren	multiply	vermehrt, vermehrte, hat vermehrt	
 endigen	drop				archaic (today enden)
 zubringen	keep	zubringen	spend time	bringt zu, brachte zu, hat zugebracht	
 zueignen	drop				duplicates aneignen (Goethe's sense: sich zueignen, appropriate)
@@ -280,7 +280,7 @@ loswerden	keep	loswerden	get rid of	wird los, wurde los, ist losgeworden
 nachbilden	keep	nachbilden	copy	bildet nach, bildete nach, hat nachgebildet	
 pflanzen	keep	pflanzen	plant	pflanzt, pflanzte, hat gepflanzt	
 bekanntmachen	drop				tagger artifact (bekannt machen)
-gereichen	keep	gereichen	redound	gereicht, gereichte, hat gereicht	
+gereichen	drop				lives only in set phrases (zur Ehre, zum Vorteil gereichen)
 wendeen	drop				wrong lemma (wenden)
 verfehlen	keep	verfehlen	miss	verfehlt, verfehlte, hat verfehlt	
 berechtigen	keep	berechtigen	entitle	berechtigt, berechtigte, hat berechtigt	
@@ -335,7 +335,7 @@ vorwalten	keep	vorwalten	predominate	waltet vor, waltete vor, hat vorgewaltet
 herschreiben	drop				archaic (sich herschreiben 'stem from'; today herrühren)
 zuzubringen	drop				wrong lemma (zubringen)
 liegenbleiben	drop				tagger artifact (liegen bleiben)
-entschließen	keep	sich entschließen	resolve	entschließt sich, entschloss sich, hat sich entschlossen	
+entschließen	keep	sich entschließen	decide	entschließt sich, entschloss sich, hat sich entschlossen	
 fortsetzten	drop				wrong lemma (fortsetzen)
 veredeln	keep	veredeln	ennoble	veredelt, veredelte, hat veredelt	
 bequemen	keep	sich bequemen	deign	bequemt sich, bequemte sich, hat sich bequemt	
@@ -359,17 +359,17 @@ zugestehen	keep	zugestehen	concede	gesteht zu, gestand zu, hat zugestanden
 durchgehen	keep	durchgehen	go through	geht durch, ging durch, ist durchgegangen	
 durchreisen	keep	durchreisen	travel through	durchreist, durchreiste, hat durchreist	
 erforschen	keep	erforschen	explore	erforscht, erforschte, hat erforscht	
-hineintreten	keep	hineintreten	step inside	tritt hinein, trat hinein, ist hineingetreten	
+hineintreten	drop				duplicates hereintreten: step in and step inside cannot be told apart
 herbeitreten	keep	herbeitreten	step closer	tritt herbei, trat herbei, ist herbeigetreten	
 ausweiten	keep	ausweiten	widen	weitet aus, weitete aus, hat ausgeweitet	
-erlustigen	keep	sich erlustigen	make merry	erlustigt sich, erlustigte sich, hat sich erlustigt	
+erlustigen	keep	sich erlustigen	amuse oneself	erlustigt sich, erlustigte sich, hat sich erlustigt	
 weggeritten	drop				wrong lemma (wegreiten)
 gleichzustellen	drop				wrong lemma (gleichstellen)
 weglassen	keep	weglassen	leave out	lässt weg, ließ weg, hat weggelassen	
 unterzukommen	drop				wrong lemma (unterkommen)
 aufzuopfern	drop				wrong lemma (aufopfern)
 mitgenießen	drop				rare free compound (mit + genießen); not a dictionary headword
-verrichten	keep	verrichten	carry out	verrichtet, verrichtete, hat verrichtet	
+verrichten	keep	verrichten	perform	verrichtet, verrichtete, hat verrichtet	
 vorschweben	keep	vorschweben	have in mind	schwebt vor, schwebte vor, hat vorgeschwebt	
 bewirten	keep	bewirten	host	bewirtet, bewirtete, hat bewirtet	
 wohltun	keep	wohltun	do good	tut wohl, tat wohl, hat wohlgetan	
@@ -431,13 +431,13 @@ missfallen	keep	missfallen	displease	missfällt, missfiel, hat missfallen
 anbauen	keep	anbauen	grow crops	baut an, baute an, hat angebaut	
 zuschließen	keep	zuschließen	lock	schließt zu, schloss zu, hat zugeschlossen	
 voreilen	keep	voreilen	hurry ahead	eilt vor, eilte vor, ist vorgeeilt	
-verbessern	keep	verbessern	correct	verbessert, verbesserte, hat verbessert	also improve (the gloss of bessern)
+verbessern	keep	verbessern	improve	verbessert, verbesserte, hat verbessert	also improve (the gloss of bessern)
 zusammentrafen	drop				wrong lemma (zusammentreffen)
-durchführen	keep	durchführen	conduct	führt durch, führte durch, hat durchgeführt	
+durchführen	keep	durchführen	carry out	führt durch, führte durch, hat durchgeführt	
 niederstürzen	keep	niederstürzen	fall down	stürzt nieder, stürzte nieder, ist niedergestürzt	
 zurückgebrachen	drop				wrong lemma (zurückbringen)
 ausbitten	keep	sich ausbitten	ask for	bittet sich aus, bat sich aus, hat sich ausgebeten	sich etwas ausbitten
-übereinstimmen	keep	übereinstimmen	concur	stimmt überein, stimmte überein, hat übereingestimmt	
+übereinstimmen	keep	übereinstimmen	agree	stimmt überein, stimmte überein, hat übereingestimmt	
 absprechen	keep	absprechen	pass judgment	spricht ab, sprach ab, hat abgesprochen	Goethe's sense (über etwas absprechen, dated); today mostly arrange
 herausgehen	keep	herausgehen	step out	geht heraus, ging heraus, ist herausgegangen	
 vergüten	keep	vergüten	compensate	vergütet, vergütete, hat vergütet	

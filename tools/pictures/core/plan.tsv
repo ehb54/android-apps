@@ -120,7 +120,7 @@ Tante	noun	no		relational
 Gesellschaft	noun	no		abstract
 Wand	noun	scene	a plain light-green painted interior wall of a room, with a skirting board and a power socket	near: Mauer, Tapete
 Schmerz	noun	no		abstract (a state)
-Hof	noun	scene	a small cobbled inner courtyard enclosed on all sides by tall building walls, entered through an archway	near: Platz, Bauernhof, Gehöft, Kirchhof
+Hof	noun	scene	an inner courtyard seen from above, a paved square enclosed by house walls on all four sides, a small tree in the middle	near: Platz, Bauernhof, Gehöft, Kirchhof
 Gast	noun	no		relational
 Bauer	noun	yes	a red-haired farmer in blue overalls and a straw hat, holding a pitchfork	near: Landmann, Landwirt, Bäuerin, Knecht, Pächter, Gärtner
 Höhe	noun	no		abstract
@@ -166,7 +166,7 @@ Wange	noun	no		a cheek is not shown apart from Gesicht
 Rücken	noun	yes	the bare back of a man with grey hair seen from behind, from the shoulders to the waist	near: Rückseite, Buckel, Brust
 Werk	noun	no		abstract
 Ausdruck	noun	no		abstract
-Blatt	noun	yes	a single blank cream sheet of paper, slightly tilted, with one corner curled up	near: Papier, Zettel, Seite, Laub; sense sheet per gloss
+Blatt	noun	yes	one single green tree leaf with its stalk and clear veins	near: Papier, Zettel, Seite, Laub; sense sheet per gloss
 Stuhl	noun	yes	a plain wooden chair with four legs and a straight back	near: Sessel, Lehnstuhl, Schemel, Sitz, Bank, Thron
 Jugend	noun	no		abstract
 Krieg	noun	no		abstract
@@ -725,7 +725,7 @@ Ruck	noun	no		abstract
 Frühstück	noun	scene	a breakfast table with a boiled egg in an egg cup, bread rolls, butter, jam and a cup of coffee	near: Mahlzeit, Essen, Abendbrot, Abendessen
 Geduld	noun	no		abstract
 Viertelstunde	noun	no		time
-Eisen	noun	yes	a stack of dark grey iron bars with patches of orange rust	near: Stahl, Metall
+Eisen	noun	yes	raw iron: a few solid dark grey iron bars, a rough lump of iron and a horseshoe lying beside them	near: Stahl, Metall
 Korn	noun	yes	a small heap of golden grain kernels beside a few ripe ears of wheat	near: Ernte, Saat, Feld
 Heide	noun	scene	an open heath covered in purple heather, with a few dark juniper bushes and a sandy path	near: Moor, Wiese
 Wahl	noun	no		abstract
@@ -907,7 +907,7 @@ Lächeln	noun	yes	a close-up of the face of a woman with red hair and a warm clo
 Post	noun	no		mail reads as Brief
 Erlaubnis	noun	no		abstract
 Heft	noun	yes	a thin school exercise book with a soft blue cover, lying open on lined pages	near: Buch, Notizbuch, Tagebuch
-Riese	noun	scene	a huge bearded giant striding past tiny houses and trees that reach only to his knees	near: Zwerg, Ungeheuer
+Riese	noun	scene	a bearded giant standing upright among tiny houses that reach only to his ankles, both legs and boots fully visible	near: Zwerg, Ungeheuer
 Gebäude	noun	yes	a large plain multi-storey stone building with many rows of identical windows	near: Haus, Bau, Wohnhaus, Palast
 Schmuck	noun	yes	an open jewelry box overflowing with necklaces, rings, earrings and a bracelet	near: Ring, Kette, Kleinod
 Mörder	noun	no		sensitive
@@ -1045,7 +1045,7 @@ Wipfel	noun	no		duplicates Baum
 Vorsicht	noun	no		abstract
 Gipfel	noun	no		duplicates Berg
 Verlust	noun	no		abstract
-Silber	noun	yes	two plain rectangular bars of shiny silver metal stacked crosswise	near: Gold, Metall, Eisen, Stahl, Blei
+Silber	noun	yes	shiny silver ingots stacked in a small pile with silver coins and a silver spoon, bright reflections	near: Gold, Metall, Eisen, Stahl, Blei
 Adresse	noun	no		abstract; made of writing
 Bräutigam	noun	no		a man in a suit; a groom is plain only beside the bride (Braut, Brautpaar)
 Lord	noun	no		title; looks like Herr or Edelmann
@@ -1119,7 +1119,7 @@ Bann	noun	no		abstract
 Geburtstag	noun	scene	a round birthday cake with lit candles on top, two wrapped presents with ribbons and a few balloons beside it	near: Kuchen, Geschenk, Fest, Feier, Kerze
 Andacht	noun	no		abstract
 Höflichkeit	noun	no		abstract
-Verlobung	noun	scene	a man with grey hair kneeling on one knee, holding up an open ring box to a smiling woman	near: Hochzeit, Heirat, Ring, Werbung, Antrag
+Verlobung	noun	scene	a smiling young man putting a ring on the finger of a smiling young woman of the same height, both adults standing	near: Hochzeit, Heirat, Ring, Werbung, Antrag
 Bewohner	noun	no		relational
 Lob	noun	no		abstract
 Nadel	noun	yes	a single long steel sewing needle with a short red thread through its eye	near: Faden, Stachel, Dorn
@@ -1132,7 +1132,7 @@ Betrachtung	noun	no		abstract
 Auskunft	noun	no		abstract
 Matrose	noun	yes	a young man with curly brown hair, a sailor in a white sailor cap and a navy blue uniform with a wide square collar	near: Seemann, Schiffer, Kapitän, Steuermann
 Behagen	noun	no		abstract
-Maus	noun	yes	a small grey mouse with round pink ears and a long thin tail	near: Ratte, Fledermaus
+Maus	noun	yes	a small grey mouse seen from the side with round ears and one long pink tail	near: Ratte, Fledermaus
 Gitter	noun	yes	a square metal grating made of a grid of crossed black iron bars	near: Zaun, Geländer, Käfig, Gefängnis
 Röte	noun	no		abstract; a colour or a blush (Rot)
 Veränderung	noun	no		abstract
@@ -1201,7 +1201,7 @@ Gesinnung	noun	no		abstract
 Instinkt	noun	no		abstract
 Eintritt	noun	no		abstract
 Durchlaucht	noun	no		title, form of address
-Peitsche	noun	yes	a long leather whip with a wooden handle, its lash curling in the air	near: Rute, Stock
+Peitsche	noun	yes	a whip: one short straight wooden stick with a long thin leather cord tied to its upper end, the cord curling through the air in a wavy line	near: Rute, Stock
 Sonnenstrahl	noun	no		duplicates Strahl
 Gaul	noun	no		duplicates Pferd
 Telegramm	noun	no		made of writing; looks like Brief or Zettel
@@ -1393,7 +1393,7 @@ Entrüstung	noun	no		emotion
 Hochmut	noun	no		abstract
 Vorliebe	noun	no		abstract
 Führung	noun	no		abstract
-Wurm	noun	yes	a pink earthworm wriggling across a patch of brown soil	near: Schlange, Larve
+Wurm	noun	yes	a single pink earthworm crawling out of brown soil, simple smooth body	near: Schlange, Larve
 Behörde	noun	no		abstract
 Gewinn	noun	no		abstract
 Äußerung	noun	no		speech
@@ -1663,7 +1663,7 @@ Liebhaber	noun	no		relational
 Heiland	noun	no		sensitive
 Bruch	noun	no		abstract
 Öl	noun	yes	a glass cruet filled with golden olive oil, a drop running down its side	near: Fett, Butter
-Ochse	noun	yes	a big brown ox with long horns, a heavy wooden yoke across its neck	near: Kuh, Stier, Rind, Vieh
+Ochse	noun	yes	a strong heavy brown ox with long curved horns standing sideways, a thick wooden yoke lying across its neck, no cart	near: Kuh, Stier, Rind, Vieh
 Betrieb	noun	no		abstract
 Pein	noun	no		abstract
 Bevölkerung	noun	no		abstract
@@ -1703,7 +1703,7 @@ Gasthof	noun	no		duplicates Wirtshaus
 Zins	noun	no		abstract
 Kühle	noun	no		abstract
 Gefolge	noun	no		a group of attendants reads as Gruppe or Diener
-Kellnerin	noun	yes	a brown-haired waitress in a black dress and white apron carrying a round tray with glasses	near: Kellner, Dienstmädchen, Wirtin
+Kellnerin	noun	yes	a waitress in a black dress and white apron carrying a round tray with two full coffee cups	near: Kellner, Dienstmädchen, Wirtin
 Handwerk	noun	no		abstract
 Anfall	noun	no		abstract
 Christentum	noun	no		sensitive
@@ -1792,7 +1792,7 @@ Fett	noun	no		a lump of fat reads as Butter, Speck
 Abwehr	noun	no		abstract
 Versicherung	noun	no		abstract
 Nachtigall	noun	scene	a small plain brown songbird with a reddish tail singing on a branch at night, a crescent moon behind	near: Spatz, Lerche, Amsel, Vogel
-Bluse	noun	yes	a white woman's blouse with a ruffled collar, puffed sleeves and small pearl buttons	near: Hemd (man's shirt), Jacke
+Bluse	noun	yes	an empty white blouse with a frilled collar hanging on a clothes hanger	near: Hemd (man's shirt), Jacke
 Militär	noun	no		institution; reads as Soldat, Heer
 Trommel	noun	yes	a red marching drum with white cords and two wooden drumsticks	
 Vorschrift	noun	no		abstract
@@ -1862,7 +1862,7 @@ Versteck	noun	no		abstract
 Wette	noun	no		abstract
 Loge	noun	scene	an ornate theatre box with red velvet curtains and a gilded railing, a couple inside watching through opera glasses	near: Theater, Balkon, Bühne, Galerie
 Autorität	noun	no		abstract
-Zeitschrift	noun	yes	a fanned stack of three glossy magazines with colourful covers showing flowers and a landscape, no lettering	near: Zeitung, Heft, Buch
+Zeitschrift	noun	yes	a thin glossy magazine lying open, its soft bent pages full of colorful photos	near: Zeitung, Heft, Buch
 Damm	noun	scene	a tall curved concrete dam across a river valley holding back a lake, a small stream flowing out below	near: Deich, Wall, Wasserfall
 Helm	noun	yes	a round steel soldier's helmet with a chin strap	near: Rüstung, Mütze
 Bereich	noun	no		abstract
@@ -1895,7 +1895,7 @@ Aufsehen	noun	no		abstract
 Pfahl	noun	yes	a thick wooden stake with a sharpened point driven upright into the ground	near: Stange, Pfeiler, Stock
 Gerät	noun	no		generic; reads as Werkzeug, Apparat
 Entschlossenheit	noun	no		abstract
-Tänzer	noun	yes	a curly-haired male ballet dancer leaping high in mid-air, legs stretched apart, arms raised	near: Tänzerin (woman), Tanz
+Tänzer	noun	yes	a bearded male ballet dancer standing on the tips of his toes, white shirt and black tights, both arms raised in a circle above his head	near: Tänzerin (woman), Tanz
 Vorhaben	noun	no		abstract
 Gemahlin	noun	no		relational (near: Gattin)
 Händler	noun	no		duplicates Kaufmann
@@ -1987,7 +1987,7 @@ Barmherzigkeit	noun	no		abstract
 Korporal	noun	no		duplicates Soldat
 Lakai	noun	no		duplicates Diener
 Lilie	noun	yes	a white lily with long curved petals and orange stamens on a tall green stem	near: Blume, Rose, Nelke
-Mappe	noun	yes	a large flat black artist's portfolio with a handle and tied ribbons, sheets peeking out	near: Akte, Tasche, Heft
+Mappe	noun	yes	a closed blue cardboard document folder with an elastic band, a few white sheets of paper sticking out at its edge	near: Akte, Tasche, Heft
 Gehör	noun	no		a sense; reads as Ohr
 Ironie	noun	no		abstract
 Täuschung	noun	no		abstract
@@ -2092,7 +2092,7 @@ Pilger	noun	no		duplicates Wanderer
 Polster	noun	no		duplicates Kissen
 Haushälterin	noun	no		duplicates Magd
 Museum	noun	scene	a museum hall with a large dinosaur skeleton on a platform and glass display cases along the walls	near: Ausstellung, Galerie
-Pantoffel	noun	yes	a pair of soft open-backed felt house slippers	near: Schuh, Stiefel
+Pantoffel	noun	yes	a pair of identical closed-toe felt house slippers, red with a white fluffy lining, open at the heel	near: Schuh, Stiefel
 Möwe	noun	yes	a white seagull with grey wings and a yellow beak gliding above blue waves	near: Vogel
 Kutsche	noun	no		duplicates Wagen
 Bescheidenheit	noun	no		abstract
@@ -2348,7 +2348,7 @@ Kerker	noun	no		duplicates Gefängnis (near: Zelle, Zuchthaus)
 Eid	noun	no		abstract (near: Schwur)
 Auswahl	noun	no		abstract
 Zauberer	noun	yes	an old wizard with a long white beard, a tall pointed hat with stars and a long robe, holding a wand	near: Hexe
-Binde	noun	yes	a white gauze bandage wrapped several times around a person's forearm and wrist, the loose end held by a small metal clip	near: Verband
+Binde	noun	yes	one single hand with its wrist wrapped in a white gauze bandage, the forearm running out of the picture at the bottom, a roll of gauze lying beside it	near: Verband
 Muschel	noun	yes	a fan-shaped ribbed scallop seashell in cream and soft pink	near: Schale
 Streichholz	noun	yes	a single wooden matchstick with a red head, a small flame just catching at its tip	near: Flamme, Kerze
 Podium	noun	no		duplicates Bühne (near: Pult)
@@ -2572,7 +2572,7 @@ Anwandlung	noun	no		abstract
 Eigenart	noun	no		abstract
 Brillant	noun	no		duplicates Diamant
 Zeugin	noun	no		relational
-Granate	noun	yes	an old round hand grenade with a ridged dark green metal body, a curved lever and a pull ring	near: Waffe
+Granate	noun	yes	one huge artillery shell with a brass case and a pointed grey steel tip standing on the ground beside a wooden ammunition crate, taller than the crate	near: Waffe
 Spital	noun	no		duplicates Krankenhaus
 Handlungsweise	noun	no		abstract
 Apfelbaum	noun	yes	an apple tree with a broad green crown full of red apples, a few fallen apples in the grass below	near: Baum, Obstbaum, Apfel
@@ -2702,7 +2702,7 @@ Klatsch	noun	no		abstract (speech)
 Miete	noun	no		abstract
 Schullehrer	noun	no		duplicates Lehrer
 Sozialdemokrat	noun	no		abstract (a party member looks like any man)
-Schwimmer	noun	yes	a man with fair hair and a short beard swimming front crawl in blue water, one arm reaching forward, wearing a swim cap and goggles	near: Bad, Läufer, Athlet
+Schwimmer	noun	yes	a man swimming front crawl in blue water seen from the side, wearing goggles, one arm reaching forward	near: Bad, Läufer, Athlet
 Speicher	noun	no		duplicates Scheune
 Kundschaft	noun	no		relational
 Gelassenheit	noun	no		abstract
@@ -2843,7 +2843,7 @@ Starre	noun	no		abstract
 Ausgleich	noun	no		abstract
 Lotse	noun	no		duplicates Kapitän; near: Steuermann, Matrose
 Besen	noun	yes	an old-fashioned broom with a long wooden handle and a thick bundle of straw bristles bound with twine	
-Armband	noun	yes	a chunky gold link bracelet lying on its own in a loose circle, no hand or wrist	near: Ring, Kette, Schmuck
+Armband	noun	yes	a gold bracelet worn on a woman's wrist, her hand and forearm visible	near: Ring, Kette, Schmuck
 Equipage	noun	no		duplicates Kutsche; near: Wagen
 Tagewerk	noun	no		abstract
 Enkelin	noun	no		relational
@@ -2982,7 +2982,7 @@ Vorgarten	noun	no		duplicates Garten
 Weihrauch	noun	no		smoke reads as Rauch; religious rite
 Schauspielerin	noun	no		acting has no plain sign; reads as Sängerin, Bühne or Schauspiel
 Antrieb	noun	no		abstract
-Leine	noun	yes	a red dog leash, loosely coiled, with a hand loop at one end and a metal snap hook at the other	near: Strick, Schnur, Riemen
+Leine	noun	yes	a small dog wearing a collar with a long red dog leash clipped to it, the leash's hand loop lying on the ground	near: Strick, Schnur, Riemen
 Abenteurer	noun	no		role has no plain sign
 Amme	noun	no		relational
 Storch	noun	yes	a white stork with black wing feathers, a long red beak and long red legs, standing in a meadow	near: Vogel
@@ -3045,7 +3045,7 @@ ziehen	verb	yes	a man with dark hair pulling hard on a thick rope with both hand
 verstehen	verb	no		thinking
 ansehen	verb	no		duplicates sehen
 leben	verb	no		abstract
-suchen	verb	scene	a woman with chestnut hair in a ponytail on hands and knees looking under a bed, searching for something lost	near: finden, nachsehen, untersuchen, wühlen
+suchen	verb	scene	a man bent forward searching the floor through a big round magnifying glass, puzzled face	near: finden, nachsehen, untersuchen, wühlen
 setzen	verb	no		duplicates sitzen
 führen	verb	scene	a woman with long blond hair walking in front and leading a horse by its bridle along a path	near: begleiten, leiten, lenken
 heißen	verb	no		abstract (be called)
@@ -3157,7 +3157,7 @@ begegnen	verb	no		duplicates treffen
 danken	verb	no		speech act
 drängen	verb	no		abstract
 ankommen	verb	no		arrival looks like kommen, aussteigen or reisen
-flüstern	verb	scene	a young man with blond hair whispering into the ear of a woman with brown curls, one hand cupped beside the mouth	near: zuflüstern, murmeln
+flüstern	verb	scene	a girl cupping her hand beside her mouth and whispering into the ear of a boy who listens with wide eyes	near: zuflüstern, murmeln
 befinden	verb	no		abstract (location)
 brechen	verb	yes	an older woman with white hair standing and snapping a thick dry stick in two with both hands, the stick splintering in the middle, small splinters flying	near: zerbrechen, abbrechen, reißen
 ergreifen	verb	no		duplicates nehmen
@@ -3182,7 +3182,7 @@ aufnehmen	verb	no		abstract
 erleben	verb	no		abstract
 empfangen	verb	no		duplicates treffen
 bedeuten	verb	no		abstract
-zucken	verb	yes	an older man with grey hair shrugging their shoulders, palms turned up	near: zusammenzucken
+zucken	verb	yes	close-up of a man's face with one eye twitching shut, small jagged motion lines beside that eye	near: zusammenzucken
 heiraten	verb	scene	a curly-haired bride in a white dress and a groom in a dark suit exchanging rings at their wedding	near: sich verloben, verheiraten
 leuchten	verb	yes	a street lamp glowing in the dark night, a soft circle of light around it	near: strahlen, glänzen, aufleuchten, brennen
 bieten	verb	no		offering looks like geben
@@ -3225,13 +3225,13 @@ entgegnen	verb	no		speech
 ruhen	verb	no		duplicates liegen
 begrüßen	verb	no		duplicates treffen
 bestimmen	verb	no		abstract
-berühren	verb	yes	a young woman with a dark braid gently touching a flower petal with one fingertip	near: anfassen, tasten, streifen
+berühren	verb	yes	a child reaching out and laying one fingertip on the green leaf of a potted plant, seen from the side	near: anfassen, tasten, streifen
 bezahlen	verb	no		duplicates kaufen
 vernehmen	verb	no		duplicates hören
 zurückkommen	verb	no		direction of return cannot be shown
 bauen	verb	scene	a woman with chestnut hair in a ponytail building a brick wall, setting a brick in place with a trowel	near: errichten, aufbauen, herstellen
 retten	verb	scene	a fair-haired lifeguard pulling a struggling swimmer out of the water	near: helfen, befreien, bergen
-streichen	verb	yes	an older man with a long grey beard thoughtfully stroking his beard downward with one hand	near: streicheln
+streichen	verb	yes	a hand gliding flat along a piece of smooth blue velvet cloth, curved motion lines behind the hand	near: streicheln
 überzeugen	verb	no		abstract
 gefallen	verb	no		abstract
 aufhören	verb	no		abstract
@@ -3536,7 +3536,7 @@ tönen	verb	no		a sound
 schmecken	verb	no		a still cannot show tasting; looks like essen
 erziehen	verb	no		abstract
 übergehen	verb	no		abstract
-stehlen	verb	scene	a dark-haired sneaky thief on tiptoe lifting a wallet from the back pocket of an unaware man	near: rauben, wegnehmen
+stehlen	verb	scene	close-up of a gloved hand secretly pulling a brown wallet out of the back pocket of another person's blue jeans	near: rauben, wegnehmen
 hinsehen	verb	no		duplicates sehen
 ordnen	verb	no		sorting things looks like legen, stellen, trennen
 zurücktreten	verb	no		duplicates treten
@@ -3738,7 +3738,7 @@ niederlegen	verb	no		duplicates legen
 hergehen	verb	no		duplicates gehen
 hingeben	verb	no		abstract
 beteiligen	verb	no		abstract
-untersuchen	verb	scene	a white-haired doctor in a white coat examining a seated patient, listening to the chest with a stethoscope	near: behandeln, prüfen, forschen
+untersuchen	verb	scene	a doctor in a white coat listening with a stethoscope to the bare chest of a seated boy	near: behandeln, prüfen, forschen
 entbehren	verb	no		abstract
 sperren	verb	no		looks like schließen
 ersparen	verb	no		abstract
@@ -3965,7 +3965,7 @@ erklingen	verb	no		sound
 andeuten	verb	no		abstract
 auffassen	verb	no		abstract
 ansetzen	verb	no		abstract
-heften	verb	scene	a man with short light-brown hair stapling a few blank sheets of paper together with a desk stapler	near: kleben, befestigen (Hefter = stapler)
+heften	verb	scene	a woman's hand pushing a red drawing pin through a blank paper note onto a cork board	near: kleben, befestigen (Hefter = stapler)
 zusammenschlagen	verb	no		duplicates klatschen
 aufführen	verb	no		duplicates spielen; near darstellen
 überreichen	verb	no		duplicates geben; near reichen, schenken
@@ -3988,7 +3988,7 @@ ausrichten	verb	no		speech (deliver a message)
 ansprechen	verb	no		speech; near anreden
 aufhorchen	verb	no		duplicates hören; near horchen, lauschen
 nähren	verb	no		abstract; near füttern
-füttern	verb	scene	a man with fair hair spooning porridge into the mouth of a baby sitting in a high chair	near: nähren, essen
+füttern	verb	scene	seen from the side: a mother sitting opposite a baby in a high chair, she holds a spoon of porridge out to the baby's open mouth	near: nähren, essen
 schwellen	verb	no		state
 verdammen	verb	no		abstract
 verdecken	verb	no		duplicates verstecken

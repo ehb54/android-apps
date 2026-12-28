@@ -1,7 +1,7 @@
 {
  "rank_by": "keyness",
  "reference": "core",
- "size": 976,
+ "size": 971,
  "min_books": 3,
  "exclude_lists": [
   "core"

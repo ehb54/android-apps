@@ -6,7 +6,7 @@ tab, and so one quiz, per book of the text.
 
 | Folder | Text | Tabs | Cards |
 |---|---|---|---|
-| `anticlaudianus` | Alan of Lille (Alanus ab Insulis), *Anticlaudianus*, about 1182: Nature's making of the perfect man, in a prose prologue, a verse prologue and nine books of hexameters | 9: a book each, the prologues with Book 1 | 402 |
+| `anticlaudianus` | Alan of Lille (Alanus ab Insulis), *Anticlaudianus*, about 1182: Nature's making of the perfect man, in a prose prologue, a verse prologue and nine books of hexameters | 9: a book each, the prologues with Book 1 | 421 |
 
 - **Source:** IntraText's edition of the Latin text (`LAT0842`), a page per section of the
   poem, each headed by its lines ("[1-17]"). The poem is in the public domain, so cards may
