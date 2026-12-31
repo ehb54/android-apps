@@ -51,6 +51,13 @@ By the rules of `tools/steiner/README.md` ("Writing cards", "Checking cards"), a
   view", "Plutarch", "the Qabbalists", "according to Levi". The quiz asks what the book says; it
   doesn't settle whether Atlantis sank. A claim the scholarship of today rejects is asked as
   Hall's or his source's, never as plain fact.
+- **Nothing is left out or put right** because it does not match history, science or another page
+  of the book: a date, an age, a name or a number is asked as the account of whoever gives it, and
+  where the book has two versions both are asked. Only what cannot be read, and what the machine
+  misread, has no card. The figures were compared with two older copies of the text and agree with
+  them, among them some that look like slips and are asked as they stand: Hadrian in Egypt in
+  A.D. 24, a life of Apollonius "over 20 years" long, 300 trillion vibrations for extreme violet
+  beside 450 for red, 32 constellations, the numbers 1 to 20 on the Sephirothic Tree.
 - **Nothing is left out** for being sensitive, dated or offensive (sex and phallic symbolism,
   sacrifice, black magic, religions and peoples): it gets cards like anything else, in the
   book's terms, named as the book's.
