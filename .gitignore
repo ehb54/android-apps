@@ -35,6 +35,9 @@ __pycache__/
 # Medieval Latin quizzes: IntraText's pages of the Latin texts (tools/medieval)
 /tools/medieval/cache/
 
+# Hall quizzes: archive.org's text of the book (tools/hall)
+/tools/hall/cache/
+
 # Picture pipeline (tools/pictures): venv, generated images, scratch
 /tools/pictures/.venv/
 /tools/pictures/*/raw/

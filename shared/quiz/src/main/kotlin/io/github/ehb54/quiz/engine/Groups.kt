@@ -23,6 +23,8 @@ private val steinerVolume = Regex("GA \\d{3}[a-z]? .+")
 private val bibleBook = Regex("Bible \\d{2} .+")
 private val rosicrucianText = Regex("Rosicrucian \\d{4} .+")
 private val blavatskyWork = Regex("Blavatsky \\d{4} .+")
+private val hallWork = Regex("Hall \\d{4} .+")
+private val hallPictures = Regex("STA pictures \\d .+")
 private val medievalText = Regex("Medieval \\d{4} .+")
 
 /** The groups of the files asked for so far: every quiz of a file asks, each time the list is laid out. */
@@ -63,6 +65,12 @@ private fun groupOfSample(file: String): List<String> {
         // H. P. Blavatsky's works, by the year of their first print: "Blavatsky 1888 Secret
         // Doctrine" is in Blavatsky, 1888 Secret Doctrine.
         blavatskyWork.matches(name) -> listOf("Blavatsky", name.removePrefix("Blavatsky "))
+        // Manly P. Hall's works, by the year of their first print: "Hall 1928 Secret Teachings"
+        // is in Manly P. Hall, 1928 Secret Teachings.
+        hallWork.matches(name) -> listOf("Manly P. Hall", name.removePrefix("Hall "))
+        // That book's pictures, a quiz each, named like its chapters' quizzes ("STA 01 ..."):
+        // "STA pictures 1 Gods" is in Manly P. Hall, 1928 Secret Teachings, after them.
+        hallPictures.matches(name) -> listOf("Manly P. Hall", "1928 Secret Teachings")
         // Medieval Latin texts, quizzed in English, by the year they were written: "Medieval
         // 1182 Anticlaudianus" is in Medieval, 1182 Anticlaudianus.
         medievalText.matches(name) -> listOf("Medieval", name.removePrefix("Medieval "))

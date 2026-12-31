@@ -25,6 +25,8 @@ class GroupsTest {
         assertEquals(listOf("Bible", "40 Matthew"), sampleGroup("Bible 40 Matthew.xlsx"))
         assertEquals(listOf("Rosicrucian", "1616 Chymical Wedding"), sampleGroup("Rosicrucian 1616 Chymical Wedding.xlsx"))
         assertEquals(listOf("Blavatsky", "1888 Secret Doctrine"), sampleGroup("Blavatsky 1888 Secret Doctrine.xlsx"))
+        assertEquals(listOf("Manly P. Hall", "1928 Secret Teachings"), sampleGroup("Hall 1928 Secret Teachings.xlsx"))
+        assertEquals("its pictures", listOf("Manly P. Hall", "1928 Secret Teachings"), sampleGroup("STA pictures 1 Gods.zip"))
         assertEquals(listOf("Medieval", "1182 Anticlaudianus"), sampleGroup("Medieval 1182 Anticlaudianus.xlsx"))
         assertEquals(listOf("Chemistry"), sampleGroup("Amino acids.qzx"))
         assertEquals(emptyList<String>(), sampleGroup("Shapes.zip"))
