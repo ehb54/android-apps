@@ -35550,6 +35550,360 @@
             ]
         },
         {
+            "file": "Hall 1928 Secret Teachings.xlsx",
+            "bytes": 178433,
+            "sha256": "3d52dba0ba74faea1d6c2c9dc1cdbf96edb6165ab2b30da61b68e19b1e7463f4",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA 01 Philosophy, ancient",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 01 Philosophy, ancient",
+                    "version": "e656b585a69415be701be33e56d8afbb8e9f53cf2c57a8c246779afd38fc7296",
+                    "cards": 72,
+                    "tab": "STA 01 Philosophy, ancient"
+                },
+                {
+                    "name": "STA 02 Philosophy, modern",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 02 Philosophy, modern",
+                    "version": "1cbdfefb7c2abb992923c80b964ae20bf334b0163c75894172e43b162eaec5c1",
+                    "cards": 71,
+                    "tab": "STA 02 Philosophy, modern"
+                },
+                {
+                    "name": "STA 03 Mysteries 1, Druids",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 03 Mysteries 1, Druids",
+                    "version": "3802f42385e3c3ac98b5074aa23a3f0c3fc055241d0111938fb73a8d93b7807f",
+                    "cards": 60,
+                    "tab": "STA 03 Mysteries 1, Druids"
+                },
+                {
+                    "name": "STA 04 Mysteries 2, Gnostics",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 04 Mysteries 2, Gnostics",
+                    "version": "8d02885f9ef230326e24c442a65cde7c6e3e59272d22d48387248dd854bb0240",
+                    "cards": 60,
+                    "tab": "STA 04 Mysteries 2, Gnostics"
+                },
+                {
+                    "name": "STA 05 Mysteries 3, Eleusis",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 05 Mysteries 3, Eleusis",
+                    "version": "785a52e378947989c2a7d1b3ef77ed994a72110077cff8bff7cf5f0b1ba9ca6a",
+                    "cards": 59,
+                    "tab": "STA 05 Mysteries 3, Eleusis"
+                },
+                {
+                    "name": "STA 06 Atlantis and the gods",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 06 Atlantis and the gods",
+                    "version": "5944f4dc63563fc27ca83338ef8ced66dad16b59d1e6ef0b73d49dba156d40c3",
+                    "cards": 60,
+                    "tab": "STA 06 Atlantis and the gods"
+                },
+                {
+                    "name": "STA 07 Hermes Trismegistus",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 07 Hermes Trismegistus",
+                    "version": "767b2382308ccabec155ddc65fd61d688ad8aa8a170c3dab03d43cccbe383a01",
+                    "cards": 60,
+                    "tab": "STA 07 Hermes Trismegistus"
+                },
+                {
+                    "name": "STA 08 The Pyramid initiation",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 08 The Pyramid initiation",
+                    "version": "5885978b98faa46e3c0ec23f9309764368f16ed82e8c956cda23d043b4cd2f4e",
+                    "cards": 60,
+                    "tab": "STA 08 The Pyramid initiation"
+                },
+                {
+                    "name": "STA 09 Isis, Virgin of World",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 09 Isis, Virgin of World",
+                    "version": "a8d9fb167bcf29af416204525498953e2e33faed6fbc7ac917e3cc1a38812670",
+                    "cards": 60,
+                    "tab": "STA 09 Isis, Virgin of World"
+                },
+                {
+                    "name": "STA 10 The Sun, a deity",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 10 The Sun, a deity",
+                    "version": "dcea063780d9f4d2c221ee0433ca943edf2011812e41cae3a8eab2141ffa2488",
+                    "cards": 60,
+                    "tab": "STA 10 The Sun, a deity"
+                },
+                {
+                    "name": "STA 11 The zodiac",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 11 The zodiac",
+                    "version": "ea1c68db257d0b5ec88752e44fba1ed7077582791ade70f225d88d6cfc4812e0",
+                    "cards": 60,
+                    "tab": "STA 11 The zodiac"
+                },
+                {
+                    "name": "STA 12 The Bembine Table",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 12 The Bembine Table",
+                    "version": "d6b510b3d369dbb165bb54008ea1601404e031b126411a608e0a1f38b21b69e1",
+                    "cards": 60,
+                    "tab": "STA 12 The Bembine Table"
+                },
+                {
+                    "name": "STA 13 Wonders of antiquity",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 13 Wonders of antiquity",
+                    "version": "9bbf62142e00bd7740ea000efca1c3e1ea61f9bc14a21583fd50a98102b299c3",
+                    "cards": 60,
+                    "tab": "STA 13 Wonders of antiquity"
+                },
+                {
+                    "name": "STA 14 Pythagoras",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 14 Pythagoras",
+                    "version": "78f5f73ae00fbdeb7468eff97931b6fea7b91307f4ea8aef03058c3c003cbe2b",
+                    "cards": 60,
+                    "tab": "STA 14 Pythagoras"
+                },
+                {
+                    "name": "STA 15 Pythagorean mathematics",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 15 Pythagorean mathematics",
+                    "version": "ed21d8633ffba111241f6d7afc42f9efc425c4ba53f488204c6f687f6276037e",
+                    "cards": 60,
+                    "tab": "STA 15 Pythagorean mathematics"
+                },
+                {
+                    "name": "STA 16 The human body",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 16 The human body",
+                    "version": "d40dc8e4c903af601ae740be3d45fd50da2b59fa58d3f4bfd98dc91cd711b715",
+                    "cards": 60,
+                    "tab": "STA 16 The human body"
+                },
+                {
+                    "name": "STA 17 The Hiramic legend",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 17 The Hiramic legend",
+                    "version": "c5a7669e00f23ff9428fb5ab232bf528ebcd9a7c9ad235792dd078411287e49b",
+                    "cards": 60,
+                    "tab": "STA 17 The Hiramic legend"
+                },
+                {
+                    "name": "STA 18 Music and color",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 18 Music and color",
+                    "version": "7c09797b5e283d660f86a99df4bb623b3b7f5bd0c78fa060093f462091936014",
+                    "cards": 60,
+                    "tab": "STA 18 Music and color"
+                },
+                {
+                    "name": "STA 19 Fishes and reptiles",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 19 Fishes and reptiles",
+                    "version": "4fd79dc7f81d51600db06706accd2fd588513332d9ec49255ed26024366f8c2d",
+                    "cards": 63,
+                    "tab": "STA 19 Fishes and reptiles"
+                },
+                {
+                    "name": "STA 20 Birds and beasts",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 20 Birds and beasts",
+                    "version": "f23c5e6c7afa3afd57d8c39a71d3340c1a309f3f2668359344df4d474c80c914",
+                    "cards": 63,
+                    "tab": "STA 20 Birds and beasts"
+                },
+                {
+                    "name": "STA 21 Flowers and trees",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 21 Flowers and trees",
+                    "version": "2df41f8f8f91617c9e075669ddd205ec351d1f8e33d89f828fa3e618273bca45",
+                    "cards": 63,
+                    "tab": "STA 21 Flowers and trees"
+                },
+                {
+                    "name": "STA 22 Stones, metals, gems",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 22 Stones, metals, gems",
+                    "version": "4a228c2d02766e5551b6b66d7573cc98ac4876129b981d0c063a726c7ebe5eba",
+                    "cards": 60,
+                    "tab": "STA 22 Stones, metals, gems"
+                },
+                {
+                    "name": "STA 23 Ceremonial magic",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 23 Ceremonial magic",
+                    "version": "15e35ebbbb35dd110d5c8624abb1cba7c43e32abb8eaaf1b9513156c12750234",
+                    "cards": 58,
+                    "tab": "STA 23 Ceremonial magic"
+                },
+                {
+                    "name": "STA 24 Elemental beings",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 24 Elemental beings",
+                    "version": "84a3f3389ed96da6fa378e64560c8f8fc11baf715ce14c6b47e8b87bcf5c23c5",
+                    "cards": 60,
+                    "tab": "STA 24 Elemental beings"
+                },
+                {
+                    "name": "STA 25 Hermetic medicine",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 25 Hermetic medicine",
+                    "version": "4f927e51727de8789df25075db9eb8834f381b4cd68a7bc5623c25d6e37a254d",
+                    "cards": 60,
+                    "tab": "STA 25 Hermetic medicine"
+                },
+                {
+                    "name": "STA 26 The Qabbalah",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 26 The Qabbalah",
+                    "version": "1767977cc5406718c1504cb0ba0e555dc13c47881843adfbf8de2d78a2938945",
+                    "cards": 60,
+                    "tab": "STA 26 The Qabbalah"
+                },
+                {
+                    "name": "STA 27 Qabbalistic cosmogony",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 27 Qabbalistic cosmogony",
+                    "version": "4059b3fcd210016c47b5c7512ea5daa1467c9b652b739a510c7137004cc9eb01",
+                    "cards": 60,
+                    "tab": "STA 27 Qabbalistic cosmogony"
+                },
+                {
+                    "name": "STA 28 Tree of the Sephiroth",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 28 Tree of the Sephiroth",
+                    "version": "1679763b730b6fd918a8b2f233768b6b931fdbfaff9f1e1d99f061fdb5666ca1",
+                    "cards": 41,
+                    "tab": "STA 28 Tree of the Sephiroth"
+                },
+                {
+                    "name": "STA 29 The creation of man",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 29 The creation of man",
+                    "version": "9e4b16145156344ed29b947ab4148a0be79186a119433c2821313a7190dc3d49",
+                    "cards": 60,
+                    "tab": "STA 29 The creation of man"
+                },
+                {
+                    "name": "STA 30 The Tarot cards",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 30 The Tarot cards",
+                    "version": "ab0484a5f10a71d1d680453d3a94fdb3094632ab9e551d66b9b42bd9370ab83e",
+                    "cards": 72,
+                    "tab": "STA 30 The Tarot cards"
+                },
+                {
+                    "name": "STA 31 The Tabernacle",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 31 The Tabernacle",
+                    "version": "8792f6c200f64e0e0ffaf4a600f191a3db7a2f5a77ceabb56856807cd2af0ce3",
+                    "cards": 59,
+                    "tab": "STA 31 The Tabernacle"
+                },
+                {
+                    "name": "STA 32 The Rose Cross",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 32 The Rose Cross",
+                    "version": "7dd8743fb5984a815a87bde872365a49f8470daa9ea391dc6fcbc7a33abfb2d4",
+                    "cards": 60,
+                    "tab": "STA 32 The Rose Cross"
+                },
+                {
+                    "name": "STA 33 Rosicrucian doctrines",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 33 Rosicrucian doctrines",
+                    "version": "3f628cf6a3b33e2f79afdef085b18e29708175e6e8406def85b1583e613c94eb",
+                    "cards": 60,
+                    "tab": "STA 33 Rosicrucian doctrines"
+                },
+                {
+                    "name": "STA 34 Fifteen diagrams",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 34 Fifteen diagrams",
+                    "version": "61d3adcd422086b5667e83e8baafe082a4528a7d8fd42e0e77a97e8158f4ad14",
+                    "cards": 46,
+                    "tab": "STA 34 Fifteen diagrams"
+                },
+                {
+                    "name": "STA 35 Alchemy's exponents",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 35 Alchemy's exponents",
+                    "version": "9fb622914f5e91c04bfaa0257b8bc1a79b4202eda589022f9964f73f2e0fc4e5",
+                    "cards": 60,
+                    "tab": "STA 35 Alchemy's exponents"
+                },
+                {
+                    "name": "STA 36 Theory of alchemy 1",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 36 Theory of alchemy 1",
+                    "version": "dc937472b06623ede466e7c9d439b9e0402fb7541da5d3050a5917b92ac0e407",
+                    "cards": 60,
+                    "tab": "STA 36 Theory of alchemy 1"
+                },
+                {
+                    "name": "STA 37 Theory of alchemy 2",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 37 Theory of alchemy 2",
+                    "version": "dd7cbee7af7dca10cbde0236d1dde6f3798dc0ff956717fc3ce90e5d68b70e7a",
+                    "cards": 59,
+                    "tab": "STA 37 Theory of alchemy 2"
+                },
+                {
+                    "name": "STA 38 Hermetic figures",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 38 Hermetic figures",
+                    "version": "7dc1694b465e0a9a6c91394bf5563933262e657120701eb38d64e54922724d7c",
+                    "cards": 54,
+                    "tab": "STA 38 Hermetic figures"
+                },
+                {
+                    "name": "STA 39 The Chemical Marriage",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 39 The Chemical Marriage",
+                    "version": "4d25fda258f07ce9ebc4e8a6b75628fbd0e903aeb7131ef3487dcb6304bf1330",
+                    "cards": 60,
+                    "tab": "STA 39 The Chemical Marriage"
+                },
+                {
+                    "name": "STA 40 Bacon and Shakspere",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 40 Bacon and Shakspere",
+                    "version": "a45758a23b584d5a2dd38b9d1cbd03568fc385ad920c6494ecb7105d20b92826",
+                    "cards": 60,
+                    "tab": "STA 40 Bacon and Shakspere"
+                },
+                {
+                    "name": "STA 41 The cryptogram",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 41 The cryptogram",
+                    "version": "8338178642e46a36ddc4cd1ad26adc11ad17cae5b79284f1434cacf2576c56e6",
+                    "cards": 58,
+                    "tab": "STA 41 The cryptogram"
+                },
+                {
+                    "name": "STA 42 Freemasonic symbolism",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 42 Freemasonic symbolism",
+                    "version": "1c63864694b18749a7b9584b7433c0654ea63d5856dbfa80dffff95a874a4ad5",
+                    "cards": 60,
+                    "tab": "STA 42 Freemasonic symbolism"
+                },
+                {
+                    "name": "STA 43 Mystic Christianity",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 43 Mystic Christianity",
+                    "version": "02b57f715ee0841710c4ada71683f57937edb4ed84466afae2b4100f7cef28a4",
+                    "cards": 65,
+                    "tab": "STA 43 Mystic Christianity"
+                },
+                {
+                    "name": "STA 44 Cross and Crucifixion",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 44 Cross and Crucifixion",
+                    "version": "c813325a7b5ceecf32c6678229de50ae06f53ef4cfa829ba307428eac92b32bd",
+                    "cards": 65,
+                    "tab": "STA 44 Cross and Crucifixion"
+                },
+                {
+                    "name": "STA 45 The Apocalypse",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 45 The Apocalypse",
+                    "version": "af99646259c6f87849423235c3cc60749f05d950f91211201878553a9d340bd8",
+                    "cards": 65,
+                    "tab": "STA 45 The Apocalypse"
+                },
+                {
+                    "name": "STA 46 The faith of Islam",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 46 The faith of Islam",
+                    "version": "e595fcddea082fd35cfca8d508eff46e176ad69b16ab46ee740a2d20cff2e7e2",
+                    "cards": 59,
+                    "tab": "STA 46 The faith of Islam"
+                },
+                {
+                    "name": "STA 47 American Indians",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 47 American Indians",
+                    "version": "d7bd18d5effaf8853cc79ead999515a11aaed0a76b0ab3b697de8095d993305f",
+                    "cards": 60,
+                    "tab": "STA 47 American Indians"
+                },
+                {
+                    "name": "STA 48 Mysteries' emissaries",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 48 Mysteries' emissaries",
+                    "version": "a02c560358cdb5f608f3f88c5061825d58f5f88c55a6b99bb84b5802d26b1295",
+                    "cards": 60,
+                    "tab": "STA 48 Mysteries' emissaries"
+                },
+                {
+                    "name": "STA 49 Conclusion",
+                    "source": "Hall 1928 Secret Teachings.xlsx#STA 49 Conclusion",
+                    "version": "1a337b4022ce70fe5dcb786be689a36cea1b84cd2e5aa370e6e81ea22d1e3578",
+                    "cards": 47,
+                    "tab": "STA 49 Conclusion"
+                }
+            ]
+        },
+        {
             "file": "History nouns.xlsx",
             "bytes": 57259,
             "sha256": "724b4494eca1ba98606b06a4af4016a5bbe4e5dcfd9b04fa1436d91bd8444cfa",
@@ -35860,6 +36214,168 @@
                     "version": "8e2ee7f6325c379ad4e30b13644a65e76fdb47dfc44c0fe13ec79b900a9f7d47",
                     "cards": 41,
                     "tab": "Day 7 Knights and the Porter"
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 1 Gods.zip",
+            "bytes": 1795073,
+            "sha256": "4183328d340a1b18efc40724e3552b3a5f6b134f308ca661ec63b6a035d94243",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 1 Gods",
+                    "source": "STA pictures 1 Gods.zip",
+                    "version": "4183328d340a1b18efc40724e3552b3a5f6b134f308ca661ec63b6a035d94243",
+                    "cards": 28,
+                    "pictures": 28
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 2 People.zip",
+            "bytes": 1402725,
+            "sha256": "e4186b72d2bbc479f7d95049ae4efd9a738ff167ad558751b6b4285575c31e99",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 2 People",
+                    "source": "STA pictures 2 People.zip",
+                    "version": "e4186b72d2bbc479f7d95049ae4efd9a738ff167ad558751b6b4285575c31e99",
+                    "cards": 16,
+                    "pictures": 16
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 3 Beasts, spirits and magic.zip",
+            "bytes": 1351636,
+            "sha256": "a1eb304eed5c6d891489405f9196619038cf1cebc4462bf5f1a7407957832909",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 3 Beasts, spirits and magic",
+                    "source": "STA pictures 3 Beasts, spirits and magic.zip",
+                    "version": "a1eb304eed5c6d891489405f9196619038cf1cebc4462bf5f1a7407957832909",
+                    "cards": 23,
+                    "pictures": 23
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 4 Emblems.zip",
+            "bytes": 1656909,
+            "sha256": "807e04657ff40320615590558f48d31c521cddd3112bb0e9397ad18c9f549cd7",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 4 Emblems",
+                    "source": "STA pictures 4 Emblems.zip",
+                    "version": "807e04657ff40320615590558f48d31c521cddd3112bb0e9397ad18c9f549cd7",
+                    "cards": 28,
+                    "pictures": 28
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 5 The universe and man.zip",
+            "bytes": 2031859,
+            "sha256": "11f07830fbd3b7a38ce2dd8eb1f8d8df107ca1da71f6cb73e9aefb9dd88b5f84",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 5 The universe and man",
+                    "source": "STA pictures 5 The universe and man.zip",
+                    "version": "11f07830fbd3b7a38ce2dd8eb1f8d8df107ca1da71f6cb73e9aefb9dd88b5f84",
+                    "cards": 27,
+                    "pictures": 27
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 6 Qabbalah, alchemy and ciphers.zip",
+            "bytes": 1637013,
+            "sha256": "cde706f2394eb31cad59db5dfc07e64938363765f9c5a48e843434aed529d2d4",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 6 Qabbalah, alchemy and ciphers",
+                    "source": "STA pictures 6 Qabbalah, alchemy and ciphers.zip",
+                    "version": "cde706f2394eb31cad59db5dfc07e64938363765f9c5a48e843434aed529d2d4",
+                    "cards": 24,
+                    "pictures": 24
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 7 Scenes and places.zip",
+            "bytes": 2164710,
+            "sha256": "26b46cd219932d4c49db0efdebfa791969eea656c2623bb46ced0a9552028e16",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 7 Scenes and places",
+                    "source": "STA pictures 7 Scenes and places.zip",
+                    "version": "26b46cd219932d4c49db0efdebfa791969eea656c2623bb46ced0a9552028e16",
+                    "cards": 21,
+                    "pictures": 21
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 8 Hermetic manuscript.zip",
+            "bytes": 1164527,
+            "sha256": "a43415c46485b2d64d9d1c62c13e3aca508f8a81bbdf49fd21114c8ea9efe2b4",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 8 Hermetic manuscript",
+                    "source": "STA pictures 8 Hermetic manuscript.zip",
+                    "version": "a43415c46485b2d64d9d1c62c13e3aca508f8a81bbdf49fd21114c8ea9efe2b4",
+                    "cards": 25,
+                    "pictures": 25
+                }
+            ]
+        },
+        {
+            "file": "STA pictures 9 Color plates.zip",
+            "bytes": 2695511,
+            "sha256": "0cc74cee61f5f572ccf357fa7de803576289fd0466eccae450604940490ddf67",
+            "group": [
+                "Manly P. Hall",
+                "1928 Secret Teachings"
+            ],
+            "quizzes": [
+                {
+                    "name": "STA pictures 9 Color plates",
+                    "source": "STA pictures 9 Color plates.zip",
+                    "version": "0cc74cee61f5f572ccf357fa7de803576289fd0466eccae450604940490ddf67",
+                    "cards": 48,
+                    "pictures": 48
                 }
             ]
         },
