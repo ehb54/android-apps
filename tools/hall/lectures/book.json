@@ -1,0 +1,181 @@
+{
+ "file": "Hall 1929 Ancient Philosophy.xlsx",
+ "source": "bwb_Y0-CIN-336/bwb_Y0-CIN-336_djvu.txt",
+ "heads": ["LECTURES ON ANCIENT PHILOSOPHY", "THE NATURE OF THE ABSOLUTE", "GOD, THE DIVINE FOUNDATION", "ILLUMINED MIND, THE UNIVERSAL SAVIOR", "THE INFERIOR CREATION AND ITS REGENT", "THE ANNIHILATION OF THE SENSE OF DIVERSITY", "THE DISCIPLINES OF SALVATION", "THE DOCTRINE OF REDEMPTION THROUGH GRACE", "THE MISSION OF ÆSTHETICS", "THE CYCLE OF NECESSITY", "PAGAN THEOGONY AND COSMOGONY", "MATHEMATICS, THE MASTER SCIENCE", "DEMIGODS AND SUPERMEN", "EMERSON'S CONCEPT OF THE OVERSOUL", "EXOTERIC AND ESOTERIC KNOWLEDGE", "SYMBOLISM, THE UNIVERSAL LANGUAGE", "ANCIENT MYSTERY RITUALS", "A PHILOSOPHIC CONSIDERATION OF MAN", "THE LADDER OF THE GODS", "ROSICRUCIAN AND MASONIC ORIGINS", "THE GOAL OF PHILOSOPHY"],
+ "misread": {
+  "medizval": "mediæval", "medizeval": "mediæval", "zesthetics": "æsthetics", "zsthetics": "æsthetics",
+  "zsthetic": "æsthetic", "zestheticians": "æstheticians", "ZEsthetically": "Æsthetically", "Cesar": "Cæsar",
+  "Cesars": "Cæsars", "Czesar": "Cæsar", "Czesar’s": "Cæsar’s", "Aridzus": "Aridæus", "Arideus": "Aridæus",
+  "Aridzeus": "Aridæus", "Ericapzeus": "Ericapæus", "Irenzeus": "Irenæus", "ZEons": "Æons", "Xons": "Æons",
+  "zons": "æons", "Atons": "Æons", "Judeeus": "Judæus", "Judeus": "Judæus", "Athenzus": "Athenæus",
+  "Andrez": "Andreæ", "dzemon": "dæmon", "dzmon": "dæmon", "deemon": "dæmon", "dzmons": "dæmons", "dzemons": "dæmons",
+  "dezemoniacal": "dæmoniacal", "deemoniacal": "dæmoniacal", "Phcebe": "Phœbe", "exther": "æther", "A*ther": "Æther",
+  "Aither": "Æther", "Atther": "Æther", "Tamblichus": "Iamblichus", "Jamblichus": "Iamblichus", "Ina": "In a",
+  "ina": "in a", "isa": "is a", "wasa": "was a", "alotus": "a lotus", "upona": "upon a", "deepin": "deep in",
+  "tothe": "to the", "ia": "in", "oi": "of", "réle": "rôle", "rdle": "rôle", "bé": "be", "aré": "are", "thé": "the",
+  "thx": "the", "hg": "his", "hig": "his", "thie": "the", "ithe": "the", "T hese": "These", "irit": "spirit",
+  "defines as Jove": "defines as love", "s irit": "spirit", "unter": "universe", "iseational": "irrational",
+  "comparativesjumination": "comparative illumination", "fategswhich": "fate, which",
+  "th eration of": "the liberation of", "vrticanall": "particulars.", "themfield": "the field",
+  "jurisdiction Riess": "jurisdiction", "Arisg@je": "Aristotle", "naane": "[unreadable]", "cena": "[unreadable]",
+  "Tike": "Like", "T'wice": "Twice", "pinterpreted": "interpreted", "@ithdrawn": "withdrawn",
+  "retiredto": "retired to", "wefe": "were", "Englishephilosophers": "English philosophers", "thffough": "through",
+  "campletion": "completion", "Confessto": "Confessio", "Tluminati": "Illuminati", "Inquistion": "Inquisition",
+  "Cagiliostro": "Cagliostro", "eryptograms": "cryptograms", "sacérdotal": "sacerdotal", "démocracy": "democracy",
+  "advice'too": "advice too", "wisdoin": "wisdom", "integritv": "integrity", "Sciantiarum": "Scientiarum",
+  "Eeypt) SPAGE isscalieds I Avi:": "Egypt SPACE is called TAT.", "inp o>PACH ae oR AG": "in SPACE. SPACE,",
+  "Lh eNATURE Oh iit) ABSOLUTE 9 the": "the", "on-orrelative": "correlative",
+  "mystery of ies ible something": "mystery of that intangible something",
+  "in pe erated souls": "in which generated souls", "does not brins ie fact": "does not bring out the fact",
+  "womberon which": "womb from which", "liberate yy the second. birth": "liberated by the second birth",
+  "onernature": "one nature", "-orrelative": "are correlative", "eachystone": "each stone", "Wp\"": "up",
+  "book.gs": "book is", "attentiun": "attention", "Jswara": "Iswara", "svara": "Iswara", "Jsarim": "Isarim",
+  "himseli": "himself", "Infimte": "Infinite", "firstwposits": "first posits", "thprecocious": "the precocious",
+  "toypostulate": "to postulate", "ofycosmos": "of cosmos", "todvarduous": "too arduous",
+  "isNbasically": "is basically", "Paradisio": "Paradiso", "thougli": "though", "onv": "one", "mindto": "mind to",
+  "transfgured": "transfigured", "onfy": "only", "Comsciousness": "Consciousness", "Auric Ege": "Auric Egg",
+  "the Ove": "the One", "cannoi": "cannot", "statf": "staff", "throughoutsthe": "throughout the",
+  "incarnatons": "incarnations", "shell’of": "shell of", "guasi": "quasi", "suddefily": "suddenly",
+  "idministrators": "administrators", "dhenomenal": "phenomenal", "remains'a": "remains a", "infimtum": "infinitum",
+  "itseli": "itself", "Bohme": "Böhme", "ethetician": "æsthetician", "Ausiliaries": "Auxiliaries",
+  "corgtdered": "considered", "waserevealed": "was revealed", "Rubatyat": "Rubaiyat",
+  "Phaedrus of Rla ‘0": "Phaedrus of Plato", "umderstood": "understood", "theproduct": "the product",
+  "hilosophic": "philosophic", "ynawakened": "unawakened", "cettain": "certain", "dicyates": "dictates",
+  "Binahy": "Binah", "unfoldinent": "unfoldment", "matntain": "maintain", "philosephy": "philosophy",
+  "Affectionis": "Affection is", "phantaismagoria": "phantasmagoria", "sométhing": "something", "umnities": "unities",
+  "Infimty": "Infinity", "nfinity": "Infinity", "Tarus": "Taurus", "Parce": "Parcæ", "propertics": "properties",
+  "soutin": "south", "tintriguing": "intriguing", "eccasionally": "occasionally", "calley": "called",
+  "humana": "human a", "Carthay": "Cathay", "affrming": "affirming", "affrmed": "affirmed", "Masomc": "Masonic",
+  "cOfditions": "conditions", "attemps": "attempts", "rather’than": "rather than", "priort": "priori", "owrt": "own",
+  "citadekgof": "citadel of", "voicé": "voice", "enought": "enough", "byte": "by", "veice": "voice",
+  "Mastef": "Master", "tself": "itself", "terresrial": "terrestrial", "psoper": "proper", "Sgsumes": "assumes",
+  "knowlege": "knowledge", "impostogs": "impostors", "mtiation": "initiation", "illwsion": "illusion",
+  "interpretaton": "interpretation", "eyil": "evil", "softt": "soft", "minutie": "minutiæ", "mornful": "mournful",
+  "rneaningless": "meaningless", "eseape": "escape", "iikened": "likened", "Millerztes": "Millerites",
+  "alus": "aliis", "Cimmarian": "Cimmerian", "immorials": "immortals", "milleniums": "millenniums",
+  "well- nigh": "well-nigh"
+ },
+ "chapters": {
+  "1": [
+   {"start": "PREFACE", "until": "TABLE OF CONTENTS", "title": "Preface"},
+   {"start": "IHE VOICE OF THE WORLD", "until": "SSQVAAW", "title": "The Voice of the World"},
+   {"start": "THE HOMERIC CHAIN", "until": "Lectures on Ancient Philosophy", "title": "THE HOMERIC CHAIN", "picture": true},
+   {"start": "THE NATURE OF THE ABSOLUTE", "until": "THE VEDIC TRIMURTI", "title": "The Nature of the Absolute", "opening": "O define > TO define"},
+   {"start": "THE VEDIC TRIMURTI", "until": "CHAPTER TWO", "title": "THE VEDIC TRIMURTI", "picture": true}
+  ],
+  "2": [
+   {"start": "Gop, THE Divine FouNDATION", "until": "GLUE LEE.", "title": "God, the Divine Foundation", "opening": "ROM > FROM"},
+   {"start": "THE INDE RPEAYSOER SH PaWw@OrnhDs", "until": "er Eee a iat", "title": "THE INTERPLAY OF THE WORLDS", "picture": true}
+  ],
+  "3": [
+   {"start": "ILLUMINED MIND, THE UNIVERSAL SAVIOR", "until": "OH Bay WEE ©) Bel Ee ee VA", "title": "Illumined Mind, the Universal Savior", "opening": "IGHT > LIGHT"},
+   {"start": "OH Bay WEE ©) Bel Ee ee VA", "until": "CHAPTER FOUR", "title": "THE WHEEL OF THE LAW", "picture": true}
+  ],
+  "4": [
+   {"start": "THE INFERIOR CREATION AND Its REGENT", "until": "Ley)", "title": "The Inferior Creation and Its Regent", "opening": "le THE > IN THE"}
+  ],
+  "5": [
+   {"start": "THE ANNIHILATION OF THE SENSE OF DIVERSITY", "until": "The Eternal", "title": "The Annihilation of the Sense of Diversity", "opening": "HE gods > THE gods"},
+   {"start": "THE PYTHAGOREAN THEORY OF TRIADS", "until": "CHAPTER oLX", "title": "THE PYTHAGOREAN THEORY OF TRIADS", "picture": true}
+  ],
+  "6": [
+   {"start": "THE DISCIPLINES OF SALVATION", "until": "\\\\ \\\\\\\\", "title": "The Disciplines of Salvation", "opening": "SSUMING > ASSUMING"},
+   {"start": "THE SPHERE ORVGRAGE", "until": "CHAPTER SEVEN", "title": "THE SPHERE OF GRACE", "picture": true}
+  ],
+  "7": [
+   {"start": "THE DoctrInE oF REDEMPTION THROUGH GRACE", "until": "HE ORPHIC EGG", "title": "The Doctrine of Redemption Through Grace", "opening": "HE Christian > THE Christian"}
+  ],
+  "8": [
+   {"start": "THE MISSION oF A‘STHETICS", "until": "————— H SS Gy, “jE 7", "title": "The Mission of Æsthetics", "opening": "AGSTHETICS > ÆSTHETICS"},
+   {"start": "TH ESLADDERSOMeIat hy", "until": "CHAPTER NINE", "title": "THE LADDER OF LIFE", "picture": true}
+  ],
+  "9": [
+   {"start": "THE CyYcLe or NECESSITY", "until": "2 9g,", "title": "The Cycle of Necessity", "opening": "HAT > WHAT"},
+   {"start": "THE VARAHA INCARNATION OF VISHNU", "until": "CHAPTER TEN", "title": "THE VARAHA INCARNATION OF VISHNU", "picture": true}
+  ],
+  "10": [
+   {"start": "PaGAN THEOGONY AND COSMOGONY", "until": "l", "title": "Pagan Theogony and Cosmogony", "opening": "ROM > FROM"},
+   {"start": "THE PYTHAGOREAN TETRACTYS", "until": "\\#3", "title": "THE PYTHAGOREAN TETRACTYS", "picture": true}
+  ],
+  "11": [
+   {"start": "MATHEMATICS, THE MASTER SCIENCE", "until": "DAS", "title": "Mathematics, the Master Science", "opening": "S defined > AS defined"},
+   {"start": "THE GOLDEN THREAD", "until": "GAP LER ST WrLY i", "title": "THE GOLDEN THREAD", "picture": true}
+  ],
+  "12": [
+   {"start": "DEMIGODS AND SUPERMEN", "until": "THESSPHE REVO RAH EesOUls", "title": "Demigods and Supermen", "opening": "HEN > WHEN"},
+   {"start": "THESSPHE REVO RAH EesOUls", "until": "CHAPTER THIRTEEN", "title": "THE SPHERE OF THE SOUL", "picture": true}
+  ],
+  "13": [
+   {"start": "EMERSON’S CONCEPT OF THE OVERSOUL", "until": "< oP sey Sj", "title": "Emerson's Concept of the Oversoul", "opening": "le every > IN every"},
+   {"start": "THE PLANES OF THE GENERATING SPHERE", "until": "PoaeelER FOURTEEN", "title": "THE PLANES OF THE GENERATING SPHERE", "picture": true}
+  ],
+  "14": [
+   {"start": "EXOTERIC AND EsorerIc KNOWLEDGE", "until": "A STUDY INS ANGLESSAND GURVES", "title": "Exoteric and Esoteric Knowledge", "opening": "N Plato > IN Plato"},
+   {"start": "A STUDY INS ANGLESSAND GURVES", "until": "CHAPTER FIFTEEN", "title": "A STUDY IN ANGLES AND CURVES", "picture": true}
+  ],
+  "15": [
+   {"start": "SYMBOLISM, THE UNIVERSAL LANGUAGE", "until": "ia", "title": "Symbolism, the Universal Language", "opening": "SYMBOL > A SYMBOL"},
+   {"start": "THE CHAMBERS OF THE MYSTERIES", "until": "SAP LER oUX LEGIN", "title": "THE CHAMBERS OF THE MYSTERIES", "picture": true}
+  ],
+  "16": [
+   {"start": "ANCIENT Mystery RITUALS", "until": "MAN, THES TAR BE RORDRNIY SER Y", "title": "Ancient Mystery Rituals", "opening": "HE soph > THE soph"},
+   {"start": "MAN, THES TAR BE RORDRNIY SER Y", "until": "CHAPTER SEVENTEEN", "title": "MAN, THE THREEFOLD MYSTERY", "picture": true}
+  ],
+  "17": [
+   {"start": "A PHILOSOPHIC CONSIDERATION OF MAN", "until": "fesse", "title": "A Philosophic Consideration of Man", "opening": "ONSIDERED > CONSIDERED"}
+  ],
+  "18": [
+   {"start": "THE LApDDER OF THE GoDS", "until": "IN", "title": "The Ladder of the Gods", "opening": "ITH > WITH"},
+   {"start": "THE BIRD OF THE SOUL", "until": "CHAPTER NINETEEN", "title": "THE BIRD OF THE SOUL", "picture": true}
+  ],
+  "19": [
+   {"start": "ROsICRUCIAN AND MASONIC ORIGINS", "until": "ail", "title": "Rosicrucian and Masonic Origins", "opening": "REEMASONRY > FREEMASONRY"},
+   {"start": "THE, PILLARSTOR “HERGULES", "until": "CHAPTER TWENTY", "title": "THE PILLARS OF HERCULES", "picture": true}
+  ],
+  "20": [
+   {"start": "THE GOAL OF PHILOSOPHY", "until": "PAGE", "title": "The Goal of Philosophy", "opening": "Rewer > POWER"}
+  ]
+ },
+ "tabs": [
+  {"id": "01a", "name": "LAP 01a The Absolute", "chapter": "1", "to": 35},
+  {"id": "01b", "name": "LAP 01b Dot, line and circle", "chapter": "1", "from": 36},
+  {"id": "02a", "name": "LAP 02a The nature of God", "chapter": "2", "to": 19},
+  {"id": "02b", "name": "LAP 02b God as First Cause", "chapter": "2", "from": 20},
+  {"id": "03a", "name": "LAP 03a Light and the mediator", "chapter": "3", "to": 20},
+  {"id": "03b", "name": "LAP 03b The dying god and mind", "chapter": "3", "from": 21},
+  {"id": "04a", "name": "LAP 04a Regent of the World", "chapter": "4", "to": 16},
+  {"id": "04b", "name": "LAP 04b The World Egg", "chapter": "4", "from": 17},
+  {"id": "05a", "name": "LAP 05a Gods and first rings", "chapter": "5", "to": 20},
+  {"id": "05b", "name": "LAP 05b Rings to Nirvana", "chapter": "5", "from": 21},
+  {"id": "06a", "name": "LAP 06a Sciences, observation", "chapter": "6", "to": 22},
+  {"id": "06b", "name": "LAP 06b Discrimination", "chapter": "6", "from": 23},
+  {"id": "07a", "name": "LAP 07a Grace and atonement", "chapter": "7", "to": 19},
+  {"id": "07b", "name": "LAP 07b The savior in the soul", "chapter": "7", "from": 20},
+  {"id": "08a", "name": "LAP 08a Beauty and its power", "chapter": "8", "to": 16},
+  {"id": "08b", "name": "LAP 08b Beauty and civilization", "chapter": "8", "from": 17},
+  {"id": "09a", "name": "LAP 09a The cave of the Nymphs", "chapter": "9", "to": 29},
+  {"id": "09b", "name": "LAP 09b Karma and awakening", "chapter": "9", "from": 30},
+  {"id": "10a", "name": "LAP 10a Orphic and Hindu myths", "chapter": "10", "to": 31},
+  {"id": "10b", "name": "LAP 10b China's living universe", "chapter": "10", "from": 32},
+  {"id": "11a", "name": "LAP 11a Number, time, interval", "chapter": "11", "to": 24},
+  {"id": "11b", "name": "LAP 11b Good, evil and numbers", "chapter": "11", "from": 25},
+  {"id": "12a", "name": "LAP 12a Parts and wholes", "chapter": "12", "to": 24},
+  {"id": "12b", "name": "LAP 12b Gods and mortals", "chapter": "12", "from": 25},
+  {"id": "13a", "name": "LAP 13a Natal demon, Oversoul", "chapter": "13", "to": 18},
+  {"id": "13b", "name": "LAP 13b Cupid and Psyche", "chapter": "13", "from": 19},
+  {"id": "14a", "name": "LAP 14a Exoteric and esoteric", "chapter": "14", "to": 18},
+  {"id": "14b", "name": "LAP 14b Failure of education", "chapter": "14", "from": 19},
+  {"id": "15a", "name": "LAP 15a Symbols and the mind", "chapter": "15", "to": 19},
+  {"id": "15b", "name": "LAP 15b Literalism and symbols", "chapter": "15", "from": 20},
+  {"id": "16a", "name": "LAP 16a Worship and beauty", "chapter": "16", "to": 18},
+  {"id": "16b", "name": "LAP 16b Rites of the Mysteries", "chapter": "16", "from": 19},
+  {"id": "17a", "name": "LAP 17a Spirit, soul and body", "chapter": "17", "to": 15},
+  {"id": "17b", "name": "LAP 17b Rebirth and thought", "chapter": "17", "from": 16},
+  {"id": "18a", "name": "LAP 18a The ladder of souls", "chapter": "18", "to": 18},
+  {"id": "18b", "name": "LAP 18b The rope from heaven", "chapter": "18", "from": 19},
+  {"id": "19a", "name": "LAP 19a Roots of Freemasonry", "chapter": "19", "to": 18},
+  {"id": "19b", "name": "LAP 19b Adepts behind Masonry", "chapter": "19", "from": 19},
+  {"id": "20a", "name": "LAP 20a Rule by the wise", "chapter": "20", "to": 14},
+  {"id": "20b", "name": "LAP 20b The gospel of identity", "chapter": "20", "from": 15}
+ ]
+}

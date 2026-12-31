@@ -1,0 +1,60 @@
+{
+ "file": "Hall 1923 Lost Keys of Masonry.xlsx",
+ "source": "The.Lost.Keys.Of.Masonry.Manly.P.Hall.1923/ebook_The.Lost.Keys.Of.Masonry.Manly.P.Hall.1923_djvu.txt",
+ "heads": ["THE LOST KEYS OF MASONRY", "INTRODUCTION", "THE EMERALD TABLET OF HERMES", "IN THE FIELDS OF CHAOS", "PROLOGUE", "THE CANDIDATE", "THE ENTERED APPRENTICE", "THE FELLOW CRAFT", "THE MASTER MASON", "THE QUALIFICATIONS OF A TRUE MASON", "THE QUALIFICATIONS OF", "A TRUE MASON", "IN THE TEMPLE OF COSMOS", "THE PRIEST OF RA", "A MESSAGE TO THE DE MOLAY", "EPILOGUE"],
+ "misread": {
+  "M^^HE": "THE", "Tke": "The", "rolJs": "rolls", "AbifT": "Abiff", "ac ceptable": "acceptable", "hreast": "breast",
+  "hut": "but", "hestitation": "hesitation", "pryramid": "pyramid", "constiutes": "constitutes",
+  "mvsteries": "mysteries", "dimentional": "dimensional", "comradship": "comradeship", "brethern": "brethren",
+  "notbeing": "not being", "wh^el": "wheel", "bo this Son": "so this Son", "Philosophoram": "Philosophorum",
+  "Norms": "Norns"
+ },
+ "chapters": {
+  "1": [
+   {"start": "PROEM", "until": "FOREWORD", "title": "Proem by Reynold E. Blight"},
+   {"start": "TO THE SECOND EDITION", "until": "CONTENTS", "title": "Foreword to the second edition"},
+   {"start": "INTRODUCTION", "until": "THE EMERALD TABLET", "title": "Introduction", "opening": "ASONRY > MASONRY"}
+  ],
+  "3": [
+   {"start": "(TABULA SMARAGDINA)", "until": "TEMPLE BUILDERS", "title": "The Emerald Tablet of Hermes"},
+   {"start": "TEMPLE BUILDERS", "until": "PROLOGUE#2", "title": "Temple Builders"},
+   {"start": "PROLOGUE#2", "until": "MOTIVE", "title": "Prologue: In the Fields of Chaos", "opening": "HE first > THE first"}
+  ],
+  "4": [
+   {"start": "MOTIVE", "until": "Chapter One", "title": "Motive"},
+   {"start": "Chapter One", "until": "TRANSMUTATION", "title": "The Candidate", "opening": "HERE comes > THERE comes"}
+  ],
+  "5": [
+   {"start": "TRANSMUTATION", "until": "Chapter Two", "title": "Transmutation"},
+   {"start": "Chapter Two", "until": "FRIENDSHIP", "title": "The Entered Apprentice", "opening": "HERE are > THERE are"}
+  ],
+  "6": [
+   {"start": "FRIENDSHIP", "until": "Chapter Three", "title": "Friendship"},
+   {"start": "Chapter Three", "until": "THOUGHTLESSNESS", "title": "The Fellow Craft", "opening": "DOT only > NOT only"}
+  ],
+  "7": [
+   {"start": "THOUGHTLESSNESS", "until": "Chapter Four", "title": "Thoughtlessness"},
+   {"start": "Chapter Four", "until": "THE PRESENCE OF THE MASTER", "title": "The Master Mason"}
+  ],
+  "8": [
+   {"start": "THE PRESENCE OF THE MASTER", "until": "Chapter Five", "title": "The Presence of the Master"},
+   {"start": "Chapter Five", "until": "EPILOGUE#2", "title": "The Qualifications of a True Mason"}
+  ],
+  "9": [
+   {"start": "EPILOGUE#3", "until": "MASONS, AWAKE!", "title": "Epilogue: In the Temple of Cosmos, the Priest of Ra", "opening": "HAT words > WHAT words"},
+   {"start": "MASONS, AWAKE!", "until": "MASONIC ASPIRATIONS", "title": "Masons, Awake!"},
+   {"start": "MASONIC ASPIRATIONS", "until": "OTHER BOOKS BY MANLY P. HALL", "title": "Masonic Aspirations: The Robe of Blue and Gold", "opening": "IDDEN > HIDDEN"}
+  ]
+ },
+ "tabs": [
+  {"id": "01", "name": "LK 01 Introduction, Masonry", "chapter": "1", "to": 30},
+  {"id": "02", "name": "LK 02 Introduction, mysteries", "chapter": "1", "from": 31},
+  {"id": "03", "name": "LK 03 Emerald Tablet and Chaos", "chapter": "3"},
+  {"id": "04", "name": "LK 04 The Candidate", "chapter": "4"},
+  {"id": "05", "name": "LK 05 The Entered Apprentice", "chapter": "5"},
+  {"id": "06", "name": "LK 06 The Fellow Craft", "chapter": "6"},
+  {"id": "07", "name": "LK 07 The Master Mason", "chapter": "7"},
+  {"id": "08", "name": "LK 08 A true Mason", "chapter": "8"},
+  {"id": "09", "name": "LK 09 Priest of Ra, the robe", "chapter": "9"}
+ ]
+}

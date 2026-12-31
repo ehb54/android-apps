@@ -1,0 +1,67 @@
+{
+  "file": "Schure 1889 Great Initiates.xlsx",
+  "chapters": 45,
+  "source": [
+    {
+      "item": "greatinitiatessk0001schu/greatinitiatessk0001schu_djvu.txt",
+      "second": "bwb_W9-DDH-877/bwb_W9-DDH-877_djvu.txt",
+      "front": "To the Memory of",
+      "books": [
+        "(THE ARYAN CYCLE)",
+        "(INDIA AND THE BRAHMANIC",
+        "(THE MYSTERIES OF EGYPT)",
+        "(THE MISSION OF ISRAEL)",
+        "(THE MYSTERIES OF DIONYSOS)"
+      ],
+      "end": "PRINTED IN GREAT BRITAIN BY NEILL AND CO., LTD., EDINBURGH."
+    },
+    {
+      "item": "bwb_W9-DDH-876_2/bwb_W9-DDH-876_2_djvu.txt",
+      "second": "in.ernet.dli.2015.47944/2015.47944.The-Great-Initiates--Vol-2_djvu.txt",
+      "books": [
+        "AND THE DELPHIC MYSTERIES#2",
+        "PLATO#2",
+        "JESUS#2"
+      ],
+      "end": "THE END"
+    }
+  ],
+  "tabs": [
+    {"id": "01", "name": "GI 01 Introduction", "chapter": 0, "to": 53},
+    {"id": "02", "name": "GI 02 Races and first religion", "chapter": 1},
+    {"id": "03", "name": "GI 03 Rama", "chapter": [2, 3, 4]},
+    {"id": "04", "name": "GI 04 The Vedic religion", "chapter": 5},
+    {"id": "05", "name": "GI 05 Heroic India, King Kansa", "chapter": [6, 7]},
+    {"id": "06", "name": "GI 06 Krishna's birth and youth", "chapter": [8, 9]},
+    {"id": "07", "name": "GI 07 Krishna's doctrine", "chapter": [10, 11]},
+    {"id": "08", "name": "GI 08 Krishna's triumph, death", "chapter": [12, 13]},
+    {"id": "09", "name": "GI 09 Hermes, the Sphinx", "chapter": [14, 15]},
+    {"id": "10", "name": "GI 10 Isis, Osiris, the tests", "chapter": [16, 17]},
+    {"id": "11", "name": "GI 11 The vision of Hermes", "chapter": 18},
+    {"id": "12", "name": "GI 12 Moses, the patriarchs", "chapter": 19},
+    {"id": "13", "name": "GI 13 Moses in Egypt", "chapter": 20},
+    {"id": "14", "name": "GI 14 The Sepher Bereshit", "chapter": 21},
+    {"id": "15", "name": "GI 15 Sinai and the Exodus", "chapter": [22, 23, 24]},
+    {"id": "16", "name": "GI 16 Orpheus, early Greece", "chapter": 25},
+    {"id": "17", "name": "GI 17 Orpheus, the Mysteries", "chapter": [26, 27]},
+    {"id": "18", "name": "GI 18 Orpheus, his death", "chapter": [28, 29]},
+    {"id": "19", "name": "GI 19 Pythagoras, his travels", "chapter": [30, 31]},
+    {"id": "20", "name": "GI 20 Pythagoras at Delphi", "chapter": 32},
+    {"id": "21", "name": "GI 21 Pythagoras, the order", "chapter": 33, "to": 30},
+    {"id": "22", "name": "GI 22 Pythagoras, numbers", "chapter": 33, "from": 31, "to": 65},
+    {"id": "23", "name": "GI 23 Pythagoras, cosmos, soul", "chapter": 33, "from": 66, "to": 95},
+    {"id": "24", "name": "GI 24 Pythagoras, after death", "chapter": 33, "from": 96, "to": 120},
+    {"id": "25", "name": "GI 25 Pythagoras, adept, love", "chapter": 33, "from": 121},
+    {"id": "26", "name": "GI 26 Pythagoras, his end", "chapter": 34},
+    {"id": "27", "name": "GI 27 Plato and Socrates", "chapter": 35},
+    {"id": "28", "name": "GI 28 Plato's initiation", "chapter": 36},
+    {"id": "29", "name": "GI 29 Mysteries of Eleusis", "chapter": 37},
+    {"id": "30", "name": "GI 30 Jesus, his world", "chapter": 38},
+    {"id": "31", "name": "GI 31 Jesus, his youth", "chapter": 39},
+    {"id": "32", "name": "GI 32 Jesus and the Essenes", "chapter": 40},
+    {"id": "33", "name": "GI 33 Jesus, his public life", "chapter": 41},
+    {"id": "34", "name": "GI 34 Jesus, Transfiguration", "chapter": 42},
+    {"id": "35", "name": "GI 35 Jesus, trial and death", "chapter": 43, "to": 41},
+    {"id": "36", "name": "GI 36 Jesus, resurrection", "chapter": [43, 44], "from": 42}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "file": "Blavatsky 1889 Key to Theosophy.xlsx",
+ "source": "https://www.gutenberg.org/files/55618/55618-0.txt",
+ "tabs": [
+  {"id": "01", "name": "KT 01 The Wisdom-Religion", "start": "PREFACE", "until": "II."},
+  {"id": "02", "name": "KT 02 Theosophists and the T.S.", "start": "II.", "until": "THE DIFFERENCE BETWEEN THEOSOPHY AND SPIRITUALISM."},
+  {"id": "03", "name": "KT 03 Theosophy, Spiritualism", "start": "THE DIFFERENCE BETWEEN THEOSOPHY AND SPIRITUALISM."},
+  {"id": "04", "name": "KT 04 Objects of the Society", "start": "III."},
+  {"id": "05", "name": "KT 05 Self-improvement", "start": "IV."},
+  {"id": "06", "name": "KT 06 God and prayer", "start": "V.", "until": "ON THE SOURCE OF THE HUMAN SOUL."},
+  {"id": "07", "name": "KT 07 Soul, Buddhist teachings", "start": "ON THE SOURCE OF THE HUMAN SOUL."},
+  {"id": "08", "name": "KT 08 Septenary nature and man", "start": "VI."},
+  {"id": "09", "name": "KT 09 Physical, spiritual man", "start": "VII.", "until": "ON ETERNAL REWARD AND PUNISHMENT"},
+  {"id": "10", "name": "KT 10 Nirvana, the principles", "start": "ON ETERNAL REWARD AND PUNISHMENT"},
+  {"id": "11", "name": "KT 11 Memory and past lives", "start": "VIII.", "until": "ON INDIVIDUALITY AND PERSONALITY."},
+  {"id": "12", "name": "KT 12 Individuality, the Ego", "start": "ON INDIVIDUALITY AND PERSONALITY."},
+  {"id": "13", "name": "KT 13 Kama-loka and spirits", "start": "IX.", "until": "A FEW WORDS ABOUT THE SKANDHAS."},
+  {"id": "14", "name": "KT 14 Skandhas, consciousness", "start": "A FEW WORDS ABOUT THE SKANDHAS.", "until": "WHAT IS REALLY MEANT BY ANNIHILATION."},
+  {"id": "15", "name": "KT 15 Annihilation, the Selves", "start": "WHAT IS REALLY MEANT BY ANNIHILATION."},
+  {"id": "16", "name": "KT 16 Manas, the thinking Ego", "start": "X.", "until": "THE DOCTRINE IS TAUGHT IN ST. JOHN"},
+  {"id": "17", "name": "KT 17 The Ego in St. John", "start": "THE DOCTRINE IS TAUGHT IN ST. JOHN"},
+  {"id": "18", "name": "KT 18 Rebirths and Karma", "start": "XI.", "until": "WHO ARE THOSE WHO KNOW?"},
+  {"id": "19", "name": "KT 19 Faith and forgiveness", "start": "WHO ARE THOSE WHO KNOW?"},
+  {"id": "20", "name": "KT 20 Duty, reform, sacrifice", "start": "XII.", "until": "ON CHARITY."},
+  {"id": "21", "name": "KT 21 Charity and conduct", "start": "ON CHARITY."},
+  {"id": "22", "name": "KT 22 Asceticism, education", "start": "XIII.", "until": "WHY, THEN, IS THERE SO MUCH PREJUDICE"},
+  {"id": "23", "name": "KT 23 Prejudice, money, staff", "start": "WHY, THEN, IS THERE SO MUCH PREJUDICE"},
+  {"id": "24", "name": "KT 24 Mahatmas and the future", "start": "XIV.", "until": "FINIS."}
+ ]
+}

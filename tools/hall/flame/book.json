@@ -1,0 +1,29 @@
+{
+ "file": "Hall 1922 Initiates of the Flame.xlsx",
+ "source": "https://www.gutenberg.org/cache/epub/55687/pg55687.txt",
+ "chapters": {
+  "1": [
+   {"start": "INTRODUCTION", "until": "FOREWORD", "title": "Introduction"},
+   {"start": "FOREWORD", "until": "CHAPTER I.", "title": "Foreword"},
+   {"start": "THE FIRE UPON THE ALTAR", "until": "CHAPTER II.", "title": "Chapter I: The Fire Upon the Altar"}
+  ],
+  "2": [
+   {"start": "THE SACRED CITY OF SHAMBALLA", "until": "CHAPTER III.", "title": "Chapter II: The Sacred City of Shamballa"},
+   {"start": "THE MYSTERY OF THE ALCHEMIST", "until": "CHAPTER IV.", "title": "Chapter III: The Mystery of the Alchemist"}
+  ],
+  "3": [
+   {"start": "THE EGYPTIAN INITIATE", "until": "CHAPTER V.", "title": "Chapter IV: The Egyptian Initiate"},
+   {"start": "THE ARK OF THE COVENANT", "until": "CHAPTER VI.", "title": "Chapter V: The Ark of the Covenant"}
+  ],
+  "4": [
+   {"start": "KNIGHTS OF THE HOLY GRAIL", "until": "CHAPTER VII.", "title": "Chapter VI: Knights of the Holy Grail"},
+   {"start": "THE MYSTERY OF THE PYRAMID", "until": "FINIS", "title": "Chapter VII: The Mystery of the Pyramid"}
+  ]
+ },
+ "tabs": [
+  {"id": "01", "name": "IF 01 The fire upon the altar", "chapter": "1"},
+  {"id": "02", "name": "IF 02 Shamballa, the alchemist", "chapter": "2"},
+  {"id": "03", "name": "IF 03 Egypt and the Ark", "chapter": "3"},
+  {"id": "04", "name": "IF 04 The Grail, the pyramid", "chapter": "4"}
+ ]
+}
