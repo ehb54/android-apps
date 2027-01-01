@@ -44,6 +44,7 @@ class GroupsTest {
         assertEquals(listOf("Alchemy", "1598 Splendor Solis"), sampleGroup("SPS pictures 1 The 22 paintings.zip"))
         assertEquals(listOf("Bulwer-Lytton", "1842 Zanoni"), sampleGroup("Bulwer-Lytton 1842 Zanoni.xlsx"))
         assertEquals(listOf("St. Germain", "1933 Most Holy Trinosophia"), sampleGroup("St Germain 1933 Most Holy Trinosophia.xlsx"))
+        assertEquals(listOf("Grail", "1485 Malory's Grail Quest"), sampleGroup("Grail 1485 Malory's Grail Quest.xlsx"))
         assertEquals("an author without a year", emptyList<String>(), sampleGroup("Hall of fame.zip"))
     }
 
