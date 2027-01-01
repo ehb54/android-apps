@@ -1,0 +1,20 @@
+{
+ "file": "Three Initiates 1908 Kybalion.xlsx",
+ "public": true,
+ "source": 14209,
+ "section": "INTRODUCTION|CHAPTER [IVX]+",
+ "heading": "\\d\\. The Principle of [\\w ]+",
+ "end": "\\s+FINIS",
+ "tabs": [
+  {"id": "01", "name": "KYB 01 Hermetic Philosophy", "sections": ["INTRODUCTION", "CHAPTER I"]},
+  {"id": "02", "name": "KYB 02 Seven Principles", "sections": ["CHAPTER II"]},
+  {"id": "03", "name": "KYB 03 Transmutation, The All", "sections": ["CHAPTER III", "CHAPTER IV"]},
+  {"id": "04", "name": "KYB 04 The Mental Universe", "sections": ["CHAPTER V"]},
+  {"id": "05", "name": "KYB 05 The Divine Paradox", "sections": ["CHAPTER VI"]},
+  {"id": "06", "name": "KYB 06 The All in All", "sections": ["CHAPTER VII"]},
+  {"id": "07", "name": "KYB 07 Planes", "sections": ["CHAPTER VIII"]},
+  {"id": "08", "name": "KYB 08 Vibration and Polarity", "sections": ["CHAPTER IX", "CHAPTER X"]},
+  {"id": "09", "name": "KYB 09 Rhythm and Causation", "sections": ["CHAPTER XI", "CHAPTER XII"]},
+  {"id": "10", "name": "KYB 10 Gender and the Axioms", "sections": ["CHAPTER XIII", "CHAPTER XIV", "CHAPTER XV"]}
+ ]
+}

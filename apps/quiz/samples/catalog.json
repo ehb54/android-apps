@@ -18,6 +18,122 @@
             ]
         },
         {
+            "file": "Besant 1901 Esoteric Christianity.xlsx",
+            "bytes": 44048,
+            "sha256": "ad18cee33894e55d37bdb7724d7858bcc11428457bbb03c6ea350511b434f689",
+            "group": [
+                "Besant",
+                "1901 Esoteric Christianity"
+            ],
+            "quizzes": [
+                {
+                    "name": "EC 01 Hidden side of religions",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 01 Hidden side of religions",
+                    "version": "55cbf89723b53e7fbcd16fa4080270a7151a0b19cf35bf113ecdc768635f8d08",
+                    "cards": 58,
+                    "tab": "EC 01 Hidden side of religions"
+                },
+                {
+                    "name": "EC 02 Testimony of Scripture",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 02 Testimony of Scripture",
+                    "version": "d7f7e2233781499e90d7b107a56e14656ef092edd28ea4384c56f4c87a831e19",
+                    "cards": 48,
+                    "tab": "EC 02 Testimony of Scripture"
+                },
+                {
+                    "name": "EC 03 Testimony of Clement",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 03 Testimony of Clement",
+                    "version": "d6671dcf7f67ddb0390901cfd4b49661428c2b2132f6165dbab2e0eb85403bb3",
+                    "cards": 31,
+                    "tab": "EC 03 Testimony of Clement"
+                },
+                {
+                    "name": "EC 04 Origen and the mystics",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 04 Origen and the mystics",
+                    "version": "ad089c3e48de9703640910ed3ef4f25d178aba9bccb9284430c419885a3713ba",
+                    "cards": 53,
+                    "tab": "EC 04 Origen and the mystics"
+                },
+                {
+                    "name": "EC 05 The Historical Christ",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 05 The Historical Christ",
+                    "version": "6f1f2bc984ec5c94aa7f10e3d2c9a29897b4145f58f4bf0cc21e99ceb86f3623",
+                    "cards": 41,
+                    "tab": "EC 05 The Historical Christ"
+                },
+                {
+                    "name": "EC 06 The Mythic Christ",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 06 The Mythic Christ",
+                    "version": "680138660f1eac3841b25dbe85f01fac01c0bb0e05e79958609c3c7fed8910cc",
+                    "cards": 43,
+                    "tab": "EC 06 The Mythic Christ"
+                },
+                {
+                    "name": "EC 07 The Mystic Christ",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 07 The Mystic Christ",
+                    "version": "6bbd9b27d1f60e331d10d10ee2873c1aee04028fe5b5208b2cc5bdb99d5df3c2",
+                    "cards": 36,
+                    "tab": "EC 07 The Mystic Christ"
+                },
+                {
+                    "name": "EC 08 The Atonement",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 08 The Atonement",
+                    "version": "93ccdf9e6c85118408958a5f2c66def7ce77ecb74b43c5a2ee454f7c97aa3fb3",
+                    "cards": 57,
+                    "tab": "EC 08 The Atonement"
+                },
+                {
+                    "name": "EC 09 Resurrection, Ascension",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 09 Resurrection, Ascension",
+                    "version": "42e01b0f092776b250533baa09a45b68193d057950172dfd253bdca274cd5cdf",
+                    "cards": 40,
+                    "tab": "EC 09 Resurrection, Ascension"
+                },
+                {
+                    "name": "EC 10 The Trinity",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 10 The Trinity",
+                    "version": "d3b7b50589780d4255c3b01394b386f178eed53388b5227e56dcf2cbf22f45e3",
+                    "cards": 45,
+                    "tab": "EC 10 The Trinity"
+                },
+                {
+                    "name": "EC 11 Prayer",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 11 Prayer",
+                    "version": "2a58a3ac6049e9d6c8b0c39b971f6215ccf20f0641618c140c85fde0d86f5724",
+                    "cards": 44,
+                    "tab": "EC 11 Prayer"
+                },
+                {
+                    "name": "EC 12 Forgiveness of sins",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 12 Forgiveness of sins",
+                    "version": "c98622f09b2bc037b0ea7fa66b0cebe8d5abf741974111e0bb300972aabedfac",
+                    "cards": 42,
+                    "tab": "EC 12 Forgiveness of sins"
+                },
+                {
+                    "name": "EC 13 Nature of Sacraments",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 13 Nature of Sacraments",
+                    "version": "8c9ec89fec86812d248059e1fe7638dbb4ef99b8f791b44f28e4d7c555a979fd",
+                    "cards": 39,
+                    "tab": "EC 13 Nature of Sacraments"
+                },
+                {
+                    "name": "EC 14 Three Sacraments",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 14 Three Sacraments",
+                    "version": "07b6668de922904d535d06982d4bd6706aeabcac120631374c735b55b8b0d121",
+                    "cards": 46,
+                    "tab": "EC 14 Three Sacraments"
+                },
+                {
+                    "name": "EC 15 Revelation",
+                    "source": "Besant 1901 Esoteric Christianity.xlsx#EC 15 Revelation",
+                    "version": "af7be8e373825b53ec392920a6607f78f3ffe3d995c57ad24dd3bc44ed9f1d9b",
+                    "cards": 36,
+                    "tab": "EC 15 Revelation"
+                }
+            ]
+        },
+        {
             "file": "Bible 40 Matthew.xlsx",
             "bytes": 54251,
             "sha256": "5f70528c6cdfa7d22f728c14086289860599969434f3d4ce7e88d04065b6d3b6",
@@ -1081,6 +1197,185 @@
                     "version": "3ef6930c9a00dce173bf96a57c8e81a15c23b52a72a963e8df456ac51bfc30e8",
                     "cards": 39,
                     "tab": "SD 32 World-Religions 2"
+                }
+            ]
+        },
+        {
+            "file": "Blavatsky 1889 Key to Theosophy.xlsx",
+            "bytes": 65419,
+            "sha256": "f8ad63e25b001a66c2253be6d98d270f47fff95a25dda46c47579034d6f7e213",
+            "group": [
+                "Blavatsky",
+                "1889 Key to Theosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "KT 01 The Wisdom-Religion",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 01 The Wisdom-Religion",
+                    "version": "ac065f5078b262ade79c758268883faa9208439a9f4fe1c1cd51c50effdaf668",
+                    "cards": 48,
+                    "tab": "KT 01 The Wisdom-Religion"
+                },
+                {
+                    "name": "KT 02 Theosophists and the T.S.",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 02 Theosophists and the T.S.",
+                    "version": "3ba51d4f30ede754516e059580c6edb7da4adeb498398820362fafc402924291",
+                    "cards": 33,
+                    "tab": "KT 02 Theosophists and the T.S."
+                },
+                {
+                    "name": "KT 03 Theosophy, Spiritualism",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 03 Theosophy, Spiritualism",
+                    "version": "faa689ec4c2f4559d41f866bfc71c248fb2ffb5d59d09d411161a4e3487d64f7",
+                    "cards": 35,
+                    "tab": "KT 03 Theosophy, Spiritualism"
+                },
+                {
+                    "name": "KT 04 Objects of the Society",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 04 Objects of the Society",
+                    "version": "74da40b812dd7289cc38345092a4b0bc4a6b57571a8b31d35640292c8a7c1ee1",
+                    "cards": 37,
+                    "tab": "KT 04 Objects of the Society"
+                },
+                {
+                    "name": "KT 05 Self-improvement",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 05 Self-improvement",
+                    "version": "9f2beb1e39225b12fe6cf8abed0f60c92a1830d5625482d0c9ca8110691c66ac",
+                    "cards": 27,
+                    "tab": "KT 05 Self-improvement"
+                },
+                {
+                    "name": "KT 06 God and prayer",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 06 God and prayer",
+                    "version": "6e6deb2ee0edb5687292d866b6e044ea78afddd85820e8e0c32e307893eaf733",
+                    "cards": 36,
+                    "tab": "KT 06 God and prayer"
+                },
+                {
+                    "name": "KT 07 Soul, Buddhist teachings",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 07 Soul, Buddhist teachings",
+                    "version": "df164deeaf29779b7afefc21bb390b84285747e220bf085cfcd5beb3307da249",
+                    "cards": 27,
+                    "tab": "KT 07 Soul, Buddhist teachings"
+                },
+                {
+                    "name": "KT 08 Septenary nature and man",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 08 Septenary nature and man",
+                    "version": "f2d918b73854e602fd84ee39e9ce10b92a26fba40cfb4a13fba3f0e7869a692c",
+                    "cards": 51,
+                    "tab": "KT 08 Septenary nature and man"
+                },
+                {
+                    "name": "KT 09 Physical, spiritual man",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 09 Physical, spiritual man",
+                    "version": "4bea6e0c8e499054a8bdd4b363668d9926406788df716380c6a736bd73bf4397",
+                    "cards": 28,
+                    "tab": "KT 09 Physical, spiritual man"
+                },
+                {
+                    "name": "KT 10 Nirvana, the principles",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 10 Nirvana, the principles",
+                    "version": "3116305250684fa647c9b2f380698a1b071361ed2d07c8912cfb3e0e398e7ebe",
+                    "cards": 38,
+                    "tab": "KT 10 Nirvana, the principles"
+                },
+                {
+                    "name": "KT 11 Memory and past lives",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 11 Memory and past lives",
+                    "version": "3fd4eb372d3b5b8a99483d558fa1a6b3aa042709b7956de7f58386963cfc98e2",
+                    "cards": 36,
+                    "tab": "KT 11 Memory and past lives"
+                },
+                {
+                    "name": "KT 12 Individuality, the Ego",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 12 Individuality, the Ego",
+                    "version": "60c40e7b08cef37103295f15680e94cc471497be07da103f56bbe404d0c1ec8d",
+                    "cards": 31,
+                    "tab": "KT 12 Individuality, the Ego"
+                },
+                {
+                    "name": "KT 13 Kama-loka and spirits",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 13 Kama-loka and spirits",
+                    "version": "2ead1b9da4c316d24a67eac2473e02e7e7d9de686ccffb3897311e2215a4f8cc",
+                    "cards": 32,
+                    "tab": "KT 13 Kama-loka and spirits"
+                },
+                {
+                    "name": "KT 14 Skandhas, consciousness",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 14 Skandhas, consciousness",
+                    "version": "d5cbb58b1d7afd9b0b8809ee4aa9a2e0e1430458bd1bf35e737d2886ff3404ad",
+                    "cards": 31,
+                    "tab": "KT 14 Skandhas, consciousness"
+                },
+                {
+                    "name": "KT 15 Annihilation, the Selves",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 15 Annihilation, the Selves",
+                    "version": "0e534b4b12fa92f968e5624e8d6c36b142dc69e55c118706999edc13946439dd",
+                    "cards": 37,
+                    "tab": "KT 15 Annihilation, the Selves"
+                },
+                {
+                    "name": "KT 16 Manas, the thinking Ego",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 16 Manas, the thinking Ego",
+                    "version": "ffb381745aef494bf6bfbaadb6de704963fc0fdd68647cc34e76926cb9dbfb9c",
+                    "cards": 27,
+                    "tab": "KT 16 Manas, the thinking Ego"
+                },
+                {
+                    "name": "KT 17 The Ego in St. John",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 17 The Ego in St. John",
+                    "version": "6e25fbd87d96098f1fc640e1d824949709730f64e7d9bcf3937cdb5d56a33e3d",
+                    "cards": 34,
+                    "tab": "KT 17 The Ego in St. John"
+                },
+                {
+                    "name": "KT 18 Rebirths and Karma",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 18 Rebirths and Karma",
+                    "version": "f78ead7fc6c6f48e7c8eb0a207c5069ea23f8f8ed1f01d1bec0a759c5a2865aa",
+                    "cards": 51,
+                    "tab": "KT 18 Rebirths and Karma"
+                },
+                {
+                    "name": "KT 19 Faith and forgiveness",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 19 Faith and forgiveness",
+                    "version": "1dbddcbae392512b77cfb508842d84199ed2f4ef6584348ed4ef6eebaa160ca0",
+                    "cards": 31,
+                    "tab": "KT 19 Faith and forgiveness"
+                },
+                {
+                    "name": "KT 20 Duty, reform, sacrifice",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 20 Duty, reform, sacrifice",
+                    "version": "b0c6372d1ad03e8164d0b0d7db883986649483e3eadcbd5b00abf57fa4cd3ccb",
+                    "cards": 44,
+                    "tab": "KT 20 Duty, reform, sacrifice"
+                },
+                {
+                    "name": "KT 21 Charity and conduct",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 21 Charity and conduct",
+                    "version": "7a544100257f24fe14da2f8ebfec740d2379de00877b18cf900e1877d45b1207",
+                    "cards": 38,
+                    "tab": "KT 21 Charity and conduct"
+                },
+                {
+                    "name": "KT 22 Asceticism, education",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 22 Asceticism, education",
+                    "version": "1b3198e569a5f9e5634ef767f3be6f95a588c473aac3f1ce44a3e11b1312668b",
+                    "cards": 36,
+                    "tab": "KT 22 Asceticism, education"
+                },
+                {
+                    "name": "KT 23 Prejudice, money, staff",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 23 Prejudice, money, staff",
+                    "version": "530f855173620770cbc842abb3a03e8b935641e5de1306d7e5857c596827b59d",
+                    "cards": 41,
+                    "tab": "KT 23 Prejudice, money, staff"
+                },
+                {
+                    "name": "KT 24 Mahatmas and the future",
+                    "source": "Blavatsky 1889 Key to Theosophy.xlsx#KT 24 Mahatmas and the future",
+                    "version": "d63c92e6afaffbefb8d7e6d7df2412d9052a883d36d207895583d9751305e5b9",
+                    "cards": 50,
+                    "tab": "KT 24 Mahatmas and the future"
                 }
             ]
         },
@@ -35550,6 +35845,119 @@
             ]
         },
         {
+            "file": "Hall 1922 Initiates of the Flame.xlsx",
+            "bytes": 11098,
+            "sha256": "b48ab159639cb7a9874705209be0f5367b3c9e6a01670c8087f714aca0719d33",
+            "group": [
+                "Manly P. Hall",
+                "1922 Initiates of the Flame"
+            ],
+            "quizzes": [
+                {
+                    "name": "IF 01 The fire upon the altar",
+                    "source": "Hall 1922 Initiates of the Flame.xlsx#IF 01 The fire upon the altar",
+                    "version": "3e31d0543b136fcf50a8447038a2b032f24ae45b9c96ea2accbc00b10ca74256",
+                    "cards": 38,
+                    "tab": "IF 01 The fire upon the altar"
+                },
+                {
+                    "name": "IF 02 Shamballa, the alchemist",
+                    "source": "Hall 1922 Initiates of the Flame.xlsx#IF 02 Shamballa, the alchemist",
+                    "version": "713e0a402502060e1ca7de6e4f68cd8b0bf847d52c2c0135d42b4070bf3c3118",
+                    "cards": 43,
+                    "tab": "IF 02 Shamballa, the alchemist"
+                },
+                {
+                    "name": "IF 03 Egypt and the Ark",
+                    "source": "Hall 1922 Initiates of the Flame.xlsx#IF 03 Egypt and the Ark",
+                    "version": "ca9885beed69cb5536d57d04beb3e919e621a3a910676abe747d24ca7232fc3d",
+                    "cards": 39,
+                    "tab": "IF 03 Egypt and the Ark"
+                },
+                {
+                    "name": "IF 04 The Grail, the pyramid",
+                    "source": "Hall 1922 Initiates of the Flame.xlsx#IF 04 The Grail, the pyramid",
+                    "version": "77cb2cc6c48e6862681de0faafeaf648a99e33bdc0b6a385400e2a1198295a1a",
+                    "cards": 40,
+                    "tab": "IF 04 The Grail, the pyramid"
+                }
+            ]
+        },
+        {
+            "file": "Hall 1923 Lost Keys of Masonry.xlsx",
+            "bytes": 21029,
+            "sha256": "2e79aa7837c9cdb54b960363b2c8f8c1ac56a91f9718bee99c8cf9a82d303ced",
+            "group": [
+                "Manly P. Hall",
+                "1923 Lost Keys of Masonry"
+            ],
+            "quizzes": [
+                {
+                    "name": "LK 01 Introduction, Masonry",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 01 Introduction, Masonry",
+                    "version": "b41c22fc17ef216a527af9ddb48e18ab52db474f88a7a87ac0708b6753c3f53b",
+                    "cards": 35,
+                    "tab": "LK 01 Introduction, Masonry"
+                },
+                {
+                    "name": "LK 02 Introduction, mysteries",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 02 Introduction, mysteries",
+                    "version": "ab2543d0fb79ef6dfb7580940ce36c2daf0d849b6d8f3bd11cf960075de6789e",
+                    "cards": 31,
+                    "tab": "LK 02 Introduction, mysteries"
+                },
+                {
+                    "name": "LK 03 Emerald Tablet and Chaos",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 03 Emerald Tablet and Chaos",
+                    "version": "4022f29ad356532b80398d21e674f13ac5d5c83037196ba043fe0f2481485aa2",
+                    "cards": 36,
+                    "tab": "LK 03 Emerald Tablet and Chaos"
+                },
+                {
+                    "name": "LK 04 The Candidate",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 04 The Candidate",
+                    "version": "6c42f7bb0522ff4407cbcc0a7f4250430964f3253469f78286e2b77a59429f47",
+                    "cards": 30,
+                    "tab": "LK 04 The Candidate"
+                },
+                {
+                    "name": "LK 05 The Entered Apprentice",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 05 The Entered Apprentice",
+                    "version": "4b6d449cff185d97a7baf955796c4c0474926756750c241a41b28e17633402b7",
+                    "cards": 33,
+                    "tab": "LK 05 The Entered Apprentice"
+                },
+                {
+                    "name": "LK 06 The Fellow Craft",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 06 The Fellow Craft",
+                    "version": "e63f8e9b62b0c380b1abafed8e1f6ef89bcc321d7f1286c4796a1306eca03366",
+                    "cards": 31,
+                    "tab": "LK 06 The Fellow Craft"
+                },
+                {
+                    "name": "LK 07 The Master Mason",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 07 The Master Mason",
+                    "version": "c2a6d62f505608d071f7ed7ad207bc4f7f41c14d874cbdf4c6bbc33b4ac688e7",
+                    "cards": 32,
+                    "tab": "LK 07 The Master Mason"
+                },
+                {
+                    "name": "LK 08 A true Mason",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 08 A true Mason",
+                    "version": "ee0c8668dc04f68c0c492c86fcc4f20e78b0187ea48ac7d41ac519e8e394cf36",
+                    "cards": 35,
+                    "tab": "LK 08 A true Mason"
+                },
+                {
+                    "name": "LK 09 Priest of Ra, the robe",
+                    "source": "Hall 1923 Lost Keys of Masonry.xlsx#LK 09 Priest of Ra, the robe",
+                    "version": "fd3cf2589e1cc96cee49f0c019e24f8f3f5cd75fd759af5e9a3d772fbe2eebed",
+                    "cards": 37,
+                    "tab": "LK 09 Priest of Ra, the robe"
+                }
+            ]
+        },
+        {
             "file": "Hall 1928 Secret Teachings.xlsx",
             "bytes": 187075,
             "sha256": "fdcd38c90d17109ac8381e7acd9892d5783b4874ff3b18cf298ecedc3beb9e76",
@@ -35904,6 +36312,539 @@
             ]
         },
         {
+            "file": "Hall 1929 Ancient Philosophy.xlsx",
+            "bytes": 101335,
+            "sha256": "a7ec14f35c3eb065e78c3b03acf1fe97a3ab506320712dd67e6cfb0096b9e2b7",
+            "group": [
+                "Manly P. Hall",
+                "1929 Ancient Philosophy"
+            ],
+            "quizzes": [
+                {
+                    "name": "LAP 01a The Absolute",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 01a The Absolute",
+                    "version": "1494502fa74727c5208f67b896a5673f82c675273cf241317ab11edb62305c3f",
+                    "cards": 43,
+                    "tab": "LAP 01a The Absolute"
+                },
+                {
+                    "name": "LAP 01b Dot, line and circle",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 01b Dot, line and circle",
+                    "version": "21d5003c603d86b17dc5ad75d56360154b7635d5feb48ca474a61e9bd75cafad",
+                    "cards": 42,
+                    "tab": "LAP 01b Dot, line and circle"
+                },
+                {
+                    "name": "LAP 02a The nature of God",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 02a The nature of God",
+                    "version": "f11e4c9d9ee0845edf12e4b65eac504f98f9620bbdaf7b0cd263eb7a50f25171",
+                    "cards": 41,
+                    "tab": "LAP 02a The nature of God"
+                },
+                {
+                    "name": "LAP 02b God as First Cause",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 02b God as First Cause",
+                    "version": "afb5f27db3db57effeb44f13815b458d54d03bb244370614c617a7f74a4a9a47",
+                    "cards": 42,
+                    "tab": "LAP 02b God as First Cause"
+                },
+                {
+                    "name": "LAP 03a Light and the mediator",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 03a Light and the mediator",
+                    "version": "4dfa132833d8be3704db51161a7884782b5345bfb71d25d6e78a11ffb4f2a374",
+                    "cards": 42,
+                    "tab": "LAP 03a Light and the mediator"
+                },
+                {
+                    "name": "LAP 03b The dying god and mind",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 03b The dying god and mind",
+                    "version": "4240c8d4bd7fa3ace6c6078830d225860edd92635e53703ef8e31331c7602116",
+                    "cards": 42,
+                    "tab": "LAP 03b The dying god and mind"
+                },
+                {
+                    "name": "LAP 04a Regent of the World",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 04a Regent of the World",
+                    "version": "bc92ea183bbe859ad0e52fbb91c6f263caf4626ae1a574d99338a52e852c08ba",
+                    "cards": 38,
+                    "tab": "LAP 04a Regent of the World"
+                },
+                {
+                    "name": "LAP 04b The World Egg",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 04b The World Egg",
+                    "version": "4c25e157b7b0fdb90b10cf2c1d3b596043987d22992658e0c65f741688abdb54",
+                    "cards": 38,
+                    "tab": "LAP 04b The World Egg"
+                },
+                {
+                    "name": "LAP 05a Gods and first rings",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 05a Gods and first rings",
+                    "version": "ea870d1f07b2419d24139c9dd02a0182198f97be131e8732c174d6cdbd8e399a",
+                    "cards": 38,
+                    "tab": "LAP 05a Gods and first rings"
+                },
+                {
+                    "name": "LAP 05b Rings to Nirvana",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 05b Rings to Nirvana",
+                    "version": "22a483a8af9a94c1df9a0604ed518ef36b3ea6e3670a88fb658bf0d3abf219fd",
+                    "cards": 38,
+                    "tab": "LAP 05b Rings to Nirvana"
+                },
+                {
+                    "name": "LAP 06a Sciences, observation",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 06a Sciences, observation",
+                    "version": "124fd4ba94f477a40772d695cf9a0cd40e4515bb4b574c24b961ba3be6302fe3",
+                    "cards": 37,
+                    "tab": "LAP 06a Sciences, observation"
+                },
+                {
+                    "name": "LAP 06b Discrimination",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 06b Discrimination",
+                    "version": "c2af6b9ed5be87c6dc45f90b6a92a08ccaa23c46fd711e74c0c22cf32fd93353",
+                    "cards": 38,
+                    "tab": "LAP 06b Discrimination"
+                },
+                {
+                    "name": "LAP 07a Grace and atonement",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 07a Grace and atonement",
+                    "version": "f1686c4addb14a8318f2201f80ef0e525fcf3234a9f6b554d46359149b72441c",
+                    "cards": 38,
+                    "tab": "LAP 07a Grace and atonement"
+                },
+                {
+                    "name": "LAP 07b The savior in the soul",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 07b The savior in the soul",
+                    "version": "974f36d9b7909b86012d683e269271cce69f0ba426b6d5b9108db250ad0ae0d6",
+                    "cards": 39,
+                    "tab": "LAP 07b The savior in the soul"
+                },
+                {
+                    "name": "LAP 08a Beauty and its power",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 08a Beauty and its power",
+                    "version": "ea6c5e59363f2c7c6d221202873061447f88144c642a67566bfba18a709d4a00",
+                    "cards": 38,
+                    "tab": "LAP 08a Beauty and its power"
+                },
+                {
+                    "name": "LAP 08b Beauty and civilization",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 08b Beauty and civilization",
+                    "version": "4ea6950a37352660186dc47992a8ed7f345469c045a462669a8752130e9692db",
+                    "cards": 38,
+                    "tab": "LAP 08b Beauty and civilization"
+                },
+                {
+                    "name": "LAP 09a The cave of the Nymphs",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 09a The cave of the Nymphs",
+                    "version": "c37d737cdea858af1e62238ab93f68e9131ece4a086cc6e367027f9b9ba61973",
+                    "cards": 38,
+                    "tab": "LAP 09a The cave of the Nymphs"
+                },
+                {
+                    "name": "LAP 09b Karma and awakening",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 09b Karma and awakening",
+                    "version": "b06bdd606f36243f6e5ed35144dfd80cdf370d7e78d97fbe916ca751d212fb02",
+                    "cards": 38,
+                    "tab": "LAP 09b Karma and awakening"
+                },
+                {
+                    "name": "LAP 10a Orphic and Hindu myths",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 10a Orphic and Hindu myths",
+                    "version": "4f66267a5e75ae64ce099d410a53343b29f1746f2b76b371a805d2b67a6acd2e",
+                    "cards": 40,
+                    "tab": "LAP 10a Orphic and Hindu myths"
+                },
+                {
+                    "name": "LAP 10b China's living universe",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 10b China's living universe",
+                    "version": "952d255dd073785e196cad847302213c583c2c4c1154a1a3b40079006f6ea7a7",
+                    "cards": 38,
+                    "tab": "LAP 10b China's living universe"
+                },
+                {
+                    "name": "LAP 11a Number, time, interval",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 11a Number, time, interval",
+                    "version": "124f48e003766c9949b6340edd775907e37579c20eb1e1f8e49f1854ff3e865a",
+                    "cards": 38,
+                    "tab": "LAP 11a Number, time, interval"
+                },
+                {
+                    "name": "LAP 11b Good, evil and numbers",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 11b Good, evil and numbers",
+                    "version": "c249a6f474f3ca8dd2a1dc0c8f84477e337f76eea5eeeadc58563fabaecb0537",
+                    "cards": 38,
+                    "tab": "LAP 11b Good, evil and numbers"
+                },
+                {
+                    "name": "LAP 12a Parts and wholes",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 12a Parts and wholes",
+                    "version": "9fdf3fbabc9ab73ec7401147582bf923f26809323b8b1f8a62bb9cd3da158237",
+                    "cards": 38,
+                    "tab": "LAP 12a Parts and wholes"
+                },
+                {
+                    "name": "LAP 12b Gods and mortals",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 12b Gods and mortals",
+                    "version": "a15cf65e69e5c0a7d33857ac3524c3da29a957b7fdd2cc3463f29b2f754085fb",
+                    "cards": 40,
+                    "tab": "LAP 12b Gods and mortals"
+                },
+                {
+                    "name": "LAP 13a Natal demon, Oversoul",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 13a Natal demon, Oversoul",
+                    "version": "f68239ec61eb8da859ba4eb1c699eeeab1841c22874a965ed9deb5b638e8d72d",
+                    "cards": 39,
+                    "tab": "LAP 13a Natal demon, Oversoul"
+                },
+                {
+                    "name": "LAP 13b Cupid and Psyche",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 13b Cupid and Psyche",
+                    "version": "91129db26cbd506790b99b0a6672bca77d9d8344bb67f0eaa2b1df9cc0f48599",
+                    "cards": 38,
+                    "tab": "LAP 13b Cupid and Psyche"
+                },
+                {
+                    "name": "LAP 14a Exoteric and esoteric",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 14a Exoteric and esoteric",
+                    "version": "6afec2fb03a145a75e2e13fb324827998bf4d50781c81ce547b659b162930a1b",
+                    "cards": 39,
+                    "tab": "LAP 14a Exoteric and esoteric"
+                },
+                {
+                    "name": "LAP 14b Failure of education",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 14b Failure of education",
+                    "version": "2df7f872764eeba2480d030eb85d74d4e8d7b6c5deddbb8d2dbc93af045cf6bd",
+                    "cards": 39,
+                    "tab": "LAP 14b Failure of education"
+                },
+                {
+                    "name": "LAP 15a Symbols and the mind",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 15a Symbols and the mind",
+                    "version": "4c2c45463da959c3fadc3991dd64d82619ffba13df3c3e34e2b7715abb5e52fe",
+                    "cards": 38,
+                    "tab": "LAP 15a Symbols and the mind"
+                },
+                {
+                    "name": "LAP 15b Literalism and symbols",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 15b Literalism and symbols",
+                    "version": "89a134b07a8bb6617d4da70543157f3ea3b38c6f3010e2f28a9cd7a7a081a041",
+                    "cards": 38,
+                    "tab": "LAP 15b Literalism and symbols"
+                },
+                {
+                    "name": "LAP 16a Worship and beauty",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 16a Worship and beauty",
+                    "version": "22aa0f61a756695f7daf26752bd6f1df155d0cdb36db4e4c40467b46bcb082d0",
+                    "cards": 39,
+                    "tab": "LAP 16a Worship and beauty"
+                },
+                {
+                    "name": "LAP 16b Rites of the Mysteries",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 16b Rites of the Mysteries",
+                    "version": "b81265668eaef0dbc1b895c5f9e7d4e9453de330ac81e477c8d46bde0ca8fdb3",
+                    "cards": 38,
+                    "tab": "LAP 16b Rites of the Mysteries"
+                },
+                {
+                    "name": "LAP 17a Spirit, soul and body",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 17a Spirit, soul and body",
+                    "version": "78aeddf9375e93b6bfc71ddd1e780668066f1c2b98709bb4064e5717c5876dd7",
+                    "cards": 39,
+                    "tab": "LAP 17a Spirit, soul and body"
+                },
+                {
+                    "name": "LAP 17b Rebirth and thought",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 17b Rebirth and thought",
+                    "version": "197ba810ffa3d72aff8bdb3bfd40b0d4269b9bc12e9de1f13acaa1f5f1e317b6",
+                    "cards": 38,
+                    "tab": "LAP 17b Rebirth and thought"
+                },
+                {
+                    "name": "LAP 18a The ladder of souls",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 18a The ladder of souls",
+                    "version": "259fe72a4100f55d1711f15d911a2680daca90f334de7def5bd50b07d415aaec",
+                    "cards": 40,
+                    "tab": "LAP 18a The ladder of souls"
+                },
+                {
+                    "name": "LAP 18b The rope from heaven",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 18b The rope from heaven",
+                    "version": "1c47ea015956fd87e8d2267846b1a37c9277a33b1529f685996c0a50e837e592",
+                    "cards": 38,
+                    "tab": "LAP 18b The rope from heaven"
+                },
+                {
+                    "name": "LAP 19a Roots of Freemasonry",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 19a Roots of Freemasonry",
+                    "version": "bfe28c1d71389a3ca5410e083fb22c0d5ab9129aeecb1694ab581b91b998ad5d",
+                    "cards": 40,
+                    "tab": "LAP 19a Roots of Freemasonry"
+                },
+                {
+                    "name": "LAP 19b Adepts behind Masonry",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 19b Adepts behind Masonry",
+                    "version": "96de4e38b75450b416371b99597c6debf0480a84e4107eef2d68c8e443c34e06",
+                    "cards": 40,
+                    "tab": "LAP 19b Adepts behind Masonry"
+                },
+                {
+                    "name": "LAP 20a Rule by the wise",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 20a Rule by the wise",
+                    "version": "b992dd390762338a094b59f0496cdba8e4979f44e870e0be32617638b03744d8",
+                    "cards": 38,
+                    "tab": "LAP 20a Rule by the wise"
+                },
+                {
+                    "name": "LAP 20b The gospel of identity",
+                    "source": "Hall 1929 Ancient Philosophy.xlsx#LAP 20b The gospel of identity",
+                    "version": "f1fdcd520641fb4b7430c22dc88421afc0925b8a31045ee7dd0656ffaccdd141",
+                    "cards": 38,
+                    "tab": "LAP 20b The gospel of identity"
+                }
+            ]
+        },
+        {
+            "file": "Heindel 1909 Cosmo-Conception.xlsx",
+            "bytes": 99564,
+            "sha256": "2ef58bf1fe5ba93198a730d8e67b1b578654c6c46a0d648e03203c6752edef92",
+            "group": [
+                "Heindel",
+                "1909 Cosmo-Conception"
+            ],
+            "quizzes": [
+                {
+                    "name": "RCC 01 Introduction",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 01 Introduction",
+                    "version": "70cfe6839e033be0f170173f596e219db689ea864568b2145c3dd301eb1229d8",
+                    "cards": 35,
+                    "tab": "RCC 01 Introduction"
+                },
+                {
+                    "name": "RCC 02 Physical World, ethers",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 02 Physical World, ethers",
+                    "version": "ffe85d6af74a847b489dd5439b3319b0f66b3999988d5fb38f496e92f6d32f59",
+                    "cards": 49,
+                    "tab": "RCC 02 Physical World, ethers"
+                },
+                {
+                    "name": "RCC 03 Desire World, Thought",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 03 Desire World, Thought",
+                    "version": "8406830c939beead6be0e97dc389abfaf59ee2bd343d87e41a2479b15f933562",
+                    "cards": 47,
+                    "tab": "RCC 03 Desire World, Thought"
+                },
+                {
+                    "name": "RCC 04 The four kingdoms",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 04 The four kingdoms",
+                    "version": "d46d583c4e7ef43b67497b4462c6e1f160628347fe29140907e3c917511e407a",
+                    "cards": 51,
+                    "tab": "RCC 04 The four kingdoms"
+                },
+                {
+                    "name": "RCC 05 Group-spirits",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 05 Group-spirits",
+                    "version": "578d0a78b15a975692c190d70592c61376c64dfe5fd25e37e33faf74a28d2267",
+                    "cards": 56,
+                    "tab": "RCC 05 Group-spirits"
+                },
+                {
+                    "name": "RCC 06 Memory, soul growth",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 06 Memory, soul growth",
+                    "version": "c72ed901510116e446ce3fad75aa9cee96f66741aa694d092515c97b5e2e4d97",
+                    "cards": 37,
+                    "tab": "RCC 06 Memory, soul growth"
+                },
+                {
+                    "name": "RCC 07 Death and Purgatory",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 07 Death and Purgatory",
+                    "version": "19f71ae6080d7efe30914a3be00a762f7d22fa36e0de84859485c0219652bb5a",
+                    "cards": 56,
+                    "tab": "RCC 07 Death and Purgatory"
+                },
+                {
+                    "name": "RCC 08 First, Second Heaven",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 08 First, Second Heaven",
+                    "version": "93dbfd1b7b186c2704ff38c2f5424014eee9fb47720d1067efe49218559ea310",
+                    "cards": 54,
+                    "tab": "RCC 08 First, Second Heaven"
+                },
+                {
+                    "name": "RCC 09 Third Heaven, birth",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 09 Third Heaven, birth",
+                    "version": "aea3677e8041ecfee5eedf0e4de8b5773dbe296636ff6cb6c6aacf2a662fb4cc",
+                    "cards": 53,
+                    "tab": "RCC 09 Third Heaven, birth"
+                },
+                {
+                    "name": "RCC 10 Rebirth, Consequence",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 10 Rebirth, Consequence",
+                    "version": "6fe84c75c0e748427eee0f3006f132e94e27452d57c6b2e796b9684ca1fbf109",
+                    "cards": 54,
+                    "tab": "RCC 10 Rebirth, Consequence"
+                },
+                {
+                    "name": "RCC 11 Wine and rebirth",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 11 Wine and rebirth",
+                    "version": "2a8ff77fc07ff8cff36210383a7132fab1c7e8f735a17fe4b584d30b786ddda1",
+                    "cards": 36,
+                    "tab": "RCC 11 Wine and rebirth"
+                },
+                {
+                    "name": "RCC 12 God and the Periods",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 12 God and the Periods",
+                    "version": "5d33de1e632616ca4d5ae695a09b9c27c1072ecc797473089ea26d6acda4ba5e",
+                    "cards": 55,
+                    "tab": "RCC 12 God and the Periods"
+                },
+                {
+                    "name": "RCC 13 Saturn to Moon Period",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 13 Saturn to Moon Period",
+                    "version": "fc03517c979c5602d7a3a771d58dda9a16bb7ed451cae840fd21672e907e4480",
+                    "cards": 58,
+                    "tab": "RCC 13 Saturn to Moon Period"
+                },
+                {
+                    "name": "RCC 14 Stragglers, newcomers",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 14 Stragglers, newcomers",
+                    "version": "3b7064c9a167f25aa0db222923893689953f875db61f6eebfeae1a1118013071",
+                    "cards": 27,
+                    "tab": "RCC 14 Stragglers, newcomers"
+                },
+                {
+                    "name": "RCC 15 The Earth Period",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 15 The Earth Period",
+                    "version": "192b7a4ed05f0034107a3f869a75917ef073f5ff30dc8f333bc0a20b3ca9f714",
+                    "cards": 38,
+                    "tab": "RCC 15 The Earth Period"
+                },
+                {
+                    "name": "RCC 16 Our Solar System",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 16 Our Solar System",
+                    "version": "c1485733e1117d33f6fbbd0c40024d52f10537066745d42e23f3f30248ef7e53",
+                    "cards": 41,
+                    "tab": "RCC 16 Our Solar System"
+                },
+                {
+                    "name": "RCC 17 The earliest Epochs",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 17 The earliest Epochs",
+                    "version": "a5bba337451e2ef72413a1efa1d1a1315edd9e55c89f69249250bfb954140d4f",
+                    "cards": 44,
+                    "tab": "RCC 17 The earliest Epochs"
+                },
+                {
+                    "name": "RCC 18 Lemuria, Lucifer",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 18 Lemuria, Lucifer",
+                    "version": "76b74e436ba396d73aa14d03450876eaa02c2ab633697eca2321d8f77b0ce3c0",
+                    "cards": 56,
+                    "tab": "RCC 18 Lemuria, Lucifer"
+                },
+                {
+                    "name": "RCC 19 Atlantis, Aryan Epoch",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 19 Atlantis, Aryan Epoch",
+                    "version": "2eccc9b0ae0e329489f67ecc4ec8ef019cc4c7e5050da1b08b19ab2a58b5de52",
+                    "cards": 56,
+                    "tab": "RCC 19 Atlantis, Aryan Epoch"
+                },
+                {
+                    "name": "RCC 20 Back to the Bible",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 20 Back to the Bible",
+                    "version": "342f6f3ce6c0884ec203c482017899482ddfb42f2e3c3bbcc3448f971ea67ed3",
+                    "cards": 35,
+                    "tab": "RCC 20 Back to the Bible"
+                },
+                {
+                    "name": "RCC 21 Genesis and Jehovah",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 21 Genesis and Jehovah",
+                    "version": "e39da03112e38bbacb64f8bfb263481c72e02e3109de9bc7040f89391751b49b",
+                    "cards": 61,
+                    "tab": "RCC 21 Genesis and Jehovah"
+                },
+                {
+                    "name": "RCC 22 Epigenesis, Angels",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 22 Epigenesis, Angels",
+                    "version": "1f43a3541c55dbbd6e1c6d4f3d5174626b01007fd99b9ff693705d398319b2fd",
+                    "cards": 53,
+                    "tab": "RCC 22 Epigenesis, Angels"
+                },
+                {
+                    "name": "RCC 23 Mixed blood, the Fall",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 23 Mixed blood, the Fall",
+                    "version": "950d8d75f86fbecd606ca95ab9b8452bb6d50e7cac5b3d7a3ad18e8ab672e2cb",
+                    "cards": 48,
+                    "tab": "RCC 23 Mixed blood, the Fall"
+                },
+                {
+                    "name": "RCC 24 Religion, Christ-Jesus",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 24 Religion, Christ-Jesus",
+                    "version": "4268119c0d60ddd3c0178e9b4a5ff6b8bc64d0c35c9b5d99ddd9bbb01cc01acd",
+                    "cards": 51,
+                    "tab": "RCC 24 Religion, Christ-Jesus"
+                },
+                {
+                    "name": "RCC 25 Sword, Star, heart",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 25 Sword, Star, heart",
+                    "version": "1d8a377e208f1b82afa497655618b4365ceedfa578b73e1bc695ae6ea5ad8e37",
+                    "cards": 51,
+                    "tab": "RCC 25 Sword, Star, heart"
+                },
+                {
+                    "name": "RCC 26 Golgotha, the blood",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 26 Golgotha, the blood",
+                    "version": "b81eea7d9b1051ed3d16ac6b03e16a1110a9e7863c71c77be9e3da1d3a7a3421",
+                    "cards": 38,
+                    "tab": "RCC 26 Golgotha, the blood"
+                },
+                {
+                    "name": "RCC 27 Future development",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 27 Future development",
+                    "version": "987b4865f051201a8977d03b507b65d3385e01913cd87a622a836206e1789268",
+                    "cards": 60,
+                    "tab": "RCC 27 Future development"
+                },
+                {
+                    "name": "RCC 28 First-hand knowledge",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 28 First-hand knowledge",
+                    "version": "5e8504f12cfdfe012f4edd3d6ff66fd8693916e1ee5c8c96dd233f8e4b3c295e",
+                    "cards": 42,
+                    "tab": "RCC 28 First-hand knowledge"
+                },
+                {
+                    "name": "RCC 29 Nutrition",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 29 Nutrition",
+                    "version": "83b06996cae30b1e2524fdd0516fbeb77a95c3caecd1458b83cd5d29b31d6f05",
+                    "cards": 63,
+                    "tab": "RCC 29 Nutrition"
+                },
+                {
+                    "name": "RCC 30 Lord's Prayer, celibacy",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 30 Lord's Prayer, celibacy",
+                    "version": "4e739d3828a1f4354094c05b281afd0e051414b71b7ea225283d4cda5b6346b8",
+                    "cards": 52,
+                    "tab": "RCC 30 Lord's Prayer, celibacy"
+                },
+                {
+                    "name": "RCC 31 Esoteric training",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 31 Esoteric training",
+                    "version": "bf7ed8330300790b1d84052c91a8230644225a3e60b85a3b60d83ca2d0248d46",
+                    "cards": 55,
+                    "tab": "RCC 31 Esoteric training"
+                },
+                {
+                    "name": "RCC 32 Inside the Earth",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 32 Inside the Earth",
+                    "version": "40c9a418d5ee4b3b9061e1bfaa9e5e0dc6364cee85f9a3f29ca14bf3c8aa29b1",
+                    "cards": 62,
+                    "tab": "RCC 32 Inside the Earth"
+                },
+                {
+                    "name": "RCC 33 Order of the Rosy Cross",
+                    "source": "Heindel 1909 Cosmo-Conception.xlsx#RCC 33 Order of the Rosy Cross",
+                    "version": "41f01376d8ede0f3c3407ce9bee22f5147742c6bd09c6948f99e40ee2f1a79dc",
+                    "cards": 29,
+                    "tab": "RCC 33 Order of the Rosy Cross"
+                }
+            ]
+        },
+        {
             "file": "History nouns.xlsx",
             "bytes": 57259,
             "sha256": "724b4494eca1ba98606b06a4af4016a5bbe4e5dcfd9b04fa1436d91bd8444cfa",
@@ -36108,6 +37049,206 @@
             ]
         },
         {
+            "file": "Ouspensky 1920 Tertium Organum.xlsx",
+            "bytes": 81505,
+            "sha256": "7d2b18a7c09d657fa0cc944e84375546271b60a5e5ecd6c0be303433b6150eda",
+            "group": [
+                "Ouspensky",
+                "1920 Tertium Organum"
+            ],
+            "quizzes": [
+                {
+                    "name": "TO 01 The known and the unknown",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 01 The known and the unknown",
+                    "version": "bfca4b405aba3468fcf5f5941ac4afb469ffeca40a40d537e51ec18e1aee5cee",
+                    "cards": 42,
+                    "tab": "TO 01 The known and the unknown"
+                },
+                {
+                    "name": "TO 02 Kant, Hinton, space sense",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 02 Kant, Hinton, space sense",
+                    "version": "ccba58bedd515a3f8a9801f1f04c0cd7bd960b9c49e92caa724ed44832b62864",
+                    "cards": 51,
+                    "tab": "TO 02 Kant, Hinton, space sense"
+                },
+                {
+                    "name": "TO 03 Time as fourth dimension",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 03 Time as fourth dimension",
+                    "version": "237b5d129dba05a6b6489162721be6b71fc239a0e9a60ab7f71efb6919413c45",
+                    "cards": 49,
+                    "tab": "TO 03 Time as fourth dimension"
+                },
+                {
+                    "name": "TO 04 The temporal body",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 04 The temporal body",
+                    "version": "3ddde1660fb64fe455bed07e0452d6aac5ed0f64753366be344bd8d5db5864c9",
+                    "cards": 24,
+                    "tab": "TO 04 The temporal body"
+                },
+                {
+                    "name": "TO 05 The line and the plane",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 05 The line and the plane",
+                    "version": "cb82f4e372020cc35153421e2a5b4458ba793931990ca6ce76b77ffdeb2a2dc3",
+                    "cards": 50,
+                    "tab": "TO 05 The line and the plane"
+                },
+                {
+                    "name": "TO 06 Mathematics of dimensions",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 06 Mathematics of dimensions",
+                    "version": "0d92cc978a4c8a02bb4e04b946be73c2e0e86fc98d541eff4980bcceaddaef82",
+                    "cards": 24,
+                    "tab": "TO 06 Mathematics of dimensions"
+                },
+                {
+                    "name": "TO 07 Human and animal mind",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 07 Human and animal mind",
+                    "version": "b21fec1c7785f83c2f2b4af49cefe9f2e51b50d365351f87b75f3fb841693d79",
+                    "cards": 56,
+                    "tab": "TO 07 Human and animal mind"
+                },
+                {
+                    "name": "TO 08 How animals see the world",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 08 How animals see the world",
+                    "version": "bca4e61f24c17d5d4b93c136241737f87bd8082c3722ef37db1171ce55503981",
+                    "cards": 48,
+                    "tab": "TO 08 How animals see the world"
+                },
+                {
+                    "name": "TO 09 Time understood as space",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 09 Time understood as space",
+                    "version": "52dc11d70ae74636cf3006fb0fb02e4d9488dc55d1e67618aaadebf7efc9f165",
+                    "cards": 40,
+                    "tab": "TO 09 Time understood as space"
+                },
+                {
+                    "name": "TO 10 Science and relativity",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 10 Science and relativity",
+                    "version": "59603f40a551afbf8d6cafbcc79dccf9f07626c995ec27a631bdbc2dda509141",
+                    "cards": 47,
+                    "tab": "TO 10 Science and relativity"
+                },
+                {
+                    "name": "TO 11 Orders of phenomena",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 11 Orders of phenomena",
+                    "version": "9c88d5490229592854688feab18f50e73d8b6245186bdbf959c3da1ff4f0b37f",
+                    "cards": 25,
+                    "tab": "TO 11 Orders of phenomena"
+                },
+                {
+                    "name": "TO 12 The hidden side of life",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 12 The hidden side of life",
+                    "version": "dc869d04bf558c7e1016c7131f496291e97e39df704c8bda16001ee2e2b3f560",
+                    "cards": 51,
+                    "tab": "TO 12 The hidden side of life"
+                },
+                {
+                    "name": "TO 13 The voices of stones",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 13 The voices of stones",
+                    "version": "31c40734814900cfa7d69525a0575f202cbca8e51790a60462122b523935f4a7",
+                    "cards": 35,
+                    "tab": "TO 13 The voices of stones"
+                },
+                {
+                    "name": "TO 14 Love and death",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 14 Love and death",
+                    "version": "42325d5d375b04bcae0c9c572ce5bf64f96aa31aec7e75b283b699282816d89a",
+                    "cards": 60,
+                    "tab": "TO 14 Love and death"
+                },
+                {
+                    "name": "TO 15 Man-in-himself",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 15 Man-in-himself",
+                    "version": "0c5d16a72df9f2d67eeda965532ba1c64043964a425bdba090425236e23f61b8",
+                    "cards": 32,
+                    "tab": "TO 15 Man-in-himself"
+                },
+                {
+                    "name": "TO 16 Spirit or matter",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 16 Spirit or matter",
+                    "version": "a8c67ab435f238fac4200bcff8e6d1b47af04fe98a9bce3e67ef9dadbbd924bf",
+                    "cards": 51,
+                    "tab": "TO 16 Spirit or matter"
+                },
+                {
+                    "name": "TO 17 The living universe",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 17 The living universe",
+                    "version": "8cbb5f35ecaa78d1724059638a035728023aa309dad5499eadc3019f2583480a",
+                    "cards": 58,
+                    "tab": "TO 17 The living universe"
+                },
+                {
+                    "name": "TO 18 Emotion and morals",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 18 Emotion and morals",
+                    "version": "88f452234b34fe247e48c998d79441e1f2d0de0eea1e7ebc43c88f06d7929c9d",
+                    "cards": 60,
+                    "tab": "TO 18 Emotion and morals"
+                },
+                {
+                    "name": "TO 19 The I and the Not-I",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 19 The I and the Not-I",
+                    "version": "238e3bbb8a921042932dc4a1e3f5c4b91599fd48b911557f6db03fadb3b03861",
+                    "cards": 49,
+                    "tab": "TO 19 The I and the Not-I"
+                },
+                {
+                    "name": "TO 20 The sense of infinity",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 20 The sense of infinity",
+                    "version": "1cb33f27305e0fe728fb7f4f1c38cfe5234151c671eac63a742fe9b7049c2bfa",
+                    "cards": 34,
+                    "tab": "TO 20 The sense of infinity"
+                },
+                {
+                    "name": "TO 21 Logic of the infinite",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 21 Logic of the infinite",
+                    "version": "c114b0cbc3637f0da7b51868488b5f312bfd16d50ff309264a5f890075e0c5c5",
+                    "cards": 52,
+                    "tab": "TO 21 Logic of the infinite"
+                },
+                {
+                    "name": "TO 22 Vedanta, marks of mystics",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 22 Vedanta, marks of mystics",
+                    "version": "71a6d6724234698a7c6681f364867370364a7d7e97808ae770b625938f6f98eb",
+                    "cards": 39,
+                    "tab": "TO 22 Vedanta, marks of mystics"
+                },
+                {
+                    "name": "TO 23 Mystics of West and East",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 23 Mystics of West and East",
+                    "version": "fa57d88152696cd7f772b730177462c18e894aa7a3795cb112d8246d1ccbcec3",
+                    "cards": 56,
+                    "tab": "TO 23 Mystics of West and East"
+                },
+                {
+                    "name": "TO 24 Sufis, ether and nature",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 24 Sufis, ether and nature",
+                    "version": "68aa7d5402f799be7890435cbcc4a848a1ffd25b8bcafc9ce3ca4d17f2520156",
+                    "cards": 50,
+                    "tab": "TO 24 Sufis, ether and nature"
+                },
+                {
+                    "name": "TO 25 Bucke, cosmic mind",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 25 Bucke, cosmic mind",
+                    "version": "e5b28ae55d2993f2e5d8c6e40750a2f23e3f4b26d3495aff85ac5367efcfaa05",
+                    "cards": 58,
+                    "tab": "TO 25 Bucke, cosmic mind"
+                },
+                {
+                    "name": "TO 26 Two races and superman",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 26 Two races and superman",
+                    "version": "5d8b601bc627636524dba3365749a5140edff6529e0d45639afd440e28d5d31f",
+                    "cards": 58,
+                    "tab": "TO 26 Two races and superman"
+                },
+                {
+                    "name": "TO 27 Forms of consciousness",
+                    "source": "Ouspensky 1920 Tertium Organum.xlsx#TO 27 Forms of consciousness",
+                    "version": "d1327ba780dd9dd474daa9c71c8bb72cb9b4627310d06e9e3ae1246099b7d415",
+                    "cards": 58,
+                    "tab": "TO 27 Forms of consciousness"
+                }
+            ]
+        },
+        {
             "file": "Rosicrucian 1614 Fama Fraternitatis.xlsx",
             "bytes": 7286,
             "sha256": "f4b7673f665f7f8f1a9b2acb561392c18a17cf7e1d583604edc208baba1c4ad7",
@@ -36214,6 +37355,255 @@
                     "version": "8e2ee7f6325c379ad4e30b13644a65e76fdb47dfc44c0fe13ec79b900a9f7d47",
                     "cards": 41,
                     "tab": "Day 7 Knights and the Porter"
+                }
+            ]
+        },
+        {
+            "file": "Russell 1926 Universal One.xlsx",
+            "bytes": 67863,
+            "sha256": "511423b6ac7ee268e6c9c22ec01da88105325ba34b78b1ae9354e2bf787a9207",
+            "group": [
+                "Walter Russell",
+                "1926 Universal One"
+            ],
+            "quizzes": [
+                {
+                    "name": "UO 01 Prelude and Creation",
+                    "source": "Russell 1926 Universal One.xlsx#UO 01 Prelude and Creation",
+                    "version": "59fee093de31581a4c098d6bc951226d737fbb66f94f298f1bc9d8ebc7713cbd",
+                    "cards": 26,
+                    "tab": "UO 01 Prelude and Creation"
+                },
+                {
+                    "name": "UO 02 Life and Mind",
+                    "source": "Russell 1926 Universal One.xlsx#UO 02 Life and Mind",
+                    "version": "70f759b6aaa3f67beec8387980204b42c4d9556270883b337ac253a2529aa9c3",
+                    "cards": 30,
+                    "tab": "UO 02 Life and Mind"
+                },
+                {
+                    "name": "UO 03 Thinking and appearances",
+                    "source": "Russell 1926 Universal One.xlsx#UO 03 Thinking and appearances",
+                    "version": "5c3296ad0e8bb69fec158d50542a6f58d80b44bed335befa1128f6a04171c2ae",
+                    "cards": 30,
+                    "tab": "UO 03 Thinking and appearances"
+                },
+                {
+                    "name": "UO 04 The sex principle",
+                    "source": "Russell 1926 Universal One.xlsx#UO 04 The sex principle",
+                    "version": "bf2771ba5f4a74b6f50b248ed99e856a2afacaabe6336c9bf208781c10497ad5",
+                    "cards": 30,
+                    "tab": "UO 04 The sex principle"
+                },
+                {
+                    "name": "UO 05 Energy, a finite universe",
+                    "source": "Russell 1926 Universal One.xlsx#UO 05 Energy, a finite universe",
+                    "version": "a2e4495394086611daa0e380db256c4522c7d25e67a036d0f9f7baec88105278",
+                    "cards": 24,
+                    "tab": "UO 05 Energy, a finite universe"
+                },
+                {
+                    "name": "UO 06 Dimension and potentials",
+                    "source": "Russell 1926 Universal One.xlsx#UO 06 Dimension and potentials",
+                    "version": "2d846331be83538992bee1fd2866fe4ad9f766e67d7561c2038cae64e8a277e3",
+                    "cards": 28,
+                    "tab": "UO 06 Dimension and potentials"
+                },
+                {
+                    "name": "UO 07 Oneness and omnipotence",
+                    "source": "Russell 1926 Universal One.xlsx#UO 07 Oneness and omnipotence",
+                    "version": "410a573f422ccc3501cb31bbbb6e570930ec89973932a3e4f423bf517b5c2855",
+                    "cards": 27,
+                    "tab": "UO 07 Oneness and omnipotence"
+                },
+                {
+                    "name": "UO 08 Omniscience, inner Mind",
+                    "source": "Russell 1926 Universal One.xlsx#UO 08 Omniscience, inner Mind",
+                    "version": "7b6d0db5a01174c8ff6a68c5222a424efd7a4223a65cd734f2b9e825a0b5746d",
+                    "cards": 30,
+                    "tab": "UO 08 Omniscience, inner Mind"
+                },
+                {
+                    "name": "UO 09 Omniscience, the Voice",
+                    "source": "Russell 1926 Universal One.xlsx#UO 09 Omniscience, the Voice",
+                    "version": "ca91d8b8d5b3faa92ab7ab477682a6b78e0bea87513a1cf012d976880a45dc7b",
+                    "cards": 31,
+                    "tab": "UO 09 Omniscience, the Voice"
+                },
+                {
+                    "name": "UO 10 Light units of matter",
+                    "source": "Russell 1926 Universal One.xlsx#UO 10 Light units of matter",
+                    "version": "2831179bdb1ac8671a2127b9a79b2a97aa80a3da8d9a556691f1cce974a32c17",
+                    "cards": 34,
+                    "tab": "UO 10 Light units of matter"
+                },
+                {
+                    "name": "UO 11 Electricity and magnetism",
+                    "source": "Russell 1926 Universal One.xlsx#UO 11 Electricity and magnetism",
+                    "version": "be4e8ee8ede37fe152340a3bc88b249edd2ea41d0338076d59e2e1beafd6bf18",
+                    "cards": 35,
+                    "tab": "UO 11 Electricity and magnetism"
+                },
+                {
+                    "name": "UO 12 New concepts of the two",
+                    "source": "Russell 1926 Universal One.xlsx#UO 12 New concepts of the two",
+                    "version": "df2d6af37d5f16ddc87de5d63a15d19dab50a9740667112d62baeea3af1106df",
+                    "cards": 32,
+                    "tab": "UO 12 New concepts of the two"
+                },
+                {
+                    "name": "UO 13 Charge and the elements",
+                    "source": "Russell 1926 Universal One.xlsx#UO 13 Charge and the elements",
+                    "version": "eeaefbce7bcc6678fa6862bfd58608bdfaf714ff002aec4a9fa470491501d04c",
+                    "cards": 29,
+                    "tab": "UO 13 Charge and the elements"
+                },
+                {
+                    "name": "UO 14 The ten octave cycle",
+                    "source": "Russell 1926 Universal One.xlsx#UO 14 The ten octave cycle",
+                    "version": "24a02e9fc26dc34929ac6e449438f49d44700e414b5e1845daf4e91238822c18",
+                    "cards": 34,
+                    "tab": "UO 14 The ten octave cycle"
+                },
+                {
+                    "name": "UO 15 Stability and the pulse",
+                    "source": "Russell 1926 Universal One.xlsx#UO 15 Stability and the pulse",
+                    "version": "b91ddeb611d8d82e522d4fff257110a2a25d1df9d112be2c114d4402971eddc3",
+                    "cards": 31,
+                    "tab": "UO 15 Stability and the pulse"
+                },
+                {
+                    "name": "UO 16 Concerning energy",
+                    "source": "Russell 1926 Universal One.xlsx#UO 16 Concerning energy",
+                    "version": "78f318f7d29f0a4fef097a3e230e9dad96956e4db7df02a91c90832da5d38894",
+                    "cards": 30,
+                    "tab": "UO 16 Concerning energy"
+                },
+                {
+                    "name": "UO 17 Electromagnetic pressures",
+                    "source": "Russell 1926 Universal One.xlsx#UO 17 Electromagnetic pressures",
+                    "version": "fe06c4eace250665ebc9f1c67e4b6949c4c0e0cc6f2da1c16f245e3ddf76f184",
+                    "cards": 40,
+                    "tab": "UO 17 Electromagnetic pressures"
+                },
+                {
+                    "name": "UO 18 Attraction and Newton",
+                    "source": "Russell 1926 Universal One.xlsx#UO 18 Attraction and Newton",
+                    "version": "bcceca6a8aeaab1eaf3ae71cbcdded45da9de25b4f882fb70bf2aa9160f553c1",
+                    "cards": 35,
+                    "tab": "UO 18 Attraction and Newton"
+                },
+                {
+                    "name": "UO 19 Attraction and repulsion",
+                    "source": "Russell 1926 Universal One.xlsx#UO 19 Attraction and repulsion",
+                    "version": "6940ae91221309c8650d7ef0af5ca899a0ac18760be42505d75218416a75972e",
+                    "cards": 30,
+                    "tab": "UO 19 Attraction and repulsion"
+                },
+                {
+                    "name": "UO 20 Gravitation and radiation",
+                    "source": "Russell 1926 Universal One.xlsx#UO 20 Gravitation and radiation",
+                    "version": "3d3146f006612dd077d2b866042ccb9271734aec914ecd1d88d5871818ac3cb2",
+                    "cards": 38,
+                    "tab": "UO 20 Gravitation and radiation"
+                },
+                {
+                    "name": "UO 21 Universal direction",
+                    "source": "Russell 1926 Universal One.xlsx#UO 21 Universal direction",
+                    "version": "cda3a461dcd22bc2fd88796a1ab975e2450d8bb122d2a483c76f0becbf4764a8",
+                    "cards": 30,
+                    "tab": "UO 21 Universal direction"
+                },
+                {
+                    "name": "UO 22 Mathematics and ratios",
+                    "source": "Russell 1926 Universal One.xlsx#UO 22 Mathematics and ratios",
+                    "version": "03fc4b10830ff617fb102a72ec9cb4f5bc28ba3f8a54d12d54b3bc27e8246312",
+                    "cards": 29,
+                    "tab": "UO 22 Mathematics and ratios"
+                },
+                {
+                    "name": "UO 23 Charging poles and bases",
+                    "source": "Russell 1926 Universal One.xlsx#UO 23 Charging poles and bases",
+                    "version": "29f7de754fe0ff5ec1913eaa8e2685e73ad5206e20c56e93afb43661f284f12e",
+                    "cards": 37,
+                    "tab": "UO 23 Charging poles and bases"
+                },
+                {
+                    "name": "UO 24 The wave",
+                    "source": "Russell 1926 Universal One.xlsx#UO 24 The wave",
+                    "version": "1f01a387f38d115b16c993b79e224b39ddaa0d6f43453409d225ee3538c878df",
+                    "cards": 28,
+                    "tab": "UO 24 The wave"
+                },
+                {
+                    "name": "UO 25 Time",
+                    "source": "Russell 1926 Universal One.xlsx#UO 25 Time",
+                    "version": "4a1d3bed0b6de279a8be20e3f3a33f419d890c5b732b74abf85d33b1906e9cde",
+                    "cards": 30,
+                    "tab": "UO 25 Time"
+                },
+                {
+                    "name": "UO 26 Temperature",
+                    "source": "Russell 1926 Universal One.xlsx#UO 26 Temperature",
+                    "version": "59e922a0ed1aeee6f73a936baf00d95e320715948c98225a1b6e8d841da6037f",
+                    "cards": 31,
+                    "tab": "UO 26 Temperature"
+                },
+                {
+                    "name": "UO 27 Color",
+                    "source": "Russell 1926 Universal One.xlsx#UO 27 Color",
+                    "version": "09d6ebf7513d5b45bce1d07923c457191375870c78fa48d25b25f3e9929f3335",
+                    "cards": 28,
+                    "tab": "UO 27 Color"
+                },
+                {
+                    "name": "UO 28 Universal mechanics",
+                    "source": "Russell 1926 Universal One.xlsx#UO 28 Universal mechanics",
+                    "version": "59d5ba2da3baae66c731bdc34b059d6bcaa8f8b7cd799c8c9fb119b47bae6d32",
+                    "cards": 41,
+                    "tab": "UO 28 Universal mechanics"
+                },
+                {
+                    "name": "UO 29 Rotation",
+                    "source": "Russell 1926 Universal One.xlsx#UO 29 Rotation",
+                    "version": "d184654cce3ddd2cb5b255e7894069cc1c0b187dc5abc4b4163f149b70e759f9",
+                    "cards": 34,
+                    "tab": "UO 29 Rotation"
+                },
+                {
+                    "name": "UO 30 Revolution and crystals",
+                    "source": "Russell 1926 Universal One.xlsx#UO 30 Revolution and crystals",
+                    "version": "95543b1bab404c753d2ba641f4bf1fdab3d3e8e6f8160155fc68e40902b3905f",
+                    "cards": 27,
+                    "tab": "UO 30 Revolution and crystals"
+                },
+                {
+                    "name": "UO 31 Planes and ionization",
+                    "source": "Russell 1926 Universal One.xlsx#UO 31 Planes and ionization",
+                    "version": "6d5b1e9065c533c374b32cb4a83d18d3b430ea10df05d6626edec4784aef9634",
+                    "cards": 31,
+                    "tab": "UO 31 Planes and ionization"
+                },
+                {
+                    "name": "UO 32 Valence and tone",
+                    "source": "Russell 1926 Universal One.xlsx#UO 32 Valence and tone",
+                    "version": "3b66134de2fb06e168a06fd2e0100e77e01f2500fd2e7887a5f5d42f9439e8ce",
+                    "cards": 35,
+                    "tab": "UO 32 Valence and tone"
+                },
+                {
+                    "name": "UO 33 Conclusion",
+                    "source": "Russell 1926 Universal One.xlsx#UO 33 Conclusion",
+                    "version": "eacfe02045f677272827f134279292d633410ad071273544fc53b70723fafd21",
+                    "cards": 28,
+                    "tab": "UO 33 Conclusion"
+                },
+                {
+                    "name": "UO 34 New laws and principles",
+                    "source": "Russell 1926 Universal One.xlsx#UO 34 New laws and principles",
+                    "version": "e35c6e2802df1cf803d92d3d20ccf126bf73b6422c48a69f9948805038f1c570",
+                    "cards": 30,
+                    "tab": "UO 34 New laws and principles"
                 }
             ]
         },
@@ -36376,6 +37766,269 @@
                     "version": "0cc74cee61f5f572ccf357fa7de803576289fd0466eccae450604940490ddf67",
                     "cards": 48,
                     "pictures": 48
+                }
+            ]
+        },
+        {
+            "file": "Schure 1889 Great Initiates.xlsx",
+            "bytes": 111546,
+            "sha256": "7085d77430bab11463a89501b0b512d10f501763dae3c8721498a3f687d96723",
+            "group": [
+                "Schuré",
+                "1889 Great Initiates"
+            ],
+            "quizzes": [
+                {
+                    "name": "GI 01 Introduction",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 01 Introduction",
+                    "version": "9c349daebfda9bd89f88b7da432291a6c055cc19b0a1a339c5da0ec605e8c635",
+                    "cards": 61,
+                    "tab": "GI 01 Introduction"
+                },
+                {
+                    "name": "GI 02 Races and first religion",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 02 Races and first religion",
+                    "version": "48d1b98d19fcc4a135e91f48e50a0bb1a05a1fac44459043954df522d3ecc8e5",
+                    "cards": 56,
+                    "tab": "GI 02 Races and first religion"
+                },
+                {
+                    "name": "GI 03 Rama",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 03 Rama",
+                    "version": "cf8650f4a4cce1688a56145640c16fa89e84cc0cdd21ba86bf01c850f312c8ee",
+                    "cards": 56,
+                    "tab": "GI 03 Rama"
+                },
+                {
+                    "name": "GI 04 The Vedic religion",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 04 The Vedic religion",
+                    "version": "362e322b6fe6e68a4639cb3effab62db2e450052938bdd5eafe42b0ccd4228e9",
+                    "cards": 34,
+                    "tab": "GI 04 The Vedic religion"
+                },
+                {
+                    "name": "GI 05 Heroic India, King Kansa",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 05 Heroic India, King Kansa",
+                    "version": "3c30d2409ce726f380ca09a42de3106b5513e187ccaa395b01b0e47518664527",
+                    "cards": 33,
+                    "tab": "GI 05 Heroic India, King Kansa"
+                },
+                {
+                    "name": "GI 06 Krishna's birth and youth",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 06 Krishna's birth and youth",
+                    "version": "bffba5886e2c42ae32c89ef0063662af1ca0f90712f1699fc599ad5b7aec1411",
+                    "cards": 37,
+                    "tab": "GI 06 Krishna's birth and youth"
+                },
+                {
+                    "name": "GI 07 Krishna's doctrine",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 07 Krishna's doctrine",
+                    "version": "675544ba8ff02844a1e3b1a89677b038e5114043de438e0709759ba18bce5f3d",
+                    "cards": 46,
+                    "tab": "GI 07 Krishna's doctrine"
+                },
+                {
+                    "name": "GI 08 Krishna's triumph, death",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 08 Krishna's triumph, death",
+                    "version": "0b424ace8246b7da786ef2f9ccabbab51acafbc3cf8fea1502f9ed69dde69ca1",
+                    "cards": 54,
+                    "tab": "GI 08 Krishna's triumph, death"
+                },
+                {
+                    "name": "GI 09 Hermes, the Sphinx",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 09 Hermes, the Sphinx",
+                    "version": "578859410982223129985bde0ff53e76f2b8f6853277fc419e02824c3b08c0c6",
+                    "cards": 40,
+                    "tab": "GI 09 Hermes, the Sphinx"
+                },
+                {
+                    "name": "GI 10 Isis, Osiris, the tests",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 10 Isis, Osiris, the tests",
+                    "version": "9f996283550a8b6577099786b9f624086280eb2b47e8c6b8c213f8ff9aab9ddf",
+                    "cards": 51,
+                    "tab": "GI 10 Isis, Osiris, the tests"
+                },
+                {
+                    "name": "GI 11 The vision of Hermes",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 11 The vision of Hermes",
+                    "version": "c39615caefbd2b4119ebbff6928834ef0e172a1700b6286ba9e131e49b36542f",
+                    "cards": 43,
+                    "tab": "GI 11 The vision of Hermes"
+                },
+                {
+                    "name": "GI 12 Moses, the patriarchs",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 12 Moses, the patriarchs",
+                    "version": "91ac7ade4eadaaffab3aa4b4638147bc310c2242904247aad66e380c5242f9b9",
+                    "cards": 41,
+                    "tab": "GI 12 Moses, the patriarchs"
+                },
+                {
+                    "name": "GI 13 Moses in Egypt",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 13 Moses in Egypt",
+                    "version": "afedb7beae592aeccd51bb9571823c520d8b2f3ec357c74d7a9a9ae84f2dc131",
+                    "cards": 45,
+                    "tab": "GI 13 Moses in Egypt"
+                },
+                {
+                    "name": "GI 14 The Sepher Bereshit",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 14 The Sepher Bereshit",
+                    "version": "c39b8fbcd3448f6eac3930d336459a45ad4baf4f6f28c465a2a8971a1ed249cd",
+                    "cards": 59,
+                    "tab": "GI 14 The Sepher Bereshit"
+                },
+                {
+                    "name": "GI 15 Sinai and the Exodus",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 15 Sinai and the Exodus",
+                    "version": "08013af6c1ade30a66d31fe35f84cb31987aef9a04c4e270e808cfdcdbe0664a",
+                    "cards": 61,
+                    "tab": "GI 15 Sinai and the Exodus"
+                },
+                {
+                    "name": "GI 16 Orpheus, early Greece",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 16 Orpheus, early Greece",
+                    "version": "2c8e0aea973816ae429cfca2c6507c2b53732d0f90be47c27d71dc5483fb1e39",
+                    "cards": 43,
+                    "tab": "GI 16 Orpheus, early Greece"
+                },
+                {
+                    "name": "GI 17 Orpheus, the Mysteries",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 17 Orpheus, the Mysteries",
+                    "version": "ae4702fe33784cabd93f97e5f3fdf4b7df889829612fbdb8fa80144dd9684bda",
+                    "cards": 51,
+                    "tab": "GI 17 Orpheus, the Mysteries"
+                },
+                {
+                    "name": "GI 18 Orpheus, his death",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 18 Orpheus, his death",
+                    "version": "56e071a6a5ff3c21a24501688d6b1a1ad36a40d8fcab9f33c285ee1c24bb60b8",
+                    "cards": 54,
+                    "tab": "GI 18 Orpheus, his death"
+                },
+                {
+                    "name": "GI 19 Pythagoras, his travels",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 19 Pythagoras, his travels",
+                    "version": "dcb163922543fbd90f6d862d5bdb2027b4851b37633480feac9467c676ac6058",
+                    "cards": 60,
+                    "tab": "GI 19 Pythagoras, his travels"
+                },
+                {
+                    "name": "GI 20 Pythagoras at Delphi",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 20 Pythagoras at Delphi",
+                    "version": "f460c10fe3f2d4a51dd278fd30ff4a9af08a30d8040cba7d7146090cd6888b8a",
+                    "cards": 60,
+                    "tab": "GI 20 Pythagoras at Delphi"
+                },
+                {
+                    "name": "GI 21 Pythagoras, the order",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 21 Pythagoras, the order",
+                    "version": "6952be9e998bd066e7f040fc2e44205e4d49f53b323b270d27e9dd0ee795cf00",
+                    "cards": 48,
+                    "tab": "GI 21 Pythagoras, the order"
+                },
+                {
+                    "name": "GI 22 Pythagoras, numbers",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 22 Pythagoras, numbers",
+                    "version": "38b6cf6a0938d3d290aba23ebbaeddc3d2af5286417ce57aa1d3d86491023077",
+                    "cards": 48,
+                    "tab": "GI 22 Pythagoras, numbers"
+                },
+                {
+                    "name": "GI 23 Pythagoras, cosmos, soul",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 23 Pythagoras, cosmos, soul",
+                    "version": "ca28011dd4c55a9036484d0488848b8337c66e9b2238e71c46569529c8852e8d",
+                    "cards": 53,
+                    "tab": "GI 23 Pythagoras, cosmos, soul"
+                },
+                {
+                    "name": "GI 24 Pythagoras, after death",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 24 Pythagoras, after death",
+                    "version": "22c6470760409c27d47beb8805cae56d30366ee6c185f33a0f4022c9ec77243d",
+                    "cards": 54,
+                    "tab": "GI 24 Pythagoras, after death"
+                },
+                {
+                    "name": "GI 25 Pythagoras, adept, love",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 25 Pythagoras, adept, love",
+                    "version": "9da0d05dc6f36870d497214cca75134815176d5aecd5dcc8092833269900bcff",
+                    "cards": 60,
+                    "tab": "GI 25 Pythagoras, adept, love"
+                },
+                {
+                    "name": "GI 26 Pythagoras, his end",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 26 Pythagoras, his end",
+                    "version": "2e26b4146f12d4d69dcc2efbba74e369bd26d524d26329520e685d9c01fea69c",
+                    "cards": 46,
+                    "tab": "GI 26 Pythagoras, his end"
+                },
+                {
+                    "name": "GI 27 Plato and Socrates",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 27 Plato and Socrates",
+                    "version": "75f1a3bef7147be0317b43ccc4f340762e0fcb202185f86d683e3440ce899344",
+                    "cards": 41,
+                    "tab": "GI 27 Plato and Socrates"
+                },
+                {
+                    "name": "GI 28 Plato's initiation",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 28 Plato's initiation",
+                    "version": "678ad954cc0aa38f03c6930c9ad4ea49a608bbea970d6b49281fdd713d9c8f96",
+                    "cards": 45,
+                    "tab": "GI 28 Plato's initiation"
+                },
+                {
+                    "name": "GI 29 Mysteries of Eleusis",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 29 Mysteries of Eleusis",
+                    "version": "7ef7702d55826d9756b7aafacd5b577078e5cd5f23c29201e83981345fefd1f2",
+                    "cards": 55,
+                    "tab": "GI 29 Mysteries of Eleusis"
+                },
+                {
+                    "name": "GI 30 Jesus, his world",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 30 Jesus, his world",
+                    "version": "40676e7bf8fc1797b6db406742a71da0a7a52a69ad566ddb33cabd760564f64b",
+                    "cards": 49,
+                    "tab": "GI 30 Jesus, his world"
+                },
+                {
+                    "name": "GI 31 Jesus, his youth",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 31 Jesus, his youth",
+                    "version": "448f3510ee85f2398ea9377a633392bcaa0d67faf33fd69688df8dd3b02903a4",
+                    "cards": 30,
+                    "tab": "GI 31 Jesus, his youth"
+                },
+                {
+                    "name": "GI 32 Jesus and the Essenes",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 32 Jesus and the Essenes",
+                    "version": "2acbe00a0da494be54d43076688af4dfaeb3f4b080132feed41ebc2f8ba9877c",
+                    "cards": 56,
+                    "tab": "GI 32 Jesus and the Essenes"
+                },
+                {
+                    "name": "GI 33 Jesus, his public life",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 33 Jesus, his public life",
+                    "version": "7445a06964c853bddf4ef1072a1a3ea5504ee704418fd0879e9acc776e4d0060",
+                    "cards": 47,
+                    "tab": "GI 33 Jesus, his public life"
+                },
+                {
+                    "name": "GI 34 Jesus, Transfiguration",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 34 Jesus, Transfiguration",
+                    "version": "f54656243cff68952416bdde53bb6c5ffcf65bae36b2435f6c63a3c879e30ac6",
+                    "cards": 47,
+                    "tab": "GI 34 Jesus, Transfiguration"
+                },
+                {
+                    "name": "GI 35 Jesus, trial and death",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 35 Jesus, trial and death",
+                    "version": "28f7dd9f9a4965fb38995494f0504e5d57e984b40c15d814c06c4bcff0ac6713",
+                    "cards": 54,
+                    "tab": "GI 35 Jesus, trial and death"
+                },
+                {
+                    "name": "GI 36 Jesus, resurrection",
+                    "source": "Schure 1889 Great Initiates.xlsx#GI 36 Jesus, resurrection",
+                    "version": "3a265929a469900c9c7f72b66582663c63c80133ce114ab359ebef87f5b92b46",
+                    "cards": 50,
+                    "tab": "GI 36 Jesus, resurrection"
                 }
             ]
         },
@@ -36554,6 +38207,87 @@
                     "version": "f41dd8cd629d82aae5632bac1a6517236eb6c6d0b0ec063c239904164b77a09d",
                     "cards": 72,
                     "sounds": 72
+                }
+            ]
+        },
+        {
+            "file": "Three Initiates 1908 Kybalion.xlsx",
+            "bytes": 22295,
+            "sha256": "7a816d6e6d8aceda3e70db7c88bbd90ef6a5a4770ccf8b66f7257e2f4f51d553",
+            "group": [
+                "Three Initiates",
+                "1908 Kybalion"
+            ],
+            "quizzes": [
+                {
+                    "name": "KYB 01 Hermetic Philosophy",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 01 Hermetic Philosophy",
+                    "version": "a70c4c1059d29bb2c6cfc6d1ae9e8b60b9da53f3afe2d01fb0dd8164e5c6d5b7",
+                    "cards": 26,
+                    "tab": "KYB 01 Hermetic Philosophy"
+                },
+                {
+                    "name": "KYB 02 Seven Principles",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 02 Seven Principles",
+                    "version": "98a612fa2ba76d40a56b161fee6aa167eacbac87bf441710f22619ef29bb9699",
+                    "cards": 23,
+                    "tab": "KYB 02 Seven Principles"
+                },
+                {
+                    "name": "KYB 03 Transmutation, The All",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 03 Transmutation, The All",
+                    "version": "dce5cded43882e29a0e8379074adb4c0374b07b644a0d1ca8511f6f44bbd378e",
+                    "cards": 27,
+                    "tab": "KYB 03 Transmutation, The All"
+                },
+                {
+                    "name": "KYB 04 The Mental Universe",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 04 The Mental Universe",
+                    "version": "9558e06253123846b47ff0b46b02869dc9f02e3a38a5684b817801c27801c474",
+                    "cards": 22,
+                    "tab": "KYB 04 The Mental Universe"
+                },
+                {
+                    "name": "KYB 05 The Divine Paradox",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 05 The Divine Paradox",
+                    "version": "d0ba582134110d5e9b39ad85e9805db76dc187b89565eab01d888112ace61843",
+                    "cards": 25,
+                    "tab": "KYB 05 The Divine Paradox"
+                },
+                {
+                    "name": "KYB 06 The All in All",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 06 The All in All",
+                    "version": "67f55321403240af8d3a86259e358824831b27fe529deab969def0d9c5aec50c",
+                    "cards": 23,
+                    "tab": "KYB 06 The All in All"
+                },
+                {
+                    "name": "KYB 07 Planes",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 07 Planes",
+                    "version": "e7fca9168467a79ba2ccc3b8b9e2c6e47eac27cc671757a842ae61b938fec3fe",
+                    "cards": 32,
+                    "tab": "KYB 07 Planes"
+                },
+                {
+                    "name": "KYB 08 Vibration and Polarity",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 08 Vibration and Polarity",
+                    "version": "d51041e461208bb17cedcb7053bc01c0c65220d7b2795a36bf7d1b4d05cef144",
+                    "cards": 28,
+                    "tab": "KYB 08 Vibration and Polarity"
+                },
+                {
+                    "name": "KYB 09 Rhythm and Causation",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 09 Rhythm and Causation",
+                    "version": "fad61116def6a35e60b4cf0cbf521180d798773879f5f2ed3e764cda7e2f4d41",
+                    "cards": 30,
+                    "tab": "KYB 09 Rhythm and Causation"
+                },
+                {
+                    "name": "KYB 10 Gender and the Axioms",
+                    "source": "Three Initiates 1908 Kybalion.xlsx#KYB 10 Gender and the Axioms",
+                    "version": "4348f9daa7a553a50f6a4e5932cbe22e91b4c20966585626cbcb425d046ab119",
+                    "cards": 50,
+                    "tab": "KYB 10 Gender and the Axioms"
                 }
             ]
         }

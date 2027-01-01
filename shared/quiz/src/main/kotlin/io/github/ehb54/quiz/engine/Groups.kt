@@ -22,8 +22,19 @@ private val steinerVerses = Regex("Steiner verses \\d .+")
 private val steinerVolume = Regex("GA \\d{3}[a-z]? .+")
 private val bibleBook = Regex("Bible \\d{2} .+")
 private val rosicrucianText = Regex("Rosicrucian \\d{4} .+")
-private val blavatskyWork = Regex("Blavatsky \\d{4} .+")
-private val hallWork = Regex("Hall \\d{4} .+")
+
+/** Authors with a group of their own, by the name their files start with: "Schure 1889 Great Initiates". */
+private val authors = mapOf(
+    "Besant" to "Besant",
+    "Blavatsky" to "Blavatsky",
+    "Hall" to "Manly P. Hall",
+    "Heindel" to "Heindel",
+    "Ouspensky" to "Ouspensky",
+    "Russell" to "Walter Russell",
+    "Schure" to "Schuré",
+    "Three Initiates" to "Three Initiates",
+)
+private val authorsWork = Regex("(${authors.keys.joinToString("|")}) (\\d{4} .+)")
 private val hallPictures = Regex("STA pictures \\d .+")
 private val medievalText = Regex("Medieval \\d{4} .+")
 
@@ -62,12 +73,11 @@ private fun groupOfSample(file: String): List<String> {
         // The Rosicrucian texts, by the year of their first print so they keep their order:
         // "Rosicrucian 1614 Fama Fraternitatis" is in Rosicrucian, 1614 Fama Fraternitatis.
         rosicrucianText.matches(name) -> listOf("Rosicrucian", name.removePrefix("Rosicrucian "))
-        // H. P. Blavatsky's works, by the year of their first print: "Blavatsky 1888 Secret
-        // Doctrine" is in Blavatsky, 1888 Secret Doctrine.
-        blavatskyWork.matches(name) -> listOf("Blavatsky", name.removePrefix("Blavatsky "))
-        // Manly P. Hall's works, by the year of their first print: "Hall 1928 Secret Teachings"
-        // is in Manly P. Hall, 1928 Secret Teachings.
-        hallWork.matches(name) -> listOf("Manly P. Hall", name.removePrefix("Hall "))
+        // An author's works, by the year of their first print (Ouspensky's by that of the
+        // translation): "Hall 1928 Secret Teachings" is in Manly P. Hall, 1928 Secret Teachings.
+        authorsWork.matches(name) -> authorsWork.matchEntire(name)!!.destructured.let { (author, work) ->
+            listOf(authors.getValue(author), work)
+        }
         // That book's pictures, a quiz each, named like its chapters' quizzes ("STA 01 ..."):
         // "STA pictures 1 Gods" is in Manly P. Hall, 1928 Secret Teachings, after them.
         hallPictures.matches(name) -> listOf("Manly P. Hall", "1928 Secret Teachings")

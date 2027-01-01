@@ -27,10 +27,18 @@ class GroupsTest {
         assertEquals(listOf("Blavatsky", "1888 Secret Doctrine"), sampleGroup("Blavatsky 1888 Secret Doctrine.xlsx"))
         assertEquals(listOf("Manly P. Hall", "1928 Secret Teachings"), sampleGroup("Hall 1928 Secret Teachings.xlsx"))
         assertEquals("its pictures", listOf("Manly P. Hall", "1928 Secret Teachings"), sampleGroup("STA pictures 1 Gods.zip"))
+        assertEquals(listOf("Manly P. Hall", "1923 Lost Keys of Masonry"), sampleGroup("Hall 1923 Lost Keys of Masonry.xlsx"))
+        assertEquals(listOf("Schuré", "1889 Great Initiates"), sampleGroup("Schure 1889 Great Initiates.xlsx"))
+        assertEquals(listOf("Besant", "1901 Esoteric Christianity"), sampleGroup("Besant 1901 Esoteric Christianity.xlsx"))
+        assertEquals(listOf("Three Initiates", "1908 Kybalion"), sampleGroup("Three Initiates 1908 Kybalion.xlsx"))
+        assertEquals(listOf("Heindel", "1909 Cosmo-Conception"), sampleGroup("Heindel 1909 Cosmo-Conception.xlsx"))
+        assertEquals(listOf("Ouspensky", "1920 Tertium Organum"), sampleGroup("Ouspensky 1920 Tertium Organum.xlsx"))
+        assertEquals(listOf("Walter Russell", "1926 Universal One"), sampleGroup("Russell 1926 Universal One.xlsx"))
         assertEquals(listOf("Medieval", "1182 Anticlaudianus"), sampleGroup("Medieval 1182 Anticlaudianus.xlsx"))
         assertEquals(listOf("Chemistry"), sampleGroup("Amino acids.qzx"))
         assertEquals(emptyList<String>(), sampleGroup("Shapes.zip"))
         assertEquals("a name that only starts alike", emptyList<String>(), sampleGroup("Corelli.zip"))
+        assertEquals("an author without a year", emptyList<String>(), sampleGroup("Hall of fame.zip"))
     }
 
     @Test

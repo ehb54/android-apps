@@ -79,3 +79,58 @@ overlapping in a tab, answers alike in form), with these for *The Secret Doctrin
    tab. Fohat, the Monad, Manas and the Lunar Pitris answer many questions: ask each of them
    once, and ask the other facts from the other side. A thing with several names in the
    book is one answer with both ("the Lipika, or Recorders").
+
+# *The Key to Theosophy* (`key.py`)
+
+Quizzes on Blavatsky's *The Key to Theosophy* (London 1889), a book in questions and answers, in
+the group Blavatsky, 1889 Key to Theosophy. They have a reader of their own, `key.py`, and need
+nothing of the edition above.
+
+| Folder | Work | Tabs | Cards |
+|---|---|---|---|
+| `key` | *The Key to Theosophy*: the Preface, the fourteen Sections and the Conclusion | 24 | 879 |
+
+- **Source and rights:** Project Gutenberg's ebook 55618. Its title page is that of the reprint by
+  the United Lodge of Theosophists, Los Angeles 1920, "Reprinted Verbatim from the Original
+  Edition first published in 1889". Text and reprint are in the public domain in the United States, and
+  Blavatsky died in 1891. The cards are in our own words, and the workbook does not carry the text.
+- **Left out:** the reprint's own pages at the end (the Lodge's declaration, its list of books) and
+  the table of contents. The glossary that the edition of 1890 added is not in this text, so there is no quiz on it.
+- **`key.py`:** the commands of `tools/steiner/quiz.py` for this one book, which they do not name
+  (`key.py read 08 1-12`): `tabs`, `outline`, `read`, `check`, `review`, `build`, and `headings`, the headings a
+  tab can start at. It fetches the text once into `key/cache/` (git-ignored). `build` needs only the cards.
+  Where Python refuses the site's certificate, fetch the address in `book.json` with `curl` and save it there as `55618-0.txt`.
+- **Paragraphs:** numbered from 1 in each tab. An Enquirer's question and the beginning of the
+  Theosophist's answer are one paragraph, "ENQ. ... / THEO. ..."; what follows of the answer starts
+  "(THEO.)". A footnote stands after the paragraph it belongs to, "[Footnote 19] ...". The drawn table of
+  the seven principles and the list of the "Selves" are read as text, a part or a term each.
+- **`book.json`:** the workbook's name, the source and the tabs: a tab's name, the heading it starts
+  at (`start`) and the one it ends before (`until`; without it, the next Section). There is no `public`, so
+  `check` points out seven words in a row from the text.
+- **Mended:** the heading over the pages on Theosophy and Occultism, which repeats the next one's
+  "Spiritualism", as the table of contents has it, and two words the table of the principles runs together.
+- **Whose words they are:** the Theosophist's answers are Blavatsky's teaching. The Enquirer's objections
+  are never taught as hers; a card that asks for one says whose it is. Where she quotes (Wilder,
+  Mosheim, Olcott, Sinnett, Connelly, Walker), the card names the source.
+- **Where the book differs from the usual account**, the cards ask the book's and say whose it is; nothing is
+  left out or put right for that. The usual account here is from general knowledge, not looked up:
+  - Labro, forty years given to his vermin: usually Benedict Joseph Labre, who died at thirty-five.
+  - Father Damien, on Molokai from the age of thirty, for eighteen years: usually from thirty-three, for sixteen.
+  - Porphyry, a Hellenized Jew: usually a Phoenician of Tyre.
+  - Each day and night of the universe, 182 trillions and quadrillions of years: usually a Day of Brahma is
+    4,320 million.
+  - A Mexican of almost 190 years, and Adepts who live well beyond the ordinary age: the longest life usually
+    accepted is 122 years.
+  - Names and titles stay as printed: Tourgenyeff (Turgenev), Bellamy's *Looking Backwards* (*Looking Backward*).
+- **Two versions in the book** are both asked, each by its place: the name Theosophy begun in the third
+  century, and the term Theosophia "many thousand years old" (KT 01); Nirvana among the states that are
+  "temporary, not eternal", and "eternal and unchangeable" (KT 10); the Higher Ego as Manas alone, and as Manas
+  with the Buddhic radiance (KT 15).
+- **Not asked:** what cannot be read for certain (the sentence on the two Hermes in KT 08, the "builder of the
+  Temple" in KT 05) and misprints ("Philatheians", "Sthulopadi", "Hargrave Jenning's", "claim of causes").
+- **The seven principles** have several names in the book, and Plato, Paul and the Kabalists
+  divide man otherwise: a question says whose division it means, and a principle is asked from one side only in a tab.
+- **Checked twice**, as in `tools/steiner`: every tab was read against the text by someone other than its
+  writer, and the cards that reader added or changed were read again by a third.
+- **After a change in the cards:** `key.py check`, `key.py build`, then regenerate the catalog, as above.
+  (`blavatsky.py build` without a name builds this workbook too, the same.)

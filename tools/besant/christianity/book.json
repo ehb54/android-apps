@@ -1,0 +1,24 @@
+{
+ "file": "Besant 1901 Esoteric Christianity.xlsx",
+ "public": true,
+ "source": 26938,
+ "section": "FOREWORD\\.|CHAPTER [IVX]+\\.|AFTERWORD\\.",
+ "end": "INDEX\\.",
+ "tabs": [
+  {"id": "01", "name": "EC 01 Hidden side of religions", "sections": ["FOREWORD.", "CHAPTER I."]},
+  {"id": "02", "name": "EC 02 Testimony of Scripture", "sections": ["CHAPTER II."]},
+  {"id": "03", "name": "EC 03 Testimony of Clement", "sections": ["CHAPTER III."], "to": 12},
+  {"id": "04", "name": "EC 04 Origen and the mystics", "sections": ["CHAPTER III."], "from": 13},
+  {"id": "05", "name": "EC 05 The Historical Christ", "sections": ["CHAPTER IV."]},
+  {"id": "06", "name": "EC 06 The Mythic Christ", "sections": ["CHAPTER V."]},
+  {"id": "07", "name": "EC 07 The Mystic Christ", "sections": ["CHAPTER VI."]},
+  {"id": "08", "name": "EC 08 The Atonement", "sections": ["CHAPTER VII."]},
+  {"id": "09", "name": "EC 09 Resurrection, Ascension", "sections": ["CHAPTER VIII."]},
+  {"id": "10", "name": "EC 10 The Trinity", "sections": ["CHAPTER IX."]},
+  {"id": "11", "name": "EC 11 Prayer", "sections": ["CHAPTER X."]},
+  {"id": "12", "name": "EC 12 Forgiveness of sins", "sections": ["CHAPTER XI."]},
+  {"id": "13", "name": "EC 13 Nature of Sacraments", "sections": ["CHAPTER XII."]},
+  {"id": "14", "name": "EC 14 Three Sacraments", "sections": ["CHAPTER XIII."]},
+  {"id": "15", "name": "EC 15 Revelation", "sections": ["CHAPTER XIV.", "AFTERWORD."]}
+ ]
+}

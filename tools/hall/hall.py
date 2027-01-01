@@ -1,7 +1,9 @@
-"""Quizzes on Manly P. Hall's books in the public domain in the United States: The Secret
-Teachings of All Ages (1928). The commands of tools/steiner/quiz.py, for these books; each is a
-folder (sta) whose book.json names its workbook, its source and its tabs; a card's "paragraphs"
-are the text's paragraphs, numbered from 1 in each chapter, the pictures' captions among them.
+"""Quizzes on Manly P. Hall's books in the public domain in the United States: The Initiates of
+the Flame (1922), The Lost Keys of Masonry (1923), The Secret Teachings of All Ages (1928) and
+Lectures on Ancient Philosophy (1929). The commands of tools/steiner/quiz.py, for these books;
+each is a folder (flame, keys, sta, lectures) whose book.json names its workbook, its source and
+its tabs; a card's "paragraphs" are the text's paragraphs, numbered from 1 in each chapter, the
+pictures' captions among them.
 
   hall.py tabs    <book>                 the tabs, with paragraphs, words and cards
   hall.py outline <book> <tab>           a tab's paragraphs: number, words, first words
@@ -11,13 +13,15 @@ are the text's paragraphs, numbered from 1 in each chapter, the pictures' captio
   hall.py build   [book ...]             the workbooks, in apps/quiz/samples (then regenerate the catalog)
   hall.py chapters <book>                the lines in capitals that can start a chapter
 
-The text is archive.org's reading of a scan, fetched once into cache/ (git-ignored)."""
+The text is archive.org's reading of a scan, or Project Gutenberg's, fetched once into cache/
+(git-ignored)."""
 import json
 import re
 import sys
 import urllib.parse
 import urllib.request
 from collections import Counter
+from difflib import SequenceMatcher
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -31,6 +35,7 @@ AGENT = {"User-Agent": "quiz-tools"}
 # The scan's own headers, the book's title or its author over every page.
 HEADER = re.compile(r"THE SECRET\s+TEACHINGS\s+O. A\w{4,7}|Manly Palmer Hall")
 NUMBER = re.compile(r"[\dilOo ]{1,5}")
+PAGE = re.compile(r"[\dIilJOoSZ|\]\[.,' ]{1,5}")
 
 # What the scan misreads again and again: rn as m, and the ligatures æ and œ.
 MISREAD = {
@@ -48,17 +53,32 @@ MISREAD = {
 
 
 def cached(item):
-    """An archive.org text, fetched once into cache/."""
+    """An archive.org text (or the one at a full address), fetched once into cache/."""
     path = CACHE / (re.sub(r"\W+", "-", item).strip("-") + ".txt")
     if not path.exists():
         CACHE.mkdir(exist_ok=True)
-        request = urllib.request.Request("https://archive.org/download/" + urllib.parse.quote(item), headers=AGENT)
+        url = item if item.startswith("https://") else "https://archive.org/download/" + urllib.parse.quote(item)
+        request = urllib.request.Request(url, headers=AGENT)
         path.write_bytes(urllib.request.urlopen(request, timeout=90).read())
     return path.read_text("utf-8")
 
 
 def lines_of(item):
-    return [re.sub(r"\s+", " ", line).strip() for line in cached(item).replace("\r\n", "\n").split("\n")]
+    text = cached(item).replace("\r\n", "\n")
+    if item.startswith("https://www.gutenberg.org/"):
+        text = gutenberg(text)
+    return [re.sub(r"\s+", " ", line).strip() for line in text.split("\n")]
+
+
+def gutenberg(text):
+    """Project Gutenberg's text without its marks for italics and bold, a picture's title and
+    caption as one paragraph, "[Picture: TITLE] ...", and pictures without either left out."""
+    def picture(found):
+        title, _, caption = found.group(1).strip().partition(":\n")
+        return f"[Picture: {title.strip()}] " + " ".join(caption.split()) if title else ""
+
+    text = re.sub(r"\[Illustration:?([^\]]*)\]", picture, text)
+    return re.sub(r"(?<!\w)[_=]|[_=](?!\w)", "", text)
 
 
 def capitals(line):
@@ -175,11 +195,108 @@ def chapter(item, start, until, opening):
     return found
 
 
+def letters(line):
+    return re.sub(r"[^A-Z]", "", line.upper())
+
+
+def header(line, heads):
+    """Whether a line is a page's head: a book's or a chapter's title in capitals, however the
+    scan has read it, with or without the page's number."""
+    written = re.sub(r"[^A-Za-z]", "", line)
+    return sum(c.isupper() for c in written) > len(written) * 0.75 and any(
+        SequenceMatcher(None, letters(line), letters(head), autojunk=False).ratio() > 0.8 for head in heads)
+
+
+def join(lines, words):
+    """Lines as one text. A word broken at a line's end is joined, keeping the hyphen where the
+    text has the word with one elsewhere, or has its two halves as words and never the whole."""
+    text = lines[0]
+    for line in lines[1:]:
+        found, after = re.search(r"([A-Za-z]+)-$", text), re.match(r"[A-Za-z]+", line)
+        if found and after:
+            halves = [found.group(1).lower(), after.group(0).lower()]
+            whole = words["".join(halves)]
+            hyphened = words["-".join(halves)] > whole or (not whole and all(words[half] > 2 for half in halves))
+            text = text + line if hyphened else text[:-1] + line
+        else:
+            text += " " + line
+    return text
+
+
+def corrected(text, misread):
+    """A text with what the scan misreads put right: book.json's "misread", and /E for Æ."""
+    text = re.sub(r"(?<!\w)/E(?=[A-Za-z])", "Æ", text)
+    if not misread:
+        return text
+    wrong = "|".join(re.escape(one) for one in sorted(misread, key=len, reverse=True))
+    return re.sub(rf"(?<!\w)(?:{wrong})(?!\w)", lambda found: misread[found.group(0)], text)
+
+
+ENDED = re.compile(r"[.!?:;)\"'”’\]*]$")
+
+
+def section(found, data, lines, words, part):
+    """Adds to a chapter one stretch of its text: from the line that reads "start" up to the one
+    that reads "until", under the heading "title". "opening" is how it begins, as the scan has it
+    and as it reads. With "picture", the stretch is a picture's caption, one paragraph."""
+    first, end = place(lines, part["start"]) + 1, place(lines, part["until"])
+    heads = data.get("heads", [])
+    blocks, block = [], []
+    for line in lines[first:end] + [""]:
+        if line and not header(line, heads) and not (heads and not block and PAGE.fullmatch(line)):
+            block.append(line)
+        elif block:
+            if not heads or not junk(block):
+                blocks.append(block)
+            block = []
+    texts, notes = [], []
+    for block in blocks:
+        text = join(block, words)
+        if heads and text.startswith("*"):          # a footnote, put after the paragraph it stands in
+            notes.append(text)
+        elif heads and texts and (text[0].islower() or not ENDED.search(texts[-1])):
+            texts[-1] = join([texts[-1], text], words)
+        else:
+            texts += notes + [text]
+            notes = []
+    texts = [corrected(text, data.get("misread")) for text in texts + notes]
+    if "opening" in part:
+        scanned, _, right = part["opening"].partition(" > ")
+        assert scanned in texts[0][:80], f"{scanned!r} does not open {texts[0][:80]!r}"
+        texts[0] = right + texts[0][texts[0].index(scanned) + len(scanned):]
+    if part.get("picture"):
+        texts = [f"[Picture: {part['title']}] " + " / ".join(texts)]
+    else:
+        found.headings.setdefault(len(found.paragraphs) + 1, []).append(part["title"])
+    found.paragraphs += texts
+
+
+sources = {}
+
+
+def sections(data, name):
+    """A chapter that book.json gives as a list of stretches, with its paragraphs numbered through."""
+    if data["source"] not in sources:
+        lines = lines_of(data["source"])
+        words = Counter(re.findall(r"[a-z]+(?:-[a-z]+)*", "\n".join(lines).lower()))
+        sources[data["source"]] = lines, words
+    lines, words = sources[data["source"]]
+    found = quiz.Page()
+    for part in data["chapters"][name]:
+        section(found, data, lines, words, part)
+    return found
+
+
 chapters = {}
 
 
 def page(data, tab):
-    """A tab's text: its chapter, numbered from 1 (a tab's "from" and "to" take a part)."""
+    """A tab's chapter, its paragraphs numbered from 1 (a tab's "from" and "to" take a part)."""
+    if "chapters" in data:
+        key = (data["source"], tab["chapter"])
+        if key not in chapters:
+            chapters[key] = sections(data, tab["chapter"])
+        return chapters[key]
     key = (data["source"], tab["start"], tab["until"], tab["opening"])
     if key not in chapters:
         chapters[key] = chapter(*key)
