@@ -1,0 +1,939 @@
+{
+ "file": "Alchemy 1678 Hermetic Museum.xlsx",
+ "sources": {
+  "v1": "https://archive.org/download/india.history.resource.84871/84871_djvu.txt",
+  "v2": "https://archive.org/download/india.history.resource.84873/84873_djvu.txt",
+  "web": "https://archive.org/download/TheHermeticMuseum/Hermetic-Museum-Restored-and-Enlarged_djvu.txt"
+ },
+ "texts": {
+  "waite": {
+   "title": "Waite's preface to the English edition",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "TO THE ENGLISH EDITION.",
+     "until": "THE PREFACE"
+    }
+   ],
+   "mend": [
+    [
+     "was published in Latin at Frankfort",
+     "THE HERMETIC MUSEUM RESTORED AND ENLARGED was published in Latin at Frankfort"
+    ],
+    [
+     "Zheatrum",
+     "Theatrum"
+    ],
+    [
+     "Bzbl:otheca",
+     "Bibliotheca"
+    ],
+    [
+     "\n[; HERMETIC MUSEUM RESTORED AND ENLARGED]",
+     ""
+    ]
+   ]
+  },
+  "preface": {
+   "title": "Preface of the original edition",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "* ADDRESSED TO THE CANDID READER.",
+     "until": "THE GOLDEN TRACT"
+    }
+   ],
+   "mend": [
+    [
+     "He T would’ be unjust to doubt, most gentle reader, that of welcomes",
+     "He welcomes"
+    ],
+    [
+     "all the arts invented for",
+     "It would be unjust to doubt, most gentle reader, that of all the arts invented for"
+    ]
+   ]
+  },
+  "golden": {
+   "title": "The Golden Tract",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "CONCERNING THE PHILOSOPHER'S STONE.",
+     "until": "MOTTO OF THE AUTHOR:"
+    }
+   ],
+   "mend": [
+    [
+     "[MLS.] ",
+     ""
+    ],
+    [
+     "reader, and devoted seeker after true wisdom",
+     "Ancient as well as modern philosophers, most beloved reader, and devoted seeker after true wisdom"
+    ],
+    [
+     "A ancient as well as modern philosophers, most beloved",
+     ""
+    ],
+    [
+     "reached the goal df",
+     "reached the goal of"
+    ],
+    [
+     "the female is PE ee etc emale receives",
+     "the female is brought to him, and the female receives"
+    ],
+    [
+     "it is oe, and",
+     "it is one, and"
+    ],
+    [
+     "In the same ay Arnold",
+     "In the same way Arnold"
+    ],
+    [
+     "who etves simply, and without upbratding",
+     "who gives simply, and without upbraiding"
+    ]
+   ]
+  },
+  "goldenage": {
+   "title": "The Golden Age Restored",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "MOTTO OF THE AUTHOR:",
+     "until": "THE SOPHIC HYDROLITH;"
+    }
+   ],
+   "mend": [
+    [
+     "ELOVED and pious",
+     "BELOVED and pious"
+    ],
+    [
+     "bours, which He laid upon us; I remembered",
+     "As I pondered in my mind the marvels of the Most High, and the duty of fervent love to our neighbours, which He laid upon us; I remembered"
+    ],
+    [
+     "in the Triangle S I pondered in my mind the marvels of the Most High, and the duty of fervent love to our neighof the Centre",
+     "in the Triangle of the Centre"
+    ]
+   ]
+  },
+  "hydrolith": {
+   "title": "The Sophic Hydrolith",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "THE PHILOSOPHER’S STONE.",
+     "until": "DEMONSTRATION"
+    }
+   ],
+   "mend": [
+    [
+     "ROM the beginning of the world",
+     "FROM the beginning of the world"
+    ]
+   ]
+  },
+  "nature": {
+   "title": "A Demonstration of Nature",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "JOHN A. MEHUNG.",
+     "until": "A SHORT TRACT,"
+    }
+   ],
+   "mend": [
+    [
+     "In the gime way glass",
+     "In the same way glass"
+    ]
+   ]
+  },
+  "flamel": {
+   "title": "Flamel's Philosophical Summary",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "By NICHOLAS FLAMELL.",
+     "until": "THE ONLY TRUE"
+    }
+   ],
+   "mend": [
+    [
+     "and how they are transmuted one into another, ought",
+     "He that would understand the whole subject of metals, and how they are transmuted one into another, ought"
+    ],
+    [
+     "nothing but fire and ] E that would understand the whole subject of metals, air (ae, good",
+     "nothing but fire and air (i.e., good"
+    ]
+   ]
+  },
+  "onlyway": {
+   "title": "The Only True Way",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "THE ONLY TRUE WAY.",
+     "until": "GLory OF THE WoRLD"
+    }
+   ],
+   "mend": [
+    [
+     "glorious Art there is",
+     "Beloved friend and brother, under the name of this glorious Art there is"
+    ],
+    [
+     "have anything B ELOVED friend and brother, under the name of this corresponding",
+     "have anything corresponding"
+    ]
+   ]
+  },
+  "glory": {
+   "title": "The Glory of the World",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "THE SCIENCE OF THE PHILOSOPHER'S STONE.",
+     "until": "A TRACT"
+    }
+   ],
+   "mend": [
+    [
+     "\"elviii DEMOCRITUS",
+     "xlviii. DEMOCRITUS"
+    ],
+    [
+     "summer and winter. — : v. ANAXAGORAS says::‘God",
+     "summer and winter. v. ANAXAGORAS says: God"
+    ],
+    [
+     "His Gift N OW, in the name of God, the Almighty Creator and worthily",
+     "His Gift worthily"
+    ],
+    [
+     "Preserver of this World, I venture",
+     "Now, in the name of God, the Almighty Creator and Preserver of this World, I venture"
+    ]
+   ],
+   "split": "(?<=[.?!”)’]) \\W{0,3}(?=[eIivxl1]{1,8}\\b[.,‘]{0,2} \\.?(?:The )?[A-Z][A-Za-z]+(?:,| |:|\\.))",
+   "short": 17
+  },
+  "price": {
+   "title": "A Tract of Great Price",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "CONCERNING THE PHILOSOPHICAL STONE.",
+     "until": "THE BOOK OF ALZE.,"
+    }
+   ]
+  },
+  "alze": {
+   "title": "The Book of Alze",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "THE BOOK OF ALZE.,",
+     "until": "274 THE HERMETIC MUSEUM."
+    }
+   ],
+   "mend": [
+    [
+     "O not, gentle Reader",
+     "DO not, gentle Reader"
+    ]
+   ]
+  },
+  "lambspring": {
+   "title": "The Book of Lambspring",
+   "parts": [
+    {
+     "source": "web",
+     "after": "Doctor of Medicine, a zealous Student of this Art.",
+     "until": "Next: The Golden Tripod",
+     "verse": true
+    }
+   ]
+  },
+  "basil": {
+   "title": "The Golden Tripod: Maier's dedication, Basil Valentine's Practica",
+   "parts": [
+    {
+     "source": "v1",
+     "after": "COURT PHYSICIAN TO HIS IMPERIAL MAJESTY.",
+     "until": "END OF VOLUME I."
+    }
+   ],
+   "mend": [
+    [
+     "Let my friend know that no impure",
+     "[FIRST KEY.] Let my friend know that no impure"
+    ],
+    [
+     "In the houses of the great",
+     "[SECOND KEY.] In the houses of the great"
+    ],
+    [
+     "By means of water fire may be",
+     "[THIRD KEY.] By means of water fire may be"
+    ],
+    [
+     "All flesh that is derived from the earth",
+     "[FOURTH KEY.] All flesh that is derived from the earth"
+    ],
+    [
+     "The male without the female is looked",
+     "[SIXTH KEY.] The male without the female is looked"
+    ],
+    [
+     "Natural heat preserves the life of man",
+     "[SEVENTH KEY.] Natural heat preserves the life of man"
+    ],
+    [
+     "Neither human nor animal bodies",
+     "[EIGHTH KEY.] Neither human nor animal bodies"
+    ],
+    [
+     "Saturn, who is called the greatest of the planets, is",
+     "[NINTH KEY.] Saturn, who is called the greatest of the planets, is"
+    ],
+    [
+     "In our Stone, as composed by me",
+     "[TENTH KEY.] In our Stone, as composed by me"
+    ],
+    [
+     "If an athlete know not",
+     "[TWELFTH KEY.] If an athlete know not"
+    ],
+    [
+     "\nThe eleventh Key to the Knowledge",
+     "\n[ELEVENTH KEY.] The eleventh Key to the Knowledge"
+    ],
+    [
+     "] of this world, and the fearful",
+     "] When I had emptied to the dregs the cup of human suffering, I was led to consider the wretchedness of this world, and the fearful"
+    ],
+    [
+     "7 HEN I had emptied to the dregs the cup of human / suffering, I was led to consider the wretchedness In the convent",
+     "In the convent"
+    ],
+    [
+     "justifies the labour. nctent Sages.",
+     "justifies the labour. [A Short Appendix and Clear Resumption of the foregoing Tract concerning the Great Stone of the Ancient Sages.]"
+    ]
+   ]
+  },
+  "norton": {
+   "title": "Norton's Ordinal of Alchemy",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "AN EPIGRAM",
+     "until": "THE TESTAMENT"
+    }
+   ],
+   "mend": [
+    [
+     "one last of all. ed HM: cc",
+     "one last of all."
+    ],
+    [
+     "] MOST wonderful",
+     "] A MOST wonderful"
+    ],
+    [
+     "aloes ype God",
+     "placed in God"
+    ],
+    [
+     "attacksyhim",
+     "attacks him"
+    ]
+   ]
+  },
+  "cremer": {
+   "title": "The Testament of Cremer",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "A TETRASTICH ON THIS WORK.",
+     "until": "THE NEW"
+    }
+   ],
+   "mend": [
+    [
+     "my dear master to fly HAVE attempted to give a full and accurate account of beyond the seas",
+     "my dear master to fly beyond the seas"
+    ],
+    [
+     "] Alchemy without using",
+     "] I have attempted to give a full and accurate account of Alchemy without using"
+    ],
+    [
+     "month of a in a glass j jar",
+     "month of July in a glass jar"
+    ]
+   ]
+  },
+  "light": {
+   "title": "The New Chemical Light",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "[THE AUTHOR’S ANAGRAM]:",
+     "until": "NEW CHEMICAL LIGHT,"
+    }
+   ],
+   "mend": [
+    [
+     " EIGHTH TREATISE. How Nature operates through our Art in the Seed.\n",
+     "\nEIGHTH TREATISE. How Nature operates through our Art in the Seed. "
+    ],
+    [
+     "\n[7 THE NEW CHEMICAL LIGHT. 93] ",
+     " "
+    ],
+    [
+     "\n[: bad THE NEW CHEMICAL LIGHT. 99°] ",
+     " "
+    ],
+    [
+     "HEN I considered",
+     "WHEN I considered"
+    ],
+    [
+     "] ANY Sages",
+     "] MANY Sages"
+    ],
+    [
+     "are green. ; wr S eemmnneal",
+     "are green."
+    ],
+    [
+     "Vor, IL G animal world. In the auc ifaetiony Art",
+     "animal world. In the mineral world (?) Art"
+    ],
+    [
+     "the SagesShave called",
+     "the Sages have called"
+    ]
+   ]
+  },
+  "sulphur": {
+   "title": "The New Chemical Light, Second Part: Concerning Sulphur",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "NEW CHEMICAL LIGHT,",
+     "until": "THE END."
+    }
+   ],
+   "mend": [
+    [
+     "the Throne of the .\nAlmighty ;",
+     "the Throne of the Almighty ;"
+    ],
+    [
+     "S I am not at liberty",
+     "AS I am not at liberty"
+    ],
+    [
+     "S ulphur is by no means",
+     "Sulphur is by no means"
+    ],
+    [
+     "great wn principles",
+     "great principles"
+    ]
+   ]
+  },
+  "entrance": {
+   "title": "An Open Entrance to the Closed Palace of the King",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "THE AUTHOR’S PREFACE.",
+     "until": "AN OPEN ENTRANCE. . 183"
+    },
+    {
+     "source": "web",
+     "after": "that I can best serve the Israel of God, and put my talent out at usury, by making",
+     "until": "CHAPTER XVIII",
+     "joins": true
+    },
+    {
+     "source": "v2",
+     "after": "AN OPEN ENTRANCE. . 183",
+     "until": "SUBTLE ALLEGORY"
+    }
+   ],
+   "mend": [
+    [
+     "philosopher, have decreed to write",
+     "I, being an anonymous adept, a lover of learning, and a philosopher, have decreed to write"
+    ],
+    [
+     "BEING an anonymous adept, a lover of learning, and a\n",
+     ""
+    ],
+    [
+     "the Israel of this secret knowledge",
+     "the Israel of God, and put my talent out at usury, by making this secret knowledge"
+    ]
+   ]
+  },
+  "maier": {
+   "title": "Maier's Subtle Allegory",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "THE SECRETS OF ALCHEMY.",
+     "until": "THREE TREATISES"
+    }
+   ],
+   "mend": [
+    [
+     "the liberal arts and sciences, and in the company",
+     "After spending the best part of my life in the study of the liberal arts and sciences, and in the company"
+    ],
+    [
+     "A after spending the best part of my life in the study of ",
+     ""
+    ],
+    [
+     "in Heaven. i ao bs Be Ss, Bes a de a Te",
+     "in Heaven.”"
+    ]
+   ]
+  },
+  "metamorphosis": {
+   "title": "Philalethes: The Metamorphosis of Metals",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "Vou. II, P",
+     "until": "246 THE HERMETIC MUSEUM / i“"
+    }
+   ]
+  },
+  "ruby": {
+   "title": "Philalethes: A Brief Guide to the Celestial Ruby",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "Concerning the Philosopher's Stone and tts Grand Arcanum.",
+     "until": "THE FOUNT"
+    }
+   ],
+   "mend": [
+    [
+     "HE Philosopher’s Stone is a certain",
+     "THE Philosopher’s Stone is a certain"
+    ]
+   ]
+  },
+  "fount": {
+   "title": "Philalethes: The Fount of Chemical Truth",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "CHEMICAL TRUTH.",
+     "until": "JOHN FREDERICK"
+    }
+   ],
+   "mend": [
+    [
+     "UR Magistery consists",
+     "OUR Magistery consists"
+    ]
+   ]
+  },
+  "calf": {
+   "title": "Helvetius' Golden Calf",
+   "parts": [
+    {
+     "source": "v2",
+     "after": ": FRIENDS AND MASTERS.",
+     "until": "ALL-WISE DOORKEEPER,"
+    }
+   ],
+   "mend": [
+    [
+     "\nNummmu craffities",
+     " "
+    ]
+   ],
+   "short": 20
+  },
+  "doorkeeper": {
+   "title": "The All-Wise Doorkeeper",
+   "parts": [
+    {
+     "source": "v2",
+     "after": "A KEY TO THE FOURFOLD FIGURE,",
+     "until": "Von. Il, WwW"
+    }
+   ],
+   "short": 45
+  }
+ },
+ "tabs": [
+  {
+   "id": "01",
+   "name": "HM 01 Prefaces, Golden Tract 1",
+   "text": "waite preface golden",
+   "from": 1,
+   "to": 17
+  },
+  {
+   "id": "02",
+   "name": "HM 02 The Golden Tract 2",
+   "text": "golden",
+   "from": 13,
+   "to": 25
+  },
+  {
+   "id": "03",
+   "name": "HM 03 The Golden Tract 3",
+   "text": "golden",
+   "from": 26,
+   "to": 37
+  },
+  {
+   "id": "04",
+   "name": "HM 04 The Golden Tract, Parable",
+   "text": "golden",
+   "from": 38,
+   "to": 39
+  },
+  {
+   "id": "05",
+   "name": "HM 05 The Golden Age Restored",
+   "text": "goldenage"
+  },
+  {
+   "id": "06",
+   "name": "HM 06 The Sophic Hydrolith 1",
+   "text": "hydrolith",
+   "from": 1,
+   "to": 25
+  },
+  {
+   "id": "07",
+   "name": "HM 07 The Sophic Hydrolith 2",
+   "text": "hydrolith",
+   "from": 26,
+   "to": 63
+  },
+  {
+   "id": "08",
+   "name": "HM 08 The Sophic Hydrolith 3",
+   "text": "hydrolith",
+   "from": 64,
+   "to": 82
+  },
+  {
+   "id": "09",
+   "name": "HM 09 The Sophic Hydrolith 4",
+   "text": "hydrolith",
+   "from": 83,
+   "to": 116
+  },
+  {
+   "id": "10",
+   "name": "HM 10 Demonstration of Nature 1",
+   "text": "nature",
+   "from": 1,
+   "to": 15
+  },
+  {
+   "id": "11",
+   "name": "HM 11 Demonstration of Nature 2",
+   "text": "nature",
+   "from": 16,
+   "to": 28
+  },
+  {
+   "id": "12",
+   "name": "HM 12 Flamel's Summary",
+   "text": "flamel"
+  },
+  {
+   "id": "13",
+   "name": "HM 13 The Only True Way",
+   "text": "onlyway"
+  },
+  {
+   "id": "14",
+   "name": "HM 14 The Glory of the World 1",
+   "text": "glory",
+   "from": 1,
+   "to": 27
+  },
+  {
+   "id": "15",
+   "name": "HM 15 The Glory of the World 2",
+   "text": "glory",
+   "from": 28,
+   "to": 43
+  },
+  {
+   "id": "16",
+   "name": "HM 16 The Glory of the World 3",
+   "text": "glory",
+   "from": 44,
+   "to": 69
+  },
+  {
+   "id": "17",
+   "name": "HM 17 The Glory of the World 4",
+   "text": "glory",
+   "from": 70,
+   "to": 137
+  },
+  {
+   "id": "18",
+   "name": "HM 18 The Glory of the World 5",
+   "text": "glory",
+   "from": 138,
+   "to": 150
+  },
+  {
+   "id": "19",
+   "name": "HM 19 The Glory of the World 6",
+   "text": "glory",
+   "from": 151,
+   "to": 159
+  },
+  {
+   "id": "20",
+   "name": "HM 20 The Glory of the World 7",
+   "text": "glory",
+   "from": 160,
+   "to": 174
+  },
+  {
+   "id": "21",
+   "name": "HM 21 A Tract of Great Price",
+   "text": "price"
+  },
+  {
+   "id": "22",
+   "name": "HM 22 The Book of Alze",
+   "text": "alze"
+  },
+  {
+   "id": "23",
+   "name": "HM 23 The Book of Lambspring",
+   "text": "lambspring"
+  },
+  {
+   "id": "24",
+   "name": "HM 24 Golden Tripod, the Tract",
+   "text": "basil",
+   "from": 1,
+   "to": 52
+  },
+  {
+   "id": "25",
+   "name": "HM 25 Golden Tripod, Keys 1-5",
+   "text": "basil",
+   "from": 53,
+   "to": 89
+  },
+  {
+   "id": "26",
+   "name": "HM 26 Golden Tripod, Keys 6-8",
+   "text": "basil",
+   "from": 90,
+   "to": 115
+  },
+  {
+   "id": "27",
+   "name": "HM 27 Golden Tripod, Keys 9-12",
+   "text": "basil",
+   "from": 116,
+   "to": 162
+  },
+  {
+   "id": "28",
+   "name": "HM 28 Norton's Ordinal 1",
+   "text": "norton",
+   "from": 1,
+   "to": 19
+  },
+  {
+   "id": "29",
+   "name": "HM 29 Norton's Ordinal 2",
+   "text": "norton",
+   "from": 20,
+   "to": 26
+  },
+  {
+   "id": "30",
+   "name": "HM 30 Norton's Ordinal 3-4",
+   "text": "norton",
+   "from": 27,
+   "to": 29
+  },
+  {
+   "id": "31",
+   "name": "HM 31 Norton's Ordinal 5a",
+   "text": "norton",
+   "from": 30,
+   "to": 35
+  },
+  {
+   "id": "32",
+   "name": "HM 32 Norton's Ordinal 5b",
+   "text": "norton",
+   "from": 36,
+   "to": 39
+  },
+  {
+   "id": "33",
+   "name": "HM 33 Norton's Ordinal 6-7",
+   "text": "norton",
+   "from": 40,
+   "to": 45
+  },
+  {
+   "id": "34",
+   "name": "HM 34 The Testament of Cremer",
+   "text": "cremer"
+  },
+  {
+   "id": "35",
+   "name": "HM 35 New Chemical Light 1",
+   "text": "light",
+   "from": 1,
+   "to": 13
+  },
+  {
+   "id": "36",
+   "name": "HM 36 New Chemical Light 2",
+   "text": "light",
+   "from": 14,
+   "to": 22
+  },
+  {
+   "id": "37",
+   "name": "HM 37 New Chemical Light 3",
+   "text": "light",
+   "from": 23,
+   "to": 28
+  },
+  {
+   "id": "38",
+   "name": "HM 38 New Chemical Light 4",
+   "text": "light",
+   "from": 29,
+   "to": 32
+  },
+  {
+   "id": "39",
+   "name": "HM 39 Concerning Sulphur 1",
+   "text": "sulphur",
+   "from": 1,
+   "to": 9
+  },
+  {
+   "id": "40",
+   "name": "HM 40 Concerning Sulphur 2",
+   "text": "sulphur",
+   "from": 10,
+   "to": 22
+  },
+  {
+   "id": "41",
+   "name": "HM 41 Concerning Sulphur 3",
+   "text": "sulphur",
+   "from": 23,
+   "to": 30
+  },
+  {
+   "id": "42",
+   "name": "HM 42 An Open Entrance 1",
+   "text": "entrance",
+   "from": 1,
+   "to": 13
+  },
+  {
+   "id": "43",
+   "name": "HM 43 An Open Entrance 2",
+   "text": "entrance",
+   "from": 14,
+   "to": 19
+  },
+  {
+   "id": "44",
+   "name": "HM 44 An Open Entrance 3",
+   "text": "entrance",
+   "from": 20,
+   "to": 39
+  },
+  {
+   "id": "45",
+   "name": "HM 45 Maier's Allegory 1",
+   "text": "maier",
+   "from": 1,
+   "to": 9
+  },
+  {
+   "id": "46",
+   "name": "HM 46 Maier's Allegory 2",
+   "text": "maier",
+   "from": 10,
+   "to": 21
+  },
+  {
+   "id": "47",
+   "name": "HM 47 Metamorphosis of Metals 1",
+   "text": "metamorphosis",
+   "from": 1,
+   "to": 7
+  },
+  {
+   "id": "48",
+   "name": "HM 48 Metamorphosis of Metals 2",
+   "text": "metamorphosis",
+   "from": 8,
+   "to": 15
+  },
+  {
+   "id": "49",
+   "name": "HM 49 The Celestial Ruby",
+   "text": "ruby"
+  },
+  {
+   "id": "50",
+   "name": "HM 50 Fount of Chemical Truth",
+   "text": "fount"
+  },
+  {
+   "id": "51",
+   "name": "HM 51 Helvetius' Golden Calf 1",
+   "text": "calf",
+   "from": 1,
+   "to": 32
+  },
+  {
+   "id": "52",
+   "name": "HM 52 Helvetius' Golden Calf 2",
+   "text": "calf",
+   "from": 33,
+   "to": 62
+  },
+  {
+   "id": "53",
+   "name": "HM 53 All-Wise Doorkeeper",
+   "text": "doorkeeper"
+  }
+ ]
+}

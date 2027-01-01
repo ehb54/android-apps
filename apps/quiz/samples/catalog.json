@@ -1,6 +1,1089 @@
 {
     "files": [
         {
+            "file": "ATF pictures 1 Title page, emblems 1 to 25.zip",
+            "bytes": 7218927,
+            "sha256": "759ab053d3e3a89a5e150d457aaf5beeeca93477e70549665098c9ee125a382e",
+            "group": [
+                "Alchemy",
+                "1617 Atalanta Fugiens"
+            ],
+            "quizzes": [
+                {
+                    "name": "ATF pictures 1 Title page, emblems 1 to 25",
+                    "source": "ATF pictures 1 Title page, emblems 1 to 25.zip",
+                    "version": "759ab053d3e3a89a5e150d457aaf5beeeca93477e70549665098c9ee125a382e",
+                    "cards": 30,
+                    "pictures": 30
+                }
+            ]
+        },
+        {
+            "file": "ATF pictures 2 Emblems 26 to 50.zip",
+            "bytes": 6986742,
+            "sha256": "acc916aca89afb22a1225be8fb0c3fd5c100ab30efde99c67e71b113e6a7a103",
+            "group": [
+                "Alchemy",
+                "1617 Atalanta Fugiens"
+            ],
+            "quizzes": [
+                {
+                    "name": "ATF pictures 2 Emblems 26 to 50",
+                    "source": "ATF pictures 2 Emblems 26 to 50.zip",
+                    "version": "acc916aca89afb22a1225be8fb0c3fd5c100ab30efde99c67e71b113e6a7a103",
+                    "cards": 25,
+                    "pictures": 25
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1546 New Pearl of Great Price.xlsx",
+            "bytes": 53481,
+            "sha256": "c71539e65d55f52c87f1ac66b875245920ea9d7a8512c930c5fdd8d96cc2af44",
+            "group": [
+                "Alchemy",
+                "1546 New Pearl of Great Price"
+            ],
+            "quizzes": [
+                {
+                    "name": "NPP 01 Lacinius and Bonus",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 01 Lacinius and Bonus",
+                    "version": "33a15d45c7dbbb3638a08f3dbdd6c5b33c816dd826aaac2c575a4b638568b903",
+                    "cards": 36,
+                    "tab": "NPP 01 Lacinius and Bonus"
+                },
+                {
+                    "name": "NPP 02 The king in his palace",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 02 The king in his palace",
+                    "version": "136d5ee041fc4f58237f1ed00d81b440f2e71271ab01586587beb94d75f8b72e",
+                    "cards": 36,
+                    "tab": "NPP 02 The king in his palace"
+                },
+                {
+                    "name": "NPP 03 The case against the Art",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 03 The case against the Art",
+                    "version": "2735ccb8759a23c3b309db6a1ab87bff5b44839b01b1af27a3411c76b50db722",
+                    "cards": 48,
+                    "tab": "NPP 03 The case against the Art"
+                },
+                {
+                    "name": "NPP 04 Proofs of the Art",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 04 Proofs of the Art",
+                    "version": "df01f32e41ca4798275db2a696d2df4099f2bb82c2ab49f779e364bafdabd135",
+                    "cards": 44,
+                    "tab": "NPP 04 Proofs of the Art"
+                },
+                {
+                    "name": "NPP 05 Why the Art is hard",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 05 Why the Art is hard",
+                    "version": "361041827cb37ba8a4f42adf5b94755881397a13c432507f0c53b6129dd026fa",
+                    "cards": 37,
+                    "tab": "NPP 05 Why the Art is hard"
+                },
+                {
+                    "name": "NPP 06 One Art, a gift of God",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 06 One Art, a gift of God",
+                    "version": "7ab4f9255be300f57f51d3bd2be67ec7052072f9175e2480f0d9cd0b86226212",
+                    "cards": 40,
+                    "tab": "NPP 06 One Art, a gift of God"
+                },
+                {
+                    "name": "NPP 07 The Art of many names",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 07 The Art of many names",
+                    "version": "7145f57a4d70aeb15f689feaf7428135b75e596b1baafc5a85604f00350e0a5a",
+                    "cards": 33,
+                    "tab": "NPP 07 The Art of many names"
+                },
+                {
+                    "name": "NPP 08 The objections refuted",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 08 The objections refuted",
+                    "version": "e7120ec691f1c5434e4c72f3e0c87e9008469071a101a59a34b22f70ea159215",
+                    "cards": 33,
+                    "tab": "NPP 08 The objections refuted"
+                },
+                {
+                    "name": "NPP 09 Answers to Aristotle",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 09 Answers to Aristotle",
+                    "version": "ba13f53d4fcc53393598e03276b010ef875a7e898f98aa3fd2366621969829e4",
+                    "cards": 29,
+                    "tab": "NPP 09 Answers to Aristotle"
+                },
+                {
+                    "name": "NPP 10 How metals are generated",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 10 How metals are generated",
+                    "version": "e833893d0c6b4ec6a6d25bdeae86dccd64f7e02747d6188bb2aeddfc5f844eff",
+                    "cards": 45,
+                    "tab": "NPP 10 How metals are generated"
+                },
+                {
+                    "name": "NPP 11 Proved another way",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 11 Proved another way",
+                    "version": "a234f7d8fdb01bb3aeb8c87cad61cd564a7fb2059a0dc49940040cf7f13f8dc1",
+                    "cards": 28,
+                    "tab": "NPP 11 Proved another way"
+                },
+                {
+                    "name": "NPP 12 Quicksilver and sulphur",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 12 Quicksilver and sulphur",
+                    "version": "382e900c59f728680c806869ff134607e424785bc764e4b14be2ddc5dd8dc998",
+                    "cards": 35,
+                    "tab": "NPP 12 Quicksilver and sulphur"
+                },
+                {
+                    "name": "NPP 13 Elements and ferment",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 13 Elements and ferment",
+                    "version": "2b2cdc0a2ac97434f2351d833ae2a53caec984e9e78aeeafed65f9ceed3d1869",
+                    "cards": 50,
+                    "tab": "NPP 13 Elements and ferment"
+                },
+                {
+                    "name": "NPP 14 Theriac, poison and milk",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 14 Theriac, poison and milk",
+                    "version": "988ec4a4b1a01c0bf63cef56b368d0a45701a44e8d1e2455bbcffebddecb0ba3",
+                    "cards": 33,
+                    "tab": "NPP 14 Theriac, poison and milk"
+                },
+                {
+                    "name": "NPP 15 The embryo, and a letter",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 15 The embryo, and a letter",
+                    "version": "684b8ad105a611f2982eba0289d8099c083cd02eccc331b3c1491dc5aed1ccd0",
+                    "cards": 40,
+                    "tab": "NPP 15 The embryo, and a letter"
+                },
+                {
+                    "name": "NPP 16 Arnold's Rosary, 1",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 16 Arnold's Rosary, 1",
+                    "version": "6ace36f244f76db81e1ca888553c7b0f5649974b00ed984e8ada0a1e2b3de34d",
+                    "cards": 39,
+                    "tab": "NPP 16 Arnold's Rosary, 1"
+                },
+                {
+                    "name": "NPP 17 Arnold's Rosary, 2",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 17 Arnold's Rosary, 2",
+                    "version": "36bbcff331b82237982cd1da2652f173062305d13fae57b123199035fec7127c",
+                    "cards": 34,
+                    "tab": "NPP 17 Arnold's Rosary, 2"
+                },
+                {
+                    "name": "NPP 18 Raymond Lully's letter",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 18 Raymond Lully's letter",
+                    "version": "8bf347964902454a13d15cd0d9e110c25174921b405698010ecc75c3569ae8ff",
+                    "cards": 29,
+                    "tab": "NPP 18 Raymond Lully's letter"
+                },
+                {
+                    "name": "NPP 19 Rhasis's Light of Lights",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 19 Rhasis's Light of Lights",
+                    "version": "aab87af908554ebab1e172bd0376a07a3bc8c12515666918ad9b0f64ac00e2e1",
+                    "cards": 37,
+                    "tab": "NPP 19 Rhasis's Light of Lights"
+                },
+                {
+                    "name": "NPP 20 Albertus and Thomas",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 20 Albertus and Thomas",
+                    "version": "c569c6bb3e21cbc4b7f1efbb05b4795dae0b0feecfa5688ac55e8d42c8809c34",
+                    "cards": 40,
+                    "tab": "NPP 20 Albertus and Thomas"
+                },
+                {
+                    "name": "NPP 21 Michael Scotus on gold",
+                    "source": "Alchemy 1546 New Pearl of Great Price.xlsx#NPP 21 Michael Scotus on gold",
+                    "version": "bf51635acfb5ada3240c4b38230b04911e06d809fada28e46975541da1294b7e",
+                    "cards": 26,
+                    "tab": "NPP 21 Michael Scotus on gold"
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1572 Turba Philosophorum.xlsx",
+            "bytes": 23434,
+            "sha256": "e888a4da0e5864f47a66a18751d4aaeb60c98432f33d5552e2d159d8e5516d0a",
+            "group": [
+                "Alchemy",
+                "1572 Turba Philosophorum"
+            ],
+            "quizzes": [
+                {
+                    "name": "TP 01 Dicta 1-8 The elements",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 01 Dicta 1-8 The elements",
+                    "version": "3ba0b6eba78f5ae2afa5b060d8d49a9deb5768ad33c89a907a898edb45ddf785",
+                    "cards": 50,
+                    "tab": "TP 01 Dicta 1-8 The elements"
+                },
+                {
+                    "name": "TP 02 Dicta 9-14 Art of Coins",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 02 Dicta 9-14 Art of Coins",
+                    "version": "2b2f3c9a3ce0a9b64a144d33ad6db2998654b3580dfdadfc5c4d28028293de4d",
+                    "cards": 44,
+                    "tab": "TP 02 Dicta 9-14 Art of Coins"
+                },
+                {
+                    "name": "TP 03 Dicta 15-21 Vinegar, lead",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 03 Dicta 15-21 Vinegar, lead",
+                    "version": "89054ae9ff17a8af156786613e905a75657cf6e8f87e8d80eeb04c94eb8127aa",
+                    "cards": 46,
+                    "tab": "TP 03 Dicta 15-21 Vinegar, lead"
+                },
+                {
+                    "name": "TP 04 Dicta 22-31 King and wife",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 04 Dicta 22-31 King and wife",
+                    "version": "cd12274f09a26538fa4836e0efc630dd1bd2dd2740b7ea923166439338ca411f",
+                    "cards": 46,
+                    "tab": "TP 04 Dicta 22-31 King and wife"
+                },
+                {
+                    "name": "TP 05 Dicta 32-38 Tomb and stag",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 05 Dicta 32-38 Tomb and stag",
+                    "version": "428b44a7fdf49d39366045269749144825993857c9168573f744d75495986280",
+                    "cards": 46,
+                    "tab": "TP 05 Dicta 32-38 Tomb and stag"
+                },
+                {
+                    "name": "TP 06 Dicta 39-50 War and smoke",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 06 Dicta 39-50 War and smoke",
+                    "version": "c64a3e2e8c944dac4b6c2ccfecb710ddd9759ae734e0827b205dca4cb4a400af",
+                    "cards": 46,
+                    "tab": "TP 06 Dicta 39-50 War and smoke"
+                },
+                {
+                    "name": "TP 07 Dicta 51-59 Tree, dragon",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 07 Dicta 51-59 Tree, dragon",
+                    "version": "03434cbf405f7f86d719af70367316c67b3751e4395cf7add8af5c99d53999dd",
+                    "cards": 45,
+                    "tab": "TP 07 Dicta 51-59 Tree, dragon"
+                },
+                {
+                    "name": "TP 08 Dicta 60-72 Body and soul",
+                    "source": "Alchemy 1572 Turba Philosophorum.xlsx#TP 08 Dicta 60-72 Body and soul",
+                    "version": "fa5e5cfd16340b86490df6268570768860e17052074cacc4edbcdb99d78bb33d",
+                    "cards": 45,
+                    "tab": "TP 08 Dicta 60-72 Body and soul"
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1598 Splendor Solis.xlsx",
+            "bytes": 21047,
+            "sha256": "0af3c1e5e250d8df26df634e5419a2f2449d9f5f291553f3be2771017736d621",
+            "group": [
+                "Alchemy",
+                "1598 Splendor Solis"
+            ],
+            "quizzes": [
+                {
+                    "name": "SPS 01 Treatises 1 and 2",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 01 Treatises 1 and 2",
+                    "version": "7b4f61ac8803623ba9436e403954936119d93f016d8e0105785557b770f600c8",
+                    "cards": 31,
+                    "tab": "SPS 01 Treatises 1 and 2"
+                },
+                {
+                    "name": "SPS 02 The seven parables",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 02 The seven parables",
+                    "version": "207efae3e5893d1f94731ac2884df07ebc7649a05fc85af369e6f44784d2c231",
+                    "cards": 46,
+                    "tab": "SPS 02 The seven parables"
+                },
+                {
+                    "name": "SPS 03 Heat, four operations",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 03 Heat, four operations",
+                    "version": "9adcce00011e54e7d12ca61860b6955820b607fea89aac8d81865cbbd6585bf8",
+                    "cards": 32,
+                    "tab": "SPS 03 Heat, four operations"
+                },
+                {
+                    "name": "SPS 04 The fires and colors",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 04 The fires and colors",
+                    "version": "5b17fcfe5a0f8d8e127589287e385423c98e946e019f1103f34b9233847b7dbc",
+                    "cards": 41,
+                    "tab": "SPS 04 The fires and colors"
+                },
+                {
+                    "name": "SPS 05 The Stone's many names",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 05 The Stone's many names",
+                    "version": "f194557fb9337b75161de1d68b354aec52e0e110f034288a1ae7df592fe6f581",
+                    "cards": 41,
+                    "tab": "SPS 05 The Stone's many names"
+                },
+                {
+                    "name": "SPS 06 Trismosin's wanderings",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 06 Trismosin's wanderings",
+                    "version": "f64e46331586c1f09d4c5dbcf21c5e0520289de446313e59635d4b91d7f0d2f0",
+                    "cards": 54,
+                    "tab": "SPS 06 Trismosin's wanderings"
+                },
+                {
+                    "name": "SPS 07 J. K. on the 22 pictures",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 07 J. K. on the 22 pictures",
+                    "version": "5a0f3beb4380f89bb0b44f4d2b45c0930624a12def3b27de2f38cdedb3fa89c7",
+                    "cards": 60,
+                    "tab": "SPS 07 J. K. on the 22 pictures"
+                },
+                {
+                    "name": "SPS 08 J. K.'s own views",
+                    "source": "Alchemy 1598 Splendor Solis.xlsx#SPS 08 J. K.'s own views",
+                    "version": "063340bc420f2effbd032bf07e3ebc313d00982131081b0a6752b058052a7711",
+                    "cards": 48,
+                    "tab": "SPS 08 J. K.'s own views"
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1604 Chariot of Antimony.xlsx",
+            "bytes": 28350,
+            "sha256": "b1e6991348809f8744ecd900b06ad37b1405a4f807098a84102e9e477ed92738",
+            "group": [
+                "Alchemy",
+                "1604 Chariot of Antimony"
+            ],
+            "quizzes": [
+                {
+                    "name": "TCA 01 Waite and Kerckringius",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 01 Waite and Kerckringius",
+                    "version": "d6612cfe896da8e89581a0d2c0be32f8dba6e37de5db49515052d46d78166177",
+                    "cards": 42,
+                    "tab": "TCA 01 Waite and Kerckringius"
+                },
+                {
+                    "name": "TCA 02 Prayer, art and wounds",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 02 Prayer, art and wounds",
+                    "version": "5ddfc2780230f0a7f2725bcc1ccfb16d0a3aace3f8d4d08f0d8ff2c58ad03632",
+                    "cards": 39,
+                    "tab": "TCA 02 Prayer, art and wounds"
+                },
+                {
+                    "name": "TCA 03 Two Antimonies, brewing",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 03 Two Antimonies, brewing",
+                    "version": "808326695b2cfd40536e27012f8b8d2b0b8bb9013556d0fd8e6218c54a288866",
+                    "cards": 35,
+                    "tab": "TCA 03 Two Antimonies, brewing"
+                },
+                {
+                    "name": "TCA 04 Poison against poison",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 04 Poison against poison",
+                    "version": "1aa8efec59695fa3c0e718506412466d48c9c3717b743bf6a3129bf6ee1d6823",
+                    "cards": 32,
+                    "tab": "TCA 04 Poison against poison"
+                },
+                {
+                    "name": "TCA 05 The origin of metals",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 05 The origin of metals",
+                    "version": "0868dd0f75b8f9657d3a3b7771cea3012a5ba44a43f0122cba96fc01237cdd3f",
+                    "cards": 33,
+                    "tab": "TCA 05 The origin of metals"
+                },
+                {
+                    "name": "TCA 06 Glass and tincture",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 06 Glass and tincture",
+                    "version": "0076d57e798b9d7a79506c282eb53855239c8c62551fb701a46a49749698d0e0",
+                    "cards": 43,
+                    "tab": "TCA 06 Glass and tincture"
+                },
+                {
+                    "name": "TCA 07 Oil, arcanum and elixir",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 07 Oil, arcanum and elixir",
+                    "version": "42e87c1d5c80dc44b7ff7176120f86dc6cf5875fa900a0a85b0a10c8086dffb1",
+                    "cards": 35,
+                    "tab": "TCA 07 Oil, arcanum and elixir"
+                },
+                {
+                    "name": "TCA 08 Fixation and extracts",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 08 Fixation and extracts",
+                    "version": "783090e696bb93d9e65048b34e87ae3c80825f9c852a20db7e762fc4a15acb2a",
+                    "cards": 42,
+                    "tab": "TCA 08 Fixation and extracts"
+                },
+                {
+                    "name": "TCA 09 Balm, sulphur, Mercury",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 09 Balm, sulphur, Mercury",
+                    "version": "f35e19d942546445390486eaeccbf6250522799fe2ca19b9b8a2950125c22bb4",
+                    "cards": 31,
+                    "tab": "TCA 09 Balm, sulphur, Mercury"
+                },
+                {
+                    "name": "TCA 10 Wound oils and the Star",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 10 Wound oils and the Star",
+                    "version": "1fa5bd51aab569a4063c321e7899ed40b8a30810a700fdcf5936bc8dcd2089f2",
+                    "cards": 36,
+                    "tab": "TCA 10 Wound oils and the Star"
+                },
+                {
+                    "name": "TCA 11 The Fire Stone",
+                    "source": "Alchemy 1604 Chariot of Antimony.xlsx#TCA 11 The Fire Stone",
+                    "version": "905899540d692bf2e159ee00c5892ee5809b67219bcaad6f37868ce3ab920de9",
+                    "cards": 39,
+                    "tab": "TCA 11 The Fire Stone"
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1612 Flamel's Figures.xlsx",
+            "bytes": 18079,
+            "sha256": "d99a8c49ee9f968c51a98281dacdad1d67b417ed5c44cc4925b6de04657e921b",
+            "group": [
+                "Alchemy",
+                "1612 Flamel's Figures"
+            ],
+            "quizzes": [
+                {
+                    "name": "FHF 01 The book of Abraham",
+                    "source": "Alchemy 1612 Flamel's Figures.xlsx#FHF 01 The book of Abraham",
+                    "version": "94305f86459ea79fdd0bd5c447a1489892bb49cf515188d4cf2c553d2f6629be",
+                    "cards": 45,
+                    "tab": "FHF 01 The book of Abraham"
+                },
+                {
+                    "name": "FHF 02 Santiago, the work, arch",
+                    "source": "Alchemy 1612 Flamel's Figures.xlsx#FHF 02 Santiago, the work, arch",
+                    "version": "5336d7f58b8edd6010e72f07eb7bccf922f469c8b6330f2de32951269e32beca",
+                    "cards": 38,
+                    "tab": "FHF 02 Santiago, the work, arch"
+                },
+                {
+                    "name": "FHF 03 Theology, and the vessel",
+                    "source": "Alchemy 1612 Flamel's Figures.xlsx#FHF 03 Theology, and the vessel",
+                    "version": "77f3b4357e0d70195b1f3d23f6b3707945229d65c8a5412e5ace2a98e0fc19c4",
+                    "cards": 43,
+                    "tab": "FHF 03 Theology, and the vessel"
+                },
+                {
+                    "name": "FHF 04 Dragons, man and woman",
+                    "source": "Alchemy 1612 Flamel's Figures.xlsx#FHF 04 Dragons, man and woman",
+                    "version": "c637565474c48a9f70e9e19c80f5c8952cb8dd28c498965c53c9858fdebafb09",
+                    "cards": 54,
+                    "tab": "FHF 04 Dragons, man and woman"
+                },
+                {
+                    "name": "FHF 05 St Paul, the three risen",
+                    "source": "Alchemy 1612 Flamel's Figures.xlsx#FHF 05 St Paul, the three risen",
+                    "version": "135c7d4323dcec7ca9aabaf8c45bdbb3e3b4cfbab860e114ae2899302df385be",
+                    "cards": 47,
+                    "tab": "FHF 05 St Paul, the three risen"
+                },
+                {
+                    "name": "FHF 06 Angels, St Peter, lion",
+                    "source": "Alchemy 1612 Flamel's Figures.xlsx#FHF 06 Angels, St Peter, lion",
+                    "version": "0c1eabedc535f82def9d503bca216a1206f7af428305c15fd167fdd5d5d0c56e",
+                    "cards": 46,
+                    "tab": "FHF 06 Angels, St Peter, lion"
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1617 Atalanta Fugiens.xlsx",
+            "bytes": 33473,
+            "sha256": "9da847a117654804bd144769c74d3f8956792cfd576ce94996e58616496b0e34",
+            "group": [
+                "Alchemy",
+                "1617 Atalanta Fugiens"
+            ],
+            "quizzes": [
+                {
+                    "name": "ATF 00 Title page to preface",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 00 Title page to preface",
+                    "version": "b74e1388062c5ad2b08894500a4faaeac872973133e8eb589890ca1c840e6b99",
+                    "cards": 29,
+                    "tab": "ATF 00 Title page to preface"
+                },
+                {
+                    "name": "ATF 01 Emblems 1 to 5",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 01 Emblems 1 to 5",
+                    "version": "843378149ec2f4c0b623afb48d29c6860410105408aafb837e4da212d3934a87",
+                    "cards": 45,
+                    "tab": "ATF 01 Emblems 1 to 5"
+                },
+                {
+                    "name": "ATF 02 Emblems 6 to 10",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 02 Emblems 6 to 10",
+                    "version": "416c7fcb1175326112a5d2f76ee5167962b751577eb6f7edf16d256e1c48b687",
+                    "cards": 45,
+                    "tab": "ATF 02 Emblems 6 to 10"
+                },
+                {
+                    "name": "ATF 03 Emblems 11 to 15",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 03 Emblems 11 to 15",
+                    "version": "497a438d5bec100983d1b6e066ee15611f80955fad889b56d4d8dc99d28d3c6c",
+                    "cards": 46,
+                    "tab": "ATF 03 Emblems 11 to 15"
+                },
+                {
+                    "name": "ATF 04 Emblems 16 to 20",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 04 Emblems 16 to 20",
+                    "version": "730d1a47d35c86b3ca6335a86d1e06869bc7851d53eebda881e9823d454056e1",
+                    "cards": 46,
+                    "tab": "ATF 04 Emblems 16 to 20"
+                },
+                {
+                    "name": "ATF 05 Emblems 21 to 25",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 05 Emblems 21 to 25",
+                    "version": "9c883653290da0ba9abb6c26ebe8348523b6378b79323ad7c0da46e75bb3df4b",
+                    "cards": 46,
+                    "tab": "ATF 05 Emblems 21 to 25"
+                },
+                {
+                    "name": "ATF 06 Emblems 26 to 30",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 06 Emblems 26 to 30",
+                    "version": "b7c809f00fdfcf53cffda56370ea004e0f9d7f50fc451658575a172137e50942",
+                    "cards": 45,
+                    "tab": "ATF 06 Emblems 26 to 30"
+                },
+                {
+                    "name": "ATF 07 Emblems 31 to 35",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 07 Emblems 31 to 35",
+                    "version": "5667fc28c639ee58b113843b5f3673d41132ca8172600779bfbc70b89b8cb990",
+                    "cards": 48,
+                    "tab": "ATF 07 Emblems 31 to 35"
+                },
+                {
+                    "name": "ATF 08 Emblems 36 to 40",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 08 Emblems 36 to 40",
+                    "version": "b852bfe329173305676919332dc72a1cec080db693df1b51e14721b6b470085e",
+                    "cards": 47,
+                    "tab": "ATF 08 Emblems 36 to 40"
+                },
+                {
+                    "name": "ATF 09 Emblems 41 to 45",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 09 Emblems 41 to 45",
+                    "version": "53eec796520610a13bfd6826b660f01495a0cca14ae03f66d06981d1e4f914a4",
+                    "cards": 47,
+                    "tab": "ATF 09 Emblems 41 to 45"
+                },
+                {
+                    "name": "ATF 10 Emblems 46 to 50",
+                    "source": "Alchemy 1617 Atalanta Fugiens.xlsx#ATF 10 Emblems 46 to 50",
+                    "version": "5641659f51a0776a306499d28c8867ac0381300018d7f34e9346fd325c4ce30a",
+                    "cards": 47,
+                    "tab": "ATF 10 Emblems 46 to 50"
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1678 Hermetic Museum.xlsx",
+            "bytes": 143316,
+            "sha256": "b836404f5bb0d9a0450a62612a7c483592e3831da9e957f5cb7b0d7383075f35",
+            "group": [
+                "Alchemy",
+                "1678 Hermetic Museum"
+            ],
+            "quizzes": [
+                {
+                    "name": "HM 01 Prefaces, Golden Tract 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 01 Prefaces, Golden Tract 1",
+                    "version": "e1f65f3fc25eca257e16370ab5fcf5316bb315b46940082eed2add1b7bfa5fa0",
+                    "cards": 57,
+                    "tab": "HM 01 Prefaces, Golden Tract 1"
+                },
+                {
+                    "name": "HM 02 The Golden Tract 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 02 The Golden Tract 2",
+                    "version": "a1eb8b88f894ce6788771b43ce50cfac9ee57a8e5da32be4fb8276cc0489b651",
+                    "cards": 46,
+                    "tab": "HM 02 The Golden Tract 2"
+                },
+                {
+                    "name": "HM 03 The Golden Tract 3",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 03 The Golden Tract 3",
+                    "version": "ae0d55b66a27caf3a4f281ec39930ffeb6365556b737b9d5c7519393d9d49078",
+                    "cards": 40,
+                    "tab": "HM 03 The Golden Tract 3"
+                },
+                {
+                    "name": "HM 04 The Golden Tract, Parable",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 04 The Golden Tract, Parable",
+                    "version": "9097de3f6446ee242b1bbe1960bf594e6c477612ed67201d707e8a3a2933091d",
+                    "cards": 39,
+                    "tab": "HM 04 The Golden Tract, Parable"
+                },
+                {
+                    "name": "HM 05 The Golden Age Restored",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 05 The Golden Age Restored",
+                    "version": "8ea3c43da67854f4bb309ec54d8401c1bc414c69ddc4ec780011d3f76c63346b",
+                    "cards": 51,
+                    "tab": "HM 05 The Golden Age Restored"
+                },
+                {
+                    "name": "HM 06 The Sophic Hydrolith 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 06 The Sophic Hydrolith 1",
+                    "version": "40a0190f1d44aedbaef74fa9952a991924b6cbe3adc767b1030b660a50f4aa1c",
+                    "cards": 39,
+                    "tab": "HM 06 The Sophic Hydrolith 1"
+                },
+                {
+                    "name": "HM 07 The Sophic Hydrolith 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 07 The Sophic Hydrolith 2",
+                    "version": "56ee1ddaeb70a5e328d9f6bc0cff3f6214660399508b8d5dbdb40089248515fb",
+                    "cards": 48,
+                    "tab": "HM 07 The Sophic Hydrolith 2"
+                },
+                {
+                    "name": "HM 08 The Sophic Hydrolith 3",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 08 The Sophic Hydrolith 3",
+                    "version": "a2ad2b0a0bcb79da17e5dbf4abfbbccb1321ab05fe6a9f86020b935290555791",
+                    "cards": 43,
+                    "tab": "HM 08 The Sophic Hydrolith 3"
+                },
+                {
+                    "name": "HM 09 The Sophic Hydrolith 4",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 09 The Sophic Hydrolith 4",
+                    "version": "2327eb6fb3071f98e42acbaf2e0937c4114ad7481bde12aadf103bc3c101a24c",
+                    "cards": 61,
+                    "tab": "HM 09 The Sophic Hydrolith 4"
+                },
+                {
+                    "name": "HM 10 Demonstration of Nature 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 10 Demonstration of Nature 1",
+                    "version": "0ee60abd966a353fb6b00d0878021b26396c4b126bd0f40b45d6833caa5882a6",
+                    "cards": 41,
+                    "tab": "HM 10 Demonstration of Nature 1"
+                },
+                {
+                    "name": "HM 11 Demonstration of Nature 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 11 Demonstration of Nature 2",
+                    "version": "5b72b82789fe40dbc9f4360780820315a5756dab7c55ff99464c1bab34163507",
+                    "cards": 32,
+                    "tab": "HM 11 Demonstration of Nature 2"
+                },
+                {
+                    "name": "HM 12 Flamel's Summary",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 12 Flamel's Summary",
+                    "version": "6aa4206e21e8c394b3755d06e392cebf8c5c0f832d35ba1023fd26129f6c08a0",
+                    "cards": 27,
+                    "tab": "HM 12 Flamel's Summary"
+                },
+                {
+                    "name": "HM 13 The Only True Way",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 13 The Only True Way",
+                    "version": "189c29604742b7e55cf471bfb57440d597ee200520e8257a858d337611ed24e2",
+                    "cards": 46,
+                    "tab": "HM 13 The Only True Way"
+                },
+                {
+                    "name": "HM 14 The Glory of the World 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 14 The Glory of the World 1",
+                    "version": "874da3a7664fdbf0c05b2f9bd197c4bd993342c461f2cfe98090a21a0c7a252c",
+                    "cards": 42,
+                    "tab": "HM 14 The Glory of the World 1"
+                },
+                {
+                    "name": "HM 15 The Glory of the World 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 15 The Glory of the World 2",
+                    "version": "73d2506cc3e243e5aff0a9dd62e03976b8af9acb0108799e20856a855f3a4f6c",
+                    "cards": 29,
+                    "tab": "HM 15 The Glory of the World 2"
+                },
+                {
+                    "name": "HM 16 The Glory of the World 3",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 16 The Glory of the World 3",
+                    "version": "599d965a2d92647e471af73d1b7c6b54851d624a1932a6106274c30dc9e9af30",
+                    "cards": 55,
+                    "tab": "HM 16 The Glory of the World 3"
+                },
+                {
+                    "name": "HM 17 The Glory of the World 4",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 17 The Glory of the World 4",
+                    "version": "dbdb53ac4ba3337cb3fbb5482ae6366b423dcd1c1e6332b18c695d8a3167cc1f",
+                    "cards": 59,
+                    "tab": "HM 17 The Glory of the World 4"
+                },
+                {
+                    "name": "HM 18 The Glory of the World 5",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 18 The Glory of the World 5",
+                    "version": "63f127534830631d3cf226223deb8f3a4ef9dc6f78af0f06b5e827227b4c8977",
+                    "cards": 34,
+                    "tab": "HM 18 The Glory of the World 5"
+                },
+                {
+                    "name": "HM 19 The Glory of the World 6",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 19 The Glory of the World 6",
+                    "version": "7f0d49df271232267fbd95e35247d96afb9bdac3c90a0bbd9b32169caf576b22",
+                    "cards": 31,
+                    "tab": "HM 19 The Glory of the World 6"
+                },
+                {
+                    "name": "HM 20 The Glory of the World 7",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 20 The Glory of the World 7",
+                    "version": "ae7af8e980035ee4a72845d2d3e303e79190403a7cbb3c4e336ec08056b89638",
+                    "cards": 41,
+                    "tab": "HM 20 The Glory of the World 7"
+                },
+                {
+                    "name": "HM 21 A Tract of Great Price",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 21 A Tract of Great Price",
+                    "version": "5521252e55a34b4eb7eda1f8362bf261f577ca2b109de6537b5598adf3d815ff",
+                    "cards": 38,
+                    "tab": "HM 21 A Tract of Great Price"
+                },
+                {
+                    "name": "HM 22 The Book of Alze",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 22 The Book of Alze",
+                    "version": "9b68a36a7e78ca124fcba1113af61e6a18e880d19deff430f3f7012057a4fa36",
+                    "cards": 35,
+                    "tab": "HM 22 The Book of Alze"
+                },
+                {
+                    "name": "HM 23 The Book of Lambspring",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 23 The Book of Lambspring",
+                    "version": "ddfdf7c188e91da4c73e53bc32236c1b09d82399006bb3b49a541805eba72381",
+                    "cards": 30,
+                    "tab": "HM 23 The Book of Lambspring"
+                },
+                {
+                    "name": "HM 24 Golden Tripod, the Tract",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 24 Golden Tripod, the Tract",
+                    "version": "1e671bbc23ea52069cdfc1ee9ae7a8f2a865f7577f289f04357a2e412a15ae0f",
+                    "cards": 41,
+                    "tab": "HM 24 Golden Tripod, the Tract"
+                },
+                {
+                    "name": "HM 25 Golden Tripod, Keys 1-5",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 25 Golden Tripod, Keys 1-5",
+                    "version": "813871d6714c1f404feb86c4f09dcd9e42ced81327570fc005a9e9621ca24a4b",
+                    "cards": 33,
+                    "tab": "HM 25 Golden Tripod, Keys 1-5"
+                },
+                {
+                    "name": "HM 26 Golden Tripod, Keys 6-8",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 26 Golden Tripod, Keys 6-8",
+                    "version": "da77ebf8b6f5ac6994949032565d32235fe234d612fd03ad4d9bc2d396c2404b",
+                    "cards": 27,
+                    "tab": "HM 26 Golden Tripod, Keys 6-8"
+                },
+                {
+                    "name": "HM 27 Golden Tripod, Keys 9-12",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 27 Golden Tripod, Keys 9-12",
+                    "version": "e30c9b117e32dff0a38c2683918c38dc08786f0a56263bfc157556a0e87450ef",
+                    "cards": 42,
+                    "tab": "HM 27 Golden Tripod, Keys 9-12"
+                },
+                {
+                    "name": "HM 28 Norton's Ordinal 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 28 Norton's Ordinal 1",
+                    "version": "8ae8b8d789f0c45f7d3f3e23fd680ee225f52ccb6d3373f6e4f1f6476bb468d6",
+                    "cards": 47,
+                    "tab": "HM 28 Norton's Ordinal 1"
+                },
+                {
+                    "name": "HM 29 Norton's Ordinal 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 29 Norton's Ordinal 2",
+                    "version": "8acbe428f4213f2b0e68d0c21eae0463c7b501f1f14f0baaa790f8654183c044",
+                    "cards": 39,
+                    "tab": "HM 29 Norton's Ordinal 2"
+                },
+                {
+                    "name": "HM 30 Norton's Ordinal 3-4",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 30 Norton's Ordinal 3-4",
+                    "version": "febbfe9b927a12a0bb9a236c10b0086b76abb13a460b0166e79e3ba6d2d297df",
+                    "cards": 34,
+                    "tab": "HM 30 Norton's Ordinal 3-4"
+                },
+                {
+                    "name": "HM 31 Norton's Ordinal 5a",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 31 Norton's Ordinal 5a",
+                    "version": "1b78f8c935da1d38472a0134a768db63a5550688e410f03cbe340012f0170313",
+                    "cards": 48,
+                    "tab": "HM 31 Norton's Ordinal 5a"
+                },
+                {
+                    "name": "HM 32 Norton's Ordinal 5b",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 32 Norton's Ordinal 5b",
+                    "version": "0a20a3d9433fc39ea2ad1eed074bd9a5a909cb3bf8b2639f9f8c1e94a30fbd45",
+                    "cards": 50,
+                    "tab": "HM 32 Norton's Ordinal 5b"
+                },
+                {
+                    "name": "HM 33 Norton's Ordinal 6-7",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 33 Norton's Ordinal 6-7",
+                    "version": "6ad980497db7d13146539f11b1d6b7f4b5daac9634c5593779c3164e6af2bfe1",
+                    "cards": 34,
+                    "tab": "HM 33 Norton's Ordinal 6-7"
+                },
+                {
+                    "name": "HM 34 The Testament of Cremer",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 34 The Testament of Cremer",
+                    "version": "9273913aee87ff5b9a6c1b54771fb0b30a6d0b6b8b60dbd61615f600e5cf85a2",
+                    "cards": 30,
+                    "tab": "HM 34 The Testament of Cremer"
+                },
+                {
+                    "name": "HM 35 New Chemical Light 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 35 New Chemical Light 1",
+                    "version": "2824238efbec829d67c1a9caff4422b1db2b7cf59de85acbbab9396397a11440",
+                    "cards": 51,
+                    "tab": "HM 35 New Chemical Light 1"
+                },
+                {
+                    "name": "HM 36 New Chemical Light 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 36 New Chemical Light 2",
+                    "version": "b1b838473c36b3b8ab8c4dc47d3f00bf146744e35bb442441c653ad9c3fbceca",
+                    "cards": 43,
+                    "tab": "HM 36 New Chemical Light 2"
+                },
+                {
+                    "name": "HM 37 New Chemical Light 3",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 37 New Chemical Light 3",
+                    "version": "dbdffa742dbc6e3c7b2710ecc673e266e65c1329312bcfe8e0dde555c441e52b",
+                    "cards": 42,
+                    "tab": "HM 37 New Chemical Light 3"
+                },
+                {
+                    "name": "HM 38 New Chemical Light 4",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 38 New Chemical Light 4",
+                    "version": "85f4d004e9b914097305d7961cd5cff08349f1634bb44938683adb57bd8cb19d",
+                    "cards": 39,
+                    "tab": "HM 38 New Chemical Light 4"
+                },
+                {
+                    "name": "HM 39 Concerning Sulphur 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 39 Concerning Sulphur 1",
+                    "version": "78a3b34fe9e19075eb44a775982968c8ef207228737cd89952dccd5b10913c60",
+                    "cards": 31,
+                    "tab": "HM 39 Concerning Sulphur 1"
+                },
+                {
+                    "name": "HM 40 Concerning Sulphur 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 40 Concerning Sulphur 2",
+                    "version": "8410525a703864dc046bec355fb38ede1c219b9bbf55ab8d312b5c9698804ddc",
+                    "cards": 44,
+                    "tab": "HM 40 Concerning Sulphur 2"
+                },
+                {
+                    "name": "HM 41 Concerning Sulphur 3",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 41 Concerning Sulphur 3",
+                    "version": "91839527e401130ebc67c54a097037ca27f5b6c730a77a2ed3cd3e62c33a5fad",
+                    "cards": 34,
+                    "tab": "HM 41 Concerning Sulphur 3"
+                },
+                {
+                    "name": "HM 42 An Open Entrance 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 42 An Open Entrance 1",
+                    "version": "bcb3deb59cd77a4832610c9f90ec28c5a351ad94aafc94825a769575d6be8fd6",
+                    "cards": 38,
+                    "tab": "HM 42 An Open Entrance 1"
+                },
+                {
+                    "name": "HM 43 An Open Entrance 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 43 An Open Entrance 2",
+                    "version": "f5b66c14146917e88c71fa761c443b339cb1d33eac1f45ffca6d68d5bfb31e17",
+                    "cards": 37,
+                    "tab": "HM 43 An Open Entrance 2"
+                },
+                {
+                    "name": "HM 44 An Open Entrance 3",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 44 An Open Entrance 3",
+                    "version": "4265670ca5cbaaf0528448d4ca52209028e36f151ee75d56c8e05dacc7795b94",
+                    "cards": 48,
+                    "tab": "HM 44 An Open Entrance 3"
+                },
+                {
+                    "name": "HM 45 Maier's Allegory 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 45 Maier's Allegory 1",
+                    "version": "0e1d6437d711787ebf2d203d9002ae245d59403aa8333a122edf88c9c6210e9f",
+                    "cards": 46,
+                    "tab": "HM 45 Maier's Allegory 1"
+                },
+                {
+                    "name": "HM 46 Maier's Allegory 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 46 Maier's Allegory 2",
+                    "version": "32719df6cde2e49a83afe27d056de95b1a03cbeb3d0532d1c0f4a250601c2844",
+                    "cards": 51,
+                    "tab": "HM 46 Maier's Allegory 2"
+                },
+                {
+                    "name": "HM 47 Metamorphosis of Metals 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 47 Metamorphosis of Metals 1",
+                    "version": "c628249e2b482443bdf8721c151d959540b92090c514c3ec6fc442ba3fb99911",
+                    "cards": 39,
+                    "tab": "HM 47 Metamorphosis of Metals 1"
+                },
+                {
+                    "name": "HM 48 Metamorphosis of Metals 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 48 Metamorphosis of Metals 2",
+                    "version": "8d369f18265281ef77e7d4adb353c66b31401d42d259fb9bf7fe68ec6cb1e623",
+                    "cards": 33,
+                    "tab": "HM 48 Metamorphosis of Metals 2"
+                },
+                {
+                    "name": "HM 49 The Celestial Ruby",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 49 The Celestial Ruby",
+                    "version": "6f1f529efff0c215a58715d3fab9a9febd4703cf2f320adf7e88e61290b54de8",
+                    "cards": 56,
+                    "tab": "HM 49 The Celestial Ruby"
+                },
+                {
+                    "name": "HM 50 Fount of Chemical Truth",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 50 Fount of Chemical Truth",
+                    "version": "5a6439c55b951f078f4379c4361ef9f6bde6dbaf6de799dd0fdcbaf45e2a77dd",
+                    "cards": 35,
+                    "tab": "HM 50 Fount of Chemical Truth"
+                },
+                {
+                    "name": "HM 51 Helvetius' Golden Calf 1",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 51 Helvetius' Golden Calf 1",
+                    "version": "68e13d22ab6990479ce6306dac4e14848353f8b71a4f3832cf18d8e7861441aa",
+                    "cards": 58,
+                    "tab": "HM 51 Helvetius' Golden Calf 1"
+                },
+                {
+                    "name": "HM 52 Helvetius' Golden Calf 2",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 52 Helvetius' Golden Calf 2",
+                    "version": "1846cf515ef08b7c944f8e81eddc3740bddb2567b1435f4874b3ac7397800d8e",
+                    "cards": 35,
+                    "tab": "HM 52 Helvetius' Golden Calf 2"
+                },
+                {
+                    "name": "HM 53 All-Wise Doorkeeper",
+                    "source": "Alchemy 1678 Hermetic Museum.xlsx#HM 53 All-Wise Doorkeeper",
+                    "version": "c334be6bb587f67d2339b631a5cde573521496b826664ff382fe8e33a0fef78d",
+                    "cards": 31,
+                    "tab": "HM 53 All-Wise Doorkeeper"
+                }
+            ]
+        },
+        {
+            "file": "Alchemy 1678 Works of Geber.xlsx",
+            "bytes": 41045,
+            "sha256": "b3c4996d1388ceaf73cbfdb37d1ec98ef1c4bcac47bf41d31c32e3957a851911",
+            "group": [
+                "Alchemy",
+                "1678 Works of Geber"
+            ],
+            "quizzes": [
+                {
+                    "name": "GEB 01 Search of Perfection",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 01 Search of Perfection",
+                    "version": "f66f0cba01327cef9a6590f687dd6b2a9be96c115ae20d81044f778f727ff6da",
+                    "cards": 39,
+                    "tab": "GEB 01 Search of Perfection"
+                },
+                {
+                    "name": "GEB 02 Hindrances, the artist",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 02 Hindrances, the artist",
+                    "version": "e12ba3a890ad2ce1007d78c8e6d183cde7588e4fd16fe8394c3f2a4805e7cbec",
+                    "cards": 25,
+                    "tab": "GEB 02 Hindrances, the artist"
+                },
+                {
+                    "name": "GEB 03 Art denied and defended",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 03 Art denied and defended",
+                    "version": "9aee4d46cbdcbc167ef425c137f8784c461aa7c1069d49ba2793e32da978a061",
+                    "cards": 31,
+                    "tab": "GEB 03 Art denied and defended"
+                },
+                {
+                    "name": "GEB 04 Where men seek the Art",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 04 Where men seek the Art",
+                    "version": "3a411063498ae92b099a473cd8a533ff47a1d025809e01878fe010aa1fa0ad20",
+                    "cards": 29,
+                    "tab": "GEB 04 Where men seek the Art"
+                },
+                {
+                    "name": "GEB 05 Principles and metals",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 05 Principles and metals",
+                    "version": "f34bad70ba64f82f9d9f3a3f7a12d4c25010963f259889bab0df42c61d4a376d",
+                    "cards": 39,
+                    "tab": "GEB 05 Principles and metals"
+                },
+                {
+                    "name": "GEB 06 Sublimation and its fire",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 06 Sublimation and its fire",
+                    "version": "01498d48bc7ab6ad36b98abe319c1413980d95dd4f0f6b2179691e1936d53f34",
+                    "cards": 30,
+                    "tab": "GEB 06 Sublimation and its fire"
+                },
+                {
+                    "name": "GEB 07 Aludel and subliming",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 07 Aludel and subliming",
+                    "version": "a9e989ef558bebdc3c14549e320e33c4945c76ee17cca02e404c962ba30bdc2f",
+                    "cards": 34,
+                    "tab": "GEB 07 Aludel and subliming"
+                },
+                {
+                    "name": "GEB 08 Descend, distil, calcine",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 08 Descend, distil, calcine",
+                    "version": "f66aaaa5422ef727a6c7ecef76198cab0329df2f7f514924f67da4cb8ed035b3",
+                    "cards": 33,
+                    "tab": "GEB 08 Descend, distil, calcine"
+                },
+                {
+                    "name": "GEB 09 Dissolve, coagulate, fix",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 09 Dissolve, coagulate, fix",
+                    "version": "3c5dacfcf006f516c86d6fa87118b9b023bf62d68f54a0dff1a5500d8c0e1452",
+                    "cards": 34,
+                    "tab": "GEB 09 Dissolve, coagulate, fix"
+                },
+                {
+                    "name": "GEB 10 Spirits, gold, iron",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 10 Spirits, gold, iron",
+                    "version": "6a28f388c70fa67ef1d991bc2f44943681354e76de20a8c74f78c058302f03a9",
+                    "cards": 34,
+                    "tab": "GEB 10 Spirits, gold, iron"
+                },
+                {
+                    "name": "GEB 11 Copper, tin and lead",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 11 Copper, tin and lead",
+                    "version": "e091c494347478bd0645424126b645a94ded76cc683b8041a31be00cf54ebb3a",
+                    "cards": 32,
+                    "tab": "GEB 11 Copper, tin and lead"
+                },
+                {
+                    "name": "GEB 12 Preparing the metals",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 12 Preparing the metals",
+                    "version": "7b08ca0e0c53abf761692bc3102e0e649e586d82ef67dceecb6fa832bc066d5a",
+                    "cards": 30,
+                    "tab": "GEB 12 Preparing the metals"
+                },
+                {
+                    "name": "GEB 13 First-order medicines",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 13 First-order medicines",
+                    "version": "05fab8c0e2592f3cb0cf07354b37247e367bee64b2f7c114d3f25991ec1caa31",
+                    "cards": 32,
+                    "tab": "GEB 13 First-order medicines"
+                },
+                {
+                    "name": "GEB 14 Second and third orders",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 14 Second and third orders",
+                    "version": "7c157c2875953a11beb52b9784ee63a6d68c83530ff6bc8a103df4385f41d13a",
+                    "cards": 30,
+                    "tab": "GEB 14 Second and third orders"
+                },
+                {
+                    "name": "GEB 15 Proofs of perfection",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 15 Proofs of perfection",
+                    "version": "d1a852e3f45b379a3d5d741baf2d8390d7cd76edffafae3a68ffc621ec4ac377",
+                    "cards": 50,
+                    "tab": "GEB 15 Proofs of perfection"
+                },
+                {
+                    "name": "GEB 16 Minerals and spirits",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 16 Minerals and spirits",
+                    "version": "8f3e13a8596fbde6db0429a7617dc846af63fa32bf1fbc2e27f6abac83151c3f",
+                    "cards": 27,
+                    "tab": "GEB 16 Minerals and spirits"
+                },
+                {
+                    "name": "GEB 17 White and red medicines",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 17 White and red medicines",
+                    "version": "e7875f7f00b1fed716bec1b47b0e8eb318416efd35ec417ea4d6a680c12623ed",
+                    "cards": 24,
+                    "tab": "GEB 17 White and red medicines"
+                },
+                {
+                    "name": "GEB 18 Furnaces and calxes",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 18 Furnaces and calxes",
+                    "version": "c0fbf7e3913895c28b111e8ce9b18619209352b68d11b94bd48da1530a1fb579",
+                    "cards": 26,
+                    "tab": "GEB 18 Furnaces and calxes"
+                },
+                {
+                    "name": "GEB 19 Regimens and ferments",
+                    "source": "Alchemy 1678 Works of Geber.xlsx#GEB 19 Regimens and ferments",
+                    "version": "633f1a3dcc6be032cb23afac1a6e5666c3d263897670cf4393196e8129a8524e",
+                    "cards": 23,
+                    "tab": "GEB 19 Regimens and ferments"
+                }
+            ]
+        },
+        {
             "file": "Amino acids.qzx",
             "bytes": 236,
             "sha256": "ed0487ea76658d543e94c24b26f3a19b8f48cfc1a465fddf32bbd5ecc9424cb8",
@@ -1376,6 +2459,290 @@
                     "version": "d63c92e6afaffbefb8d7e6d7df2412d9052a883d36d207895583d9751305e5b9",
                     "cards": 50,
                     "tab": "KT 24 Mahatmas and the future"
+                }
+            ]
+        },
+        {
+            "file": "Bulwer-Lytton 1842 Zanoni.xlsx",
+            "bytes": 110737,
+            "sha256": "a50f2a447b689718caaadbcd97e4c1dfed1bf0dfebe878bf3f56b6d3db1c591c",
+            "group": [
+                "Bulwer-Lytton",
+                "1842 Zanoni"
+            ],
+            "quizzes": [
+                {
+                    "name": "ZAN 01 The musician of Naples",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 01 The musician of Naples",
+                    "version": "95395495c90b2b06428160c27ffd0aba8cb53e09aababa4ee6cc13c397b6649b",
+                    "cards": 46,
+                    "tab": "ZAN 01 The musician of Naples"
+                },
+                {
+                    "name": "ZAN 02 A stranger at San Carlo",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 02 A stranger at San Carlo",
+                    "version": "b3eae47b5c009586947da4f9728440eb5884f712412fddc790fc45f19eaa644c",
+                    "cards": 37,
+                    "tab": "ZAN 02 A stranger at San Carlo"
+                },
+                {
+                    "name": "ZAN 03 Rome and a Paris supper",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 03 Rome and a Paris supper",
+                    "version": "0ab95a0bba6aef165b3c349f201e93c02637f3c8d6237e516368b38af4bd46fe",
+                    "cards": 38,
+                    "tab": "ZAN 03 Rome and a Paris supper"
+                },
+                {
+                    "name": "ZAN 04 The philosopher's pupil",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 04 The philosopher's pupil",
+                    "version": "dc08f613fe1b7f38aa6b4ca2cc9fdc1a64c8f57039f3b5880dbe7f167d45fe81",
+                    "cards": 36,
+                    "tab": "ZAN 04 The philosopher's pupil"
+                },
+                {
+                    "name": "ZAN 05 The violin and the tree",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 05 The violin and the tree",
+                    "version": "5d348611534398c5d44283f088bea0a840c5e80b966efd496f81af25bcc7356a",
+                    "cards": 36,
+                    "tab": "ZAN 05 The violin and the tree"
+                },
+                {
+                    "name": "ZAN 06 Zanoni warns Glyndon",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 06 Zanoni warns Glyndon",
+                    "version": "e1865a53fe94a6427701dcb4eeb940316e946a6e7fa57b8a8997fcaa7a6102cf",
+                    "cards": 52,
+                    "tab": "ZAN 06 Zanoni warns Glyndon"
+                },
+                {
+                    "name": "ZAN 07 Zanoni's strange counsel",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 07 Zanoni's strange counsel",
+                    "version": "6779559356c96544ed506beae71e70f0b33a4d5c6752db011474409965db9b09",
+                    "cards": 46,
+                    "tab": "ZAN 07 Zanoni's strange counsel"
+                },
+                {
+                    "name": "ZAN 08 Magic, art and equality",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 08 Magic, art and equality",
+                    "version": "df19140864e5f7fccec3acddb99e03a80fea41e4d9ebaea72eff9be3037b62e5",
+                    "cards": 52,
+                    "tab": "ZAN 08 Magic, art and equality"
+                },
+                {
+                    "name": "ZAN 09 The ideal and the real",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 09 The ideal and the real",
+                    "version": "8bcbed147e7a1cb6a1735faa79d9e990188cfeaa35ae190e5585068d4684e77e",
+                    "cards": 43,
+                    "tab": "ZAN 09 The ideal and the real"
+                },
+                {
+                    "name": "ZAN 10 The sickbed and the vow",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 10 The sickbed and the vow",
+                    "version": "ef40e14feebea1bf2f95d861ab380179f8176fa45f2dd398e9e4fe6b8044c120",
+                    "cards": 27,
+                    "tab": "ZAN 10 The sickbed and the vow"
+                },
+                {
+                    "name": "ZAN 11 Art, truth and the order",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 11 Art, truth and the order",
+                    "version": "5e2d0d175f3ebc373f3b51b5a8d4b6bbb8579d42a24ceed2354c5f3c192a9b84",
+                    "cards": 54,
+                    "tab": "ZAN 11 Art, truth and the order"
+                },
+                {
+                    "name": "ZAN 12 Viola's journal",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 12 Viola's journal",
+                    "version": "abb1e3f3c0ff778081b5caa826a1d4e6a32e1df0794b712de2bb2a9c1d8b373c",
+                    "cards": 44,
+                    "tab": "ZAN 12 Viola's journal"
+                },
+                {
+                    "name": "ZAN 13 A letter and a question",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 13 A letter and a question",
+                    "version": "b589998316a2112b017743411727d1f39ebb10a5877cadcc974c62ea4b2457ae",
+                    "cards": 37,
+                    "tab": "ZAN 13 A letter and a question"
+                },
+                {
+                    "name": "ZAN 14 Fire on Vesuvius",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 14 Fire on Vesuvius",
+                    "version": "132f7c694a13d73ace45e583d224d2951a7c58dc911b96671df23c2920e13d47",
+                    "cards": 39,
+                    "tab": "ZAN 14 Fire on Vesuvius"
+                },
+                {
+                    "name": "ZAN 15 The prince's night guest",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 15 The prince's night guest",
+                    "version": "b4f78f4acb3a1e7b46ccbfbe26fbbf6124a209d2b490906a22fb342a0a243ddd",
+                    "cards": 50,
+                    "tab": "ZAN 15 The prince's night guest"
+                },
+                {
+                    "name": "ZAN 16 The prince's banquet",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 16 The prince's banquet",
+                    "version": "c23c9cded7191da75a96e76630acb6c130081fcf16b4a4fc6bda676d6cfbd269",
+                    "cards": 43,
+                    "tab": "ZAN 16 The prince's banquet"
+                },
+                {
+                    "name": "ZAN 17 Midnight on the shore",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 17 Midnight on the shore",
+                    "version": "027955660142c7cb970b48cae23c2ba9a997241bd4dcdf5ca801b95cc1e9b8ac",
+                    "cards": 29,
+                    "tab": "ZAN 17 Midnight on the shore"
+                },
+                {
+                    "name": "ZAN 18 The ride to Mejnour",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 18 The ride to Mejnour",
+                    "version": "44ce0ccba37b50529fa4e15e967cbaadc950f67b0c587516f57c8407d640a28e",
+                    "cards": 47,
+                    "tab": "ZAN 18 The ride to Mejnour"
+                },
+                {
+                    "name": "ZAN 19 Mejnour's first lessons",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 19 Mejnour's first lessons",
+                    "version": "a6c643e9f40047ecbddb64f6dd550bd4f678af5de93be47ba580c8cb0682c51e",
+                    "cards": 50,
+                    "tab": "ZAN 19 Mejnour's first lessons"
+                },
+                {
+                    "name": "ZAN 20 The elixir and the key",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 20 The elixir and the key",
+                    "version": "0538c1c50273f9b61a55591d56a1d5b5aed5737703ef6db305b0ff4c4de2d60b",
+                    "cards": 46,
+                    "tab": "ZAN 20 The elixir and the key"
+                },
+                {
+                    "name": "ZAN 21 The forbidden chamber",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 21 The forbidden chamber",
+                    "version": "480461964a4f60381b8130b2df730043866b1db16c69a7e2109a54ec6dd1de55",
+                    "cards": 44,
+                    "tab": "ZAN 21 The forbidden chamber"
+                },
+                {
+                    "name": "ZAN 22 The island and the cave",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 22 The island and the cave",
+                    "version": "a19aa54fddd1325d89d2d18cbb96bc3b16449d98a3ca5c2cc3063bfc6d54cc72",
+                    "cards": 38,
+                    "tab": "ZAN 22 The island and the cave"
+                },
+                {
+                    "name": "ZAN 23 Letters to Mejnour",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 23 Letters to Mejnour",
+                    "version": "efd3a6bf0f7f95a26b2af09bfb6e99f4d5469c36a61e96de06c2c8bcc028bb31",
+                    "cards": 47,
+                    "tab": "ZAN 23 Letters to Mejnour"
+                },
+                {
+                    "name": "ZAN 24 Mejnour's letter",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 24 Mejnour's letter",
+                    "version": "3af9f607c74c01e1672c205327284e24ba811f65c350c37e5959a259ef885c07",
+                    "cards": 41,
+                    "tab": "ZAN 24 Mejnour's letter"
+                },
+                {
+                    "name": "ZAN 25 Glyndon in London",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 25 Glyndon in London",
+                    "version": "a724a02e3eb3763955f67fe67a77ceaf3bf3689dd0572fb3540e20e7b5eae586",
+                    "cards": 29,
+                    "tab": "ZAN 25 Glyndon in London"
+                },
+                {
+                    "name": "ZAN 26 A brother's confession",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 26 A brother's confession",
+                    "version": "e3d067256272f825a49c0962e172ac9a998260da2f4fc68f0fb162c9abe26a08",
+                    "cards": 44,
+                    "tab": "ZAN 26 A brother's confession"
+                },
+                {
+                    "name": "ZAN 27 The palace at night",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 27 The palace at night",
+                    "version": "a85f2823baac4436a8a7a707c77adab3c76c996a56e84c4fc2457d6ecb0e89ca",
+                    "cards": 45,
+                    "tab": "ZAN 27 The palace at night"
+                },
+                {
+                    "name": "ZAN 28 The crystal vase",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 28 The crystal vase",
+                    "version": "c877f0651e9a575126f6aad7eba276fb60f55971abccb0e1cebb6e1e21bcf45d",
+                    "cards": 37,
+                    "tab": "ZAN 28 The crystal vase"
+                },
+                {
+                    "name": "ZAN 29 Robespierre at home",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 29 Robespierre at home",
+                    "version": "3546c16a0e2c4070226d4bb3827ea3ade88a381c0176cab300d18547a21ca0e7",
+                    "cards": 39,
+                    "tab": "ZAN 29 Robespierre at home"
+                },
+                {
+                    "name": "ZAN 30 The plan of flight",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 30 The plan of flight",
+                    "version": "5d632e2e9b0e4e7f1f9889d205b066d279f68abede2d3ef299d3fb1111b97830",
+                    "cards": 35,
+                    "tab": "ZAN 30 The plan of flight"
+                },
+                {
+                    "name": "ZAN 31 Zanoni in Paris",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 31 Zanoni in Paris",
+                    "version": "e6ee43170788f4a8735a77abfb54f7c063649a57bd03472caf501afb45010ea5",
+                    "cards": 45,
+                    "tab": "ZAN 31 Zanoni in Paris"
+                },
+                {
+                    "name": "ZAN 32 At Robespierre's door",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 32 At Robespierre's door",
+                    "version": "86e18cc5e394fb51d3b92711b477a01a1ddce7e181092c1409c3feb6c7b43edb",
+                    "cards": 35,
+                    "tab": "ZAN 32 At Robespierre's door"
+                },
+                {
+                    "name": "ZAN 33 The tyrant and his spies",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 33 The tyrant and his spies",
+                    "version": "476aa55f47c2a5b9fa55d257457eeea79e8b80e29169b94de43125a351cab4df",
+                    "cards": 33,
+                    "tab": "ZAN 33 The tyrant and his spies"
+                },
+                {
+                    "name": "ZAN 34 Holy magic and the ideal",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 34 Holy magic and the ideal",
+                    "version": "f86a41b7ef070e4b6455c5809d3423d17dfadb841999051d376b5a81faa78911",
+                    "cards": 37,
+                    "tab": "ZAN 34 Holy magic and the ideal"
+                },
+                {
+                    "name": "ZAN 35 The eighth of Thermidor",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 35 The eighth of Thermidor",
+                    "version": "0e1d1dbff68eaf2d214321d257eb64696146d1f1ed1fc40ab02415d99dc35f25",
+                    "cards": 35,
+                    "tab": "ZAN 35 The eighth of Thermidor"
+                },
+                {
+                    "name": "ZAN 36 The last invocation",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 36 The last invocation",
+                    "version": "2fcb53df1ca9234f653aa65b5561ee4bbd23bfad4548600aabcdf31556bc259e",
+                    "cards": 39,
+                    "tab": "ZAN 36 The last invocation"
+                },
+                {
+                    "name": "ZAN 37 A night of bargains",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 37 A night of bargains",
+                    "version": "6855edfca38fe82ef66ae8227db64f7b2be9406bb6e21609c21fdef72340f10e",
+                    "cards": 45,
+                    "tab": "ZAN 37 A night of bargains"
+                },
+                {
+                    "name": "ZAN 38 The ninth of Thermidor",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 38 The ninth of Thermidor",
+                    "version": "b7cf336e9947f7709741c1e68a75aa3701c68827df8bed92723e0de56b1cab36",
+                    "cards": 42,
+                    "tab": "ZAN 38 The ninth of Thermidor"
+                },
+                {
+                    "name": "ZAN 39 Prefaces and closing key",
+                    "source": "Bulwer-Lytton 1842 Zanoni.xlsx#ZAN 39 Prefaces and closing key",
+                    "version": "bef17e37acc50389c22d154a67277b6b409501efc2af50048cb6366f5c79c41d",
+                    "cards": 60,
+                    "tab": "ZAN 39 Prefaces and closing key"
                 }
             ]
         },
@@ -37608,6 +38975,24 @@
             ]
         },
         {
+            "file": "SPS pictures 1 The 22 paintings.zip",
+            "bytes": 2012883,
+            "sha256": "882b48c443cee317a310e05f9ad5182a91c4a6d3145808d28927d57438a2a571",
+            "group": [
+                "Alchemy",
+                "1598 Splendor Solis"
+            ],
+            "quizzes": [
+                {
+                    "name": "SPS pictures 1 The 22 paintings",
+                    "source": "SPS pictures 1 The 22 paintings.zip",
+                    "version": "882b48c443cee317a310e05f9ad5182a91c4a6d3145808d28927d57438a2a571",
+                    "cards": 22,
+                    "pictures": 22
+                }
+            ]
+        },
+        {
             "file": "STA pictures 1 Gods.zip",
             "bytes": 1795073,
             "sha256": "4183328d340a1b18efc40724e3552b3a5f6b134f308ca661ec63b6a035d94243",
@@ -38045,6 +39430,161 @@
                     "version": "cf51461a0b92a613b48a169a45d9f27ee93ef1a5cdeabc78b7d1a3a5c08c72ec",
                     "cards": 6,
                     "pictures": 6
+                }
+            ]
+        },
+        {
+            "file": "St Germain 1912 Life by Cooper-Oakley.xlsx",
+            "bytes": 33275,
+            "sha256": "6c6da2242d681a53d84ba487ecf5270b34af0947e29c3bf87d351dd2435d2424",
+            "group": [
+                "St. Germain",
+                "1912 Life by Cooper-Oakley"
+            ],
+            "quizzes": [
+                {
+                    "name": "CSG 01 Mystic and philosopher",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 01 Mystic and philosopher",
+                    "version": "acbbc91076e3f0860d79445a950b4a63108d61f134c02994ece6ecfd8a1bf159",
+                    "cards": 50,
+                    "tab": "CSG 01 Mystic and philosopher"
+                },
+                {
+                    "name": "CSG 02 Travels and knowledge",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 02 Travels and knowledge",
+                    "version": "66595c50f87ceacded714d91ccce8058d4387feda3941d41651d621739d3f4fe",
+                    "cards": 54,
+                    "tab": "CSG 02 Travels and knowledge"
+                },
+                {
+                    "name": "CSG 03 The coming danger",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 03 The coming danger",
+                    "version": "9a9c02f88a429c34399fb98bbdf07ef1a3fa3d59127f16d460647fa4b873d60c",
+                    "cards": 37,
+                    "tab": "CSG 03 The coming danger"
+                },
+                {
+                    "name": "CSG 04 Tragical prophecies",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 04 Tragical prophecies",
+                    "version": "09c267e612a8ac01091d54578ea0028de76126d1052d249e94f5577c333fba3d",
+                    "cards": 36,
+                    "tab": "CSG 04 Tragical prophecies"
+                },
+                {
+                    "name": "CSG 05 Political work",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 05 Political work",
+                    "version": "9aa0d83bd2dddbfeaae40f96e1413377aff2640dc84df320e64f3f03737dec52",
+                    "cards": 31,
+                    "tab": "CSG 05 Political work"
+                },
+                {
+                    "name": "CSG 06 The Mitchell Papers",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 06 The Mitchell Papers",
+                    "version": "94c383b6eaa3b49e3f7740c21acc81e7d3d0b4975899e9a3edc017a73501e02f",
+                    "cards": 30,
+                    "tab": "CSG 06 The Mitchell Papers"
+                },
+                {
+                    "name": "CSG 07 Masonry and Vienna",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 07 Masonry and Vienna",
+                    "version": "0b4142249ebc5d402571cc13eb5cc5138f1e32df5a4bd656e09e73ac7bdc0674",
+                    "cards": 56,
+                    "tab": "CSG 07 Masonry and Vienna"
+                },
+                {
+                    "name": "CSG 08 Chambord and The Hague",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 08 Chambord and The Hague",
+                    "version": "52eb6b9eebae3a9c82774ffc9218c6a847f5672a09ed7dd14e034c6219e8f102",
+                    "cards": 36,
+                    "tab": "CSG 08 Chambord and The Hague"
+                },
+                {
+                    "name": "CSG 09 The flight from Holland",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 09 The flight from Holland",
+                    "version": "6ba75d84809bd4dca7ce0d533c05be9964ad315e2a6523c636dac5939df256e1",
+                    "cards": 35,
+                    "tab": "CSG 09 The flight from Holland"
+                },
+                {
+                    "name": "CSG 10 Dutch papers, a lodge",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 10 Dutch papers, a lodge",
+                    "version": "fafb77725d63badf831fbeffb059fb8d40476125f4108d282b0d9b142bcee7f0",
+                    "cards": 36,
+                    "tab": "CSG 10 Dutch papers, a lodge"
+                },
+                {
+                    "name": "CSG 11 More Mitchell Papers",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 11 More Mitchell Papers",
+                    "version": "72cb9e91628ccd64369d9ca0db4c830c08dba433c01e1513b28fce9ec8cc8233",
+                    "cards": 26,
+                    "tab": "CSG 11 More Mitchell Papers"
+                },
+                {
+                    "name": "CSG 12 English Record Office",
+                    "source": "St Germain 1912 Life by Cooper-Oakley.xlsx#CSG 12 English Record Office",
+                    "version": "1de9e5d7cb562c878ed7cb92afecaecf863a5423519e221f07b8eb8c01a1d27f",
+                    "cards": 28,
+                    "tab": "CSG 12 English Record Office"
+                }
+            ]
+        },
+        {
+            "file": "St Germain 1933 Most Holy Trinosophia.xlsx",
+            "bytes": 20908,
+            "sha256": "afc804802e8252310c46d0e419a0a44a761507aaf51190040d8e6670dede7f0d",
+            "group": [
+                "St. Germain",
+                "1933 Most Holy Trinosophia"
+            ],
+            "quizzes": [
+                {
+                    "name": "MHT 01 The man who does not die",
+                    "source": "St Germain 1933 Most Holy Trinosophia.xlsx#MHT 01 The man who does not die",
+                    "version": "c115f8e4a7bd7e7b521489ac7e8bc2a721e4c267e74c5e7b941c811fefe2d734",
+                    "cards": 59,
+                    "tab": "MHT 01 The man who does not die"
+                },
+                {
+                    "name": "MHT 02 The manuscript",
+                    "source": "St Germain 1933 Most Holy Trinosophia.xlsx#MHT 02 The manuscript",
+                    "version": "e40ee3be2140d7d5ad53141f01fbf1c6b6865521c273c7d438344170ecb495ca",
+                    "cards": 30,
+                    "tab": "MHT 02 The manuscript"
+                },
+                {
+                    "name": "MHT 03 Text, sections 1 to 6",
+                    "source": "St Germain 1933 Most Holy Trinosophia.xlsx#MHT 03 Text, sections 1 to 6",
+                    "version": "282fc02aa4476cdd7e6eea85b93b2679375b8fc4bf685a0d8021d0f27a7c3ee3",
+                    "cards": 45,
+                    "tab": "MHT 03 Text, sections 1 to 6"
+                },
+                {
+                    "name": "MHT 04 Text, sections 7 to 12",
+                    "source": "St Germain 1933 Most Holy Trinosophia.xlsx#MHT 04 Text, sections 7 to 12",
+                    "version": "89588390be15dfc6ed06cbd69644079ce847fb22a4e64683f028db5a3ea154e4",
+                    "cards": 35,
+                    "tab": "MHT 04 Text, sections 7 to 12"
+                },
+                {
+                    "name": "MHT 05 Hall on sections 1 and 2",
+                    "source": "St Germain 1933 Most Holy Trinosophia.xlsx#MHT 05 Hall on sections 1 and 2",
+                    "version": "1d7cdc7853d0e7ccdfa50365370cd63b3ba83ac8fca436f56cc3962fb92d4d1a",
+                    "cards": 44,
+                    "tab": "MHT 05 Hall on sections 1 and 2"
+                },
+                {
+                    "name": "MHT 06 Hall on sections 3 to 6",
+                    "source": "St Germain 1933 Most Holy Trinosophia.xlsx#MHT 06 Hall on sections 3 to 6",
+                    "version": "92244c8298231ed38611af0e0c841f5bb3390a9ce52ca3a17f7c107f9ba97f56",
+                    "cards": 41,
+                    "tab": "MHT 06 Hall on sections 3 to 6"
+                },
+                {
+                    "name": "MHT 07 Hall on sections 7 to 12",
+                    "source": "St Germain 1933 Most Holy Trinosophia.xlsx#MHT 07 Hall on sections 7 to 12",
+                    "version": "8a4384958002d45b113df07e7eb2df217f33222bc3cdadc3037d414b378d1b16",
+                    "cards": 45,
+                    "tab": "MHT 07 Hall on sections 7 to 12"
                 }
             ]
         },

@@ -38,6 +38,12 @@ class GroupsTest {
         assertEquals(listOf("Chemistry"), sampleGroup("Amino acids.qzx"))
         assertEquals(emptyList<String>(), sampleGroup("Shapes.zip"))
         assertEquals("a name that only starts alike", emptyList<String>(), sampleGroup("Corelli.zip"))
+        assertEquals(listOf("Alchemy", "1678 Hermetic Museum"), sampleGroup("Alchemy 1678 Hermetic Museum.xlsx"))
+        assertEquals(listOf("Alchemy", "1612 Flamel's Figures"), sampleGroup("Alchemy 1612 Flamel's Figures.xlsx"))
+        assertEquals(listOf("Alchemy", "1617 Atalanta Fugiens"), sampleGroup("ATF pictures 2 Emblems 26 to 50.zip"))
+        assertEquals(listOf("Alchemy", "1598 Splendor Solis"), sampleGroup("SPS pictures 1 The 22 paintings.zip"))
+        assertEquals(listOf("Bulwer-Lytton", "1842 Zanoni"), sampleGroup("Bulwer-Lytton 1842 Zanoni.xlsx"))
+        assertEquals(listOf("St. Germain", "1933 Most Holy Trinosophia"), sampleGroup("St Germain 1933 Most Holy Trinosophia.xlsx"))
         assertEquals("an author without a year", emptyList<String>(), sampleGroup("Hall of fame.zip"))
     }
 

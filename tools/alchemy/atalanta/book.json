@@ -1,0 +1,19 @@
+{
+  "file": "Alchemy 1617 Atalanta Fugiens.xlsx",
+  "public": true,
+  "language": "la",
+  "source": {"archive": "atalantafugiensh00maie"},
+  "tabs": [
+    {"id": "00", "name": "ATF 00 Title page to preface", "from": 1, "to": 10},
+    {"id": "01", "name": "ATF 01 Emblems 1 to 5", "from": 12, "to": 31},
+    {"id": "02", "name": "ATF 02 Emblems 6 to 10", "from": 32, "to": 51},
+    {"id": "03", "name": "ATF 03 Emblems 11 to 15", "from": 52, "to": 71},
+    {"id": "04", "name": "ATF 04 Emblems 16 to 20", "from": 72, "to": 91},
+    {"id": "05", "name": "ATF 05 Emblems 21 to 25", "from": 92, "to": 111},
+    {"id": "06", "name": "ATF 06 Emblems 26 to 30", "from": 112, "to": 131},
+    {"id": "07", "name": "ATF 07 Emblems 31 to 35", "from": 132, "to": 151},
+    {"id": "08", "name": "ATF 08 Emblems 36 to 40", "from": 152, "to": 171},
+    {"id": "09", "name": "ATF 09 Emblems 41 to 45", "from": 172, "to": 191},
+    {"id": "10", "name": "ATF 10 Emblems 46 to 50", "from": 192, "to": 211}
+  ]
+}
