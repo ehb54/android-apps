@@ -23,19 +23,29 @@ private val steinerVolume = Regex("GA \\d{3}[a-z]? .+")
 private val bibleBook = Regex("Bible \\d{2} .+")
 private val rosicrucianText = Regex("Rosicrucian \\d{4} .+")
 
-/** Authors with a group of their own, by the name their files start with: "Schure 1889 Great Initiates". */
+/** Authors with a group of their own, by the name their files start with: "Schure 1889 Great Initiates". Alchemy is by many hands. */
 private val authors = mapOf(
+    "Alchemy" to "Alchemy",
     "Besant" to "Besant",
     "Blavatsky" to "Blavatsky",
+    "Bulwer-Lytton" to "Bulwer-Lytton",
     "Hall" to "Manly P. Hall",
     "Heindel" to "Heindel",
     "Ouspensky" to "Ouspensky",
     "Russell" to "Walter Russell",
     "Schure" to "Schuré",
+    "St Germain" to "St. Germain",
     "Three Initiates" to "Three Initiates",
 )
 private val authorsWork = Regex("(${authors.keys.joinToString("|")}) (\\d{4} .+)")
-private val hallPictures = Regex("STA pictures \\d .+")
+
+/** Picture quizzes on a work, by the letters their names start with, as its chapters' quizzes do ("STA 01 ..."). */
+private val picturedWorks = mapOf(
+    "ATF" to listOf("Alchemy", "1617 Atalanta Fugiens"),
+    "SPS" to listOf("Alchemy", "1598 Splendor Solis"),
+    "STA" to listOf("Manly P. Hall", "1928 Secret Teachings"),
+)
+private val workPictures = Regex("(${picturedWorks.keys.joinToString("|")}) pictures \\d .+")
 private val medievalText = Regex("Medieval \\d{4} .+")
 
 /** The groups of the files asked for so far: every quiz of a file asks, each time the list is laid out. */
@@ -74,13 +84,14 @@ private fun groupOfSample(file: String): List<String> {
         // "Rosicrucian 1614 Fama Fraternitatis" is in Rosicrucian, 1614 Fama Fraternitatis.
         rosicrucianText.matches(name) -> listOf("Rosicrucian", name.removePrefix("Rosicrucian "))
         // An author's works, by the year of their first print (Ouspensky's by that of the
-        // translation): "Hall 1928 Secret Teachings" is in Manly P. Hall, 1928 Secret Teachings.
+        // translation, some alchemical texts' by that of the manuscript or the collection): "Hall
+        // 1928 Secret Teachings" is in Manly P. Hall, 1928 Secret Teachings.
         authorsWork.matches(name) -> authorsWork.matchEntire(name)!!.destructured.let { (author, work) ->
             listOf(authors.getValue(author), work)
         }
-        // That book's pictures, a quiz each, named like its chapters' quizzes ("STA 01 ..."):
-        // "STA pictures 1 Gods" is in Manly P. Hall, 1928 Secret Teachings, after them.
-        hallPictures.matches(name) -> listOf("Manly P. Hall", "1928 Secret Teachings")
+        // A work's pictures, a quiz each: "STA pictures 1 Gods" is in Manly P. Hall, 1928 Secret
+        // Teachings, after its chapters.
+        workPictures.matches(name) -> picturedWorks.getValue(workPictures.matchEntire(name)!!.groupValues[1])
         // Medieval Latin texts, quizzed in English, by the year they were written: "Medieval
         // 1182 Anticlaudianus" is in Medieval, 1182 Anticlaudianus.
         medievalText.matches(name) -> listOf("Medieval", name.removePrefix("Medieval "))

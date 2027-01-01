@@ -1,0 +1,393 @@
+{
+ "file": "St Germain 1912 Life by Cooper-Oakley.xlsx",
+ "sources": {
+  "text": "CooperOakleyITheComteDeStGermain1912/Cooper-Oakley I - The Comte de St Germain 1912_djvu.txt",
+  "scan": "comtedestgermain0000coop/comtedestgermain0000coop_djvu.txt"
+ },
+ "dropped": [
+  "————",
+  "P",
+  "fh",
+  "Cats",
+  "=)",
+  "C23",
+  "@x a)",
+  "oe",
+  "P- ?!",
+  "*",
+  "* *",
+  "6 THE COMTE DE ST. GERMAIN",
+  "FO\", THE COMTE DE ST. GERMAIN"
+ ],
+ "stretches": {
+  "foreword": {
+   "title": "Foreword, by Annie Besant",
+   "source": "scan",
+   "start": "FOREWORD",
+   "until": "DEDICATED"
+  },
+  "preface": {
+   "title": "Preface, by Isabel Cooper-Oakley",
+   "source": "scan",
+   "start": "PREFACE",
+   "until": "CHAPTER I"
+  },
+  "I": {
+   "title": "Chapter I: Mystic and Philosopher",
+   "start": "MYSTIC AND PHILOSOPHER",
+   "until": "CHAPTER II"
+  },
+  "II": {
+   "title": "Chapter II: His Travels and Knowledge",
+   "start": "HIS TRAVELS AND KNOWLEDGE",
+   "until": "CHAPTER III"
+  },
+  "III": {
+   "title": "Chapter III: The Coming Danger",
+   "start": "THE COMING DANGER",
+   "until": "CHAPTER IV"
+  },
+  "IV": {
+   "title": "Chapter IV: Tragical Prophecies",
+   "start": "TRAGICAL PROPHECIES",
+   "until": "CHAPTER V"
+  },
+  "V": {
+   "title": "Chapter V: Political Work",
+   "start": "POLITICAL WORK",
+   "until": "CHAPTER VI"
+  },
+  "VI": {
+   "title": "Chapter VI: In the Mitchell Papers",
+   "start": "CHAPTER VI",
+   "until": "CHAPTER VII"
+  },
+  "VII": {
+   "title": "Chapter VII: Masonic Tradition",
+   "start": "MASONIC TRADITION",
+   "until": "CHAPTER VIII"
+  },
+  "VIII": {
+   "title": "Chapter VIII: Masonic Work and Austrian Traditions",
+   "start": "MASONIC WORK AND AUSTRIAN TRADITIONS",
+   "until": "APPENDICES"
+  },
+  "appendix 1": {
+   "title": "Appendix I: Documents on the apartment at Chambord",
+   "start": "APPENDIX I",
+   "until": "APPENDIX II"
+  },
+  "appendix 2": {
+   "title": "Appendix II: Letters of the Duc de Choiseul and the Comte d'Affry",
+   "start": "APPENDIX II",
+   "until": "APPENDIX III"
+  },
+  "appendix 3": {
+   "title": "Appendix III: From the papers of Bentinck van Rhoon",
+   "start": "APPENDIX III",
+   "until": "APPENDIX IV"
+  },
+  "appendix 4": {
+   "title": "Appendix IV: From the memoirs of Hardenbrock",
+   "start": "APPENDIX IV",
+   "until": "APPENDIX V"
+  },
+  "appendix 5": {
+   "title": "Appendix V: A document from the Grand Orient of France",
+   "start": "APPENDIX V",
+   "until": "APPENDIX VI"
+  },
+  "appendix 6": {
+   "title": "Appendix VI: Additional Mitchell Papers",
+   "start": "APPENDIX VI",
+   "until": "APPENDIX VII"
+  },
+  "appendix 7": {
+   "title": "Appendix VII: Papers from the English Record Office",
+   "start": "APPENDIX VII",
+   "until": "BIBLIOGRAPHY"
+  }
+ },
+ "misread": {
+  "“recommend": "recommend",
+  "deathblow": "death-blow",
+  "recogni. sed Leaders": "recognised Leaders",
+  "the observers. of the": "the observers of the",
+  "published m 1897 in the “ Theosophical Review’?": "published in 1897 in the “Theosophical Review”",
+  "Anniz BEsANT": "Annie Besant,",
+  "there ts too _ much": "there is too much",
+  "there ts much": "there is much",
+  "Madame ~ ad Adhémar": "Madame d’Adhémar",
+  "Madame ~ ad’Adhémar": "Madame d’Adhémar",
+  "d’ Adhémar": "d’Adhémar",
+  "LI take": "I take",
+  "ISABEL CoopER-OAKLEY": "Isabel Cooper-Oakley",
+  "complete. —": "complete.",
+  "\\Ath": "14th",
+  "\\2th": "12th",
+  "\\4th": "14th",
+  "31si": "31st",
+  "March 21th": "March 27th",
+  "ISth": "18th",
+  "Ylth": "17th",
+  "I I tli": "11th",
+  "Berri [18201. I": "Berri [1820]. I",
+  "1 1 p.m": "11 p.m",
+  "1 10 years": "110 years",
+  "17 10": "1710",
+  "1 4 th": "14th",
+  "1 6 th": "16th",
+  "1 7 th": "17th",
+  "1 8th": "18th",
+  "1 6th": "16th",
+  "1 7th": "17th",
+  "15 th": "15th",
+  "16 th": "16th",
+  "21 st": "21st",
+  "27 th": "27th",
+  "4 th": "4th",
+  "24th 1760. 1 have": "24th 1760. I have",
+  "so that 1 had": "so that I had",
+  "No. 575 1 asked": "No. 575 I asked",
+  "Due": "Duc",
+  "Georgy": "Gergy",
+  "Clarion": "Clairon",
+  "Stmensee": "Struensee",
+  "AJfry": "Affry",
+  "dAffry": "d’Affry",
+  "Bemis": "Bernis",
+  "Vemey": "Verney",
+  "Paris-Du verne y": "Paris-Duverney",
+  "Paris -Du verne y": "Paris-Duverney",
+  "Holdemesse": "Holdernesse",
+  "Holdemess": "Holdernesse",
+  "Fondon": "London",
+  "Fouis": "Louis",
+  "Ford": "Lord",
+  "Fordship": "Lordship",
+  "Feipzig": "Leipzig",
+  "Feyden": "Leyden",
+  "Fibrary": "Library",
+  "Fibrarian": "Librarian",
+  "Fobkowitz": "Lobkowitz",
+  "Flague": "Hague",
+  "Fet the voice": "Let the voice",
+  "Fignieres": "Lignieres",
+  "Finieres": "Linieres",
+  "Lreyburg": "Freyburg",
+  "Lrance": "France",
+  "Lrench": "French",
+  "Lrederick": "Frederick",
+  "Loreign": "Foreign",
+  "Lrom": "From",
+  "lrom": "from",
+  "Lroulay": "Froulay",
+  "ltalia": "Italia",
+  "GENFIS": "GENLIS",
+  "HEZEKIEF": "HEZEKIEL",
+  "HOFFAND": "HOLLAND",
+  "fight ashes": "light ashes",
+  "simple fife": "simple life",
+  "their fives": "their lives",
+  "Femporte": "l’emporte",
+  "Fequilibre": "l’equilibre",
+  "Fhumide": "l’humide",
+  "Finspire": "l’inspire",
+  "Funivers": "l’univers",
+  "par quel art Fame": "par quel art l’ame",
+  "F autre": "l’autre",
+  "mini ere": "miniere",
+  "Je mourns": "Je mourus",
+  "Gennain": "Germain",
+  "Gennan": "German",
+  "Pmssia": "Prussia",
+  "Pmssian": "Prussian",
+  "Pmssians": "Prussians",
+  "Bmssels": "Brussels",
+  "Toumay": "Tournay",
+  "Pemety": "Pernety",
+  "Rosicmcian": "Rosicrucian",
+  "Goloikin": "Golofkin",
+  "Goloffkin": "Golofkin",
+  "Galofkin": "Golofkin",
+  "Homeca": "Horneca",
+  "Mr. Comet": "Mr. Cornet",
+  "Hesse-Wahnftied": "Hesse-Wahnfried",
+  "Wunnb": "Wurmb",
+  "Zunnont": "Zurmont",
+  "Besangon": "Besançon",
+  "Bceuf": "Bœuf",
+  "CEuvres": "Œuvres",
+  "Marco lini": "Marcolini",
+  "Marcol ini": "Marcolini",
+  "Martinis ts": "Martinists",
+  "Siebenbiirgen": "Siebenbürgen",
+  "Briider": "Brüder",
+  "Briihl": "Brühl",
+  "Bjomstahl": "Björnståhl",
+  "Eckemfbrde": "Eckernförde",
+  "Eckernforde": "Eckernförde",
+  "Wolfenbiittel": "Wolfenbüttel",
+  "Gortz": "Görtz",
+  "Koln-am-Rhein": "Köln-am-Rhein",
+  "MA^ONNIQUE": "MAÇONNIQUE",
+  "Francs-Magons": "Francs-Maçons",
+  "de Choiseul’ s": "de Choiseul’s",
+  "ofBlois": "of Blois",
+  "stbyM": "st by M",
+  "31stbyM": "31st by M",
+  "bom": "born",
+  "tme": "true",
+  "Tmly": "Truly",
+  "tmly": "truly",
+  "tmst": "trust",
+  "tmstworthy": "trustworthy",
+  "tru sting": "trusting",
+  "untme": "untrue",
+  "mles": "rules",
+  "mmours": "rumours",
+  "modem": "modern",
+  "min": "ruin",
+  "tom": "torn",
+  "stmck": "struck",
+  "stmggle": "struggle",
+  "stmggles": "struggles",
+  "leamt": "learnt",
+  "fonn": "form",
+  "fonner": "former",
+  "infonn": "inform",
+  "pennission": "permission",
+  "pmdent": "prudent",
+  "constmction": "construction",
+  "instmments": "instruments",
+  "incongmous": "incongruous",
+  "accme": "accrue",
+  "comformable": "conformable",
+  "deterimental": "detrimental",
+  "Wednesady": "Wednesday",
+  "bona f ides": "bona fides",
+  "we 11 -deserved": "well-deserved",
+  "he re-appeared": "he re-appeared",
+  "k thankless": "thankless",
+  "accomod e men t a fa ire": "accomodement a faire",
+  "pie-occupied": "pre-occupied",
+  "planscould": "plans could",
+  "beforenamed": "before-named",
+  "shoebuckles": "shoe-buckles",
+  "socalled": "so-called",
+  "oderdie": "oder die",
+  "etsurla": "et sur la",
+  "hive a passport": "have a passport",
+  "one mars alone": "one man alone",
+  "crashed out": "crushed out",
+  "she straggled": "she struggled",
+  "could be wetter": "could be better",
+  "wad other": "and other",
+  "T he Marquis": "The Marquis",
+  "debates fin the": "debates [in the",
+  "Anglo ises": "Angloises",
+  "Mitdieilungen": "Mittheilungen",
+  "\\0th": "[10th or 20th]",
+  "Monte squiou": "Montesquiou",
+  "affairs in Trance": "affairs in France",
+  "1760. 1 have this moment": "1760. I have this moment",
+  "No. 575. 1 asked": "No. 575. I asked",
+  "campaign with ( m ?)": "campaign with 150,000 men.",
+  "150,000 men V 1 5° / / It is": "It is"
+ },
+ "tabs": [
+  {
+   "id": "01",
+   "name": "CSG 01 Mystic and philosopher",
+   "stretches": [
+    "foreword",
+    "preface",
+    "I"
+   ]
+  },
+  {
+   "id": "02",
+   "name": "CSG 02 Travels and knowledge",
+   "stretches": [
+    "II"
+   ]
+  },
+  {
+   "id": "03",
+   "name": "CSG 03 The coming danger",
+   "stretches": [
+    "III"
+   ]
+  },
+  {
+   "id": "04",
+   "name": "CSG 04 Tragical prophecies",
+   "stretches": [
+    "IV"
+   ]
+  },
+  {
+   "id": "05",
+   "name": "CSG 05 Political work",
+   "stretches": [
+    "V"
+   ]
+  },
+  {
+   "id": "06",
+   "name": "CSG 06 The Mitchell Papers",
+   "stretches": [
+    "VI"
+   ]
+  },
+  {
+   "id": "07",
+   "name": "CSG 07 Masonry and Vienna",
+   "stretches": [
+    "VII",
+    "VIII"
+   ]
+  },
+  {
+   "id": "08",
+   "name": "CSG 08 Chambord and The Hague",
+   "stretches": [
+    "appendix 1",
+    "appendix 2"
+   ],
+   "to": 58
+  },
+  {
+   "id": "09",
+   "name": "CSG 09 The flight from Holland",
+   "stretches": [
+    "appendix 1",
+    "appendix 2"
+   ],
+   "from": 59
+  },
+  {
+   "id": "10",
+   "name": "CSG 10 Dutch papers, a lodge",
+   "stretches": [
+    "appendix 3",
+    "appendix 4",
+    "appendix 5"
+   ]
+  },
+  {
+   "id": "11",
+   "name": "CSG 11 More Mitchell Papers",
+   "stretches": [
+    "appendix 6"
+   ]
+  },
+  {
+   "id": "12",
+   "name": "CSG 12 English Record Office",
+   "stretches": [
+    "appendix 7"
+   ]
+  }
+ ]
+}

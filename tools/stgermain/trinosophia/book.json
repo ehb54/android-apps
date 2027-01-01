@@ -1,0 +1,345 @@
+{
+ "file": "St Germain 1933 Most Holy Trinosophia.xlsx",
+ "source": "TheMostHolyTrinosophiaOfTheComteDeStGermain1933/The Most Holy Trinosophia of the Comte de St Germain - 1933_djvu.txt",
+ "parallel": {
+  "start": "SECTION ONE",
+  "until": "NOTES AND COMMENTARIES#2"
+ },
+ "dropped": [
+  "Click to enlarge",
+  "81",
+  "FIN",
+  "FINIS",
+  "Footnotes",
+  "59:1 deux cercles qu ’entourent.",
+  "59:2 two circles which surround"
+ ],
+ "stretches": {
+  "man": {
+   "title": "Part One: The Man Who Does Not Die (Manly P. Hall)",
+   "start": "DOES NOT DIE",
+   "until": "p. 26 p. 27"
+  },
+  "manuscript": {
+   "title": "Part Two: The Rarest of Occult Manuscripts (Manly P. Hall)",
+   "start": "MANUSCRIPTS",
+   "until": "PARALLEL FRENCH AND"
+  },
+  "I": {
+   "title": "The Most Holy Trinosophia, Section One",
+   "start": "SECTION ONE",
+   "until": "SECTION TWO",
+   "parallel": true
+  },
+  "II": {
+   "title": "The Most Holy Trinosophia, Section Two",
+   "start": "SECTION TWO",
+   "until": "SECTION THREE",
+   "parallel": true
+  },
+  "III": {
+   "title": "The Most Holy Trinosophia, Section Three",
+   "start": "SECTION THREE",
+   "until": "SECTION FOUR",
+   "parallel": true
+  },
+  "IV": {
+   "title": "The Most Holy Trinosophia, Section Four",
+   "start": "SECTION FOUR",
+   "until": "SECTION FIVE",
+   "parallel": true
+  },
+  "V": {
+   "title": "The Most Holy Trinosophia, Section Five",
+   "start": "SECTION FIVE",
+   "until": "SECTION SIX",
+   "parallel": true
+  },
+  "VI": {
+   "title": "The Most Holy Trinosophia, Section Six",
+   "start": "SECTION SIX",
+   "until": "SECTION SEVEN",
+   "parallel": true
+  },
+  "VII": {
+   "title": "The Most Holy Trinosophia, Section Seven",
+   "start": "SECTION SEVEN",
+   "until": "SECTION EIGHT",
+   "parallel": true
+  },
+  "VIII": {
+   "title": "The Most Holy Trinosophia, Section Eight",
+   "start": "SECTION EIGHT",
+   "until": "SECTION NINE",
+   "parallel": true
+  },
+  "IX": {
+   "title": "The Most Holy Trinosophia, Section Nine",
+   "start": "SECTION NINE",
+   "until": "SECTION TEN",
+   "parallel": true
+  },
+  "X": {
+   "title": "The Most Holy Trinosophia, Section Ten",
+   "start": "SECTION TEN",
+   "until": "SECTION ELEVEN",
+   "parallel": true
+  },
+  "XI": {
+   "title": "The Most Holy Trinosophia, Section Eleven",
+   "start": "SECTION ELEVEN",
+   "until": "SECTION TWELVE",
+   "parallel": true
+  },
+  "XII": {
+   "title": "The Most Holy Trinosophia, Section Twelve",
+   "start": "SECTION TWELVE",
+   "until": "NOTES AND COMMENTARIES#2",
+   "parallel": true
+  },
+  "notes": {
+   "title": "Part Four: Notes and Commentaries (Manly P. Hall)",
+   "start": "NOTES AND COMMENTARIES#2",
+   "until": "INTERPRETATION OF FIGURES AND TEXT",
+   "table": [
+    "Aries",
+    "The arrangement of these symbols and processes differs in minor degree among the various writers, but"
+   ]
+  },
+  "notes I": {
+   "title": "Hall's notes on Section One: its figure and text",
+   "start": "SECTION I.",
+   "until": "SECTION II."
+  },
+  "notes II": {
+   "title": "Hall's notes on Section Two: its figure and text",
+   "start": "SECTION II.",
+   "until": "SECTION III."
+  },
+  "notes III": {
+   "title": "Hall's notes on Section Three: its figure and text",
+   "start": "SECTION III.",
+   "until": "SECTION IV."
+  },
+  "notes IV": {
+   "title": "Hall's notes on Section Four: its figure and text",
+   "start": "SECTION IV.",
+   "until": "SECTION V."
+  },
+  "notes V": {
+   "title": "Hall's notes on Section Five: its figure and text",
+   "start": "SECTION V.",
+   "until": "SECTION VI."
+  },
+  "notes VI": {
+   "title": "Hall's notes on Section Six: its figure and text",
+   "start": "SECTION VI.",
+   "until": "SECTION VII."
+  },
+  "notes VII": {
+   "title": "Hall's notes on Section Seven: its figure and text",
+   "start": "SECTION VII.",
+   "until": "SECTION VIII."
+  },
+  "notes VIII": {
+   "title": "Hall's notes on Section Eight: its figure and text",
+   "start": "SECTION VIII.",
+   "until": "SECTION IX."
+  },
+  "notes IX": {
+   "title": "Hall's notes on Section Nine: its figure and text",
+   "start": "SECTION IX.",
+   "until": "SECTION X."
+  },
+  "notes X": {
+   "title": "Hall's notes on Section Ten: its figure and text",
+   "start": "SECTION X.",
+   "until": "SECTION XI."
+  },
+  "notes XI": {
+   "title": "Hall's notes on Section Eleven: its figure and text",
+   "start": "SECTION XI.",
+   "until": "SECTION XII."
+  },
+  "notes XII": {
+   "title": "Hall's notes on Section Twelve: its figure and text",
+   "start": "SECTION XII."
+  }
+ },
+ "misread": {
+  "mysterious 2Ether": "mysterious Æther",
+  "HE GREAT ILLUMINIST": "The great Illuminist",
+  "F THE UTMOST SIGNIficance": "Of the utmost significance",
+  "NITIATION into": "Initiation into",
+  "cachots IT is in": "It is in",
+  "available as to their": "available as to their whereabouts",
+  "that whereabouts. his": "that his",
+  "and septentrion east": "and east",
+  "septentrion east was blue": "east was blue",
+  "shone a crystal On star. On the": "shone a crystal star. On the",
+  "across a which stood": "across a table which stood",
+  "and the star salle. I was": "and the star I was",
+  "I bruit followed it at once,": "I followed it at once.",
+  "I saw again du Jour. the light": "I saw again the light",
+  "similar a to": "similar to",
+  "upheld 2 two other": "upheld two other",
+  "tme": "true",
+  "min": "ruin",
+  "tom": "torn",
+  "bom": "born",
+  "mle": "rule",
+  "modem": "modern",
+  "comer": "corner",
+  "bums": "burns",
+  "comsumes": "consumes",
+  "magistmm": "magistrum",
+  "crudest of all": "cruelest of all",
+  "detennined": "determined",
+  "instmction": "instruction",
+  "instmcted": "instructed",
+  "instmment": "instrument",
+  "imtimately": "intimately",
+  "incmsted": "incrusted",
+  "constmcted": "constructed",
+  "constmed": "construed",
+  "destmction": "destruction",
+  "stmggled": "struggled",
+  "mbbed": "rubbed",
+  "m st-coloured": "rust-coloured",
+  "protmded": "protruded",
+  "protmdes": "protrudes",
+  "pemsal": "perusal",
+  "tmth": "truth",
+  "tmths": "truths",
+  "bmtishness": "brutishness",
+  "Rosicmcians": "Rosicrucians",
+  "cmx ansata": "crux ansata",
+  "fonn": "form",
+  "susbtance": "substance",
+  "rohe": "robe",
+  "diciple": "disciple",
+  "convenant": "covenant",
+  "dremon": "daemon",
+  "fagade": "façade",
+  "placque": "plaque",
+  "theirhinges": "their hinges",
+  "colonades": "colonnades",
+  "guilded": "gilded",
+  "sarcophogus": "sarcophagus",
+  "Lixation": "Fixation",
+  "Lermentation": "Fermentation",
+  "tran mutation": "transmutation",
+  "comsume": "consume",
+  "tb have": "to have",
+  "degree 1 advanced": "degree I advanced",
+  "(fit is better": "(It is better",
+  "Trino sophia": "Trinosophia",
+  "Trino sophie": "Trinosophie",
+  "Trino sophists": "Trinosophists",
+  "Trinisophia": "Trinosophia",
+  "philisophic": "philosophic",
+  "Freneh": "French",
+  "symbolismAlthough": "symbolism. Although",
+  "joumeys.The": "journeys. The",
+  "Toumay": "Tournay",
+  "Modemes": "Modernes",
+  "Magonnique": "Maçonnique",
+  "Macennerie": "Maçonnerie",
+  "LTnconstanza": "L'Inconstanza",
+  "Root Hoomi": "Koot Hoomi",
+  "Eliphas Fevi": "Eliphas Levi",
+  "Philosphical": "Philosophical",
+  "HOhu-va-Bohu": "tohu-va-bohu",
+  "name of the hail": "name of the hall",
+  "Ford of the Angles": "Lord of the Angles",
+  "one -half": "one-half",
+  "fullpage": "full-page",
+  "crystalclear": "crystal-clear",
+  "thirtysix": "thirty-six",
+  "eightyseven": "eighty-seven",
+  "reechoed": "re-echoed",
+  "M ars": "Mars",
+  "the monarch s": "the monarchs",
+  "monarch s who": "monarchs who",
+  "From the dun, geons": "From the dungeons",
+  "dun, geons": "dungeons",
+  "gra dually": "gradually",
+  "Ketheri'and": "Ketheri' and",
+  "mangificence": "magnificence",
+  "Lambelle": "Lamballe",
+  "St.Germain": "St.-Germain",
+  "(. Figure": "(Figure",
+  "an t ed": "and"
+ },
+ "tabs": [
+  {
+   "id": "01",
+   "name": "MHT 01 The man who does not die",
+   "stretches": [
+    "man"
+   ]
+  },
+  {
+   "id": "02",
+   "name": "MHT 02 The manuscript",
+   "stretches": [
+    "manuscript"
+   ]
+  },
+  {
+   "id": "03",
+   "name": "MHT 03 Text, sections 1 to 6",
+   "stretches": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI"
+   ]
+  },
+  {
+   "id": "04",
+   "name": "MHT 04 Text, sections 7 to 12",
+   "stretches": [
+    "VII",
+    "VIII",
+    "IX",
+    "X",
+    "XI",
+    "XII"
+   ]
+  },
+  {
+   "id": "05",
+   "name": "MHT 05 Hall on sections 1 and 2",
+   "stretches": [
+    "notes",
+    "notes I",
+    "notes II"
+   ]
+  },
+  {
+   "id": "06",
+   "name": "MHT 06 Hall on sections 3 to 6",
+   "stretches": [
+    "notes III",
+    "notes IV",
+    "notes V",
+    "notes VI"
+   ]
+  },
+  {
+   "id": "07",
+   "name": "MHT 07 Hall on sections 7 to 12",
+   "stretches": [
+    "notes VII",
+    "notes VIII",
+    "notes IX",
+    "notes X",
+    "notes XI",
+    "notes XII"
+   ]
+  }
+ ]
+}
