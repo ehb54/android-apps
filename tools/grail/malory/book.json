@@ -1,0 +1,18 @@
+{
+ "file": "Grail 1485 Malory's Grail Quest.xlsx",
+ "source": "https://www.gutenberg.org/cache/epub/1252/pg1252.txt",
+ "tabs": [
+  {"id": "01", "name": "MGQ 01 Galahad comes to court", "parts": ["13.I", "13.II", "13.III", "13.IV", "13.V", "13.VI", "13.VII", "13.VIII"]},
+  {"id": "02", "name": "MGQ 02 The shield and the tomb", "parts": ["13.IX", "13.X", "13.XI", "13.XII", "13.XIII", "13.XIV", "13.XV", "13.XVI"]},
+  {"id": "03", "name": "MGQ 03 Launcelot at the cross", "parts": ["13.XVII", "13.XVIII", "13.XIX", "13.XX", "14.I", "14.II", "14.III"]},
+  {"id": "04", "name": "MGQ 04 Percivale's temptation", "parts": ["14.IV", "14.V", "14.VI", "14.VII", "14.VIII", "14.IX", "14.X"]},
+  {"id": "05", "name": "MGQ 05 Launcelot's penance", "parts": ["15.I", "15.II", "15.III", "15.IV", "15.V", "15.VI"]},
+  {"id": "06", "name": "MGQ 06 Gawaine and Ector", "parts": ["16.I", "16.II", "16.III", "16.IV", "16.V"]},
+  {"id": "07", "name": "MGQ 07 Bors's choices", "parts": ["16.VI", "16.VII", "16.VIII", "16.IX", "16.X", "16.XI"]},
+  {"id": "08", "name": "MGQ 08 Bors and Lionel", "parts": ["16.XII", "16.XIII", "16.XIV", "16.XV", "16.XVI", "16.XVII"]},
+  {"id": "09", "name": "MGQ 09 The ship and the sword", "parts": ["17.I", "17.II", "17.III", "17.IV", "17.V", "17.VI", "17.VII"]},
+  {"id": "10", "name": "MGQ 10 Percivale's sister", "parts": ["17.VIII", "17.IX", "17.X", "17.XI", "17.XII"]},
+  {"id": "11", "name": "MGQ 11 Launcelot at sea", "parts": ["17.XIII", "17.XIV", "17.XV", "17.XVI", "17.XVII"]},
+  {"id": "12", "name": "MGQ 12 The end of the quest", "parts": ["17.XVIII", "17.XIX", "17.XX", "17.XXI", "17.XXII", "17.XXIII"]}
+ ]
+}

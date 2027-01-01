@@ -1,0 +1,10 @@
+{
+ "file": "Grail 1300 Peredur.xlsx",
+ "source": "https://www.gutenberg.org/cache/epub/5160/pg5160.txt",
+ "tabs": [
+  {"id": "01", "name": "PER 01 The mother's son", "parts": ["Peredur"], "from": 1, "to": 33},
+  {"id": "02", "name": "PER 02 The grey man's valley", "parts": ["Peredur"], "from": 34, "to": 72},
+  {"id": "03", "name": "PER 03 The Mound of Mourning", "parts": ["Peredur"], "from": 73, "to": 99},
+  {"id": "04", "name": "PER 04 The Castle of Wonders", "parts": ["Peredur"], "from": 100, "to": 127}
+ ]
+}

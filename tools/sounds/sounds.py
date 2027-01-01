@@ -178,8 +178,8 @@ QUIZ_SIDES = [
 FILE_SIDES = [
     # Questions in English on books (tools/steiner, bible, rosicrucian, medieval and
     # the authors' folders: blavatsky, hall, schure, besant, kybalion, heindel, ouspensky, russell,
-    # alchemy, zanoni, stgermain).
-    (r"^(GA \d{3}[a-z]? |Bible \d{2} |Rosicrucian \d{4} |(ATF|SPS|STA) pictures \d |Medieval \d{4} |(Alchemy|Besant|Blavatsky|Bulwer-Lytton|Hall|Heindel|Ouspensky|Russell|Schure|St Germain|Three Initiates) \d{4} |Steiner topics\.)", ("en", "en")),
+    # alchemy, zanoni, stgermain, grail).
+    (r"^(GA \d{3}[a-z]? |Bible \d{2} |Rosicrucian \d{4} |(ATF|SPS|STA) pictures \d |Medieval \d{4} |(Alchemy|Besant|Blavatsky|Bulwer-Lytton|Grail|Hall|Heindel|Ouspensky|Russell|Schure|St Germain|Three Initiates) \d{4} |Steiner topics\.)", ("en", "en")),
     # The German reading quizzes and their words (tools/reading) are German, but not spoken
     # yet: nobody has asked for it, and some 4,000 texts would join every `make de all`.
     # To speak them, give them their languages here: ("de", "de"), and ("de", "en") for the words.

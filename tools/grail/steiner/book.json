@@ -1,0 +1,10 @@
+{
+  "file": "Grail 1913 Steiner on the Grail.xlsx",
+  "base": "https://rsarchive.org/Lectures/",
+  "tabs": [
+    {"id": "01", "name": "STG 01 Parzival's question", "page": "GA149/English/RSP1963/19140101p01.html#10-11 GA148/English/SOL/19140106p01.html#20-26 GA148/English/SOL/19140106p01.html#33 GA210/English/RSP1991/19220226p01.html#19-22 GA054/English/SOL/19060329p01.html#17-18 GA054/English/SOL/19060329p01.html#22 GA092/English/SOL/19051203p01.html#14-16 GA092/English/SOL/19040715p01.html#9 GA218/English/MSV1975/19221022p01.html#30-33 GA238/English/APC1957/19240914a01.html#22-23"},
+    {"id": "02", "name": "STG 02 The Grail's guardians", "page": "GA113/English/SOL/19090823p01.html#13-14 GA054/English/SOL/19060329p01.html#13-16 GA204/English/AP1987/19210416m01.html#11-15 GA204/English/AP1987/19210417m01.html#7 GA109/English/AP1986/19090411p02.html#27-28 GA112/English/AP1948/19090624p02.html#20-21 GA214/English/AP1991/19220723p01.html#22-24 GA090a/English/SOL/19041112p01.html#34-36 GA092/English/SOL/19040701p01.html#7-10 GA210/English/RSP1991/19220226p01.html#35-37"},
+    {"id": "03", "name": "STG 03 The Grail in the stars", "page": "GA149/English/RSP1963/19140101p01.html#6-8 GA149/English/RSP1963/19140101p01.html#12-13 GA149/English/RSP1963/19140101p01.html#15-17 GA149/English/RSP1963/19140102p01.html#24-26 GA149/English/RSP1963/19140102p01.html#28-33 GA149/English/RSP1963/19140102p01.html#36-39 GA240/English/RSP1975/19240821v01.html#22-28 GA201/English/RSP1972/19200516p01.html#10-11"},
+    {"id": "04", "name": "STG 04 Klingsor and Amfortas", "page": "GA145/English/RSPC1945/19130325p02.html#23-27 GA145/English/RSPC1945/19130326p02.html#16-20 GA144/English/RSP1972/19130207p01.html#15-20 GA144/English/RSP1972/19130207p01.html#24 GA144/English/RSP1972/19130207p01.html#28-30 GA144/English/RSP1972/19130207p01.html#33 GA092/English/GAS1937/19050519p01.html#20-23 GA097/English/CMP2000/19060729p02.html#12-15 GA097/English/CMP2000/19060729p02.html#28-32 GA238/English/APC1957/19240918b01.html#32-38"}
+  ]
+}

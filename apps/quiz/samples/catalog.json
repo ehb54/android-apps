@@ -37212,6 +37212,793 @@
             ]
         },
         {
+            "file": "Grail 1210 Parzival.xlsx",
+            "bytes": 118019,
+            "sha256": "f6e697f2676eadf239b63c3b69e240ef0ce7e91752e8d06cd422416d0fbc29fe",
+            "group": [
+                "Grail",
+                "1210 Parzival"
+            ],
+            "quizzes": [
+                {
+                    "name": "PZ 01 Gamuret sets out",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 01 Gamuret sets out",
+                    "version": "cee85ead9e94d8368a8c68f2394a2d66396201b6b4041d7d6ba44b676ba6354a",
+                    "cards": 60,
+                    "tab": "PZ 01 Gamuret sets out"
+                },
+                {
+                    "name": "PZ 02 Patelamunt set free",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 02 Patelamunt set free",
+                    "version": "9df18604817f2ddbee17c536d4f916785dc48df6c57fa57c5e7b91967d15b47d",
+                    "cards": 55,
+                    "tab": "PZ 02 Patelamunt set free"
+                },
+                {
+                    "name": "PZ 03 Kanvoleis tournament",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 03 Kanvoleis tournament",
+                    "version": "124c3451d26047ed3cf9380eb8b3f89c59b961095f73d31cccfdca15af2a4e2a",
+                    "cards": 47,
+                    "tab": "PZ 03 Kanvoleis tournament"
+                },
+                {
+                    "name": "PZ 04 Herzeleide's sorrow",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 04 Herzeleide's sorrow",
+                    "version": "0267f7a679ce115cf65f50eb82eea967d4b4c35926270841d8864b106efe24d1",
+                    "cards": 60,
+                    "tab": "PZ 04 Herzeleide's sorrow"
+                },
+                {
+                    "name": "PZ 05 The fool in the forest",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 05 The fool in the forest",
+                    "version": "167c3d00ab4026cac26586963bc5be91aeb9c62bf2d68b59146845e1950dd55e",
+                    "cards": 60,
+                    "tab": "PZ 05 The fool in the forest"
+                },
+                {
+                    "name": "PZ 06 Nantes and Gurnemanz",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 06 Nantes and Gurnemanz",
+                    "version": "a11a6982666fec18b2529dca7d0eda02423d6d45c71943e41e6d6d491dc6cc83",
+                    "cards": 60,
+                    "tab": "PZ 06 Nantes and Gurnemanz"
+                },
+                {
+                    "name": "PZ 07 The queen of Pelrapär",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 07 The queen of Pelrapär",
+                    "version": "4a7d7a9c31c1ba0adb5d9339ce0228ed8c8ebefd6ab638301113536b00acdc42",
+                    "cards": 52,
+                    "tab": "PZ 07 The queen of Pelrapär"
+                },
+                {
+                    "name": "PZ 08 Klamide's challenge",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 08 Klamide's challenge",
+                    "version": "85b02939d2e7bfaaddf4b6f78b1e343109915275546fdfb0459ffa7e6d10ea92",
+                    "cards": 50,
+                    "tab": "PZ 08 Klamide's challenge"
+                },
+                {
+                    "name": "PZ 09 The Grail castle",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 09 The Grail castle",
+                    "version": "ecff82ea5e312b6a8e0b6066cdff6c3beb2debaaf7aca1bafe571468c6ec2dbd",
+                    "cards": 60,
+                    "tab": "PZ 09 The Grail castle"
+                },
+                {
+                    "name": "PZ 10 Sigune and Jeschute",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 10 Sigune and Jeschute",
+                    "version": "0baaed3197f2a4d85912ff8803a11036b4ec136c6fc37bcc53987a22d8a6ab62",
+                    "cards": 60,
+                    "tab": "PZ 10 Sigune and Jeschute"
+                },
+                {
+                    "name": "PZ 11 Blood on the snow",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 11 Blood on the snow",
+                    "version": "a4f01a67a84a603e7f4bf256674c67ab1b0335940e4b2dd32f361acd3ab982eb",
+                    "cards": 60,
+                    "tab": "PZ 11 Blood on the snow"
+                },
+                {
+                    "name": "PZ 12 Kondrie's curse",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 12 Kondrie's curse",
+                    "version": "74391cef2c50bd691f7aacdfbf8fcd804c7e9d6c5034f1fae491358d336b6e11",
+                    "cards": 60,
+                    "tab": "PZ 12 Kondrie's curse"
+                },
+                {
+                    "name": "PZ 13 Gawain at Beaurosch",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 13 Gawain at Beaurosch",
+                    "version": "3647561d2783e93126847deddccea20d2fc6e1c973613d3e4af918196105f0d5",
+                    "cards": 56,
+                    "tab": "PZ 13 Gawain at Beaurosch"
+                },
+                {
+                    "name": "PZ 14 The battle at Beaurosch",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 14 The battle at Beaurosch",
+                    "version": "eb913f191a300a02ad0021cfe7e829e4d6882c60051bfafbf213c170497ba746",
+                    "cards": 59,
+                    "tab": "PZ 14 The battle at Beaurosch"
+                },
+                {
+                    "name": "PZ 15 Gawain and Antikonie",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 15 Gawain and Antikonie",
+                    "version": "13a823e28eb189955e7affab057d8ff450a71bbb294060f0f602c01f762ed0ca",
+                    "cards": 60,
+                    "tab": "PZ 15 Gawain and Antikonie"
+                },
+                {
+                    "name": "PZ 16 Good Friday",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 16 Good Friday",
+                    "version": "7896aa6cf34f88a224c1875302e64b61f279fed1f7db84636ca2618da3ee075a",
+                    "cards": 60,
+                    "tab": "PZ 16 Good Friday"
+                },
+                {
+                    "name": "PZ 17 Trevrezent on the Grail",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 17 Trevrezent on the Grail",
+                    "version": "e6c2bf13c92cc954817311fd020c702b52fa8a1024b20b2f7658139ec0138816",
+                    "cards": 60,
+                    "tab": "PZ 17 Trevrezent on the Grail"
+                },
+                {
+                    "name": "PZ 18 Trevrezent's counsel",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 18 Trevrezent's counsel",
+                    "version": "d68c522c237650037c0abcc9071b572a33db607c386814918795c4c672cddda0",
+                    "cards": 55,
+                    "tab": "PZ 18 Trevrezent's counsel"
+                },
+                {
+                    "name": "PZ 19 Gawain and Orgeluse",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 19 Gawain and Orgeluse",
+                    "version": "d5924080b54ea6c31fa16064b8c878d43e8cb96df08f8535c0dbbac8b6b677d9",
+                    "cards": 54,
+                    "tab": "PZ 19 Gawain and Orgeluse"
+                },
+                {
+                    "name": "PZ 20 Lischois and the ferryman",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 20 Lischois and the ferryman",
+                    "version": "fd06e6ed80235da80d83f6dfb66c7316f4c2228deab1c73e0154d60f69fa39d3",
+                    "cards": 49,
+                    "tab": "PZ 20 Lischois and the ferryman"
+                },
+                {
+                    "name": "PZ 21 The Castle of Wonders",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 21 The Castle of Wonders",
+                    "version": "6d7c0441b60fd034ddc062266163c775eab9f91cc8d186539a9f23c932b8a238",
+                    "cards": 59,
+                    "tab": "PZ 21 The Castle of Wonders"
+                },
+                {
+                    "name": "PZ 22 Gramoflanz's garland",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 22 Gramoflanz's garland",
+                    "version": "cf2c010251cf259c09382dee3baee925609eae94ed18cda705ed134921614bdf",
+                    "cards": 54,
+                    "tab": "PZ 22 Gramoflanz's garland"
+                },
+                {
+                    "name": "PZ 23 Orgeluse's story",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 23 Orgeluse's story",
+                    "version": "8981507ef37b42f71f6b6b76bc72fbd15a7c8f469c788b1dd0daec0fda7987f8",
+                    "cards": 52,
+                    "tab": "PZ 23 Orgeluse's story"
+                },
+                {
+                    "name": "PZ 24 Feast and messengers",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 24 Feast and messengers",
+                    "version": "d1ce8b17471ccdeec139803586a81f0181c03a6615362a7b8c3d14926d2d85fc",
+                    "cards": 53,
+                    "tab": "PZ 24 Feast and messengers"
+                },
+                {
+                    "name": "PZ 25 Klingsor and Arthur",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 25 Klingsor and Arthur",
+                    "version": "47e348632ef3d3ada3c3acbac7d93d277565216015911013bec23c1bc6ac75b9",
+                    "cards": 56,
+                    "tab": "PZ 25 Klingsor and Arthur"
+                },
+                {
+                    "name": "PZ 26 Friend against friend",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 26 Friend against friend",
+                    "version": "590ecb38f13c198699623bb049b174a7278e5d25b2cea046f675cb7d1885979e",
+                    "cards": 53,
+                    "tab": "PZ 26 Friend against friend"
+                },
+                {
+                    "name": "PZ 27 Itonje and Gramoflanz",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 27 Itonje and Gramoflanz",
+                    "version": "104c3ce1a9b8dafc3b8d30c3f38cf4f729270494f57a1877f9999233883ea08f",
+                    "cards": 60,
+                    "tab": "PZ 27 Itonje and Gramoflanz"
+                },
+                {
+                    "name": "PZ 28 The heathen stranger",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 28 The heathen stranger",
+                    "version": "1d85b60e26f0b563cc6a524b4e04cc064d825a86ee803f6ef4085f6edcbabafb",
+                    "cards": 53,
+                    "tab": "PZ 28 The heathen stranger"
+                },
+                {
+                    "name": "PZ 29 News at the Round Table",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 29 News at the Round Table",
+                    "version": "93903ff74e62865b127f14b8f60943d395ac8ffa8fa2fee862cb04979c53ae89",
+                    "cards": 60,
+                    "tab": "PZ 29 News at the Round Table"
+                },
+                {
+                    "name": "PZ 30 The healing question",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 30 The healing question",
+                    "version": "9783840a659e6b49974a8fb414312b023b7acfb95bb80c88f186a52088ce19f1",
+                    "cards": 58,
+                    "tab": "PZ 30 The healing question"
+                },
+                {
+                    "name": "PZ 31 The font and the swan",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 31 The font and the swan",
+                    "version": "c684f57eaa456706bb95182fc01d2104a3accac8d9b57dcac0ce39f0854df68d",
+                    "cards": 60,
+                    "tab": "PZ 31 The font and the swan"
+                },
+                {
+                    "name": "PZ 32 Weston's introduction",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 32 Weston's introduction",
+                    "version": "52a84e8ba6bc172c31488e242ada8b34cb79f961223784e6c1935193cd4c35d9",
+                    "cards": 60,
+                    "tab": "PZ 32 Weston's introduction"
+                },
+                {
+                    "name": "PZ 33 Weston on the poem",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 33 Weston on the poem",
+                    "version": "00f9c7fce913814433588a69362581450b2e6d0442f5f9205a2270a12235a454",
+                    "cards": 60,
+                    "tab": "PZ 33 Weston on the poem"
+                },
+                {
+                    "name": "PZ 34 Weston's notes",
+                    "source": "Grail 1210 Parzival.xlsx#PZ 34 Weston's notes",
+                    "version": "888ba181befd5db786cf5c633790e5c9606b4ab6c9f23be8639fc95442206fd7",
+                    "cards": 60,
+                    "tab": "PZ 34 Weston's notes"
+                }
+            ]
+        },
+        {
+            "file": "Grail 1225 High History.xlsx",
+            "bytes": 107899,
+            "sha256": "351431824b79f1f641bccfb4fe8d6b8dbe67fcd79fcb171f22244a2b5363d945",
+            "group": [
+                "Grail",
+                "1225 High History"
+            ],
+            "quizzes": [
+                {
+                    "name": "HHG 01 The squire's dream",
+                    "source": "Grail 1225 High History.xlsx#HHG 01 The squire's dream",
+                    "version": "033c9499e6fdb4369c881f37603acc787eb118f055690dc493c7a5fc249d27cc",
+                    "cards": 48,
+                    "tab": "HHG 01 The squire's dream"
+                },
+                {
+                    "name": "HHG 02 St. Augustine's chapel",
+                    "source": "Grail 1225 High History.xlsx#HHG 02 St. Augustine's chapel",
+                    "version": "7fdcc2c312b9e05337c9c0f5e2e1d13d41ff9d0a85d5b259c1a0e328637066ba",
+                    "cards": 51,
+                    "tab": "HHG 02 St. Augustine's chapel"
+                },
+                {
+                    "name": "HHG 03 The bald damsel's car",
+                    "source": "Grail 1225 High History.xlsx#HHG 03 The bald damsel's car",
+                    "version": "2d4fd18175792cea7c6dcbfee7192ae59cc699f86f986d499e6b573c1a37368e",
+                    "cards": 52,
+                    "tab": "HHG 03 The bald damsel's car"
+                },
+                {
+                    "name": "HHG 04 Gawain at Camelot",
+                    "source": "Grail 1225 High History.xlsx#HHG 04 Gawain at Camelot",
+                    "version": "fae4a26b797f4c02463bd4cb4a0a5b2550a999467bec7cfb0cd9d8148bf8d1f0",
+                    "cards": 56,
+                    "tab": "HHG 04 Gawain at Camelot"
+                },
+                {
+                    "name": "HHG 05 The Proud Maiden",
+                    "source": "Grail 1225 High History.xlsx#HHG 05 The Proud Maiden",
+                    "version": "676297af8c50574b843d581d8faa23396c58125cbdb72d1f8728814c3cee8484",
+                    "cards": 50,
+                    "tab": "HHG 05 The Proud Maiden"
+                },
+                {
+                    "name": "HHG 06 Gawain at the Grail gate",
+                    "source": "Grail 1225 High History.xlsx#HHG 06 Gawain at the Grail gate",
+                    "version": "8c1e85e9fc6ccfe9ca3b20f3fdea8e5fb9ccfeadde997c2583ec123e2bad498c",
+                    "cards": 53,
+                    "tab": "HHG 06 Gawain at the Grail gate"
+                },
+                {
+                    "name": "HHG 07 St. John's sword",
+                    "source": "Grail 1225 High History.xlsx#HHG 07 St. John's sword",
+                    "version": "0e58243eeaf880c47b18944c9e5cce489d3a315902139367b498c8eda0eb2db1",
+                    "cards": 40,
+                    "tab": "HHG 07 St. John's sword"
+                },
+                {
+                    "name": "HHG 08 The Castle of Inquest",
+                    "source": "Grail 1225 High History.xlsx#HHG 08 The Castle of Inquest",
+                    "version": "4da47d9a9fc0670b44f5120953e5e1d99380fd880e3ba9a5c2973651692fb7b6",
+                    "cards": 39,
+                    "tab": "HHG 08 The Castle of Inquest"
+                },
+                {
+                    "name": "HHG 09 Before King Fisherman",
+                    "source": "Grail 1225 High History.xlsx#HHG 09 Before King Fisherman",
+                    "version": "b685296164e32d60a3f1851cda9cb545e6bfa06460e24d2efddb26a995bc6140",
+                    "cards": 59,
+                    "tab": "HHG 09 Before King Fisherman"
+                },
+                {
+                    "name": "HHG 10 The Castle of Beards",
+                    "source": "Grail 1225 High History.xlsx#HHG 10 The Castle of Beards",
+                    "version": "e6f63e5a4b7416868a12df77ca44eb62a6482aa090d3f6cc944ccc78335a8e8d",
+                    "cards": 58,
+                    "tab": "HHG 10 The Castle of Beards"
+                },
+                {
+                    "name": "HHG 11 The Queen of the Tents",
+                    "source": "Grail 1225 High History.xlsx#HHG 11 The Queen of the Tents",
+                    "version": "23a11a1f9dca8967ab6f10a3f4b9a49ce80e832423893dfddec5eb21854afca2",
+                    "cards": 56,
+                    "tab": "HHG 11 The Queen of the Tents"
+                },
+                {
+                    "name": "HHG 12 Lancelot's confession",
+                    "source": "Grail 1225 High History.xlsx#HHG 12 Lancelot's confession",
+                    "version": "465fef435ceafede8f773c1389411f6bd8eecd99d9d8a8b822cfc2e3bc0adf72",
+                    "cards": 58,
+                    "tab": "HHG 12 Lancelot's confession"
+                },
+                {
+                    "name": "HHG 13 The ship and the shield",
+                    "source": "Grail 1225 High History.xlsx#HHG 13 The ship and the shield",
+                    "version": "2bf40ea5dab5f49b30401a13fa3ed428bf40a31acf7690fc9eea1b9dad18342e",
+                    "cards": 50,
+                    "tab": "HHG 13 The ship and the shield"
+                },
+                {
+                    "name": "HHG 14 The Red Launde",
+                    "source": "Grail 1225 High History.xlsx#HHG 14 The Red Launde",
+                    "version": "5233b619df1193aa95355ae11aeca5efc7b4e4c7b875e2e1abb9657b43a42ab0",
+                    "cards": 48,
+                    "tab": "HHG 14 The Red Launde"
+                },
+                {
+                    "name": "HHG 15 Lancelot and the robbers",
+                    "source": "Grail 1225 High History.xlsx#HHG 15 Lancelot and the robbers",
+                    "version": "dee2558e9d24b7030a99bd9823407c8c77efb3cc71f3e4fbb9f8c044a3f686e7",
+                    "cards": 53,
+                    "tab": "HHG 15 Lancelot and the robbers"
+                },
+                {
+                    "name": "HHG 16 The Graveyard Perilous",
+                    "source": "Grail 1225 High History.xlsx#HHG 16 The Graveyard Perilous",
+                    "version": "3b0b049e12ff01f12e597f92caf26b8e68c6252319c332e254fc8433b2cb43c1",
+                    "cards": 60,
+                    "tab": "HHG 16 The Graveyard Perilous"
+                },
+                {
+                    "name": "HHG 17 The Lord of the Moors",
+                    "source": "Grail 1225 High History.xlsx#HHG 17 The Lord of the Moors",
+                    "version": "ebd0c6eba67918fe46ef5f4b3b0ad9cc121fe865fd772d9b74027ad77296fb43",
+                    "cards": 55,
+                    "tab": "HHG 17 The Lord of the Moors"
+                },
+                {
+                    "name": "HHG 18 The beast at the cross",
+                    "source": "Grail 1225 High History.xlsx#HHG 18 The beast at the cross",
+                    "version": "4150ccb689ca0985bdcb667d28632f4e0a2c1ab29b697b3d101d4e0f3b7f0e96",
+                    "cards": 55,
+                    "tab": "HHG 18 The beast at the cross"
+                },
+                {
+                    "name": "HHG 19 The Knight of the Dragon",
+                    "source": "Grail 1225 High History.xlsx#HHG 19 The Knight of the Dragon",
+                    "version": "c7cc0dee01a2cf747653e713aa1f69937d8059239f9572f8a1e8f6be75f7c887",
+                    "cards": 60,
+                    "tab": "HHG 19 The Knight of the Dragon"
+                },
+                {
+                    "name": "HHG 20 The nine bridges",
+                    "source": "Grail 1225 High History.xlsx#HHG 20 The nine bridges",
+                    "version": "74cdec1f46d5d2398839f57ffdea494d9987ce27bf26edeeaea81de28a4d5b93",
+                    "cards": 60,
+                    "tab": "HHG 20 The nine bridges"
+                },
+                {
+                    "name": "HHG 21 Tintagel, the Waste City",
+                    "source": "Grail 1225 High History.xlsx#HHG 21 Tintagel, the Waste City",
+                    "version": "afa1189c56dd16d193b98c623a6d3acf3197a6e636c68f95737f563f3a29820d",
+                    "cards": 60,
+                    "tab": "HHG 21 Tintagel, the Waste City"
+                },
+                {
+                    "name": "HHG 22 The Meadow of the Tent",
+                    "source": "Grail 1225 High History.xlsx#HHG 22 The Meadow of the Tent",
+                    "version": "48f3a958cfced883b03ccc90096d25d8881aff6ebafd9860ff6da5049454d2f6",
+                    "cards": 60,
+                    "tab": "HHG 22 The Meadow of the Tent"
+                },
+                {
+                    "name": "HHG 23 The Grail and the bell",
+                    "source": "Grail 1225 High History.xlsx#HHG 23 The Grail and the bell",
+                    "version": "8954d4479ad324534b8f48534e0cb07eccbe93762a867ca0f480494ffa956275",
+                    "cards": 43,
+                    "tab": "HHG 23 The Grail and the bell"
+                },
+                {
+                    "name": "HHG 24 Castle of the Griffon",
+                    "source": "Grail 1225 High History.xlsx#HHG 24 Castle of the Griffon",
+                    "version": "1ed751486c4134fdb0fe4b6edf604a72d5ac4619c7749a4dd0ff8e1267d59740",
+                    "cards": 40,
+                    "tab": "HHG 24 Castle of the Griffon"
+                },
+                {
+                    "name": "HHG 25 Vigil at Avalon",
+                    "source": "Grail 1225 High History.xlsx#HHG 25 Vigil at Avalon",
+                    "version": "9b8642c6286c125bed5a18a2b900caaf32779e52b5dfd184a852541964a55503",
+                    "cards": 59,
+                    "tab": "HHG 25 Vigil at Avalon"
+                },
+                {
+                    "name": "HHG 26 The golden bolt",
+                    "source": "Grail 1225 High History.xlsx#HHG 26 The golden bolt",
+                    "version": "12254967af13533a69e7c3f2c5f42ff90495a3fbf070fda3a8cf583fe0e7c444",
+                    "cards": 55,
+                    "tab": "HHG 26 The golden bolt"
+                },
+                {
+                    "name": "HHG 27 The Chapel Perilous",
+                    "source": "Grail 1225 High History.xlsx#HHG 27 The Chapel Perilous",
+                    "version": "da3323b9ebf33c7ef99ef817aaa2e67cc9125f2000ced89870d720526066818c",
+                    "cards": 60,
+                    "tab": "HHG 27 The Chapel Perilous"
+                },
+                {
+                    "name": "HHG 28 The Deep Forest",
+                    "source": "Grail 1225 High History.xlsx#HHG 28 The Deep Forest",
+                    "version": "3c2350d6feaef6ca4290c7700197790db9a9b6d779884873b27dec66a60e4c6a",
+                    "cards": 55,
+                    "tab": "HHG 28 The Deep Forest"
+                },
+                {
+                    "name": "HHG 29 The Raving Castle",
+                    "source": "Grail 1225 High History.xlsx#HHG 29 The Raving Castle",
+                    "version": "159e9818b0fef2bd6808bb7fc513e3b83509360445d96b4c5769fd608ed77363",
+                    "cards": 47,
+                    "tab": "HHG 29 The Raving Castle"
+                },
+                {
+                    "name": "HHG 30 Meliot and Briant",
+                    "source": "Grail 1225 High History.xlsx#HHG 30 Meliot and Briant",
+                    "version": "ea0419be043f9929c6cee881a9231b10b47fdad4ae776b8a7042503fd67c510a",
+                    "cards": 42,
+                    "tab": "HHG 30 Meliot and Briant"
+                },
+                {
+                    "name": "HHG 31 The castle of four bells",
+                    "source": "Grail 1225 High History.xlsx#HHG 31 The castle of four bells",
+                    "version": "f6ca395714025b83c68f1b4f796016f25888dd2c54138337e83da02097cb05ca",
+                    "cards": 53,
+                    "tab": "HHG 31 The castle of four bells"
+                },
+                {
+                    "name": "HHG 32 The golden cup",
+                    "source": "Grail 1225 High History.xlsx#HHG 32 The golden cup",
+                    "version": "da887c1c25ba1cdbe29db89c4d1f5c73b03d850431a48582c93007442e1bb614",
+                    "cards": 45,
+                    "tab": "HHG 32 The golden cup"
+                },
+                {
+                    "name": "HHG 33 The ship with the cross",
+                    "source": "Grail 1225 High History.xlsx#HHG 33 The ship with the cross",
+                    "version": "01859d6103a49fdbc89b9921666689dc3794cff984a24c461dc2ae5859669093",
+                    "cards": 34,
+                    "tab": "HHG 33 The ship with the cross"
+                },
+                {
+                    "name": "HHG 34 Evans's introduction",
+                    "source": "Grail 1225 High History.xlsx#HHG 34 Evans's introduction",
+                    "version": "978d225d6c43b592f7d85572962fbf16819a4ac501d5004073310410c9e12a42",
+                    "cards": 40,
+                    "tab": "HHG 34 Evans's introduction"
+                }
+            ]
+        },
+        {
+            "file": "Grail 1300 Peredur.xlsx",
+            "bytes": 12164,
+            "sha256": "7e1d850a4c1e231f7b3621ff73b6b0c81a91dc718b28d645984ded6c39119fb8",
+            "group": [
+                "Grail",
+                "1300 Peredur"
+            ],
+            "quizzes": [
+                {
+                    "name": "PER 01 The mother's son",
+                    "source": "Grail 1300 Peredur.xlsx#PER 01 The mother's son",
+                    "version": "fd83778f03f371cbe0de2c3356649252812cb238f9d308fc1bc36655b645ecc9",
+                    "cards": 46,
+                    "tab": "PER 01 The mother's son"
+                },
+                {
+                    "name": "PER 02 The grey man's valley",
+                    "source": "Grail 1300 Peredur.xlsx#PER 02 The grey man's valley",
+                    "version": "0d5a5f1f04e90cdfe60f558a05775ee1c9237a60533eb5d56699c266d3937a7e",
+                    "cards": 48,
+                    "tab": "PER 02 The grey man's valley"
+                },
+                {
+                    "name": "PER 03 The Mound of Mourning",
+                    "source": "Grail 1300 Peredur.xlsx#PER 03 The Mound of Mourning",
+                    "version": "cf9a8a409fdb8dfa313b20a0e8c32b38fecd24ad0359d2970957cfbe660da372",
+                    "cards": 42,
+                    "tab": "PER 03 The Mound of Mourning"
+                },
+                {
+                    "name": "PER 04 The Castle of Wonders",
+                    "source": "Grail 1300 Peredur.xlsx#PER 04 The Castle of Wonders",
+                    "version": "f74834c705071d5f8e480b99b346aee50c4271818d04fb09404f811bb2270685",
+                    "cards": 43,
+                    "tab": "PER 04 The Castle of Wonders"
+                }
+            ]
+        },
+        {
+            "file": "Grail 1485 Malory's Grail Quest.xlsx",
+            "bytes": 37813,
+            "sha256": "b8360b8a7398893a3966f0a9d35b0eb558b70845bad726e9401160665b8a924b",
+            "group": [
+                "Grail",
+                "1485 Malory's Grail Quest"
+            ],
+            "quizzes": [
+                {
+                    "name": "MGQ 01 Galahad comes to court",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 01 Galahad comes to court",
+                    "version": "2d723c321265201d29c3a3405a7856dcc755bfbfb6758550724c5f89dd6e1bee",
+                    "cards": 51,
+                    "tab": "MGQ 01 Galahad comes to court"
+                },
+                {
+                    "name": "MGQ 02 The shield and the tomb",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 02 The shield and the tomb",
+                    "version": "1e2f807673e8eaddaf2098e5607a27089a5a56ef70ebc56a74501249936d4ed7",
+                    "cards": 54,
+                    "tab": "MGQ 02 The shield and the tomb"
+                },
+                {
+                    "name": "MGQ 03 Launcelot at the cross",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 03 Launcelot at the cross",
+                    "version": "d9bf2ec422463d334c410b7261b1c8375eb3acc017628665d3575ece2554c080",
+                    "cards": 47,
+                    "tab": "MGQ 03 Launcelot at the cross"
+                },
+                {
+                    "name": "MGQ 04 Percivale's temptation",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 04 Percivale's temptation",
+                    "version": "ac2093fd08bf5c746ac856f31e3eeb104c1d25e1e9c61b655bb1bc4378158065",
+                    "cards": 50,
+                    "tab": "MGQ 04 Percivale's temptation"
+                },
+                {
+                    "name": "MGQ 05 Launcelot's penance",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 05 Launcelot's penance",
+                    "version": "7710e5286e35eaae332e2f11bffa973e8e3a466004615731fc669eef5a1b062d",
+                    "cards": 45,
+                    "tab": "MGQ 05 Launcelot's penance"
+                },
+                {
+                    "name": "MGQ 06 Gawaine and Ector",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 06 Gawaine and Ector",
+                    "version": "b70a69f7ba2fad95cb224cebb54700492cc5e83d8a636cebd58481172899da16",
+                    "cards": 39,
+                    "tab": "MGQ 06 Gawaine and Ector"
+                },
+                {
+                    "name": "MGQ 07 Bors's choices",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 07 Bors's choices",
+                    "version": "a99b58647a19085839cd5f0a7e663b47b8c78fd346a1dc2a2ebd321fb2944ae2",
+                    "cards": 45,
+                    "tab": "MGQ 07 Bors's choices"
+                },
+                {
+                    "name": "MGQ 08 Bors and Lionel",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 08 Bors and Lionel",
+                    "version": "cf5ac5e3eb97a382fd039cc898e37abc8eccf9f9a2a642cebfe0ff171b73f844",
+                    "cards": 50,
+                    "tab": "MGQ 08 Bors and Lionel"
+                },
+                {
+                    "name": "MGQ 09 The ship and the sword",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 09 The ship and the sword",
+                    "version": "424fb0fef385931072cca45b43da197cba5e54e9551df83b8334d61d6ed992c9",
+                    "cards": 55,
+                    "tab": "MGQ 09 The ship and the sword"
+                },
+                {
+                    "name": "MGQ 10 Percivale's sister",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 10 Percivale's sister",
+                    "version": "6c32e3b847cb40cc52d4cad827f066ec1b7f5d07eb77c7a71f70fbe67e16abdc",
+                    "cards": 42,
+                    "tab": "MGQ 10 Percivale's sister"
+                },
+                {
+                    "name": "MGQ 11 Launcelot at sea",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 11 Launcelot at sea",
+                    "version": "32523cbe3209ad7657f78434e8042e1d8ed423ce94f9e851835c4436a901abd6",
+                    "cards": 47,
+                    "tab": "MGQ 11 Launcelot at sea"
+                },
+                {
+                    "name": "MGQ 12 The end of the quest",
+                    "source": "Grail 1485 Malory's Grail Quest.xlsx#MGQ 12 The end of the quest",
+                    "version": "a31592b2c0ecfe7bffd33abd645c5bad27b40477786fcc6fbfbe56f1c5a1711f",
+                    "cards": 55,
+                    "tab": "MGQ 12 The end of the quest"
+                }
+            ]
+        },
+        {
+            "file": "Grail 1913 Steiner on the Grail.xlsx",
+            "bytes": 13377,
+            "sha256": "30f014859a38b0e72b23fe9027233ca2f6e40201617147533b27eaab916de072",
+            "group": [
+                "Grail",
+                "1913 Steiner on the Grail"
+            ],
+            "quizzes": [
+                {
+                    "name": "STG 01 Parzival's question",
+                    "source": "Grail 1913 Steiner on the Grail.xlsx#STG 01 Parzival's question",
+                    "version": "48148c1240164150775503e788a4b82b6e627301c2b1fc817133eda2c8d926a1",
+                    "cards": 45,
+                    "tab": "STG 01 Parzival's question"
+                },
+                {
+                    "name": "STG 02 The Grail's guardians",
+                    "source": "Grail 1913 Steiner on the Grail.xlsx#STG 02 The Grail's guardians",
+                    "version": "a11b36e21a2d5b58de49c7f7b0bb04940694e8b76a2228c3a7fa188fa1dbae47",
+                    "cards": 45,
+                    "tab": "STG 02 The Grail's guardians"
+                },
+                {
+                    "name": "STG 03 The Grail in the stars",
+                    "source": "Grail 1913 Steiner on the Grail.xlsx#STG 03 The Grail in the stars",
+                    "version": "63c7efad73869bee15fbbac25e2225806a4be7530229a54ce07abb1d6fade6bb",
+                    "cards": 45,
+                    "tab": "STG 03 The Grail in the stars"
+                },
+                {
+                    "name": "STG 04 Klingsor and Amfortas",
+                    "source": "Grail 1913 Steiner on the Grail.xlsx#STG 04 Klingsor and Amfortas",
+                    "version": "8b7e9a1c4eab237a41190ee9c9684cd824461fa0a72c7152efc4f1ba930f6e15",
+                    "cards": 45,
+                    "tab": "STG 04 Klingsor and Amfortas"
+                }
+            ]
+        },
+        {
+            "file": "Grail 1920 Ritual to Romance.xlsx",
+            "bytes": 48576,
+            "sha256": "3c54a02cfb6d1a4be790ffe38ab7c7c2d8d7e200a6b1088d8afdf341013e871d",
+            "group": [
+                "Grail",
+                "1920 Ritual to Romance"
+            ],
+            "quizzes": [
+                {
+                    "name": "RTR 01 The Grail problem",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 01 The Grail problem",
+                    "version": "bab01a1e03e8e17bb09bb5e6c7001190e3e0bf5b7d104744dcb54783f6c09216",
+                    "cards": 40,
+                    "tab": "RTR 01 The Grail problem"
+                },
+                {
+                    "name": "RTR 02 The hero's task",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 02 The hero's task",
+                    "version": "056a567433a1d491b92c6f3c4ebbb1727b32508b6a56635cf69a2b6be3eb3685",
+                    "cards": 40,
+                    "tab": "RTR 02 The hero's task"
+                },
+                {
+                    "name": "RTR 03 Rig-Veda and the Grail",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 03 Rig-Veda and the Grail",
+                    "version": "4bdaf624cdfce03f28d08e71ef2676dcf7e4b32d4c1b67ad4ac6a0fa522914c4",
+                    "cards": 31,
+                    "tab": "RTR 03 Rig-Veda and the Grail"
+                },
+                {
+                    "name": "RTR 04 Tammuz and Adonis",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 04 Tammuz and Adonis",
+                    "version": "a9fbffd90e360fa3e11b2151183d3087ef725932ea5527eef2df2debd7fb2ddf",
+                    "cards": 53,
+                    "tab": "RTR 04 Tammuz and Adonis"
+                },
+                {
+                    "name": "RTR 05 Nature rites to today",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 05 Nature rites to today",
+                    "version": "8b8e6e01a69f7955bbda15ca6be1698061d8361786588e2108173484c565243e",
+                    "cards": 46,
+                    "tab": "RTR 05 Nature rites to today"
+                },
+                {
+                    "name": "RTR 06 The Grail symbols",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 06 The Grail symbols",
+                    "version": "6832d083333349ef630a0bdfbe1ba48fe9ef49280ec4f0e403b56cd5c7ca50fe",
+                    "cards": 51,
+                    "tab": "RTR 06 The Grail symbols"
+                },
+                {
+                    "name": "RTR 07 The sword dance",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 07 The sword dance",
+                    "version": "7f78ea7d028db2c4cbf3a489612223da11b45ce26c3b1b618ef902070114bada",
+                    "cards": 53,
+                    "tab": "RTR 07 The sword dance"
+                },
+                {
+                    "name": "RTR 08 The medicine man",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 08 The medicine man",
+                    "version": "e8976fc23aa9f5ef772b2a2f4ecceea2708bbf7e8d5cb14f7b9f525d315bca70",
+                    "cards": 34,
+                    "tab": "RTR 08 The medicine man"
+                },
+                {
+                    "name": "RTR 09 The King and his ailment",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 09 The King and his ailment",
+                    "version": "6d5e13c40a2779cadeedd841933fc538e00eab36ea03a93fb920b8fc076f8eb3",
+                    "cards": 42,
+                    "tab": "RTR 09 The King and his ailment"
+                },
+                {
+                    "name": "RTR 10 The fish symbol",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 10 The fish symbol",
+                    "version": "57dd5204369d7bef8b4287a0990f0fc472f575fdeafc3e84c4ea91b80cc2b4ae",
+                    "cards": 50,
+                    "tab": "RTR 10 The fish symbol"
+                },
+                {
+                    "name": "RTR 11 The mysteries",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 11 The mysteries",
+                    "version": "6b7180a80a71e42ab9b4fb3b7de57d7f9368f4664a1abd1a6e5f719d6b4b47ee",
+                    "cards": 43,
+                    "tab": "RTR 11 The mysteries"
+                },
+                {
+                    "name": "RTR 12 The Naassene Document",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 12 The Naassene Document",
+                    "version": "ac61519376fb7391e263185d927bdfb7396b2147c45ed1b2a23f20c79b06a2d9",
+                    "cards": 50,
+                    "tab": "RTR 12 The Naassene Document"
+                },
+                {
+                    "name": "RTR 13 Mithra and Attis",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 13 Mithra and Attis",
+                    "version": "f6c67e17860b3e4c9d93a8f5ab6b4d4aba5d51c7ed80b8872947ee9f9571b106",
+                    "cards": 41,
+                    "tab": "RTR 13 Mithra and Attis"
+                },
+                {
+                    "name": "RTR 14 The Perilous Chapel",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 14 The Perilous Chapel",
+                    "version": "91a6ae3661683931ac7b9bb5410ac7182a49979c65a95bf21e14d282e1dacd04",
+                    "cards": 45,
+                    "tab": "RTR 14 The Perilous Chapel"
+                },
+                {
+                    "name": "RTR 15 Who made the Grail story",
+                    "source": "Grail 1920 Ritual to Romance.xlsx#RTR 15 Who made the Grail story",
+                    "version": "565a0ab96306259719aab68f100e29b745c1e2c4bdb46d79df6dc5db9409227f",
+                    "cards": 55,
+                    "tab": "RTR 15 Who made the Grail story"
+                }
+            ]
+        },
+        {
             "file": "Hall 1922 Initiates of the Flame.xlsx",
             "bytes": 11098,
             "sha256": "b48ab159639cb7a9874705209be0f5367b3c9e6a01670c8087f714aca0719d33",

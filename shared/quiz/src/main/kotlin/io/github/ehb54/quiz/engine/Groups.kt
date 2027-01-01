@@ -23,12 +23,13 @@ private val steinerVolume = Regex("GA \\d{3}[a-z]? .+")
 private val bibleBook = Regex("Bible \\d{2} .+")
 private val rosicrucianText = Regex("Rosicrucian \\d{4} .+")
 
-/** Authors with a group of their own, by the name their files start with: "Schure 1889 Great Initiates". Alchemy is by many hands. */
+/** Authors with a group of their own, by the name their files start with: "Schure 1889 Great Initiates". Alchemy and the Grail are by many hands. */
 private val authors = mapOf(
     "Alchemy" to "Alchemy",
     "Besant" to "Besant",
     "Blavatsky" to "Blavatsky",
     "Bulwer-Lytton" to "Bulwer-Lytton",
+    "Grail" to "Grail",
     "Hall" to "Manly P. Hall",
     "Heindel" to "Heindel",
     "Ouspensky" to "Ouspensky",

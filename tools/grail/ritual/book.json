@@ -1,0 +1,21 @@
+{
+ "file": "Grail 1920 Ritual to Romance.xlsx",
+ "source": "https://www.gutenberg.org/cache/epub/4090/pg4090.txt",
+ "tabs": [
+  {"id": "01", "name": "RTR 01 The Grail problem", "parts": ["Preface", "I"]},
+  {"id": "02", "name": "RTR 02 The hero's task", "parts": ["II"]},
+  {"id": "03", "name": "RTR 03 Rig-Veda and the Grail", "parts": ["III"]},
+  {"id": "04", "name": "RTR 04 Tammuz and Adonis", "parts": ["IV"]},
+  {"id": "05", "name": "RTR 05 Nature rites to today", "parts": ["V"]},
+  {"id": "06", "name": "RTR 06 The Grail symbols", "parts": ["VI"]},
+  {"id": "07", "name": "RTR 07 The sword dance", "parts": ["VII"]},
+  {"id": "08", "name": "RTR 08 The medicine man", "parts": ["VIII"]},
+  {"id": "09", "name": "RTR 09 The King and his ailment", "parts": ["IX"], "from": 1, "to": 36},
+  {"id": "10", "name": "RTR 10 The fish symbol", "parts": ["IX"], "from": 37, "to": 82},
+  {"id": "11", "name": "RTR 11 The mysteries", "parts": ["X"]},
+  {"id": "12", "name": "RTR 12 The Naassene Document", "parts": ["XI"]},
+  {"id": "13", "name": "RTR 13 Mithra and Attis", "parts": ["XII"]},
+  {"id": "14", "name": "RTR 14 The Perilous Chapel", "parts": ["XIII"]},
+  {"id": "15", "name": "RTR 15 Who made the Grail story", "parts": ["XIV"]}
+ ]
+}
